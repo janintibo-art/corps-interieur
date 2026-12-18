@@ -1,4 +1,4 @@
-CRÉDITS — Maillages anatomiques V11
+CRÉDITS — Maillages anatomiques V12
 
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 Licence actuelle du dépôt officiel : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
@@ -12,10 +12,12 @@ Source miroir épinglée : https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
 Version de la base : BodyParts3D 3.0 / 20110915, adulte masculin.
 Références : Mitsuhashi et al., BodyParts3D: 3D structure database for anatomical concepts, Nucleic Acids Research (2009), DOI https://doi.org/10.1093/nar/gkn613 ; données https://doi.org/10.18908/lsdba.nbdc00837-000.
 
-Modifications Corps Intérieur : soudure des sommets identiques, réduction des triangles, lissage des normales, conversion STL vers GLB et changement d'axes avec échelle et origine communes au mannequin de travail. Le sternum, les poumons (lobes), le grêle (duodénum, jéjunum, iléon), l’aorte (ascendante, arc, descendante) le thymus (lobes), les coronaires, les groupes papillaires et l'hypothalamus réunissent plusieurs pièces sources. Les groupes musculaires V10 sont assemblés à partir des composants documentés. La peau et la paroi cardiaque ont aussi été réduites. Certains vaisseaux et organes ne sont modélisés que partiellement. Les volumes ventriculaires représentent des cavités. Les maillages ne représentent pas un patient, ne sont pas un outil diagnostique et le repère du mannequin n'est pas une échelle clinique. Les 366 structures sources conservent leurs relations dans le repère commun ; les autres formes restent des schémas non validés anatomiquement. Ne pas utiliser les modèles importés comme géométrie féminine.
+Modifications Corps Intérieur : soudure des sommets identiques, réduction des triangles, lissage des normales, conversion STL vers GLB et changement d'axes avec échelle et origine communes au mannequin de travail. Le sternum, les poumons (lobes), le grêle (duodénum, jéjunum, iléon), l’aorte (ascendante, arc, descendante) le thymus (lobes), les coronaires, les groupes papillaires et l'hypothalamus réunissent plusieurs pièces sources. Les groupes musculaires V10 sont assemblés à partir des composants documentés. La peau et la paroi cardiaque ont aussi été réduites. Certains vaisseaux et organes ne sont modélisés que partiellement. Les volumes ventriculaires représentent des cavités. Les maillages ne représentent pas un patient, ne sont pas un outil diagnostique et le repère du mannequin n'est pas une échelle clinique. Les 458 structures sources conservent leurs relations dans le repère commun ; les autres formes restent des schémas non validés anatomiquement. Ne pas utiliser les modèles importés comme géométrie féminine.
 
 Le code de Corps Intérieur et les autres éléments ne sont pas des dérivés de ces maillages. Les droits et conditions des géométries importées restent applicables séparément.
 
 Les 23 maillages V10 sont dérivés du même miroir épinglé (51 STL contrôlés). Leur attribution et leur licence couvrent également le rendu de vérification des maillages dans docs/apercu_maillages_v10.png.
 
 Les 74 GLB V11 sont dérivés du même miroir épinglé (86 STL vérifiés ; provenance complète dans data/bodyparts3d_v11_sources.json). L’attribution et la licence CC BY-SA 2.1 Japan couvrent aussi le rendu des maillages de docs/apercu_maillages_v11.png.
+
+Les 92 GLB V12 proviennent du même miroir épinglé (96 STL vérifiés ; journal data/bodyparts3d_v12_sources.json). Leur licence et attribution s’appliquent également à docs/apercu_maillages_v12.png.

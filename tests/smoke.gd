@@ -18,7 +18,7 @@ func run_test():
 	await process_frame
 	await physics_frame
 	var atlas = flat.atlas
-	check(atlas.catalog.size()==384,"384 entrées")
+	check(atlas.catalog.size()==476,"476 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -30,7 +30,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==366 and atlas.source_parts.size()==366,"366 structures importées")
+	check(atlas.source_manifest.size()==458 and atlas.source_parts.size()==458,"458 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -158,7 +158,7 @@ func run_test():
 	var muscle_count=0
 	for p in atlas.catalog:
 		if p.system=="muscles" and atlas.is_source(p.id): muscle_count+=1
-	check(muscle_count==94,"94 muscles et groupes musculaires sourcés")
+	check(muscle_count==186,"186 muscles et groupes musculaires sourcés")
 	for muscle in ["deltoid","biceps","triceps","pectoralis","rectus","quadriceps","hamstrings","gastrocnemius","latissimus","gluteus"]:
 		check(atlas.center_of(muscle+"_droit").x<0.0 and atlas.center_of(muscle+"_gauche").x>0.0,"latéralité musculaire "+muscle)
 	check(atlas.is_source("scapula_gauche") and atlas.is_source("skin") and atlas.is_source("heart"),"peau, scapula gauche et paroi cardiaque")
@@ -173,9 +173,9 @@ func run_test():
 	flat.choose_region("muscles_trunk")
 	check(flat.rows.size()==6 and atlas.groups.pectoralis_gauche.visible and atlas.groups.rectus_droit.visible and not atlas.groups.biceps_droit.visible,"étude musculaire tronc")
 	flat.choose_region("muscles_lower")
-	check(flat.rows.size()==8 and atlas.groups.gluteus_gauche.visible and atlas.groups.gastrocnemius_droit.visible and not atlas.groups.pectoralis_droit.visible,"étude musculaire membres inférieurs")
+	check(flat.rows.size()==100 and atlas.groups.gluteus_gauche.visible and atlas.groups.gastrocnemius_droit.visible and not atlas.groups.pectoralis_droit.visible,"étude musculaire membres inférieurs")
 	var muscle_bank: Array=flat.study.question_bank(atlas,"",atlas.region_filter)
-	check(muscle_bank.size()==8,"quiz des muscles sourcés")
+	check(muscle_bank.size()==10,"quiz des muscles sourcés")
 	flat.choose_region("")
 	check(atlas.groups.biceps_droit.visible and atlas.groups.quadriceps_droit.visible and not atlas.groups.femur_droit.visible,"retour ensemble musculaire")
 	flat.toggle_mesh_only(false)
@@ -215,6 +215,34 @@ func run_test():
 	check(thumb_picked,"sélection précise du muscle du pouce")
 	flat.choose_region("muscles_hand_gauche")
 	check(flat.rows.size()==10 and atlas.groups.muscle_palmar_interossei_gauche.visible and not atlas.groups.muscle_palmar_interossei_droit.visible,"10 groupes main gauche")
+	flat.choose_region("")
+	# V12: detailed hips, thighs, legs and feet.
+	flat.choose_region("muscles_hip")
+	check(flat.rows.size()==24 and atlas.groups.muscle_iliacus_droit.visible and not atlas.groups.muscle_abductor_hallucis_droit.visible,"24 groupes bassin et hanches")
+	flat.select_part("muscle_gluteus_medius_droit",true)
+	check(flat.details.text.contains("atlas:pelvis_droit"),"fiche du moyen glutéal et lien vers le bassin")
+	for side in ["droit","gauche"]:
+		var other="gauche" if side=="droit" else "droit"
+		flat.choose_region("muscles_thigh_"+side)
+		check(flat.rows.size()==8 and atlas.groups["muscle_sartorius_"+side].visible and not atlas.groups["muscle_sartorius_"+other].visible,"8 groupes cuisse "+side)
+		flat.choose_region("muscles_leg_"+side)
+		check(flat.rows.size()==13 and atlas.groups["muscle_soleus_"+side].visible and not atlas.groups["muscle_soleus_"+other].visible,"13 groupes jambe "+side)
+		flat.choose_region("muscles_foot_"+side)
+		check(flat.rows.size()==17 and atlas.groups["muscle_lumbrical_foot_1_"+side].visible and not atlas.groups["muscle_lumbrical_foot_1_"+other].visible,"17 groupes pied "+side)
+	flat.choose_region("muscles_foot_droit")
+	var foot_bank: Array=flat.study.question_bank(atlas,"",atlas.region_filter)
+	check(foot_bank.size()==10,"quiz muscles du pied")
+	flat.select_part("muscle_abductor_hallucis_droit",true)
+	atlas.isolate()
+	await physics_frame
+	await physics_frame
+	var foot_bounds: AABB=atlas.bounds_of("muscle_abductor_hallucis_droit")
+	var foot_picked=false
+	for i in range(1,9):
+		for j in range(1,9):
+			var point=Vector3(foot_bounds.position.x+foot_bounds.size.x*i/9.0,foot_bounds.position.y+foot_bounds.size.y*j/9.0,1.0)
+			if atlas.pick(point,point-Vector3(0,0,2))=="muscle_abductor_hallucis_droit": foot_picked=true
+	check(foot_picked,"sélection précise de l'abducteur de l'hallux")
 	flat.choose_region("")
 	# V9: clipping plane in anatomical coordinates, selection and reversible materials.
 	flat.preset(["skeleton"])
@@ -308,6 +336,8 @@ func run_test():
 	flat.switch_sex("female")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and atlas.source_parts.is_empty() and not atlas.source_only,"modèle féminin sans mélange masculin")
+	check(not atlas.groups.has("muscle_abductor_hallucis_droit") and not atlas.region_available("muscles_foot_droit"),"muscles fins du pied féminin indisponibles")
+	check(flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_foot_droit")),"région pied féminin désactivée")
 	check(not atlas.groups.has("muscle_supraspinatus_droit") and not atlas.region_available("muscles_hand_droit"),"absence de faux maillages féminins")
 	check(flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région femme indisponible signalée")
 	check(atlas.available_related("bladder").has("uterus") and not atlas.available_related("bladder").has("prostate"),"liens adaptés au sexe")
@@ -324,7 +354,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==384 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==476 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -399,6 +429,10 @@ func run_test():
 	check(vr.atlas.region_filter=="muscles_hand_droit" and vr.atlas.groups.muscle_opponens_pollicis_droit.visible and vr.atlas.scale.x>1.0,"VR main droite détaillée cadrée")
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_hand_gauche","VR main gauche")
+	for region in ["muscles_hip","muscles_thigh_droit","muscles_thigh_gauche","muscles_leg_droit","muscles_leg_gauche","muscles_foot_droit","muscles_foot_gauche"]:
+		vr.command("region")
+		check(vr.atlas.region_filter==region,"VR région "+region)
+	check(vr.atlas.groups.muscle_abductor_hallucis_gauche.visible and not vr.atlas.groups.muscle_abductor_hallucis_droit.visible and vr.atlas.scale.x>1.0,"VR pied gauche cadré")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

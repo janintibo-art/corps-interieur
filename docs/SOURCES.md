@@ -40,3 +40,9 @@ Principales sources de faits et pistes de lecture :
 - Références pédagogiques générales : OpenStax Anatomy and Physiology 2e, chapitre 11.5 : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
 - Muscles intrinsèques de la main : https://teachmeanatomy.info/fr/membre-superieur/muscles/main/
 - Les descriptions françaises sont originales et introductives, non validées médicalement. Aucune figure de ces sources textuelles n'est réutilisée.
+
+## Approfondissement V12 — membres inférieurs
+- OpenStax, Anatomy and Physiology 2e, musculature des membres inférieurs : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs
+- TeachMeAnatomy, muscles de la région glutéale et du pied : https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/ et https://teachmeanatomy.info/lower-limb/muscles/foot/
+- Textes français introductifs originaux, liens pour approfondissement ; pas de reproduction des figures ou du manuel.
+- 96 STL du miroir BodyParts3D 3.0 au commit épinglé, contrôlés par taille, Git SHA et SHA-256 avant conversion en 92 GLB. Journal `data/bodyparts3d_v12_sources.json`, empreintes, FMA et triangles exportés dans le manifeste global.

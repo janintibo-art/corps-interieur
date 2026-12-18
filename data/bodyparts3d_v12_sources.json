@@ -1,0 +1,1053 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "muscle_iliacus_droit": [
+      "FMA22322"
+    ],
+    "muscle_iliacus_gauche": [
+      "FMA22323"
+    ],
+    "muscle_psoas_major_droit": [
+      "FMA22342"
+    ],
+    "muscle_psoas_major_gauche": [
+      "FMA22343"
+    ],
+    "muscle_gluteus_medius_droit": [
+      "FMA22330"
+    ],
+    "muscle_gluteus_medius_gauche": [
+      "FMA22331"
+    ],
+    "muscle_gluteus_minimus_droit": [
+      "FMA22332"
+    ],
+    "muscle_gluteus_minimus_gauche": [
+      "FMA22333"
+    ],
+    "muscle_obturator_internus_droit": [
+      "FMA22324"
+    ],
+    "muscle_obturator_internus_gauche": [
+      "FMA22325"
+    ],
+    "muscle_obturator_externus_droit": [
+      "FMA22326"
+    ],
+    "muscle_obturator_externus_gauche": [
+      "FMA22327"
+    ],
+    "muscle_gemellus_superior_droit": [
+      "FMA22334"
+    ],
+    "muscle_gemellus_superior_gauche": [
+      "FMA22335"
+    ],
+    "muscle_gemellus_inferior_droit": [
+      "FMA22336"
+    ],
+    "muscle_gemellus_inferior_gauche": [
+      "FMA22337"
+    ],
+    "muscle_quadratus_femoris_droit": [
+      "FMA22338"
+    ],
+    "muscle_quadratus_femoris_gauche": [
+      "FMA22339"
+    ],
+    "muscle_piriformis_droit": [
+      "FMA22340"
+    ],
+    "muscle_piriformis_gauche": [
+      "FMA22341"
+    ],
+    "muscle_tensor_fasciae_latae_droit": [
+      "FMA22425"
+    ],
+    "muscle_tensor_fasciae_latae_gauche": [
+      "FMA22426"
+    ],
+    "muscle_sartorius_droit": [
+      "FMA22354"
+    ],
+    "muscle_sartorius_gauche": [
+      "FMA22355"
+    ],
+    "muscle_pectineus_droit": [
+      "FMA22450"
+    ],
+    "muscle_pectineus_gauche": [
+      "FMA22451"
+    ],
+    "muscle_adductor_brevis_droit": [
+      "FMA22452"
+    ],
+    "muscle_adductor_brevis_gauche": [
+      "FMA22454"
+    ],
+    "muscle_adductor_longus_droit": [
+      "FMA22456"
+    ],
+    "muscle_adductor_longus_gauche": [
+      "FMA22457"
+    ],
+    "muscle_adductor_magnus_droit": [
+      "FMA22459"
+    ],
+    "muscle_adductor_magnus_gauche": [
+      "FMA22460"
+    ],
+    "muscle_gracilis_droit": [
+      "FMA43883"
+    ],
+    "muscle_gracilis_gauche": [
+      "FMA43884"
+    ],
+    "muscle_tibialis_anterior_droit": [
+      "FMA22544"
+    ],
+    "muscle_tibialis_anterior_gauche": [
+      "FMA22545"
+    ],
+    "muscle_extensor_hallucis_longus_droit": [
+      "FMA22546"
+    ],
+    "muscle_extensor_hallucis_longus_gauche": [
+      "FMA22547"
+    ],
+    "muscle_extensor_digitorum_longus_droit": [
+      "FMA22548"
+    ],
+    "muscle_extensor_digitorum_longus_gauche": [
+      "FMA22549"
+    ],
+    "muscle_fibularis_tertius_droit": [
+      "FMA22550"
+    ],
+    "muscle_fibularis_tertius_gauche": [
+      "FMA22551"
+    ],
+    "muscle_fibularis_longus_droit": [
+      "FMA22552"
+    ],
+    "muscle_fibularis_longus_gauche": [
+      "FMA22553"
+    ],
+    "muscle_fibularis_brevis_droit": [
+      "FMA22554"
+    ],
+    "muscle_fibularis_brevis_gauche": [
+      "FMA22555"
+    ],
+    "muscle_soleus_droit": [
+      "FMA22558"
+    ],
+    "muscle_soleus_gauche": [
+      "FMA22559"
+    ],
+    "muscle_plantaris_droit": [
+      "FMA22560"
+    ],
+    "muscle_plantaris_gauche": [
+      "FMA22561"
+    ],
+    "muscle_popliteus_droit": [
+      "FMA22591"
+    ],
+    "muscle_popliteus_gauche": [
+      "FMA22592"
+    ],
+    "muscle_flexor_hallucis_longus_droit": [
+      "FMA65014"
+    ],
+    "muscle_flexor_hallucis_longus_gauche": [
+      "FMA65015"
+    ],
+    "muscle_flexor_digitorum_longus_droit": [
+      "FMA65016"
+    ],
+    "muscle_flexor_digitorum_longus_gauche": [
+      "FMA65017"
+    ],
+    "muscle_tibialis_posterior_droit": [
+      "FMA65018"
+    ],
+    "muscle_tibialis_posterior_gauche": [
+      "FMA65019"
+    ],
+    "muscle_abductor_hallucis_droit": [
+      "FMA37459"
+    ],
+    "muscle_abductor_hallucis_gauche": [
+      "FMA37460"
+    ],
+    "muscle_flexor_digitorum_brevis_droit": [
+      "FMA37461"
+    ],
+    "muscle_flexor_digitorum_brevis_gauche": [
+      "FMA37462"
+    ],
+    "muscle_abductor_digiti_minimi_foot_droit": [
+      "FMA37463"
+    ],
+    "muscle_abductor_digiti_minimi_foot_gauche": [
+      "FMA37464"
+    ],
+    "muscle_flexor_digiti_minimi_brevis_foot_droit": [
+      "FMA37471"
+    ],
+    "muscle_flexor_digiti_minimi_brevis_foot_gauche": [
+      "FMA37472"
+    ],
+    "muscle_flexor_hallucis_brevis_droit": [
+      "FMA45971",
+      "FMA45973"
+    ],
+    "muscle_flexor_hallucis_brevis_gauche": [
+      "FMA45972",
+      "FMA45974"
+    ],
+    "muscle_adductor_hallucis_droit": [
+      "FMA46018",
+      "FMA46020"
+    ],
+    "muscle_adductor_hallucis_gauche": [
+      "FMA46019",
+      "FMA46021"
+    ],
+    "muscle_extensor_digitorum_brevis_droit": [
+      "FMA51142"
+    ],
+    "muscle_extensor_digitorum_brevis_gauche": [
+      "FMA51143"
+    ],
+    "muscle_extensor_hallucis_brevis_droit": [
+      "FMA51144"
+    ],
+    "muscle_extensor_hallucis_brevis_gauche": [
+      "FMA51145"
+    ],
+    "muscle_quadratus_plantae_droit": [
+      "FMA37465"
+    ],
+    "muscle_quadratus_plantae_gauche": [
+      "FMA37466"
+    ],
+    "muscle_lumbrical_foot_1_droit": [
+      "FMA37717"
+    ],
+    "muscle_lumbrical_foot_1_gauche": [
+      "FMA37718"
+    ],
+    "muscle_lumbrical_foot_2_droit": [
+      "FMA37719"
+    ],
+    "muscle_lumbrical_foot_2_gauche": [
+      "FMA37720"
+    ],
+    "muscle_lumbrical_foot_3_droit": [
+      "FMA37485"
+    ],
+    "muscle_lumbrical_foot_3_gauche": [
+      "FMA37486"
+    ],
+    "muscle_lumbrical_foot_4_droit": [
+      "FMA37483"
+    ],
+    "muscle_lumbrical_foot_4_gauche": [
+      "FMA37484"
+    ],
+    "muscle_plantar_interosseous_1_droit": [
+      "FMA37745"
+    ],
+    "muscle_plantar_interosseous_1_gauche": [
+      "FMA37746"
+    ],
+    "muscle_plantar_interosseous_2_droit": [
+      "FMA37743"
+    ],
+    "muscle_plantar_interosseous_2_gauche": [
+      "FMA37744"
+    ],
+    "muscle_plantar_interosseous_3_droit": [
+      "FMA37741"
+    ],
+    "muscle_plantar_interosseous_3_gauche": [
+      "FMA37742"
+    ],
+    "muscle_dorsal_interossei_foot_droit": [
+      "FMA74140"
+    ],
+    "muscle_dorsal_interossei_foot_gauche": [
+      "FMA74141"
+    ]
+  },
+  "zones": {
+    "muscle_iliacus_droit": "hip",
+    "muscle_iliacus_gauche": "hip",
+    "muscle_psoas_major_droit": "hip",
+    "muscle_psoas_major_gauche": "hip",
+    "muscle_gluteus_medius_droit": "hip",
+    "muscle_gluteus_medius_gauche": "hip",
+    "muscle_gluteus_minimus_droit": "hip",
+    "muscle_gluteus_minimus_gauche": "hip",
+    "muscle_obturator_internus_droit": "hip",
+    "muscle_obturator_internus_gauche": "hip",
+    "muscle_obturator_externus_droit": "hip",
+    "muscle_obturator_externus_gauche": "hip",
+    "muscle_gemellus_superior_droit": "hip",
+    "muscle_gemellus_superior_gauche": "hip",
+    "muscle_gemellus_inferior_droit": "hip",
+    "muscle_gemellus_inferior_gauche": "hip",
+    "muscle_quadratus_femoris_droit": "hip",
+    "muscle_quadratus_femoris_gauche": "hip",
+    "muscle_piriformis_droit": "hip",
+    "muscle_piriformis_gauche": "hip",
+    "muscle_tensor_fasciae_latae_droit": "hip",
+    "muscle_tensor_fasciae_latae_gauche": "hip",
+    "muscle_sartorius_droit": "thigh",
+    "muscle_sartorius_gauche": "thigh",
+    "muscle_pectineus_droit": "thigh",
+    "muscle_pectineus_gauche": "thigh",
+    "muscle_adductor_brevis_droit": "thigh",
+    "muscle_adductor_brevis_gauche": "thigh",
+    "muscle_adductor_longus_droit": "thigh",
+    "muscle_adductor_longus_gauche": "thigh",
+    "muscle_adductor_magnus_droit": "thigh",
+    "muscle_adductor_magnus_gauche": "thigh",
+    "muscle_gracilis_droit": "thigh",
+    "muscle_gracilis_gauche": "thigh",
+    "muscle_tibialis_anterior_droit": "leg",
+    "muscle_tibialis_anterior_gauche": "leg",
+    "muscle_extensor_hallucis_longus_droit": "leg",
+    "muscle_extensor_hallucis_longus_gauche": "leg",
+    "muscle_extensor_digitorum_longus_droit": "leg",
+    "muscle_extensor_digitorum_longus_gauche": "leg",
+    "muscle_fibularis_tertius_droit": "leg",
+    "muscle_fibularis_tertius_gauche": "leg",
+    "muscle_fibularis_longus_droit": "leg",
+    "muscle_fibularis_longus_gauche": "leg",
+    "muscle_fibularis_brevis_droit": "leg",
+    "muscle_fibularis_brevis_gauche": "leg",
+    "muscle_soleus_droit": "leg",
+    "muscle_soleus_gauche": "leg",
+    "muscle_plantaris_droit": "leg",
+    "muscle_plantaris_gauche": "leg",
+    "muscle_popliteus_droit": "leg",
+    "muscle_popliteus_gauche": "leg",
+    "muscle_flexor_hallucis_longus_droit": "leg",
+    "muscle_flexor_hallucis_longus_gauche": "leg",
+    "muscle_flexor_digitorum_longus_droit": "leg",
+    "muscle_flexor_digitorum_longus_gauche": "leg",
+    "muscle_tibialis_posterior_droit": "leg",
+    "muscle_tibialis_posterior_gauche": "leg",
+    "muscle_abductor_hallucis_droit": "foot",
+    "muscle_abductor_hallucis_gauche": "foot",
+    "muscle_flexor_digitorum_brevis_droit": "foot",
+    "muscle_flexor_digitorum_brevis_gauche": "foot",
+    "muscle_abductor_digiti_minimi_foot_droit": "foot",
+    "muscle_abductor_digiti_minimi_foot_gauche": "foot",
+    "muscle_flexor_digiti_minimi_brevis_foot_droit": "foot",
+    "muscle_flexor_digiti_minimi_brevis_foot_gauche": "foot",
+    "muscle_flexor_hallucis_brevis_droit": "foot",
+    "muscle_flexor_hallucis_brevis_gauche": "foot",
+    "muscle_adductor_hallucis_droit": "foot",
+    "muscle_adductor_hallucis_gauche": "foot",
+    "muscle_extensor_digitorum_brevis_droit": "foot",
+    "muscle_extensor_digitorum_brevis_gauche": "foot",
+    "muscle_extensor_hallucis_brevis_droit": "foot",
+    "muscle_extensor_hallucis_brevis_gauche": "foot",
+    "muscle_quadratus_plantae_droit": "foot",
+    "muscle_quadratus_plantae_gauche": "foot",
+    "muscle_lumbrical_foot_1_droit": "foot",
+    "muscle_lumbrical_foot_1_gauche": "foot",
+    "muscle_lumbrical_foot_2_droit": "foot",
+    "muscle_lumbrical_foot_2_gauche": "foot",
+    "muscle_lumbrical_foot_3_droit": "foot",
+    "muscle_lumbrical_foot_3_gauche": "foot",
+    "muscle_lumbrical_foot_4_droit": "foot",
+    "muscle_lumbrical_foot_4_gauche": "foot",
+    "muscle_plantar_interosseous_1_droit": "foot",
+    "muscle_plantar_interosseous_1_gauche": "foot",
+    "muscle_plantar_interosseous_2_droit": "foot",
+    "muscle_plantar_interosseous_2_gauche": "foot",
+    "muscle_plantar_interosseous_3_droit": "foot",
+    "muscle_plantar_interosseous_3_gauche": "foot",
+    "muscle_dorsal_interossei_foot_droit": "foot",
+    "muscle_dorsal_interossei_foot_gauche": "foot"
+  },
+  "files": {
+    "FMA22322": {
+      "name": "right iliacus",
+      "path": "assets/BodyParts3D_data/stl/FMA22322.stl",
+      "size_bytes": 2220184,
+      "git_blob_sha1": "dde3670852aa591c628bb52bd2b3a92c0b4bf89b",
+      "sha256": "1314ee5d2a7e70727f05d4b2c50f291b402144651e63add240df32597a02faa5"
+    },
+    "FMA22323": {
+      "name": "left iliacus",
+      "path": "assets/BodyParts3D_data/stl/FMA22323.stl",
+      "size_bytes": 2215384,
+      "git_blob_sha1": "78b74e19d0b162952a22459619949bc2188a8c9b",
+      "sha256": "9976995e732c3fa1d2502f47d13c2ac23fc8bedc964b8d4617a3f6f8763f3008"
+    },
+    "FMA22342": {
+      "name": "right psoas major",
+      "path": "assets/BodyParts3D_data/stl/FMA22342.stl",
+      "size_bytes": 2830784,
+      "git_blob_sha1": "28dc13439c501af7b75e466888b638e45d389f9e",
+      "sha256": "a41bd94eaafc31f127dddc9a8542a7933abb048a386d292c80c05ac463d2955d"
+    },
+    "FMA22343": {
+      "name": "left psoas major",
+      "path": "assets/BodyParts3D_data/stl/FMA22343.stl",
+      "size_bytes": 2788384,
+      "git_blob_sha1": "0e8ba1eec9dbf8f3df453cd6104a854438baae76",
+      "sha256": "df2024fdff4cd7cb971bd7cb6c8eb98b707ab2e482b782f7cd7fc7ed0d165597"
+    },
+    "FMA22330": {
+      "name": "right gluteus medius",
+      "path": "assets/BodyParts3D_data/stl/FMA22330.stl",
+      "size_bytes": 2590984,
+      "git_blob_sha1": "2807795a60482eb7a383d537212dbe02235df666",
+      "sha256": "7b6bc015c3dd278437d0b6d06871144be1d073941e36b0f0ac235768674a1dd6"
+    },
+    "FMA22331": {
+      "name": "left gluteus medius",
+      "path": "assets/BodyParts3D_data/stl/FMA22331.stl",
+      "size_bytes": 2531584,
+      "git_blob_sha1": "6e7c3100eafd00a65b6702990486dc4bc9c2dac6",
+      "sha256": "9143928da7800681c53ea4c0c63a3599442066ebb7bb81c88e6b3cbe2f8e9e14"
+    },
+    "FMA22332": {
+      "name": "right gluteus minimus",
+      "path": "assets/BodyParts3D_data/stl/FMA22332.stl",
+      "size_bytes": 3155584,
+      "git_blob_sha1": "f239db9171914192969cd4f538bcecff78baef24",
+      "sha256": "106d213b0b4719084d56202edae7f267e7e2e79f9c4da3859f575137972989ef"
+    },
+    "FMA22333": {
+      "name": "left gluteus minimus",
+      "path": "assets/BodyParts3D_data/stl/FMA22333.stl",
+      "size_bytes": 3134384,
+      "git_blob_sha1": "6953051d02f0c3b9f9126a7036917efa789b4a98",
+      "sha256": "a1f15d93563ba5d8de17d5fbc559cea2adcfedfe41374c6104d1fc3129add3e3"
+    },
+    "FMA22324": {
+      "name": "right obturator internus",
+      "path": "assets/BodyParts3D_data/stl/FMA22324.stl",
+      "size_bytes": 1888584,
+      "git_blob_sha1": "5b860629349f30e93550a248bfc840b358c79d3f",
+      "sha256": "ae75091f1bc92537d7c07e067be4e9953620733dad9cfe1df3218a2d563f5c65"
+    },
+    "FMA22325": {
+      "name": "left obturator internus",
+      "path": "assets/BodyParts3D_data/stl/FMA22325.stl",
+      "size_bytes": 1771284,
+      "git_blob_sha1": "beaffe23d741e20ad26f8a08caa0e6731fb112fb",
+      "sha256": "c41ec4556c3d9470a91d95a90be9bd1a40ef1852dfe0ce8391169094b2a4baa8"
+    },
+    "FMA22326": {
+      "name": "right obturator externus",
+      "path": "assets/BodyParts3D_data/stl/FMA22326.stl",
+      "size_bytes": 588084,
+      "git_blob_sha1": "b272eef42f431c728bfc538912dacdea3bfc86a3",
+      "sha256": "25bac0911aaf8bef9d4f2482b62636f0797495191c5be3fe440c0b875ff04d03"
+    },
+    "FMA22327": {
+      "name": "left obturator externus",
+      "path": "assets/BodyParts3D_data/stl/FMA22327.stl",
+      "size_bytes": 578184,
+      "git_blob_sha1": "290aee14ef758c47117af484a18f8ddbf7fe57d5",
+      "sha256": "42dca3707ae8f81e184feca4a98bafb617114289a5f29070763a5c4307939f0a"
+    },
+    "FMA22334": {
+      "name": "right gemellus superior",
+      "path": "assets/BodyParts3D_data/stl/FMA22334.stl",
+      "size_bytes": 225684,
+      "git_blob_sha1": "b5dc1ffdc03e32140ddb94138c5442fe1bcc9256",
+      "sha256": "9e7033f569f359e1edca0637a10a669fd4207bccb28e1c1123f4af1b7421243e"
+    },
+    "FMA22335": {
+      "name": "left gemellus superior",
+      "path": "assets/BodyParts3D_data/stl/FMA22335.stl",
+      "size_bytes": 215384,
+      "git_blob_sha1": "d4922a5f664c8a0a528b0e47441ad0fda24988b6",
+      "sha256": "71b171167d353a3e147e5bfde7394a5e2934c3e71c70e936148df24e4e60fafc"
+    },
+    "FMA22336": {
+      "name": "right gemellus inferior",
+      "path": "assets/BodyParts3D_data/stl/FMA22336.stl",
+      "size_bytes": 488984,
+      "git_blob_sha1": "e32c66c7d30018323d76f7fc347116ef24d1ca50",
+      "sha256": "67e2bbba0403e1d41a34435f83af3241740e3d52aac663e914d8f0693b554f3d"
+    },
+    "FMA22337": {
+      "name": "left gemellus inferior",
+      "path": "assets/BodyParts3D_data/stl/FMA22337.stl",
+      "size_bytes": 471284,
+      "git_blob_sha1": "c5373b653bc8470db1c892bd3ce63022d689ca9c",
+      "sha256": "0cc82918e9f15eb812bf50c61212b25d9e7ca029f5575da6b8071c3ba762f290"
+    },
+    "FMA22338": {
+      "name": "right quadratus femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA22338.stl",
+      "size_bytes": 838584,
+      "git_blob_sha1": "c802f880d62c25781549ba8d99608960e29ad123",
+      "sha256": "07726dd0f560563e2b61b0cff6fb8723d24ddbf55b683b864c9dbb6fe75de7da"
+    },
+    "FMA22339": {
+      "name": "left quadratus femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA22339.stl",
+      "size_bytes": 838084,
+      "git_blob_sha1": "ff9d8791ff65abc3094f1fac0f53ed9337e16fcc",
+      "sha256": "d6dc273b6b428f01cf834bd1b0acb7f9fb12270b4066d5ca1ee81523ae2fafe0"
+    },
+    "FMA22340": {
+      "name": "right piriformis",
+      "path": "assets/BodyParts3D_data/stl/FMA22340.stl",
+      "size_bytes": 755084,
+      "git_blob_sha1": "1ac9eee122d33069c8dde9139286c7742a4cafef",
+      "sha256": "049ccd40598c49cfff95d53695cce88d88c36e2aa8af074a314ecce4732a0472"
+    },
+    "FMA22341": {
+      "name": "left piriformis",
+      "path": "assets/BodyParts3D_data/stl/FMA22341.stl",
+      "size_bytes": 712484,
+      "git_blob_sha1": "4609ded72be0a961fbf720008c2d2da621b91655",
+      "sha256": "afa50751ce709f599e280ffd8db968fb7ed2591353f228d39d18eeb0b58cfc86"
+    },
+    "FMA22425": {
+      "name": "right tensor fasciae latae",
+      "path": "assets/BodyParts3D_data/stl/FMA22425.stl",
+      "size_bytes": 934484,
+      "git_blob_sha1": "32a72a127cdc5bd2ae1e4a99c0c277b972021b8a",
+      "sha256": "e7310c7ec6faf156ee7c054ed591692be7a5449a215a3bf8b7c9b97d9a93afe2"
+    },
+    "FMA22426": {
+      "name": "left tensor fasciae latae",
+      "path": "assets/BodyParts3D_data/stl/FMA22426.stl",
+      "size_bytes": 925784,
+      "git_blob_sha1": "0cb79b92b9b2ac596d65d4f44f9c3415080e4f89",
+      "sha256": "f5a4a5b57f2d93f4834a8a466b5939574695b0f30a80873a396d83b2115c9854"
+    },
+    "FMA22354": {
+      "name": "right sartorius",
+      "path": "assets/BodyParts3D_data/stl/FMA22354.stl",
+      "size_bytes": 2620984,
+      "git_blob_sha1": "c45c0f4ea06fdba81cefeb5edfbe2e738c793703",
+      "sha256": "9f689d0e9220612d9a42e401b58b21f74b30b4f3c1c3ce799c2a58bec7156b34"
+    },
+    "FMA22355": {
+      "name": "left sartorius",
+      "path": "assets/BodyParts3D_data/stl/FMA22355.stl",
+      "size_bytes": 2573784,
+      "git_blob_sha1": "0209e9262905ff8bf969eb833cbf7b3ebc68b483",
+      "sha256": "ab886e99821a39465767d511a362b19f7d1611a85a748e5ed67da72f997ac717"
+    },
+    "FMA22450": {
+      "name": "right pectineus",
+      "path": "assets/BodyParts3D_data/stl/FMA22450.stl",
+      "size_bytes": 1007584,
+      "git_blob_sha1": "2bb6064cf720937b643791df120f190762464885",
+      "sha256": "6cbdb0691466d40c4051484cef6952db44c83b3de02ead6bf3baf75768b729af"
+    },
+    "FMA22451": {
+      "name": "left pectineus",
+      "path": "assets/BodyParts3D_data/stl/FMA22451.stl",
+      "size_bytes": 1030784,
+      "git_blob_sha1": "6bea945c225a64d113d0cc50e594dfec72444f7c",
+      "sha256": "86cbd8c0185c10391096161053f5f0950e5a9271bd30f8c0b04dc90ea20b2dbc"
+    },
+    "FMA22452": {
+      "name": "right adductor brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA22452.stl",
+      "size_bytes": 1080484,
+      "git_blob_sha1": "fb5943e9aa46c7988c6ded7473886dce4d3639f1",
+      "sha256": "40a0c995176ef65be4a56ab793bf4050f90b9351f9f99d128a5393ac451dc570"
+    },
+    "FMA22454": {
+      "name": "left adductor brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA22454.stl",
+      "size_bytes": 1086384,
+      "git_blob_sha1": "1fddeaccf950bedb00acf8e76857745b9772e0bd",
+      "sha256": "cce2cc4cbddf5d3f1bc11798a6f23dc9219cb57a5438289d8c410a6eb586cd6e"
+    },
+    "FMA22456": {
+      "name": "right adductor longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22456.stl",
+      "size_bytes": 1857184,
+      "git_blob_sha1": "e3229d84812acdb8170b9e5df73bb25b54edb7b8",
+      "sha256": "53bab2385e2f43629ed0d567936514a8823e6e239f4d1d38fff573230f34c377"
+    },
+    "FMA22457": {
+      "name": "left adductor longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22457.stl",
+      "size_bytes": 1893984,
+      "git_blob_sha1": "00d781ab5b358e92d560ebfd361e7c66961a8183",
+      "sha256": "6a2039abd0495943c4c572df88a6e04906cea68f1d587e62165748f63ee62f42"
+    },
+    "FMA22459": {
+      "name": "right adductor magnus",
+      "path": "assets/BodyParts3D_data/stl/FMA22459.stl",
+      "size_bytes": 4098784,
+      "git_blob_sha1": "bbe714abd53f9e5fa86d647930a25bd8601f91be",
+      "sha256": "3f90752c3bd40e4016b09fd90a2d1471f62b9de1f30686f5b9fddbdc6d538148"
+    },
+    "FMA22460": {
+      "name": "left adductor magnus",
+      "path": "assets/BodyParts3D_data/stl/FMA22460.stl",
+      "size_bytes": 4124584,
+      "git_blob_sha1": "9ecbad87cabf550320230df32e37b7537b02ac2d",
+      "sha256": "497dc825eda5297f2ac12690d96435064a5d1c7e40ce82eaff2919d9875531f9"
+    },
+    "FMA43883": {
+      "name": "right gracilis",
+      "path": "assets/BodyParts3D_data/stl/FMA43883.stl",
+      "size_bytes": 2463184,
+      "git_blob_sha1": "504b529da9b99588d5848fa725a888a19a472d5f",
+      "sha256": "30d9a4a5982e6f001172ca8d0d6c7f22b19f65aa50ba5675232675d5b9b2befe"
+    },
+    "FMA43884": {
+      "name": "left gracilis",
+      "path": "assets/BodyParts3D_data/stl/FMA43884.stl",
+      "size_bytes": 2459784,
+      "git_blob_sha1": "3b674240280292a987c39c013f907b1ee463ee1f",
+      "sha256": "1c5eeda3d421f0fee4320a986758098c4712e9833fbc9708a07be6676bdbc10b"
+    },
+    "FMA22544": {
+      "name": "right tibialis anterior",
+      "path": "assets/BodyParts3D_data/stl/FMA22544.stl",
+      "size_bytes": 1795784,
+      "git_blob_sha1": "07a3f2adbbf927bbbbb1928e763c8fb9758bf452",
+      "sha256": "7053cdcfaed9f2b9f7ed67c64cf09920def9a1aafdab2f404f882452d5bdd4e9"
+    },
+    "FMA22545": {
+      "name": "left tibialis anterior",
+      "path": "assets/BodyParts3D_data/stl/FMA22545.stl",
+      "size_bytes": 1726184,
+      "git_blob_sha1": "505e25d6add2c7c73fbecf01b6be9a6d8c2b4296",
+      "sha256": "0920f19d682472e7e8cdbd7b319cb068342ee862ed733f1a38e879458ce17b5d"
+    },
+    "FMA22546": {
+      "name": "right extensor hallucis longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22546.stl",
+      "size_bytes": 1190184,
+      "git_blob_sha1": "41cc2ede46e764915635ae9d70fcfa4752fb518e",
+      "sha256": "8db493814690f272bc3a1813d31d7170c6e6b26c18cb44b1e6d3be1a5d9607f7"
+    },
+    "FMA22547": {
+      "name": "left extensor hallucis longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22547.stl",
+      "size_bytes": 1157384,
+      "git_blob_sha1": "d1de908ec40855ef95765a55ed7ff7eaaac66ac9",
+      "sha256": "940c89920f98b8dba06bc9a0cfdc8f0a6110a4c25ed746f8b8746420aacc0697"
+    },
+    "FMA22548": {
+      "name": "right extensor digitorum longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22548.stl",
+      "size_bytes": 3128784,
+      "git_blob_sha1": "3849244ef32b1abaec9773a2f7be961070250d26",
+      "sha256": "fd98befd40161cb7968f7ee4bd30fa6bb242e993acd9adaa0773884ccda0cc32"
+    },
+    "FMA22549": {
+      "name": "left extensor digitorum longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22549.stl",
+      "size_bytes": 3100484,
+      "git_blob_sha1": "5e9fb586b1746b6bc178264e55cfb30cf822db5d",
+      "sha256": "083fdf0009519189f840007a29c38ce445a321d7ede967f2a98dd56aea6ca907"
+    },
+    "FMA22550": {
+      "name": "right fibularis tertius",
+      "path": "assets/BodyParts3D_data/stl/FMA22550.stl",
+      "size_bytes": 316284,
+      "git_blob_sha1": "d27ec5b31cdac2ac4d7e3a85dcdff422b51593bc",
+      "sha256": "0e953ae0865ee58d7325e9438dbe09e75bfe1c2adcd64eb5223bb286611dd186"
+    },
+    "FMA22551": {
+      "name": "left fibularis tertius",
+      "path": "assets/BodyParts3D_data/stl/FMA22551.stl",
+      "size_bytes": 305884,
+      "git_blob_sha1": "0a29ce4c2e893852bacbd46ce35e3f9d8553c20f",
+      "sha256": "4d2efae86e1748460be945ac7006eee9a0638ff5395aa802e96e0f4465e85779"
+    },
+    "FMA22552": {
+      "name": "right fibularis longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22552.stl",
+      "size_bytes": 2910784,
+      "git_blob_sha1": "11ea67fe80947041f1ddb31873a0fe907ad8bec4",
+      "sha256": "9ad96417a368330a2ae32ea8bd9efa020ab21e6331038a69804b3ae662fad0e6"
+    },
+    "FMA22553": {
+      "name": "left fibularis longus",
+      "path": "assets/BodyParts3D_data/stl/FMA22553.stl",
+      "size_bytes": 2915784,
+      "git_blob_sha1": "769bb198b83597973d612aa9e74724a293187ca2",
+      "sha256": "fa35fd7ae211b26266d4636be0cbf3630e1450770e1f40d551b21804fa48ece9"
+    },
+    "FMA22554": {
+      "name": "right fibularis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA22554.stl",
+      "size_bytes": 1786784,
+      "git_blob_sha1": "0aa8dc8c37a0a168810e2d58c3241f091c405855",
+      "sha256": "10006d2c659f77a8084504ab2763853806b0d87e088a5a19f08ed7a8d1706716"
+    },
+    "FMA22555": {
+      "name": "left fibularis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA22555.stl",
+      "size_bytes": 1790784,
+      "git_blob_sha1": "cf7e9eae47df8d330f05c4bde09c66d930a0a3b9",
+      "sha256": "37efbb8830cb9fc76f930bbf81159a2b6aeec2e671e0dd9f778e83d44cb2d005"
+    },
+    "FMA22558": {
+      "name": "right soleus",
+      "path": "assets/BodyParts3D_data/stl/FMA22558.stl",
+      "size_bytes": 3428384,
+      "git_blob_sha1": "2d821110b3ee52487597b76c6ca1817f048b827a",
+      "sha256": "f23ebbed34d2bac1df22eaddebf66bf0995cee1b40a898a96925af9d0e0ab98a"
+    },
+    "FMA22559": {
+      "name": "left soleus",
+      "path": "assets/BodyParts3D_data/stl/FMA22559.stl",
+      "size_bytes": 3468484,
+      "git_blob_sha1": "fe91fd22ee765234fd74f34aba86bf136aebfec5",
+      "sha256": "f08e879d77b48c7848cd621c270be6bfbc6ac7d40ad22705538ba9ede279c134"
+    },
+    "FMA22560": {
+      "name": "right plantaris",
+      "path": "assets/BodyParts3D_data/stl/FMA22560.stl",
+      "size_bytes": 2351084,
+      "git_blob_sha1": "d967375f5cc2b3a93544b1e161864fd9c6384673",
+      "sha256": "a9fa7c2966f4b55ea4515b24343738052fe0662a17dfff83755baac06f8ef466"
+    },
+    "FMA22561": {
+      "name": "left plantaris",
+      "path": "assets/BodyParts3D_data/stl/FMA22561.stl",
+      "size_bytes": 2335184,
+      "git_blob_sha1": "d514b019b7bab550c3de4f8044ebd698962cf375",
+      "sha256": "4464e3b5e469dfe9f0f7fd7c69c73901ec07f421b2004f9ed33e03f800350f45"
+    },
+    "FMA22591": {
+      "name": "right popliteus",
+      "path": "assets/BodyParts3D_data/stl/FMA22591.stl",
+      "size_bytes": 572384,
+      "git_blob_sha1": "9ccd175c9c5ce51717a8c7ddcefc5980431fb56b",
+      "sha256": "a1d598acbbc7776c4a8158595984412fe8e6174615fa497a221916c8f96badeb"
+    },
+    "FMA22592": {
+      "name": "left popliteus",
+      "path": "assets/BodyParts3D_data/stl/FMA22592.stl",
+      "size_bytes": 558984,
+      "git_blob_sha1": "c8a308840c8c6b64c9b60981f350498cefe5b1b3",
+      "sha256": "af4f70b4874ab476cf79feb0e8b791d9ded2a024c3466b2f8551acfbd230a740"
+    },
+    "FMA65014": {
+      "name": "right flexor hallucis longus",
+      "path": "assets/BodyParts3D_data/stl/FMA65014.stl",
+      "size_bytes": 2943884,
+      "git_blob_sha1": "c15f3130eae5d62848b8498a42ae40880df540f4",
+      "sha256": "2ee466debf8fc1c5e3fde0157067182a114f6e983fc81a827235e841598f7782"
+    },
+    "FMA65015": {
+      "name": "left flexor hallucis longus",
+      "path": "assets/BodyParts3D_data/stl/FMA65015.stl",
+      "size_bytes": 2992984,
+      "git_blob_sha1": "4b1371486f7b61d068145bb4e3be4c26a736d06b",
+      "sha256": "cd2d1a115e12053f881831b575d177b0be1745ca7d28fea6f4c8cdef0289d059"
+    },
+    "FMA65016": {
+      "name": "right flexor digitorum longus",
+      "path": "assets/BodyParts3D_data/stl/FMA65016.stl",
+      "size_bytes": 3495784,
+      "git_blob_sha1": "6e9aff6a8437c23fbe4f5c98e97731ae6392ed67",
+      "sha256": "03000d90fe0f980d6c0310df5921af4142ea617f03d65c43d1ca262b576de0aa"
+    },
+    "FMA65017": {
+      "name": "left flexor digitorum longus",
+      "path": "assets/BodyParts3D_data/stl/FMA65017.stl",
+      "size_bytes": 3568384,
+      "git_blob_sha1": "2fa09f8cadda30f4b5d156c0435dab66cee345ed",
+      "sha256": "bd2840148e1c063dd8334e1189fab5bbea873f764da9ce338dff2f861f954e10"
+    },
+    "FMA65018": {
+      "name": "right tibialis posterior",
+      "path": "assets/BodyParts3D_data/stl/FMA65018.stl",
+      "size_bytes": 3022684,
+      "git_blob_sha1": "2bf310354e12992ce44110390b81104c5299845a",
+      "sha256": "feea6d06da4b990a42b59784df62ec3ce15f7dccc6a5c0c771802396a53b0451"
+    },
+    "FMA65019": {
+      "name": "left tibialis posterior",
+      "path": "assets/BodyParts3D_data/stl/FMA65019.stl",
+      "size_bytes": 2903184,
+      "git_blob_sha1": "5c80a423000ab3dc55ae0470506f19eee1109144",
+      "sha256": "d9893f314184d1d0d72a2abbd5c5e8f7280730531489489f3a7efdc365c17173"
+    },
+    "FMA37459": {
+      "name": "right abductor hallucis",
+      "path": "assets/BodyParts3D_data/stl/FMA37459.stl",
+      "size_bytes": 857984,
+      "git_blob_sha1": "e1b0de6c086f9dcda15cb3416962be5c55b34ae6",
+      "sha256": "3194fe24e2b6ed5384ecced95e8e3261a2b843cef4877edc34f031a27de93331"
+    },
+    "FMA37460": {
+      "name": "left abductor hallucis",
+      "path": "assets/BodyParts3D_data/stl/FMA37460.stl",
+      "size_bytes": 854984,
+      "git_blob_sha1": "6e2123cf08572bc2285ccffb1b215a6f6a586ee5",
+      "sha256": "5e65c8ff54cd0a7d26a32bc43295102b59bfbab937d6fc02a50731405082c1c4"
+    },
+    "FMA37461": {
+      "name": "right flexor digitorum brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA37461.stl",
+      "size_bytes": 1627484,
+      "git_blob_sha1": "6d13af0205a57f453b269d099d4cfc20b67fb09e",
+      "sha256": "2a3e862c5901a48c8b2179f831916e8dbeafecf97081f4825f57ca86d0a0a208"
+    },
+    "FMA37462": {
+      "name": "left flexor digitorum brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA37462.stl",
+      "size_bytes": 1706384,
+      "git_blob_sha1": "ec4f5f780dc3cf7e1e3737c363c6970bdd264790",
+      "sha256": "8a362cf621a4990e256f445230321689bb6add3d5d868a4c7e4babf8c9cb81bf"
+    },
+    "FMA37463": {
+      "name": "abductor digiti minimi of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37463.stl",
+      "size_bytes": 661584,
+      "git_blob_sha1": "e26e31821871924b1a68b53691a28f336b36feaa",
+      "sha256": "62d49f67a3f9b853a57b52f14cc3c78de0f6a36b0103f1a72637b577195e2a00"
+    },
+    "FMA37464": {
+      "name": "abductor digiti minimi of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37464.stl",
+      "size_bytes": 695384,
+      "git_blob_sha1": "38cc11646f2818c9d6a394d4014737058a75c496",
+      "sha256": "b2a02fefbc2418a0133f7b684aae73452fa1e826fa0e33e1ff003ac2099db77f"
+    },
+    "FMA37471": {
+      "name": "flexor digiti minimi brevis of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37471.stl",
+      "size_bytes": 250284,
+      "git_blob_sha1": "07b6030a29faf9df48406d06f7c82c5d942909d7",
+      "sha256": "77d550ce0cd5b2d3d38eee1c0b812523e2a2a1073e655e4ce8adf2f6d8144f54"
+    },
+    "FMA37472": {
+      "name": "flexor digiti minimi brevis of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37472.stl",
+      "size_bytes": 256284,
+      "git_blob_sha1": "c4ee40248c9f2b5281e104850a5f114275e4eb3f",
+      "sha256": "775ff080e5d423e73706fd58b7d3be42aab1fcd7f74d7efff91e982ee4e93bdc"
+    },
+    "FMA45971": {
+      "name": "medial head of right flexor hallucis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA45971.stl",
+      "size_bytes": 383684,
+      "git_blob_sha1": "c7d2027ae223c00f89edafe47e31910979c31775",
+      "sha256": "d1b16f0a074864ef49973251bb4e15e731da1794a112a715c016bfbe2d3488ed"
+    },
+    "FMA45973": {
+      "name": "lateral head of right flexor hallucis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA45973.stl",
+      "size_bytes": 549684,
+      "git_blob_sha1": "ee8459cd46573a8fa67100ccd809998dcb3ecdc3",
+      "sha256": "9b42f6083b838d53909d8e085e1742009193ba5e3ef88d70e4cf7cf41d3a065a"
+    },
+    "FMA45972": {
+      "name": "medial head of left flexor hallucis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA45972.stl",
+      "size_bytes": 371984,
+      "git_blob_sha1": "bbf734028cfbe4ed51c16114b851fe76ffc839e1",
+      "sha256": "a043526387ba488a352a80992e3c974cc74eb2d2b12aa5083c655bfc971528f0"
+    },
+    "FMA45974": {
+      "name": "lateral head of left flexor hallucis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA45974.stl",
+      "size_bytes": 538684,
+      "git_blob_sha1": "45636d955b0f5783d1b4a4f56fdebb355f7a5dc5",
+      "sha256": "fa153b66bafbc39ff9de3799d989516d75c22fe1c149d37575566924910837bf"
+    },
+    "FMA46018": {
+      "name": "oblique head of right adductor hallucis",
+      "path": "assets/BodyParts3D_data/stl/FMA46018.stl",
+      "size_bytes": 474084,
+      "git_blob_sha1": "d2e2412adeea5daa167ed21f6afedcee7d6e346a",
+      "sha256": "508fe75e8e08ebde30bcec72297b3018a91493c8e66ef4dfdee42b5db4370ad8"
+    },
+    "FMA46020": {
+      "name": "transverse head of right adductor hallucis",
+      "path": "assets/BodyParts3D_data/stl/FMA46020.stl",
+      "size_bytes": 209084,
+      "git_blob_sha1": "ceafe68f05a2448ee9964f7dfec82b49e9a44097",
+      "sha256": "58a17b8930cadf3d9b939d32ecfae92e8a27be56e3a5dc5ea47ddf14514c05a7"
+    },
+    "FMA46019": {
+      "name": "oblique head of left adductor hallucis",
+      "path": "assets/BodyParts3D_data/stl/FMA46019.stl",
+      "size_bytes": 489684,
+      "git_blob_sha1": "93df7ff38b46f1edf3f640ff613c085c48ba88d0",
+      "sha256": "8ea41048dcd085510676f0eb0887613b740e2c174f4408f31cda9a22763c782b"
+    },
+    "FMA46021": {
+      "name": "transverse head of left adductor hallucis",
+      "path": "assets/BodyParts3D_data/stl/FMA46021.stl",
+      "size_bytes": 196884,
+      "git_blob_sha1": "fee679a70df6da514ae25f6d85611f80c17d30dc",
+      "sha256": "fe2fa95a7989e53b49fed0f3244880c98de66f83f2a64eb6345d8d4e8eac795f"
+    },
+    "FMA51142": {
+      "name": "right extensor digitorum brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA51142.stl",
+      "size_bytes": 1610884,
+      "git_blob_sha1": "8955b4c27fa9ce91d5d768cd714618859e37baf1",
+      "sha256": "7baa654aa673ab3c2055da6228ea612f8a91a7c596d424ea1cf1d02d8b48b869"
+    },
+    "FMA51143": {
+      "name": "left extensor digitorum brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA51143.stl",
+      "size_bytes": 1614084,
+      "git_blob_sha1": "909e917ac9bb7372ba6583dcdd6369227f322680",
+      "sha256": "63cf9cf4eb66dd36cb2087d78760a1e29ea27c02a85764909396048873fe4d5e"
+    },
+    "FMA51144": {
+      "name": "right extensor hallucis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA51144.stl",
+      "size_bytes": 561784,
+      "git_blob_sha1": "a4cf7d922bce8b95be575ae4f034c77e54abe131",
+      "sha256": "9d1fcc4bc2318485b0011e4ba64235abd265f25fa7382c3fb0da1cd355b9c4bb"
+    },
+    "FMA51145": {
+      "name": "left extensor hallucis brevis",
+      "path": "assets/BodyParts3D_data/stl/FMA51145.stl",
+      "size_bytes": 538984,
+      "git_blob_sha1": "a25568fceede767a8281770d4a0b431504b05064",
+      "sha256": "8f4dacefbc3d4b600631f3377eb9bc076b79213eb35f4fde70efd11d5f735f11"
+    },
+    "FMA37465": {
+      "name": "right flexor accessorius",
+      "path": "assets/BodyParts3D_data/stl/FMA37465.stl",
+      "size_bytes": 590384,
+      "git_blob_sha1": "2aa70a088c16502c98f9eefe8c9cff7109ef20ce",
+      "sha256": "7da0d39d8c88b4736c34293c144dcc8f3467b9340e8b858e1b4e40e5b380af93"
+    },
+    "FMA37466": {
+      "name": "left flexor accessorius",
+      "path": "assets/BodyParts3D_data/stl/FMA37466.stl",
+      "size_bytes": 625384,
+      "git_blob_sha1": "869ab92b9c32cbf516e5788d191453564d69be10",
+      "sha256": "d2dafcdc32ea670cacbf4b85ed2d386d085d8dcb063fa4de5a8757436d0391d2"
+    },
+    "FMA37717": {
+      "name": "first lumbrical of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37717.stl",
+      "size_bytes": 246284,
+      "git_blob_sha1": "0256c5b4a8390555c802404220a1aab5cd8b8bf0",
+      "sha256": "3357ff9ce68ad4a751018cc2e502e6c4f40877b58b85227fddcac326e1258911"
+    },
+    "FMA37718": {
+      "name": "first lumbrical of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37718.stl",
+      "size_bytes": 238084,
+      "git_blob_sha1": "b744146ff86c775b481b6511954a11a9dd75d18a",
+      "sha256": "9201f450a073e8384de6da5694d287e5275c5616cf6f245fc336d9a179f66767"
+    },
+    "FMA37719": {
+      "name": "second lumbrical of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37719.stl",
+      "size_bytes": 166684,
+      "git_blob_sha1": "d51d8b098904d8cead70d1732cd4ef9b3ab1016a",
+      "sha256": "72ff251075246027e26c639c519f5a438510e99cdba736d65348ea99bfe07311"
+    },
+    "FMA37720": {
+      "name": "second lumbrical of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37720.stl",
+      "size_bytes": 165484,
+      "git_blob_sha1": "e9007fcfa8aa7e80440d3a93da4c9dc1b1f3bdd6",
+      "sha256": "10f6ce6b3fdecdd4d1c1a621b7bc4651730a15cc5906829cb620505b394bb9db"
+    },
+    "FMA37485": {
+      "name": "third lumbrical of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37485.stl",
+      "size_bytes": 172384,
+      "git_blob_sha1": "1e6b789e70997aa9f392c5b65adb90fdd3d91573",
+      "sha256": "132bcf23f374800e400d5ce3b86f27241f4e9fd158ee554dfba8ae70ca9a2b53"
+    },
+    "FMA37486": {
+      "name": "third lumbrical of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37486.stl",
+      "size_bytes": 176184,
+      "git_blob_sha1": "50b0c42fcfa18e7880fb033a1368204e9bbc49dc",
+      "sha256": "9d19a10b83e321943dfe47d99717b124e96c2ee32d6944df2742de8a112257f2"
+    },
+    "FMA37483": {
+      "name": "fourth lumbrical of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37483.stl",
+      "size_bytes": 150884,
+      "git_blob_sha1": "23b81d497924f36356965ebff86043720e890100",
+      "sha256": "b7feabf6986db036bb16ee95fd6adc0680d1053a9402f41ee897123e4f4345c1"
+    },
+    "FMA37484": {
+      "name": "fourth lumbrical of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37484.stl",
+      "size_bytes": 161384,
+      "git_blob_sha1": "2d9c3ca114466ded92194702eab4953fadc4dcc8",
+      "sha256": "4860e129b0b161b06dff3609ec93c8ef2ab0ee2249529192b15781d1d3d0d0e3"
+    },
+    "FMA37745": {
+      "name": "first plantar interosseous of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37745.stl",
+      "size_bytes": 222184,
+      "git_blob_sha1": "4f24e8a3c2abd822dd72926034d496ac822261d3",
+      "sha256": "cc868a6a292ddbeb059f7202a3dd07b42134088b51705043fcdc6c6fb9fb6b23"
+    },
+    "FMA37746": {
+      "name": "first plantar interosseous of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37746.stl",
+      "size_bytes": 219484,
+      "git_blob_sha1": "6d95279c376a2e7e96b3c5115f010558e589f06c",
+      "sha256": "bf944da888bde435009fa3e83c46b8fe6d6a5636ab4d69e63b9f73d48d678110"
+    },
+    "FMA37743": {
+      "name": "second plantar interosseous of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37743.stl",
+      "size_bytes": 216184,
+      "git_blob_sha1": "16b4359c9b325b0ecd2ee7013c9b39326f9cf1e7",
+      "sha256": "54f8a5266e91c039cbce65a7248f480733e11340335ebd7db3f9229fce01d82c"
+    },
+    "FMA37744": {
+      "name": "second plantar interosseous of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37744.stl",
+      "size_bytes": 216984,
+      "git_blob_sha1": "ef3a6a41396c1c19c61139302b5141553b08b977",
+      "sha256": "f5e62b71f9998c7fe7885ddc8614cfc17fc6b2500ad3f83f45230d1146dd36cb"
+    },
+    "FMA37741": {
+      "name": "third plantar interosseous of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37741.stl",
+      "size_bytes": 197384,
+      "git_blob_sha1": "1da7fbaca45294da229b463df56f381787df4731",
+      "sha256": "99ce399d62347875e61d1f88913563d778fdcc7ece4440a82efdb6fa90aebe9e"
+    },
+    "FMA37742": {
+      "name": "third plantar interosseous of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA37742.stl",
+      "size_bytes": 203384,
+      "git_blob_sha1": "9a3642bcee027a17820633ff85a16738effad366",
+      "sha256": "13eeb6b1011a4c254d814543e3491476cf2450ab768bf6aa7a723e8fc87cbe84"
+    },
+    "FMA74140": {
+      "name": "set of dorsal interossei of right foot",
+      "path": "assets/BodyParts3D_data/stl/FMA74140.stl",
+      "size_bytes": 859984,
+      "git_blob_sha1": "21aafa7c7f43209bf4e62a11d375cf60b2f33a16",
+      "sha256": "ab2ea85e0a482e1826b2bb2713f4fe48f8fe7300aee73fa506b1348c2bc52e1f"
+    },
+    "FMA74141": {
+      "name": "set of dorsal interossei of left foot",
+      "path": "assets/BodyParts3D_data/stl/FMA74141.stl",
+      "size_bytes": 811584,
+      "git_blob_sha1": "88be000064edc55847d16672a03864b73381c800",
+      "sha256": "006e798677b00af15dce6f072d52c4533e76253478bd7214abac76cd0ecade54"
+    }
+  }
+}

@@ -135,7 +135,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V11",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V12",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -443,7 +443,7 @@ func update_source_status():
 	if atlas.sex=="male":
 		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
 	else:
-		source_status.text="Modèle féminin schématique. Muscles détaillés V11 disponibles sur le modèle masculin uniquement."
+		source_status.text="Modèle féminin schématique. Muscles détaillés V11/V12 disponibles sur le modèle masculin uniquement."
 	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
@@ -515,7 +515,7 @@ func focus_region():
 	body_target=b.get_center()
 	distance=clampf(maxf(b.size.x,maxf(b.size.y,b.size.z))*2.35,.055,2.65)
 	yaw=0
-	pitch=.68 if atlas.region_filter.begins_with("foot_") else 0.0
+	pitch=.68 if atlas.region_filter.begins_with("foot_") or atlas.region_filter.begins_with("muscles_foot_") else 0.0
 	camera_update()
 
 func peel():

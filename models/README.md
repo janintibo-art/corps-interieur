@@ -1,8 +1,10 @@
-# Maillages anatomiques — V11
+# Maillages anatomiques — V12
 
 Le moteur propose un point d'intégration : un fichier `models/<identifiant>.glb` (par exemple `models/heart.glb`) remplace les primitives de la fiche associée. Un fichier `models/male/<identifiant>.glb` ou `models/female/<identifiant>.glb` a priorité pour cette morphologie.
 
 Contrat : glTF 2.0 binaire, géométrie dans le repère du corps (mètres, Y vers le haut, Z antérieur, X positif vers la gauche du sujet vu de face), origine du modèle à la plante des pieds, corps de référence d'environ 1,8 m. Un maillage distinct par structure, avec un identifiant persistant. Les sous-maillages récupèrent la couleur de leur système et une collision de sélection triangulée. Le cadrage V7 utilise les limites 3D des maillages importés.
+
+La V12 contient 458 GLB issus de BodyParts3D 3.0, dont les 366 de la V11 inchangés et 92 nouveaux muscles ou groupes du bassin, des jambes et des pieds. Les 96 STL sources V12, leurs empreintes et regroupements sont documentés dans `data/bodyparts3d_v12_sources.json`. Les maillages V12 restent sous CC BY-SA 2.1 Japan. Les détails musculaires exigent une géométrie de la morphologie sélectionnée.
 
 La V11 contient 366 GLB issus de BodyParts3D 3.0, dont les 292 de la V10 inchangés et les 74 nouveaux muscles ou groupes des membres supérieurs. Les 86 STL V11, leurs noms, tailles, Git SHA et SHA-256, ainsi que leur regroupement, sont documentés dans `data/bodyparts3d_v11_sources.json`. Les maillages sont adaptés au modèle adulte masculin et restent sous CC BY-SA 2.1 Japan. Les groupes intrinsèques de la main sont proposés selon les assemblages de la source.
 

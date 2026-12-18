@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V12
+458 maillages sourcés (199 os, 259 autres structures), 476 fiches (409 enrichies), 353 fiches avec liens. 186 muscles ou groupes musculaires, dont 100 dans les membres inférieurs. 92 nouveaux GLB et sept régions détaillées du bassin aux pieds. Les quatre lombricaux et trois interosseux plantaires de chaque pied sont individuels, les interosseux dorsaux groupés. Les anciens GLB ne sont pas modifiés. Les muscles du tronc profond, du visage et du cou restent à approfondir. La morphologie féminine distincte et les tests matériels restent à réaliser.
+
 ## État en V11
 366 maillages sourcés (199 os, 167 autres structures), 384 fiches (317 enrichies), 228 fiches avec liens. 94 muscles ou groupes musculaires sourcés dont 80 dans les membres supérieurs : 74 maillages supplémentaires d'épaules, bras, avant-bras et mains. Six régions détaillées. Les nouveaux maillages n'ont pas de substitut schématique féminin ; les régions indisponibles sont signalées. Les 292 anciens maillages demeurent inchangés. Le système musculaire reste incomplet : tronc profond, cou, visage, membres inférieurs et pieds à poursuivre.
 

@@ -12,11 +12,11 @@ source=Path(args[0]); root=Path(args[1]).resolve(); mapping=json.loads((root/"da
 destination=root/"models/male";destination.mkdir(parents=True,exist_ok=True)
 manifest={}
 verified_sources={}
-v11_zones={}
+verified_zones={}
 for receipt in sorted((root/"data").glob("bodyparts3d_v*_sources.json")):
  data=json.loads(receipt.read_text())
  verified_sources.update(data["files"])
- v11_zones.update(data.get("zones",{}))
+ verified_zones.update(data.get("zones",{}))
 if "--only-new" in args[2:]:
  previous=json.loads((root/"data/bodyparts3d_manifest.json").read_text())
  # Preserve validated exports byte-for-byte; never skip a changed mapping.
@@ -83,7 +83,7 @@ for part,ids in mapping.items():
   if part=="skin": goal=32000
   elif part=="heart": goal=10000
   elif part.startswith(("deltoid_","biceps_","triceps_","pectoralis_","rectus_","quadriceps_","hamstrings_","gastrocnemius_","latissimus_","gluteus_")): goal=3200 if len(ids)>1 else 4200
-  elif part.startswith("muscle_"): goal=2000 if v11_zones.get(part)=="hand" else 3000 if len(ids)==1 else 2600
+  elif part.startswith("muscle_"): goal=2000 if verified_zones.get(part) in ("hand","foot") else 3000 if len(ids)==1 else 2600
   elif part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
   elif part in ("lung_droit","lung_gauche","small_intestine","colon"): goal=4800
   elif part in ("bronchi","pulmonary_arteries","pulmonary_veins"): goal=11000
