@@ -13,6 +13,7 @@ func _initialize():
 
 func run_test():
 	var flat = preload("res://scripts/flat.gd").new()
+	flat.study_path="user://study_smoke_"+str(Time.get_ticks_usec())+".cfg"
 	root.add_child(flat)
 	await process_frame
 	await physics_frame
@@ -139,6 +140,45 @@ func run_test():
 	check(not atlas.groups.heart.visible,"masquer")
 	atlas.show_preset(["skeleton"])
 	check(atlas.hidden.is_empty() and atlas.groups.femur_droit.visible,"restaurer / squelette")
+	# V8: offline favorites and four-choice 3D quiz.
+	flat.select_part("femur_droit",true)
+	flat.toggle_favorite()
+	check(flat.study.favorites.has("femur_droit"),"ajout favori")
+	var reload_study = preload("res://scripts/study.gd").new()
+	reload_study.save_path=flat.study_path
+	reload_study.load_favorites()
+	check(reload_study.favorites.has("femur_droit"),"favoris relus depuis le stockage")
+	flat.fav_only.button_pressed=true
+	check(flat.rows==["femur_droit"],"filtre favoris")
+	flat.toggle_favorite()
+	reload_study.load_favorites()
+	check(reload_study.favorites.is_empty() and flat.rows.is_empty(),"suppression persistée et filtre rafraîchi")
+	flat.fav_only.button_pressed=false
+	flat.choose_region("hand_droit")
+	flat.select_part("carp_droit_0",true)
+	var previous_region: String=atlas.region_filter
+	var previous_id: String=atlas.selected
+	var previous_distance: float=flat.distance
+	flat.start_quiz()
+	check(flat.quiz_active and flat.quiz_questions.size()==10,"quiz dix questions de la main")
+	var quiz_ids={}
+	for q in flat.quiz_questions:
+		check(not quiz_ids.has(q.id) and atlas.is_source(q.id) and atlas.matches_region(q.id,previous_region),"question unique et sourcée "+q.id)
+		quiz_ids[q.id]=true
+		var option_ids={}
+		for option in q.options: option_ids[option]=true
+		check(option_ids.size()==4 and q.id in q.options,"quatre propositions uniques")
+	check(atlas.selected=="" and atlas.isolated==flat.quiz_questions[0].id and not flat.details.visible,"quiz modèle isolé sans réponse visible")
+	for i in range(flat.quiz_questions.size()):
+		var q: Dictionary=flat.quiz_questions[i]
+		var correct: int=q.options.find(q.id)
+		flat.answer_quiz(correct if i!=1 else posmod(correct+1,4))
+		flat.answer_quiz(correct)
+		flat.advance_quiz()
+	check(flat.quiz_score==9 and flat.quiz_title.text=="Quiz terminé","score exact et double réponse ignorée")
+	flat.advance_quiz()
+	check(not flat.quiz_active and atlas.region_filter==previous_region and atlas.selected==previous_id and is_equal_approx(flat.distance,previous_distance),"retour à l’état de l’atlas")
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(flat.study_path))
 	flat.switch_sex("female")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and atlas.source_parts.is_empty() and not atlas.source_only,"modèle féminin sans mélange masculin")

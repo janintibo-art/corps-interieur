@@ -1,5 +1,6 @@
 extends Control
 const Model = preload("res://scripts/atlas_model.gd")
+const Study = preload("res://scripts/study.gd")
 var atlas
 var cam: Camera3D
 var viewport: SubViewport
@@ -31,6 +32,25 @@ var source_status: Label
 var current_source = ""
 var action_buttons: Array[Button] = []
 var startup_notice = ""
+var study = Study.new()
+var study_path = "user://study_v8.cfg"
+var fav_only: CheckButton
+var favorite_button: Button
+var quiz_button: Button
+var quiz_panel: VBoxContainer
+var quiz_title: Label
+var quiz_feedback: Label
+var quiz_options: Array[Button] = []
+var quiz_next: Button
+var quiz_active := false
+var quiz_answered := false
+var quiz_questions: Array = []
+var quiz_index := 0
+var quiz_score := 0
+var quiz_snapshot: Dictionary = {}
+var library_controls: Array[Control] = []
+var blocked_controls: Array[Control] = []
+
 
 func style(bg: Color, border: Color, r: int = 12) -> StyleBoxFlat:
 	var st = StyleBoxFlat.new()
@@ -70,6 +90,8 @@ func box(parent: Node, title: String, min_width: int) -> VBoxContainer:
 	return v
 
 func _ready():
+	study.save_path=study_path
+	study.load_favorites()
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var theme_obj = Theme.new()
 	theme_obj.default_font_size = 16
@@ -108,19 +130,25 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V7",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V8",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
 	sex_button.item_selected.connect(func(i): switch_sex("male" if i == 0 else "female"))
 	header.add_child(sex_button)
 	header.add_child(button("Crédits 3D",open_credits))
-	header.add_child(button("Réinitialiser",reset_view))
+	var reset_button = button("Réinitialiser",reset_view)
+	header.add_child(reset_button)
+	quiz_button=button("Quiz 3D",toggle_quiz)
+	header.add_child(quiz_button)
+	blocked_controls.append(sex_button)
+	blocked_controls.append(reset_button)
 	var content = HBoxContainer.new()
 	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	content.add_theme_constant_override("separation",10)
 	all.add_child(content)
 	var left = box(content,"SYSTÈMES",250)
+	blocked_controls.append(left.get_parent())
 	var scroll = ScrollContainer.new()
 	scroll.custom_minimum_size.y = 210
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -196,7 +224,9 @@ func _ready():
 	controls.add_child(status)
 	controls.add_child(button("−",func(): distance=minf(4.0,distance*1.2); camera_update()))
 	controls.add_child(button("+",func(): distance=maxf(.018,distance/1.2); camera_update()))
-	controls.add_child(button("Corps entier",func(): choose_region("") if atlas.region_filter!="" else reset_camera()))
+	var full_button = button("Corps entier",func(): choose_region("") if atlas.region_filter!="" else reset_camera())
+	controls.add_child(full_button)
+	blocked_controls.append(full_button)
 	# Catalogue + fiche
 	var right = box(content,"ENCYCLOPÉDIE",335)
 	search = LineEdit.new()
@@ -211,6 +241,15 @@ func _ready():
 		ids.append(k)
 	category.item_selected.connect(func(i): category_key=ids[i]; populate())
 	right.add_child(category)
+	var study_row = HBoxContainer.new()
+	right.add_child(study_row)
+	fav_only = CheckButton.new()
+	fav_only.text="Favoris seuls"
+	fav_only.toggled.connect(func(_value): populate())
+	fav_only.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	study_row.add_child(fav_only)
+	favorite_button=button("☆ Ajouter",toggle_favorite)
+	study_row.add_child(favorite_button)
 	list = ItemList.new()
 	list.custom_minimum_size.y = 120
 	list.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -241,6 +280,9 @@ func _ready():
 	mesh_source_button=button("Source 3D",func(): OS.shell_open("https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"))
 	mesh_source_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	source_row.add_child(mesh_source_button)
+	for child in right.get_children():
+		if child is Control: library_controls.append(child)
+	build_quiz_panel(right)
 	source_status = label("",12,Color("#e9bf88"))
 	all.add_child(source_status)
 	update_source_status()
@@ -280,6 +322,7 @@ func populate():
 		if p.sex != "both" and p.sex != atlas.sex: continue
 		if category_key != "" and p.system != category_key: continue
 		if atlas.source_only and not atlas.is_source(p.id): continue
+		if fav_only.button_pressed and not study.favorites.has(p.id): continue
 		if not atlas.matches_region(p.id,atlas.region_filter): continue
 		var text_to_search: String = p.name+" "+p.region+" "+p.location+" "+p.get("aliases","")
 		if atlas.is_source(p.id): text_to_search+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].fma))
@@ -288,7 +331,7 @@ func populate():
 	candidates.sort_custom(func(a,b): return simplified(a.name)<simplified(b.name))
 	for p in candidates:
 		rows.append(p.id)
-		list.add_item(p.name+("  ·  3D" if atlas.is_source(p.id) else "  ·  Schéma" if p.get("detail_only",false) else ""))
+		list.add_item(("★ " if study.favorites.has(p.id) else "")+p.name+("  ·  3D" if atlas.is_source(p.id) else "  ·  Schéma" if p.get("detail_only",false) else ""))
 		if atlas.is_source(p.id): list.set_item_custom_fg_color(rows.size()-1,Color("#94ecdb"))
 		if p.id == atlas.selected: list.select(rows.size()-1)
 	list.tooltip_text = str(rows.size())+" structures"
@@ -307,6 +350,7 @@ func select_part(id: String, reveal: bool):
 	mesh_source_button.disabled=not atlas.is_source(id)
 	for b in action_buttons: b.disabled=false
 	status.text = p.name
+	update_favorite_button()
 	sync_layers()
 	if id in rows: list.select(rows.find(id))
 
@@ -331,6 +375,7 @@ func clear_detail():
 	source_button.disabled=true
 	mesh_source_button.disabled=true
 	current_source=""
+	if is_instance_valid(favorite_button): favorite_button.disabled=true
 
 func update_source_status():
 	if not is_instance_valid(atlas) or not is_instance_valid(source_status): return
@@ -448,7 +493,7 @@ func on_view_input(event: InputEvent):
 				pressed_at=event.position
 				moved=0
 			else:
-				if dragging and moved<10:
+				if dragging and moved<10 and not quiz_active:
 					var v = event.position * Vector2(viewport.size)/view.size
 					var from = cam.project_ray_origin(v)
 					var to = from+cam.project_ray_normal(v)*10.0
@@ -466,6 +511,159 @@ func on_view_input(event: InputEvent):
 		yaw-=event.relative.x*.008
 		pitch=clampf(pitch+event.relative.y*.008,-1.0,1.0)
 		camera_update()
+
+func update_favorite_button():
+	favorite_button.disabled=atlas.selected==""
+	favorite_button.text="★ Retirer" if study.favorites.has(atlas.selected) else "☆ Ajouter"
+
+func toggle_favorite():
+	if atlas.selected=="": return
+	var id: String = atlas.selected
+	if not study.toggle_favorite(id):
+		status.text="Impossible d’enregistrer les favoris."
+		return
+	update_favorite_button()
+	populate()
+	status.text="Favori ajouté" if study.favorites.has(id) else "Favori retiré"
+
+func build_quiz_panel(parent: VBoxContainer):
+	quiz_panel = VBoxContainer.new()
+	quiz_panel.visible=false
+	quiz_panel.size_flags_vertical=Control.SIZE_EXPAND_FILL
+	quiz_panel.add_theme_constant_override("separation",10)
+	parent.add_child(quiz_panel)
+	quiz_title=label("Quiz 3D",20,Color("#74e1d3"))
+	quiz_title.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+	quiz_panel.add_child(quiz_title)
+	var prompt=label("Identifiez la structure isolée. Faites-la tourner si nécessaire.",15)
+	prompt.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+	quiz_panel.add_child(prompt)
+	for i in range(4):
+		var b=button("",func(): answer_quiz(i))
+		b.custom_minimum_size.y=54
+		b.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+		quiz_options.append(b)
+		quiz_panel.add_child(b)
+	quiz_feedback=label("",15,Color("#dce8e7"))
+	quiz_feedback.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+	quiz_feedback.size_flags_vertical=Control.SIZE_EXPAND_FILL
+	quiz_panel.add_child(quiz_feedback)
+	quiz_next=button("Question suivante",advance_quiz)
+	quiz_panel.add_child(quiz_next)
+	quiz_panel.add_child(button("Quitter le quiz",stop_quiz))
+
+func toggle_quiz():
+	if quiz_active: stop_quiz()
+	else: start_quiz()
+
+func start_quiz():
+	var bank: Array = study.question_bank(atlas,category_key,atlas.region_filter)
+	if bank.is_empty():
+		var pop=AcceptDialog.new()
+		pop.title="Quiz anatomique"
+		pop.dialog_text="Le quiz nécessite au moins quatre maillages anatomiques sources dans la région et le système choisis. Essayez le corps entier ou le modèle masculin."
+		add_child(pop)
+		pop.confirmed.connect(pop.queue_free)
+		pop.close_requested.connect(pop.queue_free)
+		pop.popup_centered()
+		return
+	quiz_snapshot={"selected":atlas.selected,"isolated":atlas.isolated,"region":atlas.region_filter,"enabled":atlas.enabled.duplicate(),"hidden":atlas.hidden.duplicate(),"source_only":atlas.source_only,"body_target":body_target,"distance":distance,"yaw":yaw,"pitch":pitch}
+	quiz_questions=bank
+	quiz_index=0
+	quiz_score=0
+	quiz_active=true
+	quiz_button.text="Quitter le quiz"
+	for child in library_controls: child.hide()
+	for control in blocked_controls:
+		if control is BaseButton: control.disabled=true
+		else: control.hide()
+	quiz_panel.show()
+	show_quiz_question()
+
+func show_quiz_question():
+	var q: Dictionary = quiz_questions[quiz_index]
+	quiz_answered=false
+	# No active selection, label or fiche can disclose the answer.
+	atlas.set_region("")
+	atlas.source_only=true
+	atlas.selected=""
+	atlas.isolated=q.id
+	atlas.hidden.clear()
+	atlas.refresh()
+	body_target=atlas.center_of(q.id)
+	distance=clampf(atlas.extent_of(q.id)*2.65,.025,2.65)
+	yaw=0
+	pitch=0
+	camera_update()
+	quiz_title.text="Question "+str(quiz_index+1)+" / "+str(quiz_questions.size())
+	quiz_feedback.text=""
+	quiz_next.text="Question suivante"
+	quiz_next.disabled=true
+	for i in range(4):
+		quiz_options[i].show()
+		quiz_options[i].disabled=false
+		quiz_options[i].text=atlas.index[q.options[i]].name
+	status.text="Quiz · tourner et zoomer librement"
+
+func answer_quiz(option: int):
+	if not quiz_active or quiz_answered or option<0 or option>3: return
+	var q: Dictionary=quiz_questions[quiz_index]
+	quiz_answered=true
+	var correct: bool=q.options[option]==q.id
+	if correct: quiz_score+=1
+	for b in quiz_options: b.disabled=true
+	quiz_feedback.text=("Bonne réponse ! " if correct else "Réponse correcte : ")+atlas.index[q.id].name+"
+
+"+atlas.index[q.id].location
+	quiz_next.disabled=false
+	if quiz_index==quiz_questions.size()-1: quiz_next.text="Voir le résultat"
+
+func advance_quiz():
+	if not quiz_active: return
+	if quiz_next.text=="Revenir à l’atlas":
+		stop_quiz()
+		return
+	if not quiz_answered: return
+	if quiz_index+1>=quiz_questions.size():
+		quiz_title.text="Quiz terminé"
+		quiz_feedback.text="Score : "+str(quiz_score)+" / "+str(quiz_questions.size())+"
+
+Retournez à l’atlas pour réviser ou démarrez un autre quiz."
+		for b in quiz_options: b.hide()
+		quiz_next.disabled=false
+		quiz_next.text="Revenir à l’atlas"
+		quiz_answered=false
+		quiz_next.disabled=false
+		return
+	quiz_index+=1
+	show_quiz_question()
+
+func stop_quiz():
+	if not quiz_active: return
+	quiz_active=false
+	quiz_panel.hide()
+	quiz_button.text="Quiz 3D"
+	for child in library_controls: child.show()
+	for control in blocked_controls:
+		if control is BaseButton: control.disabled=false
+		else: control.show()
+	atlas.selected=quiz_snapshot.selected
+	atlas.isolated=quiz_snapshot.isolated
+	atlas.region_filter=quiz_snapshot.region
+	atlas.enabled=quiz_snapshot.enabled
+	atlas.hidden=quiz_snapshot.hidden
+	atlas.source_only=quiz_snapshot.source_only
+	atlas.refresh()
+	body_target=quiz_snapshot.body_target
+	distance=quiz_snapshot.distance
+	yaw=quiz_snapshot.yaw
+	pitch=quiz_snapshot.pitch
+	camera_update()
+	sync_layers()
+	populate()
+	if atlas.selected=="": clear_detail()
+	else: select_part(atlas.selected,false)
+	status.text="Retour à l’atlas"
 
 func open_credits():
 	var pop=AcceptDialog.new()

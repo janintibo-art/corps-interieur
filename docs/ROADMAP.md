@@ -3,7 +3,10 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
-## État en V7
+## État en V8
+Les données et les 269 maillages V7 sont conservés. Le mode écran propose désormais un filtre par favoris persistants et un quiz 3D de quatre choix sur une sélection de maillages sourcés (10 questions au maximum) ; correction, score et retour à l’atlas. Le mode VR reste inchangé.
+
+## État anatomique hérité de V7
 269 maillages anatomiques sources masculins importés (198 os sur 206, dont les 106 des mains et pieds) ; 310 fiches introductives (222 enrichies), dont les 206 os. 71 maillages non osseux ; 84 fiches liées. Les régions Cœur et Encéphale donnent accès aux nouveaux maillages source et aux repères explicitement schématiques. Le cœur et l’encéphale complets restent à importer. Filtre de provenance, sélection et cadrage des maillages et régions opérationnels en tests locaux. La scapula gauche, les osselets auditifs, le coccyx, la morphologie féminine, le reste des maillages, les tests matériels et la validation médicale demeurent à réaliser. Les étapes ci-dessous décrivent des axes de travail, et non des versions déjà complètes.
 
 ## V1 — socle

@@ -112,6 +112,6 @@ jobs:
           cp models/LICENSE_BODY_PARTS_3D.txt "build/$TARGET/CREDITS_3D.txt"
       - uses: actions/upload-artifact@v4
         with:
-          name: corps_interieur_v6_${{ matrix.id }}
+          name: corps_interieur_v8_${{ matrix.id }}
           path: build/${{ matrix.id }}/
           if-no-files-found: error
