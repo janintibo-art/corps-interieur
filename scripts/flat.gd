@@ -146,7 +146,7 @@ func _ready():
 	left.add_child(button("Squelette complet",func(): preset(["skeleton"])))
 	region_menu=OptionButton.new()
 	region_menu.add_theme_font_size_override("font_size",14)
-	for k in Model.REGIONS: region_menu.add_item("Régions du squelette" if k=="" else Model.REGIONS[k])
+	for k in Model.REGIONS: region_menu.add_item("Régions anatomiques" if k=="" else Model.REGIONS[k])
 	region_menu.item_selected.connect(func(i): choose_region(Model.REGIONS.keys()[i]))
 	left.add_child(region_menu)
 	left.add_child(button("Restaurer tout",func(): atlas.hidden.clear(); atlas.isolated=""; atlas.refresh()))
@@ -219,6 +219,7 @@ func _ready():
 	right.add_child(list)
 	details = RichTextLabel.new()
 	details.bbcode_enabled = true
+	details.meta_clicked.connect(on_detail_link)
 	details.selection_enabled = true
 	details.custom_minimum_size.y = 145
 	details.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -296,7 +297,11 @@ func select_part(id: String, reveal: bool):
 	atlas.choose(id,reveal)
 	if atlas.selected!=id: return
 	var p = atlas.index[id]
-	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+"\n\n[color=#e8b37e][b]Modèle 3D[/b]\n"+atlas.source_description(id)+"[/color]"+("\nBodyParts3D © DBCLS · dérivé CC BY-SA 2.1 JP." if atlas.is_source(id) else "")+"\n\n[color=#96b9bf]Texte pédagogique, non validé médicalement.[/color]"
+	var linked_text: String = ""
+	for target in atlas.available_related(id):
+		linked_text+="\n[url=atlas:"+target+"]"+atlas.index[target].name+"[/url]"
+	if linked_text!="": linked_text="\n\n[b]Structures associées[/b]"+linked_text
+	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+linked_text+"\n\n[color=#e8b37e][b]Modèle 3D[/b]\n"+atlas.source_description(id)+"[/color]"+("\nBodyParts3D © DBCLS · dérivé CC BY-SA 2.1 JP." if atlas.is_source(id) else "")+"\n\n[color=#96b9bf]Texte pédagogique, non validé médicalement.[/color]"
 	current_source = p.source
 	source_button.disabled=false
 	mesh_source_button.disabled=not atlas.is_source(id)
@@ -305,8 +310,23 @@ func select_part(id: String, reveal: bool):
 	sync_layers()
 	if id in rows: list.select(rows.find(id))
 
+func on_detail_link(meta: Variant):
+	var link: String = str(meta)
+	if not link.begins_with("atlas:"): return
+	var target: String = link.substr(6)
+	if not atlas.available_related(atlas.selected).has(target): return
+	query=""
+	search.text=""
+	category_key=""
+	category.select(0)
+	select_part(target,true)
+	atlas.isolated=target
+	atlas.refresh()
+	populate()
+	focus_selected()
+
 func clear_detail():
-	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte 259 entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Choisissez une région du squelette pour étudier une main, un pied ou le crâne. Le reste demeure schématique."
+	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte "+str(atlas.catalog.size())+" entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Choisissez une région anatomique pour étudier les os ou les organes. Les liens dans les fiches ouvrent les structures associées. Le reste demeure schématique."
 	for b in action_buttons: b.disabled=true
 	source_button.disabled=true
 	mesh_source_button.disabled=true
@@ -326,6 +346,7 @@ func toggle_mesh_only(on: bool):
 	sync_layers()
 	populate()
 	if atlas.selected=="": clear_detail()
+	else: select_part(atlas.selected,false)
 	if atlas.region_filter!="": focus_region()
 	else: reset_camera()
 

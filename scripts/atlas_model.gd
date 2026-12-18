@@ -2,7 +2,8 @@ extends Node3D
 const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "cardio":"Cardiovasculaire", "respiratory":"Respiratoire", "digestive":"Digestif", "urinary":"Urinaire", "nervous":"Nerveux", "lymphatic":"Lymphatique", "endocrine":"Endocrinien", "reproductive":"Reproducteur"}
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche"}
+const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -31,6 +32,13 @@ func _ready():
 		if k != "skin":
 			schematic.albedo_color = mat.albedo_color.lerp(Color("#798f96"), 0.53)
 		schematic_materials[k] = schematic
+	var vein = StandardMaterial3D.new()
+	vein.albedo_color=Color("#567fc8")
+	vein.roughness=.65
+	materials["vein"]=vein
+	var schematic_vein = vein.duplicate()
+	schematic_vein.albedo_color=vein.albedo_color.lerp(Color("#798f96"),.53)
+	schematic_materials["vein"]=schematic_vein
 	selected_mat = StandardMaterial3D.new()
 	selected_mat.albedo_color = Color("#58f3cf")
 	selected_mat.emission_enabled = true
@@ -90,10 +98,20 @@ func rebuild():
 	if source_parts.is_empty(): source_only=false
 	refresh()
 
+func material_key(p: Dictionary) -> String:
+	return "vein" if p.get("color_role","")=="vein" else p.system
+
+func color_note(id: String) -> String:
+	if not index.has(id): return ""
+	match index[id].get("color_role",""):
+		"vein": return "Bleu : code de repérage des veines, indépendamment de l'oxygénation."
+		"artery": return "Rouge : code de repérage des artères, indépendamment de l'oxygénation."
+	return ""
+
 func register_imported(node: Node, p: Dictionary, group: Node3D):
 	if node is MeshInstance3D and node.mesh:
 		node.set_meta("pick_mesh",true)
-		node.material_override = materials[p.system]
+		node.material_override = materials[material_key(p)]
 		# Union all transformed mesh AABBs in the group's anatomical coordinates.
 		var transformed: AABB = (group.global_transform.affine_inverse() * node.global_transform) * node.mesh.get_aabb()
 		if real_bounds.has(p.id):
@@ -114,10 +132,21 @@ func is_source(id: String) -> bool:
 	return source_parts.has(id)
 
 func source_description(id: String) -> String:
+	var color: String = color_note(id)
+	var suffix: String = "\n"+color if color!="" else ""
 	if is_source(id):
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
-		return "BodyParts3D 3.0 • "+fma+" • maillage adapté et réduit"
-	return "Représentation schématique : maillage anatomique à intégrer."
+		var note: String = index[id].get("mesh_notes","")
+		return "BodyParts3D 3.0 • "+fma+" • maillage adapté et réduit"+("\n"+note if note!="" else "")+suffix
+	return "Représentation schématique : maillage anatomique à intégrer."+suffix
+
+func available_related(id: String) -> Array[String]:
+	var result: Array[String] = []
+	if not index.has(id): return result
+	for target in index[id].get("related",[]):
+		if groups.has(target) and (not source_only or is_source(target)):
+			result.append(target)
+	return result
 
 func set_source_only(value: bool):
 	source_only = value and not source_parts.is_empty()
@@ -171,12 +200,22 @@ func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
 		body.position = (a+b)*0.5
 		if d.length() > 0.00001:
 			body.quaternion = Quaternion(Vector3.UP,d.normalized())
-	mesh_instance.material_override = materials[p.system]
+	mesh_instance.material_override = materials[material_key(p)]
 
 func matches_region(id: String, key: String) -> bool:
 	if key=="": return true
-	if not index.has(id) or index[id].system!="skeleton": return false
+	if not index.has(id): return false
 	var p: Dictionary = index[id]
+	if key.begins_with("viscera_"):
+		if not ORGAN_LAYERS.has(p.system): return false
+		var place: String = p.region.to_lower()
+		match key:
+			"viscera_head": return place.contains("tête") or place.contains("cou")
+			"viscera_thorax": return place.contains("thorax")
+			"viscera_abdomen": return place.contains("abdomen")
+			"viscera_pelvis": return place.contains("bassin")
+		return false
+	if p.system!="skeleton": return false
 	if key=="head": return p.region=="Tête"
 	if key=="torso": return p.region in ["Thorax","Cou","Abdomen"]
 	var side: String = "droit" if key.ends_with("droit") else "gauche"
@@ -188,11 +227,12 @@ func matches_region(id: String, key: String) -> bool:
 
 func set_region(key: String):
 	if not REGIONS.has(key): return
+	var organs: bool = key.begins_with("viscera_") or (key=="" and region_filter.begins_with("viscera_"))
 	region_filter=key
 	isolated=""
 	hidden.clear()
 	selected=""
-	for k in LAYERS: enabled[k]=k=="skeleton"
+	for k in LAYERS: enabled[k]=ORGAN_LAYERS.has(k) if organs else k=="skeleton"
 	refresh()
 
 func region_bounds() -> AABB:
@@ -211,7 +251,7 @@ func refresh():
 		var p = index[id]
 		var show_it = matches_region(id,region_filter) and not hidden.has(id) and (not source_only or is_source(id)) and (id == isolated if isolated != "" else enabled.get(p.system,false))
 		g.visible = show_it
-		var part_mat = materials[p.system] if is_source(id) else schematic_materials[p.system]
+		var part_mat = materials[material_key(p)] if is_source(id) else schematic_materials[material_key(p)]
 		update_child(g, show_it, selected_mat if selected == id else part_mat)
 
 func update_child(node: Node, active: bool, mat: Material):

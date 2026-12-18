@@ -10,7 +10,7 @@ Principales sources de faits et pistes de lecture :
 - Cœur, poumons, reins, foie : chapitres 19, 22, 25, 23 du même ouvrage.
 - Licence OpenStax A&P 2e : CC BY-NC-SA 4.0 ; pas de reproduction des figures ou du manuel dans ce projet. Toute adaptation substantielle ou import futur doit respecter la licence et les crédits, et la contrainte non commerciale doit être examinée avant redistribution.
 
-## Maillages V5
+## Maillages V6
 - BodyParts3D 3.0 (20110915), adulte masculin : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html
 - Licence officielle actuelle : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
 - Miroir utilisé et épinglé : https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8

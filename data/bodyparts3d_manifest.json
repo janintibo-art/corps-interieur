@@ -4443,6 +4443,841 @@
         0.09552773088216782
       ],
       "asset": "models/male/concha_gauche.glb"
+    },
+    "lung_droit": {
+      "fma": [
+        "FMA7333",
+        "FMA7383",
+        "FMA7337"
+      ],
+      "source_triangles": 119468,
+      "triangles": 14400,
+      "sha256_stl": {
+        "FMA7333": "cd168d6c22d10dcb5e8be3ec88e9a97b33a261fc3e8195001daaac32d964a177",
+        "FMA7383": "a12839911dd06f97d21f716d717a207ad0237dc602ce2ad2ad53fbcd402d4673",
+        "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+      },
+      "bounds_min": [
+        -0.13759692013263702,
+        1.2018495798110962,
+        -0.07356996089220047
+      ],
+      "bounds_max": [
+        -0.0015205868985503912,
+        1.4753327369689941,
+        0.12089184671640396
+      ],
+      "asset": "models/male/lung_droit.glb"
+    },
+    "lung_gauche": {
+      "fma": [
+        "FMA7370",
+        "FMA7371"
+      ],
+      "source_triangles": 84940,
+      "triangles": 9600,
+      "sha256_stl": {
+        "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24",
+        "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+      },
+      "bounds_min": [
+        0.005723539274185896,
+        1.1983529329299927,
+        -0.07286763936281204
+      ],
+      "bounds_max": [
+        0.1346275955438614,
+        1.4765905141830444,
+        0.1201823428273201
+      ],
+      "asset": "models/male/lung_gauche.glb"
+    },
+    "pancreas": {
+      "fma": [
+        "FMA7198nsn"
+      ],
+      "source_triangles": 11414,
+      "triangles": 5000,
+      "sha256_stl": {
+        "FMA7198nsn": "884948a0b7f2b274dd67ede43fd1d0aaacc6657451ff0de7eeb0063d261fa4ca"
+      },
+      "bounds_min": [
+        -0.05633001774549484,
+        1.0983717441558838,
+        0.02677164413034916
+      ],
+      "bounds_max": [
+        0.06511551886796951,
+        1.1761562824249268,
+        0.06893081963062286
+      ],
+      "asset": "models/male/pancreas.glb"
+    },
+    "small_intestine": {
+      "fma": [
+        "FMA7206",
+        "FMA7207",
+        "FMA7208"
+      ],
+      "source_triangles": 74668,
+      "triangles": 14400,
+      "sha256_stl": {
+        "FMA7206": "d0917ad9499253cbc836ab418d63c12e6b785b24dd55127ce4d98fe0469e6732",
+        "FMA7207": "e75d35ad175976104bc7757605930c0e7715c72830dd86a482950dd9e516e2c8",
+        "FMA7208": "47d26fb1bbc906d1b0743255cc049ef8bec28f17b6e00f47976e059c46f2f457"
+      },
+      "bounds_min": [
+        -0.10527202486991882,
+        0.887440025806427,
+        0.018193675205111504
+      ],
+      "bounds_max": [
+        0.11179538071155548,
+        1.1836254596710205,
+        0.10627424716949463
+      ],
+      "asset": "models/male/small_intestine.glb"
+    },
+    "colon": {
+      "fma": [
+        "FMA14543nsn"
+      ],
+      "source_triangles": 69516,
+      "triangles": 4800,
+      "sha256_stl": {
+        "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+      },
+      "bounds_min": [
+        -0.11545410752296448,
+        0.9096236228942871,
+        -0.024936582893133163
+      ],
+      "bounds_max": [
+        0.11948081105947495,
+        1.1688528060913086,
+        0.11142271012067795
+      ],
+      "asset": "models/male/colon.glb"
+    },
+    "ureter_droit": {
+      "fma": [
+        "FMA15571"
+      ],
+      "source_triangles": 2210,
+      "triangles": 2210,
+      "sha256_stl": {
+        "FMA15571": "819a96000cb2bf07215a9b47df34524c93a4892b050985cb5b89dac965fc57d8"
+      },
+      "bounds_min": [
+        -0.08145274966955185,
+        0.8739244937896729,
+        -0.03223441168665886
+      ],
+      "bounds_max": [
+        -0.017337491735816002,
+        1.1718145608901978,
+        0.044321171939373016
+      ],
+      "asset": "models/male/ureter_droit.glb"
+    },
+    "ureter_gauche": {
+      "fma": [
+        "FMA15572"
+      ],
+      "source_triangles": 2226,
+      "triangles": 2226,
+      "sha256_stl": {
+        "FMA15572": "9c8468f13f0873ed8c28b693f4cb731adf35a8a3e8482fd0a92c59dcb365942d"
+      },
+      "bounds_min": [
+        0.014829302206635475,
+        0.8756584525108337,
+        -0.035779763013124466
+      ],
+      "bounds_max": [
+        0.07521743327379227,
+        1.1837254762649536,
+        0.04349127411842346
+      ],
+      "asset": "models/male/ureter_gauche.glb"
+    },
+    "testis_droit": {
+      "fma": [
+        "FMA7211"
+      ],
+      "source_triangles": 278,
+      "triangles": 278,
+      "sha256_stl": {
+        "FMA7211": "a0f7ad9cd379ffeff78bc52184a639d781289089d98324fae638ff1f4de6b7da"
+      },
+      "bounds_min": [
+        -0.03329780325293541,
+        0.7416715025901794,
+        0.0601537749171257
+      ],
+      "bounds_max": [
+        -0.010941242799162865,
+        0.7729980945587158,
+        0.08437460660934448
+      ],
+      "asset": "models/male/testis_droit.glb"
+    },
+    "testis_gauche": {
+      "fma": [
+        "FMA7212"
+      ],
+      "source_triangles": 280,
+      "triangles": 280,
+      "sha256_stl": {
+        "FMA7212": "765d8992a6cf1096b07502c0a67af9e78aa980834fc33aa7e0fd3486f0dfc4c9"
+      },
+      "bounds_min": [
+        0.007818539626896381,
+        0.7413716316223145,
+        0.06025481969118118
+      ],
+      "bounds_max": [
+        0.029990456998348236,
+        0.7726637721061707,
+        0.08459389954805374
+      ],
+      "asset": "models/male/testis_gauche.glb"
+    },
+    "prostate": {
+      "fma": [
+        "FMA9600"
+      ],
+      "source_triangles": 1754,
+      "triangles": 1754,
+      "sha256_stl": {
+        "FMA9600": "5d7c40ff0761ea8f467cff6e07391436ff8d0ae875d65badb50b5cee4a0c223b"
+      },
+      "bounds_min": [
+        -0.0193464532494545,
+        0.8279821872711182,
+        -0.019146502017974854
+      ],
+      "bounds_max": [
+        0.01793530024588108,
+        0.852357804775238,
+        0.014935193583369255
+      ],
+      "asset": "models/male/prostate.glb"
+    },
+    "aorta": {
+      "fma": [
+        "FMA3736",
+        "FMA3768",
+        "FMA3784"
+      ],
+      "source_triangles": 29246,
+      "triangles": 7356,
+      "sha256_stl": {
+        "FMA3736": "c99fcd415e7d7df717446f32601324b53656a96c41ff9190c766e39381e108e3",
+        "FMA3768": "d45fa63a0dda6f6cea8e5db8bdd3fba851fe8e4dd5c679afe68ae47eb6ad56eb",
+        "FMA3784": "b6bf061b1b50163b91ac0b11c3fb8dd0b5a28a18a3ee4d95d395a622448e4c16"
+      },
+      "bounds_min": [
+        -0.008747135289013386,
+        1.031994342803955,
+        -0.03972353786230087
+      ],
+      "bounds_max": [
+        0.03395446762442589,
+        1.439887285232544,
+        0.0585305318236351
+      ],
+      "asset": "models/male/aorta.glb"
+    },
+    "vena_cava": {
+      "fma": [
+        "FMA10951"
+      ],
+      "source_triangles": 7686,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA10951": "627622da12b0716e3b564c2f4812c6a5b0fbec0d49e0cbdc018c70247b66b609"
+      },
+      "bounds_min": [
+        -0.028864901512861252,
+        1.033034086227417,
+        0.0198503490537405
+      ],
+      "bounds_max": [
+        -0.003326277481392026,
+        1.2909367084503174,
+        0.05206688120961189
+      ],
+      "asset": "models/male/vena_cava.glb"
+    },
+    "vena_cava_superior": {
+      "fma": [
+        "FMA4720"
+      ],
+      "source_triangles": 1532,
+      "triangles": 1532,
+      "sha256_stl": {
+        "FMA4720": "5be118bf9a3112718d16876762df66eb6d8998e433dd417f3ff0042057a08e10"
+      },
+      "bounds_min": [
+        -0.02873614802956581,
+        1.3814501762390137,
+        0.019911153241991997
+      ],
+      "bounds_max": [
+        -0.004368036985397339,
+        1.4192149639129639,
+        0.04549292474985123
+      ],
+      "asset": "models/male/vena_cava_superior.glb"
+    },
+    "bronchi": {
+      "fma": [
+        "FMA7409"
+      ],
+      "source_triangles": 115630,
+      "triangles": 11000,
+      "sha256_stl": {
+        "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+      },
+      "bounds_min": [
+        -0.12959620356559753,
+        1.2094826698303223,
+        -0.06506893038749695
+      ],
+      "bounds_max": [
+        0.13260884582996368,
+        1.472653865814209,
+        0.10288731008768082
+      ],
+      "asset": "models/male/bronchi.glb"
+    },
+    "laryngeal_cartilage": {
+      "fma": [
+        "FMA55099"
+      ],
+      "source_triangles": 23146,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA55099": "cd0d5e4c13a2a67eee6e55361b2927ea0c22204c1d24d4065fe67f96ac6d7a18"
+      },
+      "bounds_min": [
+        -0.02145809307694435,
+        1.5079723596572876,
+        0.013367543928325176
+      ],
+      "bounds_max": [
+        0.020044097676873207,
+        1.5458859205245972,
+        0.04749647527933121
+      ],
+      "asset": "models/male/laryngeal_cartilage.glb"
+    },
+    "pulmonary_arteries": {
+      "fma": [
+        "FMA66326"
+      ],
+      "source_triangles": 116948,
+      "triangles": 11000,
+      "sha256_stl": {
+        "FMA66326": "3067ec3d6f6c9a98ac2797d6de36f3eb39c7e2569edc6da7f44b6e545dde8af3"
+      },
+      "bounds_min": [
+        -0.13392096757888794,
+        1.2195651531219482,
+        -0.06692926585674286
+      ],
+      "bounds_max": [
+        0.1320437639951706,
+        1.4699074029922485,
+        0.10643625259399414
+      ],
+      "asset": "models/male/pulmonary_arteries.glb"
+    },
+    "pulmonary_veins": {
+      "fma": [
+        "FMA66643"
+      ],
+      "source_triangles": 72548,
+      "triangles": 11000,
+      "sha256_stl": {
+        "FMA66643": "01f8c137a94b67eadee60ca6eb1de16565a420c81f8d08fce64951f7c5ad0d6c"
+      },
+      "bounds_min": [
+        -0.13264554738998413,
+        1.2186644077301025,
+        -0.06722477823495865
+      ],
+      "bounds_max": [
+        0.1327124983072281,
+        1.4710873365402222,
+        0.09252462536096573
+      ],
+      "asset": "models/male/pulmonary_veins.glb"
+    },
+    "pituitary": {
+      "fma": [
+        "FMA13889"
+      ],
+      "source_triangles": 5052,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA13889": "23355459e7a025368378b5cc93488e1502921074ba0c2a9cb85b4531d245715c"
+      },
+      "bounds_min": [
+        -0.006985332351177931,
+        1.6459378004074097,
+        0.02671159990131855
+      ],
+      "bounds_max": [
+        0.005581030156463385,
+        1.65912926197052,
+        0.036338552832603455
+      ],
+      "asset": "models/male/pituitary.glb"
+    },
+    "thymus": {
+      "fma": [
+        "FMA71194",
+        "FMA71195"
+      ],
+      "source_triangles": 78212,
+      "triangles": 10000,
+      "sha256_stl": {
+        "FMA71194": "ceb34fae4ffcf10f560e9285165c4a613c9e264a7d54d824ed567cffc537cd28",
+        "FMA71195": "0f80921398f38201517c617a086d967d611ebb6506701ac2412b5b7c7d2d0439"
+      },
+      "bounds_min": [
+        -0.02890164405107498,
+        1.321954369544983,
+        0.03286561369895935
+      ],
+      "bounds_max": [
+        0.0748140960931778,
+        1.4502637386322021,
+        0.09373306483030319
+      ],
+      "asset": "models/male/thymus.glb"
+    },
+    "medulla": {
+      "fma": [
+        "FMA62004"
+      ],
+      "source_triangles": 52760,
+      "triangles": 5000,
+      "sha256_stl": {
+        "FMA62004": "9c3b3ed2c81667526e14ba3cd5f427c4611f596eb38df6939d2154324dd6bb07"
+      },
+      "bounds_min": [
+        -0.014276730827987194,
+        1.587077021598816,
+        -0.02386302314698696
+      ],
+      "bounds_max": [
+        0.0128650376573205,
+        1.6289722919464111,
+        0.009859939105808735
+      ],
+      "asset": "models/male/medulla.glb"
+    },
+    "pons": {
+      "fma": [
+        "FMA67943"
+      ],
+      "source_triangles": 90072,
+      "triangles": 5000,
+      "sha256_stl": {
+        "FMA67943": "464721a0893b05d7e830b327725cbd71c92d5fba6016c218bdbc4057f519e867"
+      },
+      "bounds_min": [
+        -0.022099453955888748,
+        1.6251449584960938,
+        -0.012340586632490158
+      ],
+      "bounds_max": [
+        0.020701905712485313,
+        1.6542242765426636,
+        0.02256973460316658
+      ],
+      "asset": "models/male/pons.glb"
+    },
+    "midbrain": {
+      "fma": [
+        "FMA61993nsn"
+      ],
+      "source_triangles": 56314,
+      "triangles": 5000,
+      "sha256_stl": {
+        "FMA61993nsn": "bc4a8dada1834e72bfda67b43d427325e289791fd3e52eb9572d829702e2f335"
+      },
+      "bounds_min": [
+        -0.015582744963467121,
+        1.6519798040390015,
+        -0.008282328024506569
+      ],
+      "bounds_max": [
+        0.014184514060616493,
+        1.6692546606063843,
+        0.021498383954167366
+      ],
+      "asset": "models/male/midbrain.glb"
+    },
+    "brain_ventricle_right": {
+      "fma": [
+        "FMA78449"
+      ],
+      "source_triangles": 78218,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA78449": "3f433927af3ddab9cf4fe0abc7ea0a4a6bf50313ea1697421aedf7bb7a8003eb"
+      },
+      "bounds_min": [
+        -0.040023040026426315,
+        1.6538259983062744,
+        -0.05793040990829468
+      ],
+      "bounds_max": [
+        -0.0008802028023637831,
+        1.7035539150238037,
+        0.05294455960392952
+      ],
+      "asset": "models/male/brain_ventricle_right.glb"
+    },
+    "brain_ventricle_left": {
+      "fma": [
+        "FMA78450"
+      ],
+      "source_triangles": 78010,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA78450": "be9d1bb10ca6ff7636ca1e7ba5d2c93ca488b7e47724872d6b572f1ac60b80eb"
+      },
+      "bounds_min": [
+        -0.0005255664582364261,
+        1.653827428817749,
+        -0.05796855688095093
+      ],
+      "bounds_max": [
+        0.038600750267505646,
+        1.703548789024353,
+        0.052899956703186035
+      ],
+      "asset": "models/male/brain_ventricle_left.glb"
+    },
+    "brain_ventricle_third": {
+      "fma": [
+        "FMA78454"
+      ],
+      "source_triangles": 16808,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA78454": "6bbf2d2d4552a08c20217326a1e978745d6425e75f9b92cf6f59826b4d30e53f"
+      },
+      "bounds_min": [
+        -0.004683666862547398,
+        1.661167025566101,
+        -0.009844898246228695
+      ],
+      "bounds_max": [
+        0.0032309365924447775,
+        1.6846457719802856,
+        0.030864963307976723
+      ],
+      "asset": "models/male/brain_ventricle_third.glb"
+    },
+    "brain_ventricle_fourth": {
+      "fma": [
+        "FMA78469"
+      ],
+      "source_triangles": 30134,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA78469": "1fc1da3d6e360dcf88d93dbcdfe11507efa46a64a7d10a82a869d927178706e0"
+      },
+      "bounds_min": [
+        -0.015064162202179432,
+        1.6140501499176025,
+        -0.023757418617606163
+      ],
+      "bounds_max": [
+        0.013651899993419647,
+        1.6523206233978271,
+        3.204350286978297e-05
+      ],
+      "asset": "models/male/brain_ventricle_fourth.glb"
+    },
+    "renal_artery_droit": {
+      "fma": [
+        "FMA14752"
+      ],
+      "source_triangles": 1754,
+      "triangles": 1754,
+      "sha256_stl": {
+        "FMA14752": "56d9672033c906919fcc1cb82d733da1c07e05880b660ea63bc422db82778c95"
+      },
+      "bounds_min": [
+        -0.06258488446474075,
+        1.121923804283142,
+        -0.006675322540104389
+      ],
+      "bounds_max": [
+        0.016505658626556396,
+        1.146089792251587,
+        0.040153395384550095
+      ],
+      "asset": "models/male/renal_artery_droit.glb"
+    },
+    "renal_artery_gauche": {
+      "fma": [
+        "FMA14753"
+      ],
+      "source_triangles": 1308,
+      "triangles": 1308,
+      "sha256_stl": {
+        "FMA14753": "54c815676f34fa78d0f73d46b7da342014325fe95e4dafd975fd64e42f2df381"
+      },
+      "bounds_min": [
+        0.006845578551292419,
+        1.1250520944595337,
+        -0.004705487284809351
+      ],
+      "bounds_max": [
+        0.0569118969142437,
+        1.1551626920700073,
+        0.04086289927363396
+      ],
+      "asset": "models/male/renal_artery_gauche.glb"
+    },
+    "renal_vein_droit": {
+      "fma": [
+        "FMA14335"
+      ],
+      "source_triangles": 1538,
+      "triangles": 1538,
+      "sha256_stl": {
+        "FMA14335": "6106193924e9c0d023afe40223989277a376136f67b7a4e0d6efee84329a8d6c"
+      },
+      "bounds_min": [
+        -0.0710945874452591,
+        1.1186126470565796,
+        -0.004349020775407553
+      ],
+      "bounds_max": [
+        -0.015336488373577595,
+        1.138446569442749,
+        0.04513172805309296
+      ],
+      "asset": "models/male/renal_vein_droit.glb"
+    },
+    "renal_vein_gauche": {
+      "fma": [
+        "FMA14336"
+      ],
+      "source_triangles": 574,
+      "triangles": 574,
+      "sha256_stl": {
+        "FMA14336": "3e85bd8e85582cefa93ae832093b5d85b39b12a3bd0f7995a440be441fcc9623"
+      },
+      "bounds_min": [
+        -0.0164932943880558,
+        1.1210744380950928,
+        -0.0059409840032458305
+      ],
+      "bounds_max": [
+        0.05161268264055252,
+        1.1477452516555786,
+        0.05187949538230896
+      ],
+      "asset": "models/male/renal_vein_gauche.glb"
+    },
+    "iliac_artery_droit": {
+      "fma": [
+        "FMA14765"
+      ],
+      "source_triangles": 896,
+      "triangles": 896,
+      "sha256_stl": {
+        "FMA14765": "b825b791576946a3f834d575e0d83915b22f4f1e2b33c2972c0386843bab1978"
+      },
+      "bounds_min": [
+        -0.040703047066926956,
+        0.9851999282836914,
+        0.02663312666118145
+      ],
+      "bounds_max": [
+        0.012785620056092739,
+        1.0498074293136597,
+        0.04854915291070938
+      ],
+      "asset": "models/male/iliac_artery_droit.glb"
+    },
+    "iliac_artery_gauche": {
+      "fma": [
+        "FMA14766"
+      ],
+      "source_triangles": 806,
+      "triangles": 806,
+      "sha256_stl": {
+        "FMA14766": "20614208eefa8cadb2339b90cfe5825ddab72f8dd9eccf23cf661deea4d777fa"
+      },
+      "bounds_min": [
+        -0.001101262285374105,
+        0.9814749956130981,
+        0.02372095175087452
+      ],
+      "bounds_max": [
+        0.04053523764014244,
+        1.049822449684143,
+        0.04857495427131653
+      ],
+      "asset": "models/male/iliac_artery_gauche.glb"
+    },
+    "carotid_droit": {
+      "fma": [
+        "FMA3941"
+      ],
+      "source_triangles": 4424,
+      "triangles": 2598,
+      "sha256_stl": {
+        "FMA3941": "96f222b2fdb5cff8e1e018fc6b54ce35765b0823d73f496385766d798917b3c0"
+      },
+      "bounds_min": [
+        -0.022917557507753372,
+        1.441221833229065,
+        0.02188592590391636
+      ],
+      "bounds_max": [
+        -0.009217372164130211,
+        1.4885432720184326,
+        0.03504651412367821
+      ],
+      "asset": "models/male/carotid_droit.glb"
+    },
+    "carotid_gauche": {
+      "fma": [
+        "FMA4058"
+      ],
+      "source_triangles": 698,
+      "triangles": 698,
+      "sha256_stl": {
+        "FMA4058": "81d0a45cb5ce9947ddebaf9e35c7324b2e2d5195885e85487937b1e83962a036"
+      },
+      "bounds_min": [
+        0.011199027299880981,
+        1.4175810813903809,
+        0.011823064647614956
+      ],
+      "bounds_max": [
+        0.025000307708978653,
+        1.4888427257537842,
+        0.029465753585100174
+      ],
+      "asset": "models/male/carotid_gauche.glb"
+    },
+    "subclavian_artery_droit": {
+      "fma": [
+        "FMA3953"
+      ],
+      "source_triangles": 2260,
+      "triangles": 2260,
+      "sha256_stl": {
+        "FMA3953": "cdc259455af237044c11af557a9a9f0dd99accb463472b97b162d4e936f484f0"
+      },
+      "bounds_min": [
+        -0.08844853192567825,
+        1.4427682161331177,
+        0.009716385044157505
+      ],
+      "bounds_max": [
+        -0.010411891154944897,
+        1.4670417308807373,
+        0.029348578304052353
+      ],
+      "asset": "models/male/subclavian_artery_droit.glb"
+    },
+    "subclavian_artery_gauche": {
+      "fma": [
+        "FMA4694"
+      ],
+      "source_triangles": 3234,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA4694": "d4fc1c72acb2df558ced1ba9e0f18e29a0b9448ab38552295a69919e535c494e"
+      },
+      "bounds_min": [
+        0.018944833427667618,
+        1.4174412488937378,
+        0.001986386254429817
+      ],
+      "bounds_max": [
+        0.09318551421165466,
+        1.47041654586792,
+        0.022255785763263702
+      ],
+      "asset": "models/male/subclavian_artery_gauche.glb"
+    },
+    "celiac_trunk": {
+      "fma": [
+        "FMA50737"
+      ],
+      "source_triangles": 454,
+      "triangles": 454,
+      "sha256_stl": {
+        "FMA50737": "d48e9dea1d611eef116062144e4078c274909695e90c0619262fbc83e9ab162c"
+      },
+      "bounds_min": [
+        -0.002196278888732195,
+        1.1553884744644165,
+        0.028087597340345383
+      ],
+      "bounds_max": [
+        0.012251452542841434,
+        1.1667296886444092,
+        0.05380696803331375
+      ],
+      "asset": "models/male/celiac_trunk.glb"
+    },
+    "mesenteric_superior": {
+      "fma": [
+        "FMA14749"
+      ],
+      "source_triangles": 350,
+      "triangles": 350,
+      "sha256_stl": {
+        "FMA14749": "e993a5d845c42d5fc83e1480f738d806485105ebd4a21eadf995e85b00c942e2"
+      },
+      "bounds_min": [
+        0.002516639418900013,
+        1.1209993362426758,
+        0.0319146029651165
+      ],
+      "bounds_max": [
+        0.012216084636747837,
+        1.1505295038223267,
+        0.07156490534543991
+      ],
+      "asset": "models/male/mesenteric_superior.glb"
+    },
+    "mesenteric_inferior": {
+      "fma": [
+        "FMA14750"
+      ],
+      "source_triangles": 602,
+      "triangles": 602,
+      "sha256_stl": {
+        "FMA14750": "d8e0731c0720f2352088e78611d28d179e93b7c599bba7f652e9b0f753026411"
+      },
+      "bounds_min": [
+        0.002660517580807209,
+        1.0260423421859741,
+        0.04169924929738045
+      ],
+      "bounds_max": [
+        0.013920820318162441,
+        1.084373950958252,
+        0.06742723286151886
+      ],
+      "asset": "models/male/mesenteric_inferior.glb"
     }
   }
 }

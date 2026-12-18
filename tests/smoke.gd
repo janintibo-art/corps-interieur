@@ -17,7 +17,7 @@ func run_test():
 	await process_frame
 	await physics_frame
 	var atlas = flat.atlas
-	check(atlas.catalog.size()==259,"259 entrées")
+	check(atlas.catalog.size()==286,"286 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -28,7 +28,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==211 and atlas.source_parts.size()==211,"211 structures importées")
+	check(atlas.source_manifest.size()==250 and atlas.source_parts.size()==250,"250 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -69,6 +69,28 @@ func run_test():
 	check(toe_picked,"sélection précise d'une phalange du pied")
 	flat.choose_region("")
 	check(atlas.region_filter=="" and atlas.groups.femur_droit.visible,"retour squelette entier")
+	# V6: links and internal anatomy regions, in source-only mode.
+	check(atlas.material_key(atlas.index.pulmonary_veins)=="vein" and atlas.material_key(atlas.index.pulmonary_arteries)=="cardio","couleur pédagogique artères / veines")
+	check(atlas.source_description("pulmonary_veins").contains("indépendamment de l'oxygénation"),"légende couleur")
+	flat.choose_region("viscera_thorax")
+	check(atlas.groups.lung_droit.visible and atlas.groups.bronchi.visible and not atlas.groups.femur_droit.visible and not atlas.groups.heart.visible,"thorax source uniquement")
+	check(atlas.is_source("lung_droit") and atlas.is_source("lung_gauche") and atlas.is_source("pancreas") and atlas.is_source("colon"),"organes sources V6")
+	check(atlas.source_manifest.lung_droit.fma.size()==3 and atlas.source_manifest.lung_gauche.fma.size()==2,"lobes des poumons assemblés")
+	flat.select_part("lung_droit",true)
+	check(flat.details.text.contains("atlas:bronchi") and not flat.details.text.contains("atlas:heart"),"lien anatomique dans la fiche")
+	flat.on_detail_link("atlas:bronchi")
+	check(atlas.selected=="bronchi" and atlas.isolated=="bronchi" and not atlas.groups.lung_droit.visible and atlas.groups.bronchi.visible,"lien vers bronches isolées")
+	flat.choose_region("viscera_abdomen")
+	check(atlas.groups.pancreas.visible and atlas.groups.kidney_droit.visible and not atlas.groups.lung_droit.visible,"région abdominale")
+	flat.select_part("kidney_droit",true)
+	flat.on_detail_link("atlas:renal_artery_droit")
+	check(atlas.selected=="renal_artery_droit" and atlas.isolated=="renal_artery_droit","lien entre systèmes")
+	flat.choose_region("viscera_pelvis")
+	check(atlas.groups.prostate.visible and not atlas.groups.pancreas.visible,"région pelvienne")
+	flat.choose_region("viscera_head")
+	check(atlas.groups.pituitary.visible and atlas.groups.pons.visible and not atlas.groups.prostate.visible,"région tête et cou")
+	flat.choose_region("")
+	flat.preset(["skeleton"])
 	flat.toggle_mesh_only(false)
 	flat.select_part("femur_droit",true)
 	check(flat.details.text.contains("FMA24474") and not flat.mesh_source_button.disabled,"provenance dans la fiche")
@@ -86,10 +108,10 @@ func run_test():
 	flat.select_part("heart",true)
 	check(atlas.selected=="heart" and atlas.groups.heart.visible and not atlas.groups.skin.visible,"sélection et révélation")
 	check(flat.details.text.contains("Cœur") and flat.details.text.contains("Architecture"),"fiche synchronisée et détaillée")
+	atlas.isolate()
 	await physics_frame
 	await physics_frame
 	check(atlas.pick(Vector3(.023,1.31,1),Vector3(.023,1.31,-1))=="heart","sélection par rayon 3D")
-	atlas.isolate()
 	check(atlas.isolated=="heart" and not atlas.groups.aorta.visible,"isoler")
 	atlas.hide_selected()
 	check(not atlas.groups.heart.visible,"masquer")
@@ -98,6 +120,7 @@ func run_test():
 	flat.switch_sex("female")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and atlas.source_parts.is_empty() and not atlas.source_only,"modèle féminin sans mélange masculin")
+	check(atlas.available_related("bladder").has("uterus") and not atlas.available_related("bladder").has("prostate"),"liens adaptés au sexe")
 	flat.query="femur"
 	flat.populate()
 	check(flat.rows.size()==2,"recherche sans accents")
@@ -111,7 +134,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==259 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==286 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -131,6 +154,15 @@ func run_test():
 	check(vr.atlas.selected!="","navigation catalogue VR")
 	vr.command("zoom")
 	check(vr.atlas.isolated!="","zoom VR isolé")
+	vr.command("reset")
+	vr.command("organs")
+	vr.atlas.choose("lung_droit",true)
+	vr.show_info("lung_droit")
+	vr.command("related")
+	check(vr.related_pages.has(vr.page_index),"VR page structure associée")
+	var linked_id: String = vr.related_pages[vr.page_index]
+	vr.command("related")
+	check(vr.atlas.selected==linked_id and vr.zoomed_part and vr.atlas.isolated==linked_id,"VR lien vers structure isolée")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

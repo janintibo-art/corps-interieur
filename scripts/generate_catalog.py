@@ -247,6 +247,9 @@ for side in ("droit","gauche"):
         idx[id]["aliases"]=name
         idx[id]["location"]=loc+" Côté "+side+"."
         expansions[id]=("8-1-the-pectoral-girdle" if bone_id=="scapula" else "7-2-the-skull",detail)
+# V6: internal organs, named vessels, nervous structures and linked fiches.
+from organ_catalog_v6 import enrich
+enrich(parts, expansions, part, organ, ell, seg)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

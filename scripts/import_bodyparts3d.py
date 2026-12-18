@@ -54,6 +54,9 @@ for part,ids in mapping.items():
   obj=bpy.data.objects.new(fma,mesh);bpy.context.collection.objects.link(obj)
   # preserve fine shapes, target a practical mesh budget for mobile.
   if part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
+  elif part in ("lung_droit","lung_gauche","small_intestine","colon"): goal=4800
+  elif part in ("bronchi","pulmonary_arteries","pulmonary_veins"): goal=11000
+  elif part in ("midbrain","pons","medulla","pancreas","thymus"): goal=5000
   elif part.startswith("rib_"): goal=1400
   elif part[0] in "ctl" and part[1:].isdigit(): goal=1800
   elif part in ("frontal","occipital","sacrum","mandible","liver","stomach"): goal=3500

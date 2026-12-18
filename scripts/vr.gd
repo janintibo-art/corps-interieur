@@ -12,6 +12,7 @@ var queued_controllers: Array[XRController3D] = []
 var page_index = 0
 var zoomed_part: bool = false
 var info_pages: Array[String] = []
+var related_pages: Dictionary = {}
 
 func _ready():
 	var env = WorldEnvironment.new()
@@ -58,6 +59,7 @@ func _ready():
 	make_button(Vector3(.78,.68,-1.72),"Fiche +","detail")
 	make_button(Vector3(.78,.53,-1.72),"Précédent","previous")
 	make_button(Vector3(.78,.38,-1.72),"Suivant","next")
+	make_button(Vector3(.78,.23,-1.72),"Lien anatomique","related")
 	provenance=make_label(Vector3(0,.18,-1.72),"BodyParts3D / DBCLS · CC BY-SA 2.1 JP",16,Color("#e9b983"))
 	update_provenance()
 
@@ -132,13 +134,30 @@ func activate(controller: XRController3D):
 func show_info(id: String):
 	if id=="": return
 	var p=atlas.index[id]
+	related_pages.clear()
 	info_pages=[p.name+"\n"+Model.LABELS[p.system]+"\n\n"+p.location+"\n\n"+p.function+"\n\n"+p.structure]
 	if p.detail!="":
 		for paragraph in p.detail.split("\n"):
 			info_pages.append(p.name+"\n\n"+paragraph)
 	info_pages.append(p.name+"\n\n"+atlas.source_description(id)+("\n\nBodyParts3D © DBCLS. Dérivés CC BY-SA 2.1 JP. Maillages réduits et alignés." if atlas.is_source(id) else "")+"\n\nÀ titre pédagogique.")
+	for target in atlas.available_related(id):
+		related_pages[info_pages.size()]=target
+		info_pages.append(p.name+"\n\nStructure associée :\n"+atlas.index[target].name+"\n\nAppuyez sur Lien anatomique pour ouvrir cette fiche.")
 	page_index=0
 	render_page()
+
+func follow_related():
+	if info_pages.is_empty() or related_pages.is_empty(): return
+	if not related_pages.has(page_index):
+		page_index=related_pages.keys()[0]
+		render_page()
+		return
+	var target: String = related_pages[page_index]
+	if not atlas.available_related(atlas.selected).has(target): return
+	if zoomed_part: zoom_selected()
+	atlas.choose(target,true)
+	show_info(target)
+	zoom_selected()
 
 func render_page():
 	if info_pages.is_empty(): return
@@ -207,6 +226,7 @@ func command(cmd: String):
 		"rotate_l": rotate_model(deg_to_rad(30))
 		"rotate_r": rotate_model(deg_to_rad(-30))
 		"next": browse(1)
+		"related": follow_related()
 		"previous": browse(-1)
 		"detail":
 			if not info_pages.is_empty():
@@ -224,7 +244,7 @@ func command(cmd: String):
 			atlas.set_region(next_key)
 			frame_region()
 			info_pages.clear()
-			info.text=Model.REGIONS[next_key]+"\n\nPointez un os ou utilisez Précédent / Suivant."
+			info.text=Model.REGIONS[next_key]+"\n\nPointez une structure ou utilisez Précédent / Suivant."
 		"zoom": zoom_selected()
 		"reset": atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
 

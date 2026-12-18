@@ -633,5 +633,130 @@
   ],
   "concha_gauche": [
     "FMA54738"
+  ],
+  "lung_droit": [
+    "FMA7333",
+    "FMA7383",
+    "FMA7337"
+  ],
+  "lung_gauche": [
+    "FMA7370",
+    "FMA7371"
+  ],
+  "pancreas": [
+    "FMA7198nsn"
+  ],
+  "small_intestine": [
+    "FMA7206",
+    "FMA7207",
+    "FMA7208"
+  ],
+  "colon": [
+    "FMA14543nsn"
+  ],
+  "ureter_droit": [
+    "FMA15571"
+  ],
+  "ureter_gauche": [
+    "FMA15572"
+  ],
+  "testis_droit": [
+    "FMA7211"
+  ],
+  "testis_gauche": [
+    "FMA7212"
+  ],
+  "prostate": [
+    "FMA9600"
+  ],
+  "aorta": [
+    "FMA3736",
+    "FMA3768",
+    "FMA3784"
+  ],
+  "vena_cava": [
+    "FMA10951"
+  ],
+  "vena_cava_superior": [
+    "FMA4720"
+  ],
+  "bronchi": [
+    "FMA7409"
+  ],
+  "laryngeal_cartilage": [
+    "FMA55099"
+  ],
+  "pulmonary_arteries": [
+    "FMA66326"
+  ],
+  "pulmonary_veins": [
+    "FMA66643"
+  ],
+  "pituitary": [
+    "FMA13889"
+  ],
+  "thymus": [
+    "FMA71194",
+    "FMA71195"
+  ],
+  "medulla": [
+    "FMA62004"
+  ],
+  "pons": [
+    "FMA67943"
+  ],
+  "midbrain": [
+    "FMA61993nsn"
+  ],
+  "brain_ventricle_right": [
+    "FMA78449"
+  ],
+  "brain_ventricle_left": [
+    "FMA78450"
+  ],
+  "brain_ventricle_third": [
+    "FMA78454"
+  ],
+  "brain_ventricle_fourth": [
+    "FMA78469"
+  ],
+  "renal_artery_droit": [
+    "FMA14752"
+  ],
+  "renal_artery_gauche": [
+    "FMA14753"
+  ],
+  "renal_vein_droit": [
+    "FMA14335"
+  ],
+  "renal_vein_gauche": [
+    "FMA14336"
+  ],
+  "iliac_artery_droit": [
+    "FMA14765"
+  ],
+  "iliac_artery_gauche": [
+    "FMA14766"
+  ],
+  "carotid_droit": [
+    "FMA3941"
+  ],
+  "carotid_gauche": [
+    "FMA4058"
+  ],
+  "subclavian_artery_droit": [
+    "FMA3953"
+  ],
+  "subclavian_artery_gauche": [
+    "FMA4694"
+  ],
+  "celiac_trunk": [
+    "FMA50737"
+  ],
+  "mesenteric_superior": [
+    "FMA14749"
+  ],
+  "mesenteric_inferior": [
+    "FMA14750"
   ]
 }

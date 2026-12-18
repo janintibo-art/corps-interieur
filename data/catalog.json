@@ -1669,6 +1669,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "thymus"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le sternum est formé d'un manubrium supérieur, d'un corps et d'un processus xiphoïde inférieur. Il reçoit en haut les clavicules. Les cartilages costaux antérieurs s'y attachent directement ou indirectement selon le niveau. Il constitue la partie antérieure de la cage thoracique."
   },
@@ -9327,10 +9330,21 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
+    "aliases": "cerveau encéphale",
+    "related": [
+      "midbrain",
+      "pons",
+      "medulla",
+      "pituitary",
+      "brain_ventricle_right",
+      "brain_ventricle_left",
+      "brain_ventricle_third",
+      "brain_ventricle_fourth"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Ensemble : l'encéphale comprend notamment les hémisphères cérébraux, le diencéphale, le tronc cérébral et le cervelet.\nOrganisation : la substance grise contient notamment des corps cellulaires ; la substance blanche comporte surtout des faisceaux d'axones.\nLes cavités ventriculaires contiennent du liquide cérébrospinal. Le modèle d'ensemble reste schématique."
   },
   {
     "id": "spinal",
@@ -9357,10 +9371,14 @@
         "radius": 0.012
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
+    "aliases": "moelle spinale moelle épinière",
+    "related": [
+      "medulla"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : la substance grise centrale est entourée de substance blanche organisée en voies ascendantes et descendantes.\nFonction : transmet les informations entre encéphale et corps et participe aux réflexes. Les racines dorsales et ventrales rejoignent les nerfs spinaux."
   },
   {
     "id": "heart",
@@ -9388,6 +9406,14 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
+    "related": [
+      "aorta",
+      "vena_cava",
+      "vena_cava_superior",
+      "pulmonary_arteries",
+      "pulmonary_veins",
+      "thymus"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les atriums reçoivent le sang et les ventricules l'éjectent. Les valves tricuspide et mitrale séparent atriums et ventricules ; les valves pulmonaire et aortique se situent à la sortie des ventricules. La paroi comprend l'endocarde, le myocarde et l'épicarde. Le péricarde entoure le cœur.\nCirculation : le côté droit reçoit le sang veineux systémique et l'envoie vers les poumons ; le côté gauche reçoit le sang oxygéné et le distribue à l'organisme. Les artères coronaires alimentent le myocarde.\nRelations : le cœur repose au-dessus du diaphragme, derrière le sternum, dans le médiastin."
   },
@@ -9444,16 +9470,32 @@
         "radius": 0.013
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
     "sex": "both",
+    "color_role": "artery",
+    "mesh_notes": "Assemblage de l'aorte ascendante, de l'arc et de l'aorte descendante disponibles ; branches présentées séparément.",
+    "related": [
+      "heart",
+      "celiac_trunk",
+      "mesenteric_superior",
+      "mesenteric_inferior",
+      "renal_artery_droit",
+      "iliac_artery_droit",
+      "carotid_droit",
+      "subclavian_artery_droit",
+      "renal_artery_gauche",
+      "iliac_artery_gauche",
+      "carotid_gauche",
+      "subclavian_artery_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trajet : débute à la sortie du ventricule gauche. L'aorte ascendante se prolonge par l'arc, puis l'aorte descendante thoracique et abdominale.\nBranches : les artères coronaires alimentent le cœur ; les branches de l'arc desservent notamment tête et membres supérieurs. Les branches abdominales alimentent viscères et membres inférieurs."
   },
   {
     "id": "vena_cava",
     "name": "Veine cave inférieure",
     "system": "cardio",
-    "region": "Abdomen",
+    "region": "Abdomen / thorax",
     "location": "À droite de l'aorte",
     "function": "Ramène le sang de la partie inférieure du corps au cœur.",
     "structure": "Grande veine systémique.",
@@ -9474,10 +9516,18 @@
         "radius": 0.015
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
     "sex": "both",
+    "color_role": "vein",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "related": [
+      "heart",
+      "liver",
+      "renal_vein_droit",
+      "renal_vein_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trajet : remonte à droite de l'aorte, reçoit notamment les veines rénales et hépatiques et franchit le diaphragme pour atteindre l'atrium droit.\nFonction : assure le retour veineux systémique des territoires inférieurs. La pression et le calibre varient avec la respiration."
   },
   {
     "id": "lung_droit",
@@ -9505,6 +9555,13 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
+    "mesh_notes": "Assemblage des trois lobes droits ; voies aériennes et vaisseaux consultables séparément.",
+    "related": [
+      "trachea",
+      "bronchi",
+      "pulmonary_arteries",
+      "pulmonary_veins"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le poumon comporte un sommet, une base reposant sur le diaphragme et des faces costale et médiastinale. Les bronches entrent avec les vaisseaux par le hile.\nSes trois lobes sont séparés par des fissures. Les voies aériennes se ramifient jusqu'aux zones alvéolaires, où les gaz diffusent entre l'air et les capillaires.\nLa plèvre viscérale recouvre le poumon ; la plèvre pariétale tapisse la paroi thoracique."
   },
@@ -9534,6 +9591,13 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
+    "mesh_notes": "Assemblage des deux lobes gauches ; voies aériennes et vaisseaux consultables séparément.",
+    "related": [
+      "trachea",
+      "bronchi",
+      "pulmonary_arteries",
+      "pulmonary_veins"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le poumon gauche est divisé en deux lobes et présente une incisure qui laisse de la place au cœur. Les bronches entrent avec les vaisseaux par le hile.\nLes ramifications bronchiques conduisent l'air vers les alvéoles ; leur proximité avec les capillaires permet les échanges gazeux. Les deux feuillets pleuraux facilitent les mouvements respiratoires."
   },
@@ -9562,10 +9626,18 @@
         "radius": 0.015
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
+    "related": [
+      "lung_droit",
+      "lung_gauche",
+      "laryngeal_cartilage",
+      "bronchi",
+      "thyroid",
+      "esophagus"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : le conduit trachéal possède des anneaux cartilagineux incomplets en arrière, reliés par des tissus conjonctifs. Une muqueuse ciliée aide à évacuer les particules.\nRapports : placée devant l'œsophage, elle descend dans le thorax et se divise en deux bronches principales."
   },
   {
     "id": "liver",
@@ -9593,6 +9665,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
+    "related": [
+      "stomach",
+      "gallbladder",
+      "vena_cava",
+      "celiac_trunk"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : le foie comporte des lobes et un tissu organisé en unités microscopiques traversées par des vaisseaux et des canalicules biliaires.\nCirculation : il reçoit du sang de l'artère hépatique et de la veine porte ; les veines hépatiques rejoignent la veine cave inférieure.\nFonctions : production de bile, stockage et traitement de nutriments, synthèse de protéines plasmatiques et transformation de certaines substances."
   },
@@ -9620,10 +9698,17 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
     "sex": "both",
+    "related": [
+      "esophagus",
+      "liver",
+      "pancreas",
+      "small_intestine",
+      "spleen"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : cardia, fundus, corps et région pylorique. La paroi comporte des couches musculaires qui brassent le contenu.\nMuqueuse : sécrète notamment du mucus, de l'acide et des précurseurs enzymatiques.\nLe pylore régule le passage du contenu vers le duodénum."
   },
   {
     "id": "pancreas",
@@ -9649,10 +9734,17 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
+    "mesh_notes": "Maillage de la portion pancréatique nommée dans BodyParts3D ; les canaux et îlots ne sont pas séparés.",
+    "aliases": "glande pancréatique",
+    "related": [
+      "stomach",
+      "small_intestine",
+      "celiac_trunk"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : tête dans la courbure du duodénum, corps transversal et queue tournée vers la rate.\nFonction exocrine : les acini sécrètent des enzymes, acheminées par des canaux jusqu'au duodénum.\nFonction endocrine : les îlots produisent notamment insuline et glucagon, qui participent à la régulation de la glycémie."
   },
   {
     "id": "gallbladder",
@@ -9678,10 +9770,14 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
+    "related": [
+      "liver",
+      "small_intestine"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : fond, corps et col qui se prolonge par le conduit cystique.\nFonction : concentre la bile produite par le foie. Lors de la digestion, sa contraction contribue à l'arrivée de bile dans le duodénum."
   },
   {
     "id": "small_intestine",
@@ -9778,19 +9874,27 @@
         "radius": 0.017
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
+    "mesh_notes": "Assemblage du duodénum, du jéjunum et de l'iléon. Les parois microscopiques ne sont pas représentées.",
+    "related": [
+      "stomach",
+      "gallbladder",
+      "pancreas",
+      "colon",
+      "mesenteric_superior"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Divisions : le duodénum reçoit le contenu gastrique et les sécrétions biliaires et pancréatiques. Le jéjunum puis l'iléon constituent les anses mobiles.\nTissus : les replis, villosités et microvillosités augmentent la surface d'échange avec le contenu intestinal.\nFonction : digestion finale, absorption des nutriments et transport vers le gros intestin."
   },
   {
     "id": "colon",
-    "name": "Gros intestin",
+    "name": "Côlon",
     "system": "digestive",
     "region": "Abdomen",
     "location": "Autour de l'intestin grêle",
     "function": "Absorbe notamment eau et électrolytes et forme les selles.",
-    "structure": "Cæcum, côlon ascendant, transverse, descendant et sigmoïde, puis rectum.",
+    "structure": "Côlon ascendant, transverse, descendant et sigmoïde ; le rectum et le cæcum sont d'autres segments du gros intestin.",
     "clinical": "",
     "shapes": [
       {
@@ -9850,10 +9954,19 @@
         "radius": 0.019
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
+    "aliases": "gros intestin colon ascendant transverse descendant sigmoïde",
+    "mesh_notes": "Maillage de la portion colique de BodyParts3D ; l'appendice et le rectum sont séparés.",
+    "related": [
+      "small_intestine",
+      "appendix",
+      "rectum_organ",
+      "mesenteric_inferior",
+      "mesenteric_superior"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trajet : l'ascendant monte à droite, le transverse traverse l'abdomen, le descendant descend à gauche et le sigmoïde rejoint le rectum.\nStructure : les bandelettes musculaires et les haustrations contribuent à sa morphologie.\nFonction : absorbe de l'eau et des électrolytes ; son microbiote transforme une partie des substances non digérées."
   },
   {
     "id": "kidney_droit",
@@ -9881,6 +9994,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
+    "related": [
+      "ureter_droit",
+      "renal_artery_droit",
+      "renal_vein_droit",
+      "adrenal_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La capsule fibreuse entoure le rein. Le cortex est périphérique ; la médulla contient notamment les pyramides rénales. L'urine gagne les calices, puis le pelvis rénal et l'uretère.\nLes néphrons comprennent un corpuscule rénal et un système tubulaire qui modifie le filtrat.\nLe hile permet notamment le passage des vaisseaux et des voies excrétrices."
   },
@@ -9909,10 +10028,14 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
     "sex": "both",
+    "related": [
+      "kidney_droit",
+      "bladder"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trajet : relie le pelvis rénal à la vessie en passant dans le rétro-péritoine puis le bassin.\nStructure : un revêtement urothélial et une paroi musculaire permettent le transport de l'urine par contractions péristaltiques. L'entrée oblique dans la vessie contribue à limiter le reflux."
   },
   {
     "id": "kidney_gauche",
@@ -9940,6 +10063,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
+    "related": [
+      "ureter_gauche",
+      "renal_artery_gauche",
+      "renal_vein_gauche",
+      "adrenal_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La capsule fibreuse entoure le rein. Le cortex est périphérique ; la médulla contient notamment les pyramides rénales. L'urine gagne les calices, puis le pelvis rénal et l'uretère.\nLes néphrons comprennent un corpuscule rénal et un système tubulaire qui modifie le filtrat.\nLe hile permet notamment le passage des vaisseaux et des voies excrétrices."
   },
@@ -9968,10 +10097,14 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
     "sex": "both",
+    "related": [
+      "kidney_gauche",
+      "bladder"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trajet : relie le pelvis rénal à la vessie en passant dans le rétro-péritoine puis le bassin.\nStructure : un revêtement urothélial et une paroi musculaire permettent le transport de l'urine par contractions péristaltiques. L'entrée oblique dans la vessie contribue à limiter le reflux."
   },
   {
     "id": "bladder",
@@ -9997,10 +10130,17 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
     "sex": "both",
+    "related": [
+      "rectum_organ",
+      "prostate",
+      "uterus",
+      "ureter_droit",
+      "ureter_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : la paroi comporte notamment le détrusor, muscle lisse participant à la vidange. Les deux uretères débouchent dans la région du trigone.\nFonction : la vessie se distend pendant le remplissage ; des circuits nerveux coordonnent stockage et miction."
   },
   {
     "id": "spleen",
@@ -10026,10 +10166,13 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
+    "related": [
+      "stomach"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "La pulpe rouge participe au retrait de cellules sanguines vieillissantes. La pulpe blanche contient des cellules immunitaires organisées autour de vaisseaux.\nRapports : sous la coupole diaphragmatique gauche, à proximité de l'estomac et de la queue du pancréas."
   },
   {
     "id": "thyroid",
@@ -10055,10 +10198,14 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
     "sex": "both",
+    "related": [
+      "trachea",
+      "pituitary"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Deux lobes de part et d'autre de la trachée sont habituellement reliés par un isthme.\nLes follicules thyroïdiens contiennent du colloïde. Les hormones thyroïdiennes participent à la régulation du métabolisme ; d'autres cellules sécrètent la calcitonine."
   },
   {
     "id": "uterus",
@@ -10084,10 +10231,16 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
+    "related": [
+      "rectum_organ",
+      "bladder",
+      "ovary_droit",
+      "ovary_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : fond, corps et col utérin. La muqueuse endométriale évolue au cours du cycle ; le myomètre forme une couche musculaire épaisse.\nRapports : situé habituellement entre la vessie en avant et le rectum en arrière."
   },
   {
     "id": "ovary_droit",
@@ -10113,10 +10266,14 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
+    "related": [
+      "pituitary",
+      "uterus"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
   },
   {
     "id": "testis_droit",
@@ -10142,10 +10299,14 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
+    "related": [
+      "pituitary",
+      "prostate"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : les tubes séminifères participent à la production des spermatozoïdes ; les cellules interstitielles produisent la testostérone.\nRapports : les conduits se prolongent vers l'épididyme, où les spermatozoïdes poursuivent leur maturation."
   },
   {
     "id": "ovary_gauche",
@@ -10171,10 +10332,14 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
+    "related": [
+      "pituitary",
+      "uterus"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
   },
   {
     "id": "testis_gauche",
@@ -10200,10 +10365,14 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
+    "related": [
+      "pituitary",
+      "prostate"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : les tubes séminifères participent à la production des spermatozoïdes ; les cellules interstitielles produisent la testostérone.\nRapports : les conduits se prolongent vers l'épididyme, où les spermatozoïdes poursuivent leur maturation."
   },
   {
     "id": "prostate",
@@ -10229,10 +10398,16 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
+    "related": [
+      "rectum_organ",
+      "bladder",
+      "testis_droit",
+      "testis_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : glande entourant le début de l'urètre, sous la vessie. Elle comporte du tissu glandulaire et fibromusculaire.\nFonction : sécrète une partie du liquide séminal ; les conduits prostatiques débouchent dans l'urètre."
   },
   {
     "id": "esophagus",
@@ -10261,6 +10436,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
     "sex": "both",
+    "related": [
+      "trachea",
+      "stomach"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le tube œsophagien traverse le cou et la cage thoracique puis franchit le diaphragme. Les contractions péristaltiques déplacent le bol alimentaire.\nSa muqueuse est adaptée au passage des aliments ; sa jonction inférieure avec l'estomac aide à contrôler le reflux."
   },
@@ -10290,6 +10469,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
+    "related": [
+      "colon"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'appendice s'attache au cæcum. Sa forme et son orientation sont variables. La paroi comporte des éléments du tissu lymphoïde associé à l'intestin."
   },
@@ -10319,6 +10501,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
+    "related": [
+      "colon",
+      "bladder",
+      "uterus",
+      "prostate"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
   },
@@ -10348,6 +10536,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
     "sex": "both",
+    "related": [
+      "pituitary",
+      "kidney_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le cortex comprend plusieurs zones qui produisent notamment des minéralocorticoïdes, des glucocorticoïdes et des androgènes.\nLa médulla sécrète surtout adrénaline et noradrénaline.\nCes deux régions ont des fonctions distinctes dans l'équilibre interne de l'organisme."
   },
@@ -10377,7 +10569,1038 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
     "sex": "both",
+    "related": [
+      "pituitary",
+      "kidney_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le cortex comprend plusieurs zones qui produisent notamment des minéralocorticoïdes, des glucocorticoïdes et des androgènes.\nLa médulla sécrète surtout adrénaline et noradrénaline.\nCes deux régions ont des fonctions distinctes dans l'équilibre interne de l'organisme."
+  },
+  {
+    "id": "vena_cava_superior",
+    "name": "Veine cave supérieure",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Médiastin supérieur, à droite de l'aorte ascendante.",
+    "function": "Ramène au cœur le sang veineux de la tête, du cou et des membres supérieurs.",
+    "structure": "Conduit veineux formé par la réunion des veines brachiocéphaliques.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          -0.025,
+          1.44,
+          0.015
+        ],
+        "b": [
+          -0.025,
+          1.35,
+          0.025
+        ],
+        "radius": 0.013
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "VCS veine cave supérieure",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "vein",
+    "related": [
+      "heart"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : débouche dans l'atrium droit. La veine azygos y rejoint le circuit veineux systémique.\nPhysiologie : son débit fluctue avec la respiration et les variations de pression thoracique."
+  },
+  {
+    "id": "bronchi",
+    "name": "Arbre bronchique",
+    "system": "respiratory",
+    "region": "Thorax",
+    "location": "De la bifurcation trachéale aux ramifications intrapulmonaires.",
+    "function": "Distribue l'air inspiré vers les zones respiratoires et permet sa circulation en sens inverse à l'expiration.",
+    "structure": "Bronches principales, lobaires puis segmentaires ; les ramifications distales deviennent des bronchioles.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.39,
+          0.015
+        ],
+        "b": [
+          -0.075,
+          1.33,
+          -0.01
+        ],
+        "radius": 0.011
+      },
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.39,
+          0.015
+        ],
+        "b": [
+          0.075,
+          1.33,
+          -0.01
+        ],
+        "radius": 0.011
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "sex": "both",
+    "aliases": "bronches arbre respiratoire",
+    "mesh_notes": "Ramifications présentes dans la base ; les bronchioles microscopiques et alvéoles ne sont pas modélisées individuellement.",
+    "related": [
+      "lung_droit",
+      "lung_gauche",
+      "trachea"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Architecture : les deux bronches principales gagnent les hiles pulmonaires. Les bronches lobaires correspondent aux lobes pulmonaires.\nTissus : les bronches comportent du cartilage, du muscle lisse et une muqueuse. La structure évolue vers les petites voies aériennes."
+  },
+  {
+    "id": "laryngeal_cartilage",
+    "name": "Cartilage thyroïde du larynx",
+    "system": "respiratory",
+    "region": "Cou",
+    "location": "À l'avant du larynx, au-dessus du cricoïde.",
+    "function": "Soutient et protège l'appareil laryngé, dont les plis vocaux.",
+    "structure": "Deux lames cartilagineuses réunies en avant, avec des cornes supérieures et inférieures.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.52,
+          0.04
+        ],
+        "size": [
+          0.052,
+          0.043,
+          0.028
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "sex": "both",
+    "aliases": "larynx pomme d'Adam",
+    "related": [
+      "trachea"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : sa saillie antérieure correspond à la proéminence laryngée. Il fait partie du squelette cartilagineux du larynx ; il ne s'agit pas de la glande thyroïde.\nFonction : les articulations et muscles voisins participent à la mise en tension des plis vocaux."
+  },
+  {
+    "id": "pulmonary_arteries",
+    "name": "Artères pulmonaires",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Du tronc pulmonaire vers les hiles et les poumons.",
+    "function": "Transportent le sang du ventricule droit vers les capillaires pulmonaires pour les échanges gazeux.",
+    "structure": "Un réseau artériel se ramifie à proximité des conduits bronchiques.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0.005,
+          1.37,
+          0.04
+        ],
+        "b": [
+          -0.09,
+          1.33,
+          -0.02
+        ],
+        "radius": 0.011
+      },
+      {
+        "type": "segment",
+        "a": [
+          0.005,
+          1.37,
+          0.04
+        ],
+        "b": [
+          0.09,
+          1.33,
+          -0.02
+        ],
+        "radius": 0.011
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "circulation pulmonaire artère",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "heart",
+      "lung_droit",
+      "lung_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Circuit : le ventricule droit éjecte le sang dans le tronc pulmonaire, qui se divise vers les deux poumons.\nParticularité : ces artères transportent habituellement un sang relativement pauvre en oxygène ; le nom artère dépend du sens par rapport au cœur."
+  },
+  {
+    "id": "pulmonary_veins",
+    "name": "Veines pulmonaires",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Entre les poumons et l'atrium gauche.",
+    "function": "Ramènent au cœur le sang oxygéné dans les poumons.",
+    "structure": "Branches veineuses intrapulmonaires réunies habituellement en quatre veines principales.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          -0.09,
+          1.3,
+          0
+        ],
+        "b": [
+          0.01,
+          1.34,
+          0.01
+        ],
+        "radius": 0.009
+      },
+      {
+        "type": "segment",
+        "a": [
+          0.09,
+          1.3,
+          0
+        ],
+        "b": [
+          0.01,
+          1.34,
+          0.01
+        ],
+        "radius": 0.009
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "circulation pulmonaire veine",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "vein",
+    "related": [
+      "heart",
+      "lung_droit",
+      "lung_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Circuit : après les échanges gazeux, le sang quitte les capillaires alvéolaires et rejoint l'atrium gauche. Il passe ensuite dans le ventricule gauche.\nVariations : le nombre et la disposition des entrées veineuses peuvent varier."
+  },
+  {
+    "id": "pituitary",
+    "name": "Hypophyse",
+    "system": "endocrine",
+    "region": "Tête",
+    "location": "Dans la selle turcique du sphénoïde, sous l'hypothalamus.",
+    "function": "Participe au contrôle de plusieurs glandes endocrines et à la régulation hormonale.",
+    "structure": "Adénohypophyse antérieure et neurohypophyse postérieure.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.64,
+          0.025
+        ],
+        "size": [
+          0.015,
+          0.013,
+          0.012
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+    "sex": "both",
+    "aliases": "glande pituitaire",
+    "related": [
+      "brain",
+      "thyroid",
+      "adrenal_droit",
+      "adrenal_gauche",
+      "testis_droit",
+      "testis_gauche",
+      "ovary_droit",
+      "ovary_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Régulation : l'adénohypophyse produit notamment des hormones agissant sur la croissance, la reproduction, la thyroïde et les surrénales.\nLa neurohypophyse libère l'ocytocine et la vasopressine, produites par des neurones hypothalamiques. La tige hypophysaire relie le système à l'hypothalamus."
+  },
+  {
+    "id": "thymus",
+    "name": "Thymus",
+    "system": "lymphatic",
+    "region": "Thorax",
+    "location": "Médiastin antérieur et supérieur, derrière le sternum.",
+    "function": "Permet la maturation et la sélection de lymphocytes T.",
+    "structure": "Organe lymphoïde lobulé, organisé en cortex et médulla.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.39,
+          0.075
+        ],
+        "size": [
+          0.075,
+          0.095,
+          0.035
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "aliases": "organe lymphoïde thymique",
+    "mesh_notes": "Assemblage des lobes droit et gauche de la source.",
+    "related": [
+      "heart",
+      "sternum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Tissus : les lymphocytes immatures rencontrent des cellules stromales qui orientent leur maturation.\nÉvolution : la proportion de tissu fonctionnel se modifie avec l'âge. Le modèle correspond à la morphologie de référence, non à chaque âge."
+  },
+  {
+    "id": "midbrain",
+    "name": "Mésencéphale",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Partie supérieure du tronc cérébral, sous le diencéphale.",
+    "function": "Intègre notamment des circuits moteurs et des réponses sensorielles.",
+    "structure": "Tectum, tegmentum et pédoncules cérébraux ; traversé par l'aqueduc cérébral.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.61,
+          -0.015
+        ],
+        "size": [
+          0.035,
+          0.035,
+          0.035
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "midbrain",
+    "mesh_notes": "Maillage de la portion mésencéphalique nommée dans la source.",
+    "related": [
+      "brain",
+      "pons",
+      "brain_ventricle_third",
+      "brain_ventricle_fourth"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Anatomie et rapports : Il relie le pont aux structures cérébrales supérieures. Les voies ascendantes et descendantes y côtoient des noyaux impliqués dans la motricité et les mouvements oculaires."
+  },
+  {
+    "id": "pons",
+    "name": "Pont",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Partie moyenne du tronc cérébral, devant le cervelet.",
+    "function": "Relie notamment les voies cérébrales et cérébelleuses et participe à la régulation respiratoire.",
+    "structure": "Masse de fibres et de noyaux, située entre le mésencéphale et la moelle allongée.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.58,
+          -0.02
+        ],
+        "size": [
+          0.046,
+          0.029,
+          0.045
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "protubérance annulaire pont de Varole",
+    "related": [
+      "brain",
+      "midbrain",
+      "medulla"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Anatomie et rapports : Ses fibres transversales contribuent aux connexions avec le cervelet. Des noyaux associés aux nerfs crâniens participent à des fonctions motrices et sensitives."
+  },
+  {
+    "id": "medulla",
+    "name": "Moelle allongée",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Partie inférieure du tronc cérébral, en continuité avec la moelle épinière.",
+    "function": "Intègre des fonctions automatiques essentielles et des réflexes.",
+    "structure": "Bulbe contenant des voies nerveuses, des noyaux et des centres de régulation.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.55,
+          -0.03
+        ],
+        "size": [
+          0.026,
+          0.035,
+          0.028
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "bulbe rachidien medulla oblongata",
+    "related": [
+      "brain",
+      "pons",
+      "spinal"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Anatomie et rapports : Elle participe aux circuits qui contrôlent notamment la ventilation et l'activité cardiovasculaire. La décussation de nombreuses fibres motrices se situe dans cette région."
+  },
+  {
+    "id": "brain_ventricle_right",
+    "name": "Ventricule latéral droit",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "À l'intérieur de l'hémisphère cérébral droit.",
+    "function": "Participe à la circulation du liquide cérébrospinal.",
+    "structure": "Cavité liquidienne du système ventriculaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.018,
+          1.67,
+          -0.013
+        ],
+        "size": [
+          0.025,
+          0.035,
+          0.077
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "liquide cérébrospinal ventricules cerveau",
+    "mesh_notes": "Le maillage matérialise le volume de la cavité, non sa paroi.",
+    "related": [
+      "brain",
+      "brain_ventricle_third"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Communique avec le troisième ventricule par le foramen interventriculaire. Son volume représenté est celui d'une cavité, pas d'un organe solide."
+  },
+  {
+    "id": "brain_ventricle_left",
+    "name": "Ventricule latéral gauche",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "À l'intérieur de l'hémisphère cérébral gauche.",
+    "function": "Participe à la circulation du liquide cérébrospinal.",
+    "structure": "Cavité liquidienne du système ventriculaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.018,
+          1.67,
+          -0.013
+        ],
+        "size": [
+          0.025,
+          0.035,
+          0.077
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "liquide cérébrospinal ventricules cerveau",
+    "mesh_notes": "Le maillage matérialise le volume de la cavité, non sa paroi.",
+    "related": [
+      "brain",
+      "brain_ventricle_third"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Communique avec le troisième ventricule par le foramen interventriculaire. Son volume représenté est celui d'une cavité, pas d'un organe solide."
+  },
+  {
+    "id": "brain_ventricle_third",
+    "name": "Troisième ventricule",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Cavité médiane du diencéphale.",
+    "function": "Participe à la circulation du liquide cérébrospinal.",
+    "structure": "Cavité liquidienne du système ventriculaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.655,
+          -0.005
+        ],
+        "size": [
+          0.009,
+          0.03,
+          0.028
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "liquide cérébrospinal ventricules cerveau",
+    "mesh_notes": "Le maillage matérialise le volume de la cavité, non sa paroi.",
+    "related": [
+      "brain",
+      "midbrain",
+      "brain_ventricle_right",
+      "brain_ventricle_left",
+      "brain_ventricle_fourth"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Reçoit le liquide des ventricules latéraux, qui gagne le quatrième ventricule par l'aqueduc cérébral."
+  },
+  {
+    "id": "brain_ventricle_fourth",
+    "name": "Quatrième ventricule",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Entre le pont, la moelle allongée et le cervelet.",
+    "function": "Participe à la circulation du liquide cérébrospinal.",
+    "structure": "Cavité liquidienne du système ventriculaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.59,
+          -0.04
+        ],
+        "size": [
+          0.024,
+          0.031,
+          0.023
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "aliases": "liquide cérébrospinal ventricules cerveau",
+    "mesh_notes": "Le maillage matérialise le volume de la cavité, non sa paroi.",
+    "related": [
+      "brain",
+      "midbrain",
+      "brain_ventricle_third"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Communique avec les espaces sous-arachnoïdiens par des ouvertures et se prolonge vers le canal central de la moelle."
+  },
+  {
+    "id": "renal_artery_droit",
+    "name": "Artère rénale droite",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Entre aorte abdominale et hile du rein droit.",
+    "function": "Assure l'apport sanguin artériel au rein.",
+    "structure": "Branche de l'aorte abdominale qui se ramifie au rein.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.12,
+          -0.025
+        ],
+        "b": [
+          -0.072,
+          1.12,
+          -0.045
+        ],
+        "radius": 0.007
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère rein",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "kidney_droit",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : les branches rénales distribuent le sang aux régions du rein. La disposition des vaisseaux au hile varie selon les individus."
+  },
+  {
+    "id": "renal_vein_droit",
+    "name": "Veine rénale droite",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Entre le hile rénal et la veine cave inférieure, côté droit.",
+    "function": "Ramène le sang du rein vers le circuit veineux systémique.",
+    "structure": "Conduit veineux situé dans la région du pédicule rénal.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          -0.072,
+          1.1,
+          -0.04
+        ],
+        "b": [
+          -0.025,
+          1.1,
+          -0.025
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "veine rein",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "vein",
+    "related": [
+      "kidney_droit",
+      "vena_cava"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : la veine rénale droite rejoint la veine cave inférieure par un trajet habituellement court."
+  },
+  {
+    "id": "iliac_artery_droit",
+    "name": "Artère iliaque commune droite",
+    "system": "cardio",
+    "region": "Abdomen / bassin",
+    "location": "Après la bifurcation terminale de l'aorte, côté droit.",
+    "function": "Distribue le sang artériel vers le bassin et le membre inférieur.",
+    "structure": "Se divise en artères iliaques interne et externe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          0.98,
+          -0.035
+        ],
+        "b": [
+          -0.06,
+          0.89,
+          -0.035
+        ],
+        "radius": 0.007
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "iliaque primitive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : l'iliaque interne alimente principalement les territoires pelviens. L'iliaque externe se poursuit vers le membre inférieur."
+  },
+  {
+    "id": "carotid_droit",
+    "name": "Artère carotide commune droite",
+    "system": "cardio",
+    "region": "Cou / thorax",
+    "location": "Région cervicale, côté droit.",
+    "function": "Conduit le sang destiné à la tête et au cou.",
+    "structure": "Se divise en carotides interne et externe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          -0.018,
+          1.42,
+          0.015
+        ],
+        "b": [
+          -0.025,
+          1.56,
+          0.012
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "carotide primitive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Origine : provient habituellement du tronc brachiocéphalique. La carotide interne contribue à l'irrigation de l'encéphale ; l'externe dessert notamment la face."
+  },
+  {
+    "id": "subclavian_artery_droit",
+    "name": "Artère subclavière droite",
+    "system": "cardio",
+    "region": "Cou / thorax",
+    "location": "Sous la clavicule, à la transition thorax-membre supérieur, côté droit.",
+    "function": "Apporte le sang artériel au membre supérieur et à des territoires cervicaux.",
+    "structure": "Se poursuit par l'artère axillaire au bord latéral de la première côte.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          -0.02,
+          1.43,
+          0.015
+        ],
+        "b": [
+          -0.15,
+          1.44,
+          0.01
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère sous-clavière",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Origine : provient habituellement du tronc brachiocéphalique. Certaines branches participent également à la vascularisation du cou et de la circulation vertébrobasilaire."
+  },
+  {
+    "id": "renal_artery_gauche",
+    "name": "Artère rénale gauche",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Entre aorte abdominale et hile du rein gauche.",
+    "function": "Assure l'apport sanguin artériel au rein.",
+    "structure": "Branche de l'aorte abdominale qui se ramifie au rein.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.12,
+          -0.025
+        ],
+        "b": [
+          0.072,
+          1.12,
+          -0.045
+        ],
+        "radius": 0.007
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère rein",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "kidney_gauche",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : les branches rénales distribuent le sang aux régions du rein. La disposition des vaisseaux au hile varie selon les individus."
+  },
+  {
+    "id": "renal_vein_gauche",
+    "name": "Veine rénale gauche",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Entre le hile rénal et la veine cave inférieure, côté gauche.",
+    "function": "Ramène le sang du rein vers le circuit veineux systémique.",
+    "structure": "Conduit veineux situé dans la région du pédicule rénal.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0.072,
+          1.1,
+          -0.04
+        ],
+        "b": [
+          -0.025,
+          1.1,
+          -0.025
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "veine rein",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "vein",
+    "related": [
+      "kidney_gauche",
+      "vena_cava"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : la veine rénale gauche traverse habituellement en avant de l'aorte pour rejoindre la veine cave inférieure."
+  },
+  {
+    "id": "iliac_artery_gauche",
+    "name": "Artère iliaque commune gauche",
+    "system": "cardio",
+    "region": "Abdomen / bassin",
+    "location": "Après la bifurcation terminale de l'aorte, côté gauche.",
+    "function": "Distribue le sang artériel vers le bassin et le membre inférieur.",
+    "structure": "Se divise en artères iliaques interne et externe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          0.98,
+          -0.035
+        ],
+        "b": [
+          0.06,
+          0.89,
+          -0.035
+        ],
+        "radius": 0.007
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "iliaque primitive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : l'iliaque interne alimente principalement les territoires pelviens. L'iliaque externe se poursuit vers le membre inférieur."
+  },
+  {
+    "id": "carotid_gauche",
+    "name": "Artère carotide commune gauche",
+    "system": "cardio",
+    "region": "Cou / thorax",
+    "location": "Région cervicale, côté gauche.",
+    "function": "Conduit le sang destiné à la tête et au cou.",
+    "structure": "Se divise en carotides interne et externe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0.018,
+          1.42,
+          0.015
+        ],
+        "b": [
+          0.025,
+          1.56,
+          0.012
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "carotide primitive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Origine : naît habituellement de l'arc aortique. La carotide interne contribue à l'irrigation de l'encéphale ; l'externe dessert notamment la face."
+  },
+  {
+    "id": "subclavian_artery_gauche",
+    "name": "Artère subclavière gauche",
+    "system": "cardio",
+    "region": "Cou / thorax",
+    "location": "Sous la clavicule, à la transition thorax-membre supérieur, côté gauche.",
+    "function": "Apporte le sang artériel au membre supérieur et à des territoires cervicaux.",
+    "structure": "Se poursuit par l'artère axillaire au bord latéral de la première côte.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0.02,
+          1.43,
+          0.015
+        ],
+        "b": [
+          0.15,
+          1.44,
+          0.01
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère sous-clavière",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Origine : naît habituellement de l'arc aortique. Certaines branches participent également à la vascularisation du cou et de la circulation vertébrobasilaire."
+  },
+  {
+    "id": "celiac_trunk",
+    "name": "Tronc cœliaque",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Départ antérieur de l'aorte abdominale, sous le diaphragme.",
+    "function": "Irrigue des territoires digestifs supérieurs par ses branches.",
+    "structure": "Branche viscérale de l'aorte abdominale.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.16,
+          -0.024999999999999998
+        ],
+        "b": [
+          0,
+          1.14,
+          0.030000000000000002
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère digestive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "liver",
+      "pancreas",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Donne classiquement les artères gastrique gauche, splénique et hépatique commune. Leur répartition participe à la vascularisation de l'estomac, de la rate, du foie et d'une partie du pancréas."
+  },
+  {
+    "id": "mesenteric_superior",
+    "name": "Artère mésentérique supérieure",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Départ antérieur de l'aorte abdominale, sous le tronc cœliaque.",
+    "function": "Irrigue une grande partie de l'intestin grêle et du côlon proximal.",
+    "structure": "Branche viscérale de l'aorte abdominale.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.12,
+          -0.019999999999999997
+        ],
+        "b": [
+          0,
+          1.1,
+          0.035
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère digestive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "small_intestine",
+      "colon",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Ses branches rejoignent le mésentère et forment des arcades. Elles desservent notamment le jéjunum, l'iléon et une partie du gros intestin."
+  },
+  {
+    "id": "mesenteric_inferior",
+    "name": "Artère mésentérique inférieure",
+    "system": "cardio",
+    "region": "Abdomen",
+    "location": "Départ antérieur de la partie inférieure de l'aorte abdominale.",
+    "function": "Irrigue surtout les territoires coliques distaux et le rectum supérieur.",
+    "structure": "Branche viscérale de l'aorte abdominale.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "segment",
+        "a": [
+          0,
+          1.03,
+          -0.024999999999999998
+        ],
+        "b": [
+          0,
+          1.01,
+          0.030000000000000002
+        ],
+        "radius": 0.006
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "sex": "both",
+    "aliases": "artère digestive",
+    "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
+    "color_role": "artery",
+    "related": [
+      "colon",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Rapports : Ses branches comprennent notamment l'artère colique gauche, les artères sigmoïdiennes et l'artère rectale supérieure."
   }
 ]
