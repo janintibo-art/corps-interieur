@@ -1,0 +1,359 @@
+extends Control
+const Model = preload("res://scripts/atlas_model.gd")
+var atlas
+var cam: Camera3D
+var viewport: SubViewport
+var view: SubViewportContainer
+var list: ItemList
+var search: LineEdit
+var category: OptionButton
+var details: RichTextLabel
+var status: Label
+var layer_checks: Dictionary = {}
+var rows: Array[String] = []
+var query: String = ""
+var category_key: String = ""
+var body_target = Vector3(0,0.9,0)
+var yaw = 0.0
+var pitch = 0.0
+var distance = 2.45
+var dragging = false
+var pressed_at = Vector2.ZERO
+var moved = 0.0
+var phase = 0
+var mode_label: Label
+var ids: Array[String] = []
+var source_button: Button
+var current_source = ""
+var action_buttons: Array[Button] = []
+var startup_notice = ""
+
+func style(bg: Color, border: Color, r: int = 12) -> StyleBoxFlat:
+	var st = StyleBoxFlat.new()
+	st.bg_color = bg
+	st.border_color = border
+	st.set_border_width_all(1)
+	st.set_corner_radius_all(r)
+	st.content_margin_left = 12
+	st.content_margin_right = 12
+	st.content_margin_top = 9
+	st.content_margin_bottom = 9
+	return st
+
+func button(txt: String, cb: Callable) -> Button:
+	var b = Button.new()
+	b.text = txt
+	b.custom_minimum_size.y = 35
+	b.pressed.connect(cb)
+	return b
+
+func label(txt: String, font_size: int = 16, color: Color = Color("#dce8e7")) -> Label:
+	var l = Label.new()
+	l.text = txt
+	l.add_theme_font_size_override("font_size",font_size)
+	l.add_theme_color_override("font_color",color)
+	return l
+
+func box(parent: Node, title: String, min_width: int) -> VBoxContainer:
+	var panel = PanelContainer.new()
+	panel.custom_minimum_size.x = min_width
+	panel.add_theme_stylebox_override("panel",style(Color("#142a37"),Color("#294652")))
+	parent.add_child(panel)
+	var v = VBoxContainer.new()
+	v.add_theme_constant_override("separation",7)
+	panel.add_child(v)
+	v.add_child(label(title,18,Color("#74e1d3")))
+	return v
+
+func _ready():
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var theme_obj = Theme.new()
+	theme_obj.default_font_size = 16
+	for type in ["Button","OptionButton","LineEdit","CheckButton"]:
+		theme_obj.set_stylebox("normal",type,style(Color("#203a48"),Color("#385564"),8))
+		theme_obj.set_stylebox("hover",type,style(Color("#284f5b"),Color("#63cabb"),8))
+		theme_obj.set_stylebox("pressed",type,style(Color("#1a685f"),Color("#84eadb"),8))
+		theme_obj.set_color("font_color",type,Color("#e5f4f0"))
+	theme_obj.set_stylebox("panel","ItemList",style(Color("#10212c"),Color("#31505d"),8))
+	theme_obj.set_stylebox("selected","ItemList",style(Color("#226d69"),Color("#54c3b4"),6))
+	theme_obj.set_stylebox("selected_focus","ItemList",style(Color("#226d69"),Color("#54c3b4"),6))
+	theme = theme_obj
+	var bg = ColorRect.new()
+	bg.color = Color("#0c1a24")
+	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(bg)
+	var margin = MarginContainer.new()
+	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	for side in ["top","left","bottom","right"]:
+		margin.add_theme_constant_override("margin_"+side,14)
+	add_child(margin)
+	var all = VBoxContainer.new()
+	all.add_theme_constant_override("separation",10)
+	margin.add_child(all)
+	var header = HBoxContainer.new()
+	header.add_theme_constant_override("separation",12)
+	all.add_child(header)
+	var logo = TextureRect.new()
+	logo.texture = preload("res://assets/icon.svg")
+	logo.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	logo.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	logo.custom_minimum_size = Vector2(48,48)
+	header.add_child(logo)
+	var title_box = VBoxContainer.new()
+	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	header.add_child(title_box)
+	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
+	title_box.add_child(label("Atlas anatomique interactif  ·  Prototype pédagogique",13,Color("#8ab8bb")))
+	var sex_button = OptionButton.new()
+	sex_button.add_item("Homme")
+	sex_button.add_item("Femme")
+	sex_button.item_selected.connect(func(i): switch_sex("male" if i == 0 else "female"))
+	header.add_child(sex_button)
+	header.add_child(button("Réinitialiser",reset_view))
+	var content = HBoxContainer.new()
+	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content.add_theme_constant_override("separation",10)
+	all.add_child(content)
+	var left = box(content,"SYSTÈMES",250)
+	var scroll = ScrollContainer.new()
+	scroll.custom_minimum_size.y = 270
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	left.add_child(scroll)
+	var checks = VBoxContainer.new()
+	checks.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	scroll.add_child(checks)
+	for k in Model.LAYERS:
+		var cb = CheckButton.new()
+		cb.text = Model.LABELS[k]
+		cb.button_pressed = k == "skin"
+		cb.toggled.connect(func(on): atlas.set_layer(k,on); sync_layers())
+		checks.add_child(cb)
+		layer_checks[k] = cb
+	left.add_child(button("Retirer une couche",peel))
+	left.add_child(button("Voir les organes",func(): preset(["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"])))
+	left.add_child(button("Squelette complet",func(): preset(["skeleton"])))
+	left.add_child(button("Restaurer tout",func(): atlas.hidden.clear(); atlas.isolated=""; atlas.refresh()))
+	var hint = label("Les couleurs distinguent les systèmes. Activez plusieurs couches si nécessaire.",14,Color("#91b0b7"))
+	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	left.add_child(hint)
+	# Center view
+	var mid = VBoxContainer.new()
+	mid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	content.add_child(mid)
+	var bar = HBoxContainer.new()
+	mid.add_child(bar)
+	mode_label = label("Vue 3D · Face",16,Color("#a8e4de"))
+	mode_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	bar.add_child(mode_label)
+	bar.add_child(button("Face",func(): yaw=0; pitch=0; camera_update()))
+	bar.add_child(button("Dos",func(): yaw=PI; pitch=0; camera_update()))
+	bar.add_child(button("Profil",func(): yaw=PI/2; pitch=0; camera_update()))
+	view = SubViewportContainer.new()
+	view.stretch = true
+	view.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	view.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	view.gui_input.connect(on_view_input)
+	mid.add_child(view)
+	viewport = SubViewport.new()
+	viewport.own_world_3d = true
+	viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	viewport.msaa_3d = Viewport.MSAA_2X
+	view.add_child(viewport)
+	var scene = Node3D.new()
+	viewport.add_child(scene)
+	setup_lights(scene)
+	atlas = Model.new()
+	scene.add_child(atlas)
+	cam = Camera3D.new()
+	cam.fov = 44
+	cam.near = 0.005
+	scene.add_child(cam)
+	cam.current = true
+	camera_update()
+	var controls = HBoxContainer.new()
+	mid.add_child(controls)
+	status = label("Glisser : tourner  ·  clic : sélectionner",14,Color("#92b9be"))
+	status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	controls.add_child(status)
+	controls.add_child(button("−",func(): distance=minf(4.0,distance*1.2); camera_update()))
+	controls.add_child(button("+",func(): distance=maxf(.035,distance/1.2); camera_update()))
+	controls.add_child(button("Corps entier",reset_camera))
+	# Catalogue + fiche
+	var right = box(content,"ENCYCLOPÉDIE",335)
+	search = LineEdit.new()
+	search.placeholder_text = "Chercher un os, organe, muscle…"
+	search.text_changed.connect(func(t): query=t; populate())
+	right.add_child(search)
+	category = OptionButton.new()
+	category.add_item("Tous les systèmes")
+	ids.append("")
+	for k in Model.LAYERS:
+		category.add_item(Model.LABELS[k])
+		ids.append(k)
+	category.item_selected.connect(func(i): category_key=ids[i]; populate())
+	right.add_child(category)
+	list = ItemList.new()
+	list.custom_minimum_size.y = 135
+	list.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	list.size_flags_stretch_ratio = 1.0
+	list.item_selected.connect(func(i): select_part(rows[i],true))
+	right.add_child(list)
+	details = RichTextLabel.new()
+	details.bbcode_enabled = true
+	details.selection_enabled = true
+	details.custom_minimum_size.y = 175
+	details.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	details.size_flags_stretch_ratio = 1.5
+	right.add_child(details)
+	var actions = HBoxContainer.new()
+	right.add_child(actions)
+	for pair_value in [["Isoler",func(): atlas.isolate(); focus_selected()],["Masquer",func(): atlas.hide_selected(); status.text="Structure masquée"],["Zoom",focus_selected]]:
+		var b = button(pair_value[0],pair_value[1])
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		actions.add_child(b)
+		action_buttons.append(b)
+	source_button = button("Source de la fiche",func(): if current_source!="": OS.shell_open(current_source))
+	right.add_child(source_button)
+	var note = label("Maillages schématiques, non validés médicalement.",12,Color("#f0ba83"))
+	all.add_child(note)
+	populate()
+	clear_detail()
+	if startup_notice != "": status.text=startup_notice
+
+func setup_lights(scene: Node3D):
+	var env = WorldEnvironment.new()
+	var resource = Environment.new()
+	resource.background_mode = Environment.BG_COLOR
+	resource.background_color = Color("#10242f")
+	resource.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	resource.ambient_light_color = Color("#d2ecf4")
+	resource.ambient_light_energy = 0.62
+	env.environment = resource
+	scene.add_child(env)
+	for light_data in [[Vector3(-3,4,4),1.2,Color("#fdf0dd")],[Vector3(3,3,-4),0.8,Color("#ade7f0")]]:
+		var l = DirectionalLight3D.new()
+		l.light_energy = light_data[1]
+		l.light_color = light_data[2]
+		scene.add_child(l)
+		l.position = light_data[0]
+		l.look_at(Vector3(0,0.9,0))
+
+func simplified(s: String) -> String:
+	s=s.to_lower()
+	for pair_value in [["é","e"],["è","e"],["ê","e"],["ë","e"],["à","a"],["â","a"],["î","i"],["ï","i"],["ô","o"],["ü","u"],["ù","u"],["ç","c"],["œ","oe"]]:
+		s=s.replace(pair_value[0],pair_value[1])
+	return s
+
+func populate():
+	list.clear()
+	rows.clear()
+	var candidates: Array = []
+	for p in atlas.catalog:
+		if p.sex != "both" and p.sex != atlas.sex: continue
+		if category_key != "" and p.system != category_key: continue
+		var text_to_search: String = p.name+" "+p.region+" "+p.location
+		if not simplified(text_to_search).contains(simplified(query.strip_edges())): continue
+		candidates.append(p)
+	candidates.sort_custom(func(a,b): return simplified(a.name)<simplified(b.name))
+	for p in candidates:
+		rows.append(p.id)
+		list.add_item(p.name)
+		if p.id == atlas.selected: list.select(rows.size()-1)
+	list.tooltip_text = str(rows.size())+" structures"
+
+func select_part(id: String, reveal: bool):
+	atlas.choose(id,reveal)
+	var p = atlas.index[id]
+	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+"\n\n[color=#e8b37e]Fiche introductive V1 · représentation schématique.[/color]"
+	current_source = p.source
+	source_button.disabled=false
+	for b in action_buttons: b.disabled=false
+	status.text = p.name
+	sync_layers()
+	if id in rows: list.select(rows.find(id))
+
+func clear_detail():
+	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue inclut les 206 os du squelette adulte de référence, des muscles et les principaux organes. Les formes sont des schémas de travail."
+	for b in action_buttons: b.disabled=true
+	source_button.disabled=true
+	current_source=""
+
+func sync_layers():
+	for k in layer_checks: layer_checks[k].set_pressed_no_signal(atlas.enabled[k])
+
+func switch_sex(s: String):
+	atlas.set_sex(s)
+	populate()
+	clear_detail()
+	reset_camera()
+	sync_layers()
+
+func preset(keys: Array):
+	atlas.show_preset(keys)
+	sync_layers()
+
+func peel():
+	phase = (phase+1)%4
+	match phase:
+		0: preset(["skin"])
+		1: preset(["muscles"])
+		2: preset(["skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"])
+		3: preset(["skeleton"])
+	status.text = ["Peau","Muscles","Organes et squelette","Squelette"][phase]
+
+func focus_selected():
+	if atlas.selected != "":
+		body_target=atlas.center_of(atlas.selected)
+		distance=clampf(atlas.extent_of(atlas.selected)*2.3,.055,2.65)
+		camera_update()
+
+func reset_camera():
+	body_target=Vector3(0,0.9,0)
+	distance=2.45
+	yaw=0
+	pitch=0
+	camera_update()
+
+func reset_view():
+	phase=0
+	atlas.selected=""
+	preset(["skin"])
+	clear_detail()
+	populate()
+	reset_camera()
+	status.text="Glisser : tourner · clic : sélectionner"
+
+func camera_update():
+	if not is_instance_valid(cam): return
+	cam.position = body_target + Vector3(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))*distance
+	cam.look_at(body_target)
+	mode_label.text="Vue 3D · "+("Face" if abs(wrapf(yaw,-PI,PI))<0.25 else "Rotation")
+
+func on_view_input(event: InputEvent):
+	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			if event.pressed:
+				dragging=true
+				pressed_at=event.position
+				moved=0
+			else:
+				if dragging and moved<10:
+					var v = event.position * Vector2(viewport.size)/view.size
+					var from = cam.project_ray_origin(v)
+					var to = from+cam.project_ray_normal(v)*10.0
+					var hit = atlas.pick(from,to)
+					if hit!="": select_part(hit,false)
+				dragging=false
+		elif event.pressed and event.button_index == MOUSE_BUTTON_WHEEL_UP:
+			distance=maxf(.035,distance/1.12)
+			camera_update()
+		elif event.pressed and event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+			distance=minf(4.0,distance*1.12)
+			camera_update()
+	elif event is InputEventMouseMotion and dragging:
+		moved+=event.relative.length()
+		yaw-=event.relative.x*.008
+		pitch=clampf(pitch+event.relative.y*.008,-1.0,1.0)
+		camera_update()

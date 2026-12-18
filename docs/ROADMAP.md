@@ -1,0 +1,46 @@
+# Roadmap — l'encyclopédie complète
+
+## Principes de produit
+Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
+
+## V1 — socle
+Le catalogue actuel est volontairement incomplet : 206 os individuels du modèle adulte de référence ; 20 muscles ; 28 autres structures, avec textes introductifs et 8 exemples affinés. Onze groupes affichables. Maquette de formes synthétiques à remplacer.
+
+## V2 — qualité des modèles
+- Examiner les droits de BodyParts3D (base de géométries anatomiques adulte masculin) et Z-Anatomy (dérivé enrichi). Vérifier source, version, licence de chaque asset, droits commerciaux éventuels et crédits ; aucune importation automatique non vérifiée.
+- Trouver une seconde morphologie féminine complète et licenciée, avec alignement anatomique commun ; ne pas supposer que la géométrie masculine peut simplement être déformée pour la créer.
+- Importer un maillage réellement indépendant par os et organe ; table correspondances identifiants internes/FMA/terminologie anatomique française/latin.
+- Contrôler les côtés, les dimensions, axes, origines, recouvrements et variations anatomiques. Ne pas attribuer une précision que la source ne fournit pas.
+- Créer des LOD, matériaux cohérents et compression glTF. Charger les ensembles à la demande. Sur Quest : définir un budget mémoire/triangles/draw calls après mesures sur casque, stabiliser le temps de rendu avant d'ajouter davantage de structures.
+- Remplacer le cadrage schématique par les vraies limites de géométrie importée ; revoir la sélection, la transparence et les coupes.
+
+## V3 — corpus encyclopédique approfondi
+Étoffer systématiquement :
+1. Tégumentaire (peau, annexes, hypoderme)
+2. Squelettique (206 os habituels, cartilages, articulations)
+3. Musculaire (muscles superficiels/profonds, tendons, insertions)
+4. Nerveux (encéphale, moelle, nerfs périphériques, sens)
+5. Cardiovasculaire (cœur, artères, veines, microcirculation)
+6. Respiratoire (voies aériennes, poumons, diaphragme)
+7. Digestif (tube digestif, glandes, annexes)
+8. Urinaire (reins, voies urinaires)
+9. Lymphatique et immunitaire
+10. Endocrinien
+11. Reproducteur, morphologies masculine/féminine
+En transversal : fascias et ligaments, tissus, petites structures, variations, micro-anatomie.
+
+Schéma recommandé pour une fiche validée : identifiant stable, noms et synonymes FR/latin, multiples systèmes, côté/sexes applicables, localisation/orientation, morphologie et sous-structures, rapports, vascularisation, innervation, fonction, histologie, variations, liens vers voisins et références sourcées, date de revue et statut (brouillon, vérifié, validé). La pathologie devra faire l'objet d'une validation indépendante et ne pas se substituer à la consultation médicale.
+
+## V4 — apprentissage et immersion
+- Coupe sagittale, frontale, transversale ; sections d'organes en 3D.
+- Vue éclatée, opacité variable, solo et empilement de couches, favoris et historique.
+- Animations pédagogiques : rythme cardiaque, respiration, mouvements articulaires, voies circulatoires.
+- Quiz : nommer ce que l'on pointe, retrouver un structure, relier fonction et organe.
+- VR : saisie des organes, inspection à la main, menus spatiaux accessibles, hand tracking et passthrough facultatifs si appropriés, modes assis/debout et contrôle de confort.
+- Export des fiches, éventuellement dictionnaire FR/latin et niveaux débutant/avancé.
+
+## Critères de qualité
+- Ne pas déclarer une région terminée tant que les structures promises ne sont pas présentes à la fois dans la scène et dans le catalogue et que les liens de sélection ne sont pas testés.
+- Chaque asset est traçable, correctement licencié, aligné, attribué ; aucune publication d'une forme inventée comme médicale.
+- Relecture médicale des fiches, contrôles terminologiques et sources.
+- Tests sur vrai PC, téléphone et Quest 3, puis optimisations basées sur mesures.
