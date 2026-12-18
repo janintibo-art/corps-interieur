@@ -54,8 +54,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4.0.4
         if: matrix.android
+        with:
+          cmdline-tools-version: '12266719'
+          packages: 'platform-tools'
+          log-accepted-android-sdk-licenses: false
       - name: Installer SDK Android
         if: matrix.android
         run: sdkmanager "platform-tools" "build-tools;34.0.0" "platforms;android-34" "ndk;23.2.8568313" "cmake;3.10.2.4988404"
@@ -72,7 +76,7 @@ jobs:
           mkdir -p "$HOME/.config/godot" "$HOME/.android"
           if [ -n "$DEV_KEYSTORE" ]; then
             printf '%s' "$DEV_KEYSTORE" | base64 -d > "$HOME/.android/debug.keystore"
-          else
+          elif [ ! -s "$HOME/.android/debug.keystore" ]; then
             keytool -genkeypair -v -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey -keypass android -dname "CN=Atlas Debug,O=Corps Interieur,C=FR" -keyalg RSA -keysize 2048 -validity 10000
           fi
           cat > "$HOME/.config/godot/editor_settings-4.4.tres" <<SETTINGS
@@ -107,6 +111,6 @@ jobs:
           test -s "build/$TARGET/$OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
-          name: corps_interieur_v1_${{ matrix.id }}
+          name: corps_interieur_v2_${{ matrix.id }}
           path: build/${{ matrix.id }}/
           if-no-files-found: error
