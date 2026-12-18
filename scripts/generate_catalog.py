@@ -254,6 +254,8 @@ from organ_catalog_v7 import enrich_v7
 enrich_v7(parts, expansions, part, ell, seg)
 from muscle_catalog_v10 import enrich_v10
 enrich_v10(parts, expansions)
+from muscle_catalog_v11 import enrich_v11
+enrich_v11(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

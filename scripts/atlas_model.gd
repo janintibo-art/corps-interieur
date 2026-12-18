@@ -6,7 +6,7 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -78,15 +78,17 @@ func rebuild():
 	for p in catalog:
 		if p.sex != "both" and p.sex != sex:
 			continue
+		# Source-required fine structures remain absent unless the selected morphology
+		# has a mesh; never fake a matching geometry or reuse a male model for female.
+		var source_required: bool=p.get("source_required",false)
+		var path = "res://models/" + sex + "/" + p.id + ".glb"
+		if not ResourceLoader.exists(path):
+			if source_required: continue
+			path = "res://models/" + p.id + ".glb"
 		var group = Node3D.new()
 		group.name = p.id
 		add_child(group)
 		groups[p.id] = group
-		# The supplied source meshes describe one adult male, never substitute
-		# these assets for an explicitly female anatomical model.
-		var path = "res://models/" + sex + "/" + p.id + ".glb"
-		if not ResourceLoader.exists(path):
-			path = "res://models/" + p.id + ".glb"
 		var imported = false
 		if ResourceLoader.exists(path):
 			var packed = load(path)
@@ -101,6 +103,11 @@ func rebuild():
 					group.remove_child(mesh_scene)
 					mesh_scene.queue_free()
 		if not imported:
+			if source_required:
+				groups.erase(p.id)
+				remove_child(group)
+				group.queue_free()
+				continue
 			for shape_data in p.shapes:
 				make_piece(group, shape_data, p)
 			if p.id == "skin" and sex == "female":
@@ -223,7 +230,14 @@ func matches_region(id: String, key: String) -> bool:
 	var p: Dictionary = index[id]
 	if key=="viscera_cardiac_detail": return p.get("study_group","")=="cardiac"
 	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
-	if key.begins_with("muscles_"): return p.system=="muscles" and p.get("muscle_region","")==key.substr(8)
+	if key.begins_with("muscles_"):
+		if p.system!="muscles": return false
+		var group_key: String=key.substr(8)
+		if group_key in ["upper","trunk","lower"]: return p.get("muscle_region","")==group_key
+		if group_key in ["shoulder","arm"]: return p.get("muscle_zone","")==group_key
+		var zone: String="forearm" if group_key.begins_with("forearm_") else "hand"
+		var side_key: String="droit" if group_key.ends_with("_droit") else "gauche"
+		return p.get("muscle_zone","")==zone and id.ends_with("_"+side_key)
 	if key.begins_with("viscera_"):
 		if not ORGAN_LAYERS.has(p.system): return false
 		var place: String = p.region.to_lower()
@@ -241,6 +255,12 @@ func matches_region(id: String, key: String) -> bool:
 		return p.region=="Main" and id.contains("_"+side+"_")
 	if key.begins_with("foot_"):
 		return p.region=="Pied" and id.contains("_"+side+"_")
+	return false
+
+func region_available(key: String) -> bool:
+	if key=="": return true
+	for id in groups:
+		if matches_region(id,key) and (not source_only or is_source(id)): return true
 	return false
 
 func set_region(key: String):

@@ -1,13 +1,21 @@
-# Corps Intérieur — V10
+# Corps Intérieur — V11
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V10 est une étape vers un atlas pédagogique complet. Le catalogue contient 310 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 243 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V11 est une étape vers un atlas pédagogique complet. Le catalogue contient 384 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 317 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Cette version intègre **292 maillages indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 753 184 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 93 maillages non osseux incluent la peau, vingt muscles ou groupes musculaires, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Cette version intègre **366 maillages indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 980 601 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 167 maillages non osseux incluent la peau, 94 muscles ou groupes musculaires, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
-La mise à jour V10 est incrémentale : appliquer au dépôt V9 (ne pas remplacer le projet entier par cette archive).
+La mise à jour V11 est incrémentale : appliquer au dépôt V10 (ne pas remplacer le projet entier par cette archive).
+
+## Nouveautés V11 — Muscles détaillés du membre supérieur
+- 74 nouveaux maillages anatomiques sourcés et autant de fiches : 16 structures des épaules et des bras (dont les quatre muscles de la coiffe des rotateurs de chaque côté), 38 des avant-bras (19 par côté) et 20 muscles ou groupes intrinsèques des mains (10 par côté). Les muscles du pouce, du petit doigt, les lombricaux et les interosseux deviennent accessibles.
+- Six régions supplémentaires, en écran et en VR : épaules, bras / coudes, avant-bras droit et gauche, main droite et gauche. La région générale des membres supérieurs contient maintenant 80 structures musculaires. Les régions du tronc et des membres inférieurs restent en place.
+- Fiches avec fonction, localisation, relations et liens vers les repères osseux ; recherche par nom, synonymes ou FMA ; sélection directe, zoom, coupes V9, favoris et quiz V8.
+- 86 STL sources contrôlés par taille, Git SHA et SHA-256. Les GLB dérivés conservent le même repère anatomique ; les 292 maillages V10 ne sont pas modifiés. Les muscles dont la source contient plusieurs chefs sont groupés. Les ensembles de lombricaux et d'interosseux demeurent des groupes, pas des éléments individuels.
+- Les nouveaux muscles sont anatomiquement présents chez les deux sexes, mais il n'existe ici qu'un jeu de maillages masculins. Le logiciel n'invente pas de géométrie féminine de secours pour ces nouvelles fiches : elles sont accessibles sur le modèle masculin, les régions détaillées indisponibles sont désactivées en mode féminin.
+- Le système musculaire n'est pas encore exhaustif ; les muscles des pieds, du visage, du cou et la majorité des muscles profonds du tronc et des jambes seront des chantiers ultérieurs. L'aperçu des maillages V11 est dans la documentation (rendu de contrôle Blender, pas une capture du logiciel).
 
 ## Nouveautés V10 — Maillages et étude musculaire
 - Surface cutanée masculine réelle issue du modèle BodyParts3D 3.0 ; le modèle féminin demeure schématique. La surface source comprend des surfaces internes et n'est pas un volume étanche.
@@ -35,7 +43,7 @@ La mise à jour V10 est incrémentale : appliquer au dépôt V9 (ne pas remplace
 - Homme / Femme, rotation libre, vues face/dos/profil, zoom, peau/muscles/organes/squelette.
 - Activation indépendante de 11 systèmes, sélection de structures via clic/toucher ou catalogue. Raccourcis régionaux : tête, thorax et rachis, chaque main et chaque pied, organes de la tête et du cou, thorax, abdomen et bassin. Cadrage sur la région et filtrage du catalogue correspondant.
 - Deux régions détaillées (« Cœur · détails » et « Encéphale · détails ») donnent accès aux sous-structures et aux repères voisins en masquant les enveloppes générales. Les sous-structures V7 restent masquées dans la vue d'ensemble sauf si sélectionnées ; elles restent accessibles depuis le catalogue. Le filtre source retire les formes schématiques.
-- 128 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
+- 228 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
 - Recherche par nom, région ou identifiant FMA (accents facultatifs), filtre par système et filtre « Maillages anatomiques seuls ».
 - Fiche liée au modèle : localisation, fonction, structure, détail le cas échéant, lien bibliographique.
 - Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur les limites du maillage importé.
@@ -69,11 +77,11 @@ Résultat attendu : TESTS_OK. Ce test n'établit pas le fonctionnement sur le ma
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 292 maillages GLB sous licence CC BY-SA 2.1 JP.
-- data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json : identifiants FMA, provenance, empreintes et limites.
-- scripts/validate_v10_assets.py : contrôle du contenu des nouveaux GLB et de leur SHA-256.
+- models/male/ : 366 maillages GLB sous licence CC BY-SA 2.1 JP.
+- data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json : identifiants FMA, provenance, empreintes et limites.
+- scripts/validate_v10_assets.py et scripts/validate_v11_assets.py : contrôle du contenu des GLB V10 et V11 et de leur SHA-256.
 - scripts/import_bodyparts3d.py : conversion reproductible des STL sources.
-- docs/ : guide, feuille de route, sources et tests V10.
+- docs/ : guide, feuille de route, sources et tests V11.
 
 ## Avertissement de qualité
-Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V10 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.
+Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V11 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.

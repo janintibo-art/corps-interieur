@@ -33,3 +33,10 @@ Principales sources de faits et pistes de lecture :
 - Ceinture scapulaire et membres supérieurs : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
 - Ceinture pelvienne et membres inférieurs : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs
 - Les descriptions françaises sont des introductions originales à vérifier ; les illustrations de ces ouvrages n'ont pas été réutilisées.
+
+
+## Enrichissement musculaire V11
+- 86 STL du même miroir BodyParts3D 3.0 ; correspondances des noms anglais et FMA/BP, tailles, SHA Git et SHA-256 : `data/bodyparts3d_v11_sources.json`. Les identifiants BP des chefs de l'extenseur ulnaire du carpe correspondent aux métadonnées du miroir, pas à des codes FMA inventés.
+- Références pédagogiques générales : OpenStax Anatomy and Physiology 2e, chapitre 11.5 : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+- Muscles intrinsèques de la main : https://teachmeanatomy.info/fr/membre-superieur/muscles/main/
+- Les descriptions françaises sont originales et introductives, non validées médicalement. Aucune figure de ces sources textuelles n'est réutilisée.

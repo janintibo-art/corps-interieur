@@ -18,18 +18,19 @@ func run_test():
 	await process_frame
 	await physics_frame
 	var atlas = flat.atlas
-	check(atlas.catalog.size()==310,"310 entrées")
+	check(atlas.catalog.size()==384,"384 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
 		if p.system=="skeleton": bones+=1
 		check(not seen.has(p.id),"ID unique "+p.id)
 		seen[p.id]=true
-		if p.shapes.is_empty() or p.source.is_empty(): failures+=1
+		if (p.shapes.is_empty() and not p.get("source_required",false)) or p.source.is_empty(): failures+=1
+		if p.get("source_required",false): check(p.shapes.is_empty() and atlas.is_source(p.id),"maillage obligatoire "+p.id)
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==292 and atlas.source_parts.size()==292,"292 structures importées")
+	check(atlas.source_manifest.size()==366 and atlas.source_parts.size()==366,"366 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -157,13 +158,13 @@ func run_test():
 	var muscle_count=0
 	for p in atlas.catalog:
 		if p.system=="muscles" and atlas.is_source(p.id): muscle_count+=1
-	check(muscle_count==20,"20 groupes musculaires sourcés")
+	check(muscle_count==94,"94 muscles et groupes musculaires sourcés")
 	for muscle in ["deltoid","biceps","triceps","pectoralis","rectus","quadriceps","hamstrings","gastrocnemius","latissimus","gluteus"]:
 		check(atlas.center_of(muscle+"_droit").x<0.0 and atlas.center_of(muscle+"_gauche").x>0.0,"latéralité musculaire "+muscle)
 	check(atlas.is_source("scapula_gauche") and atlas.is_source("skin") and atlas.is_source("heart"),"peau, scapula gauche et paroi cardiaque")
 	check(atlas.source_manifest.deltoid_droit.fma.size()==3 and atlas.source_manifest.quadriceps_gauche.fma.size()==4 and atlas.source_manifest.hamstrings_droit.fma.size()==4,"composants musculaires assemblés")
 	flat.choose_region("muscles_upper")
-	check(flat.rows.size()==6 and atlas.groups.biceps_droit.visible and not atlas.groups.quadriceps_droit.visible and not atlas.groups.femur_droit.visible,"étude musculaire membres supérieurs")
+	check(flat.rows.size()==80 and atlas.groups.biceps_droit.visible and not atlas.groups.quadriceps_droit.visible and not atlas.groups.femur_droit.visible,"étude musculaire membres supérieurs")
 	flat.toggle_mesh_only(true)
 	flat.select_part("biceps_droit",true)
 	check(flat.details.text.contains("Deux chefs") and flat.details.text.contains("atlas:radius_droit"),"fiche musculaire enrichie et lien osseux")
@@ -178,6 +179,43 @@ func run_test():
 	flat.choose_region("")
 	check(atlas.groups.biceps_droit.visible and atlas.groups.quadriceps_droit.visible and not atlas.groups.femur_droit.visible,"retour ensemble musculaire")
 	flat.toggle_mesh_only(false)
+	# V11: fine upper-limb source structures and side-specific regions.
+	for p in atlas.catalog:
+		if p.get("source_required",false):
+			var center: Vector3=atlas.center_of(p.id)
+			check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
+	flat.choose_region("muscles_shoulder")
+	check(flat.rows.size()==12 and atlas.groups.muscle_subscapularis_droit.visible and not atlas.groups.muscle_pronator_teres_droit.visible,"région coiffe des rotateurs")
+	flat.select_part("muscle_supraspinatus_droit",true)
+	check(flat.details.text.contains("coiffe des rotateurs") and flat.details.text.contains("atlas:scapula_droit"),"fiche de la coiffe et lien osseux")
+	flat.query="FMA32544"
+	flat.populate()
+	check(flat.rows==["muscle_supraspinatus_droit"],"recherche par FMA détaillée")
+	flat.choose_region("muscles_arm")
+	check(flat.rows.size()==10 and atlas.groups.muscle_brachialis_gauche.visible and not atlas.groups.muscle_supraspinatus_droit.visible,"région bras et coude")
+	flat.choose_region("muscles_forearm_droit")
+	check(flat.rows.size()==19 and atlas.groups.muscle_supinator_droit.visible and not atlas.groups.muscle_supinator_gauche.visible,"19 groupes avant-bras droit")
+	flat.choose_region("muscles_forearm_gauche")
+	check(flat.rows.size()==19 and atlas.groups.muscle_extensor_digitorum_gauche.visible and not atlas.groups.muscle_extensor_digitorum_droit.visible,"19 groupes avant-bras gauche")
+	check(atlas.source_manifest.muscle_extensor_carpi_ulnaris_gauche.fma==["BP44","BP46"],"composants ulnaire gauche contrôlés")
+	flat.choose_region("muscles_hand_droit")
+	check(flat.rows.size()==10 and atlas.groups.muscle_lumbricals_droit.visible and not atlas.groups.muscle_lumbricals_gauche.visible,"10 groupes main droite")
+	var hand_bank: Array=flat.study.question_bank(atlas,"",atlas.region_filter)
+	check(hand_bank.size()==10,"quiz des muscles intrinsèques de la main")
+	flat.select_part("muscle_opponens_pollicis_droit",true)
+	atlas.isolate()
+	await physics_frame
+	await physics_frame
+	var thumb_bounds: AABB=atlas.bounds_of("muscle_opponens_pollicis_droit")
+	var thumb_picked=false
+	for i in range(1,9):
+		for j in range(1,9):
+			var point=Vector3(thumb_bounds.position.x+thumb_bounds.size.x*i/9.0,thumb_bounds.position.y+thumb_bounds.size.y*j/9.0,1.0)
+			if atlas.pick(point,point-Vector3(0,0,2))=="muscle_opponens_pollicis_droit": thumb_picked=true
+	check(thumb_picked,"sélection précise du muscle du pouce")
+	flat.choose_region("muscles_hand_gauche")
+	check(flat.rows.size()==10 and atlas.groups.muscle_palmar_interossei_gauche.visible and not atlas.groups.muscle_palmar_interossei_droit.visible,"10 groupes main gauche")
+	flat.choose_region("")
 	# V9: clipping plane in anatomical coordinates, selection and reversible materials.
 	flat.preset(["skeleton"])
 	flat.select_part("femur_droit",true)
@@ -270,6 +308,8 @@ func run_test():
 	flat.switch_sex("female")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and atlas.source_parts.is_empty() and not atlas.source_only,"modèle féminin sans mélange masculin")
+	check(not atlas.groups.has("muscle_supraspinatus_droit") and not atlas.region_available("muscles_hand_droit"),"absence de faux maillages féminins")
+	check(flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région femme indisponible signalée")
 	check(atlas.available_related("bladder").has("uterus") and not atlas.available_related("bladder").has("prostate"),"liens adaptés au sexe")
 	flat.query="femur"
 	flat.populate()
@@ -284,7 +324,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==310 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==384 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -347,6 +387,18 @@ func run_test():
 	check(vr.atlas.region_filter=="muscles_trunk" and vr.atlas.groups.pectoralis_droit.visible,"VR région musculaire tronc")
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_lower" and vr.atlas.groups.quadriceps_droit.visible,"VR région musculaire membres inférieurs")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_shoulder" and vr.atlas.groups.muscle_infraspinatus_gauche.visible,"VR épaules")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_arm","VR bras")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_forearm_droit" and vr.atlas.groups.muscle_supinator_droit.visible,"VR avant-bras droit")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_forearm_gauche","VR avant-bras gauche")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_hand_droit" and vr.atlas.groups.muscle_opponens_pollicis_droit.visible and vr.atlas.scale.x>1.0,"VR main droite détaillée cadrée")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_hand_gauche","VR main gauche")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

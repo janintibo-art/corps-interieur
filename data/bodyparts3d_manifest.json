@@ -6284,6 +6284,1732 @@
       "asset": "models/male/skin.glb",
       "pre_export_triangles": 32000,
       "sha256_glb": "370880cb5e50048a0700660603b04d65a022e8f6215fd6676a078fabb30058c2"
+    },
+    "muscle_supraspinatus_droit": {
+      "fma": [
+        "FMA32544"
+      ],
+      "source_triangles": 14318,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32544": "ae3e9c448c692b2acc3999de42c57fe7af6bbc1cb82286f80ced43615d14e2ce"
+      },
+      "sha256_glb": "625eb66a67c0f19e5e5a8b9958454277cc56f120636dd6b894e0f5a3488a5896",
+      "bounds_min": [
+        -0.20338360965251923,
+        1.420892357826233,
+        -0.08623328059911728
+      ],
+      "bounds_max": [
+        -0.0733058974146843,
+        1.4549708366394043,
+        0.002181155839934945
+      ],
+      "asset": "models/male/muscle_supraspinatus_droit.glb"
+    },
+    "muscle_supraspinatus_gauche": {
+      "fma": [
+        "FMA32545"
+      ],
+      "source_triangles": 14820,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32545": "7f31433db96863dc73bb33bfddb779d24fed88634c011a768d60c21b6153d0fe"
+      },
+      "sha256_glb": "58be6d7171e6b463e7e85f8f9aa869a6456379c8c16deeca48f2093ce9a9c3d3",
+      "bounds_min": [
+        0.07205092161893845,
+        1.4209390878677368,
+        -0.08608932048082352
+      ],
+      "bounds_max": [
+        0.20188821852207184,
+        1.454882264137268,
+        0.002172185108065605
+      ],
+      "asset": "models/male/muscle_supraspinatus_gauche.glb"
+    },
+    "muscle_infraspinatus_droit": {
+      "fma": [
+        "FMA32547"
+      ],
+      "source_triangles": 31680,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32547": "fa08072e033c6b77f741c950c884da3e2ce0a0bf0a7d778b273203bfd6eae327"
+      },
+      "sha256_glb": "e75b48b6e29d7b2582e73df94a73eaa42b0026464213ec5487a93f5e57432147",
+      "bounds_min": [
+        -0.20423872768878937,
+        1.3245247602462769,
+        -0.10800529271364212
+      ],
+      "bounds_max": [
+        -0.06624951958656311,
+        1.4426522254943848,
+        -0.01246621273458004
+      ],
+      "asset": "models/male/muscle_infraspinatus_droit.glb"
+    },
+    "muscle_infraspinatus_gauche": {
+      "fma": [
+        "FMA32548"
+      ],
+      "source_triangles": 31898,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32548": "f25e37c4b771627d7c11ca5fc45d1ba50705971eae4d64c8f66e50804826bf98"
+      },
+      "sha256_glb": "c180091117d4588c4b670ba03179adc1247606517ffb6c50da059b936dd19a90",
+      "bounds_min": [
+        0.06496081501245499,
+        1.3245419263839722,
+        -0.10809499770402908
+      ],
+      "bounds_max": [
+        0.20281971991062164,
+        1.4426742792129517,
+        -0.012638064101338387
+      ],
+      "asset": "models/male/muscle_infraspinatus_gauche.glb"
+    },
+    "muscle_teres_minor_droit": {
+      "fma": [
+        "FMA32553"
+      ],
+      "source_triangles": 15224,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32553": "4600d357bd59eee88200315fa0f4b4349b8de81757c1fadf117ae540208b63d1"
+      },
+      "sha256_glb": "bd62a1a8286971c536e422889b0d2880b77490caaa24d9f513dcdb509ee51aed",
+      "bounds_min": [
+        -0.2059141844511032,
+        1.3335964679718018,
+        -0.08750355988740921
+      ],
+      "bounds_max": [
+        -0.10595717281103134,
+        1.426783561706543,
+        -0.008229058235883713
+      ],
+      "asset": "models/male/muscle_teres_minor_droit.glb"
+    },
+    "muscle_teres_minor_gauche": {
+      "fma": [
+        "FMA32554"
+      ],
+      "source_triangles": 15150,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32554": "adeb7d2af8c9cdb3e5a8294159efb73f53eba54861a6649c268cc8663e01af62"
+      },
+      "sha256_glb": "4c1601474c9f870af06f42af4decac8797414cd4bc4e547262e6a4c87b816fe8",
+      "bounds_min": [
+        0.10466257482767105,
+        1.333608865737915,
+        -0.08742760121822357
+      ],
+      "bounds_max": [
+        0.20455710589885712,
+        1.4266915321350098,
+        -0.008478591218590736
+      ],
+      "asset": "models/male/muscle_teres_minor_gauche.glb"
+    },
+    "muscle_teres_major_droit": {
+      "fma": [
+        "FMA32551"
+      ],
+      "source_triangles": 17148,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32551": "b1a3c5ac7cd33d6a01c528168171d5e01ce1c4eda12d270c324f0cf620eed029"
+      },
+      "sha256_glb": "07545a86b91ceb1775035446b1de6b574a1d2c6f2892babbb579492d7c76c8a4",
+      "bounds_min": [
+        -0.18577414751052856,
+        1.2993745803833008,
+        -0.10320252925157547
+      ],
+      "bounds_max": [
+        -0.08617093414068222,
+        1.3927026987075806,
+        -0.00996699184179306
+      ],
+      "asset": "models/male/muscle_teres_major_droit.glb"
+    },
+    "muscle_teres_major_gauche": {
+      "fma": [
+        "FMA32552"
+      ],
+      "source_triangles": 17112,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA32552": "e3cf329ff6453080967cb3a220d4f514095e52774b5c53470b947e969bb18744"
+      },
+      "sha256_glb": "ac0d3e34ec9adcb1d89c0d5272e589d2264ad0589e70f3c1d23c03804797e564",
+      "bounds_min": [
+        0.08497796207666397,
+        1.299536108970642,
+        -0.10322819650173187
+      ],
+      "bounds_max": [
+        0.18425534665584564,
+        1.392735481262207,
+        -0.009958167560398579
+      ],
+      "asset": "models/male/muscle_teres_major_gauche.glb"
+    },
+    "muscle_subscapularis_droit": {
+      "fma": [
+        "FMA13414"
+      ],
+      "source_triangles": 30620,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA13414": "2b0b24b442920a5a868367a2fa6096af62b0cf1a81ab78f18f833c00c4882e4b"
+      },
+      "sha256_glb": "b564e795e21e74d7c758ddde77072a1a7f09545b30a09d58ffe189926d2a34dc",
+      "bounds_min": [
+        -0.17774249613285065,
+        1.315966010093689,
+        -0.09682799875736237
+      ],
+      "bounds_max": [
+        -0.06852805614471436,
+        1.4349322319030762,
+        0.012440226040780544
+      ],
+      "asset": "models/male/muscle_subscapularis_droit.glb"
+    },
+    "muscle_subscapularis_gauche": {
+      "fma": [
+        "FMA13415"
+      ],
+      "source_triangles": 30670,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA13415": "0b9ac7108dd886892ebbe2f852f86ee1dca43a956333865fe144fd4ecc739d7b"
+      },
+      "sha256_glb": "19e90f31626e9cde801ee7f274a53f6daec0cde3dd53c529cbd9bd4e6b3ad1da",
+      "bounds_min": [
+        0.0670790895819664,
+        1.315656304359436,
+        -0.09671872109174728
+      ],
+      "bounds_max": [
+        0.17634934186935425,
+        1.4349968433380127,
+        0.0124250128865242
+      ],
+      "asset": "models/male/muscle_subscapularis_gauche.glb"
+    },
+    "muscle_coracobrachialis_droit": {
+      "fma": [
+        "FMA37665"
+      ],
+      "source_triangles": 11648,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA37665": "6a14fdc0ced78a634080baab9a8daba0b26d9e53d02a2b98e1010a8bd179d444"
+      },
+      "sha256_glb": "4ecf2a736c4da06413002d602ddb14c2b6e7636e3914e44f0af1d3e373950554",
+      "bounds_min": [
+        -0.20428214967250824,
+        1.2689440250396729,
+        -0.023563571274280548
+      ],
+      "bounds_max": [
+        -0.14103803038597107,
+        1.4345866441726685,
+        0.012880782596766949
+      ],
+      "asset": "models/male/muscle_coracobrachialis_droit.glb"
+    },
+    "muscle_coracobrachialis_gauche": {
+      "fma": [
+        "FMA37666"
+      ],
+      "source_triangles": 11112,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA37666": "ae84a84b5e10b0494b381e43ecff5fd92ffb462bb30bfb07283dde68191472de"
+      },
+      "sha256_glb": "eafaf9fcecda8cf454da2e360b2df03c0fcc2f514318598307f116f79a508bb6",
+      "bounds_min": [
+        0.13967128098011017,
+        1.2693688869476318,
+        -0.023581989109516144
+      ],
+      "bounds_max": [
+        0.20279905200004578,
+        1.4342037439346313,
+        0.012865318916738033
+      ],
+      "asset": "models/male/muscle_coracobrachialis_gauche.glb"
+    },
+    "muscle_brachialis_droit": {
+      "fma": [
+        "FMA37668"
+      ],
+      "source_triangles": 34988,
+      "pre_export_triangles": 2997,
+      "triangles": 2997,
+      "sha256_stl": {
+        "FMA37668": "2eb8019befa2c5f67e138757b0b4b52bef9bedba735e6bde1596becca8388b19"
+      },
+      "sha256_glb": "8f68592e418eeb647ae999c097b9e177c306ef1253331ab8807a8a751ad40398",
+      "bounds_min": [
+        -0.2534354627132416,
+        1.081175684928894,
+        -0.03057989850640297
+      ],
+      "bounds_max": [
+        -0.19002430140972137,
+        1.322950005531311,
+        -0.0017878965009003878
+      ],
+      "asset": "models/male/muscle_brachialis_droit.glb"
+    },
+    "muscle_brachialis_gauche": {
+      "fma": [
+        "FMA37669"
+      ],
+      "source_triangles": 34686,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA37669": "ebada57b7f34fac71abc0a17c5c91c531778997b7a698be66e9c5879c241b143"
+      },
+      "sha256_glb": "7d3052309c51567cd77a3340e660f90127210446c52a833f17ee5f67b4845d08",
+      "bounds_min": [
+        0.1885979026556015,
+        1.0812016725540161,
+        -0.030547574162483215
+      ],
+      "bounds_max": [
+        0.25198236107826233,
+        1.322761058807373,
+        -0.0018532663816586137
+      ],
+      "asset": "models/male/muscle_brachialis_gauche.glb"
+    },
+    "muscle_anconeus_droit": {
+      "fma": [
+        "FMA37705"
+      ],
+      "source_triangles": 14436,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA37705": "f5ea46e84132b73b29210f9b4a4f03ebd74195c277ba51b98b7d9215e3e11706"
+      },
+      "sha256_glb": "2fb1a637022d55a008cc2f26b15a847648ccc899a8cf631424089c3213d3c9cd",
+      "bounds_min": [
+        -0.24736396968364716,
+        1.0425652265548706,
+        -0.05060388520359993
+      ],
+      "bounds_max": [
+        -0.2225061058998108,
+        1.1515780687332153,
+        -0.0233154259622097
+      ],
+      "asset": "models/male/muscle_anconeus_droit.glb"
+    },
+    "muscle_anconeus_gauche": {
+      "fma": [
+        "FMA37706"
+      ],
+      "source_triangles": 14182,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA37706": "c5117d467b7d31c9026fabe8a5d9e8f3d91d4a5f993fedc95a8678f45a0d6786"
+      },
+      "sha256_glb": "02c9a08991b4c88563bb115fc83d9a63dbd775b6263cf4acbd9d2dd327d30897",
+      "bounds_min": [
+        0.22112300992012024,
+        1.042921543121338,
+        -0.05047359690070152
+      ],
+      "bounds_max": [
+        0.24591702222824097,
+        1.1514055728912354,
+        -0.023452216759324074
+      ],
+      "asset": "models/male/muscle_anconeus_gauche.glb"
+    },
+    "muscle_pronator_teres_droit": {
+      "fma": [
+        "FMA38560",
+        "FMA38562"
+      ],
+      "source_triangles": 37352,
+      "pre_export_triangles": 5196,
+      "triangles": 5196,
+      "sha256_stl": {
+        "FMA38560": "e9364adad6d2967a4603bb79a29abb0b1ceef3bbd14c535b1b0925941065ec7f",
+        "FMA38562": "ac1686a00c28f3a10d2d1d615597ac94affcea2d2090523e45bbbc1b64c66dad"
+      },
+      "sha256_glb": "952c0cc39d6a0d8cbf9f46df1decdb62caae7347e2bca555afdd97d2c81fdb9c",
+      "bounds_min": [
+        -0.27744728326797485,
+        0.9973531365394592,
+        -0.022615835070610046
+      ],
+      "bounds_max": [
+        -0.2021360546350479,
+        1.156363844871521,
+        0.014971571043133736
+      ],
+      "asset": "models/male/muscle_pronator_teres_droit.glb"
+    },
+    "muscle_pronator_teres_gauche": {
+      "fma": [
+        "FMA38561",
+        "FMA38563"
+      ],
+      "source_triangles": 36782,
+      "pre_export_triangles": 5200,
+      "triangles": 5200,
+      "sha256_stl": {
+        "FMA38561": "8953ea578efe952acad81d69b41867d966079fc2b790ae2c076b86655c2f2317",
+        "FMA38563": "83f26ebbe573f4714bb210670a2d395f75a794d8bbc1d7587aea596215c6b322"
+      },
+      "sha256_glb": "cb92324fd5605ac21377272f6685f97766f69c1af65d5bbbc6e5d2304471077a",
+      "bounds_min": [
+        0.20072048902511597,
+        0.9985517263412476,
+        -0.022519230842590332
+      ],
+      "bounds_max": [
+        0.27601104974746704,
+        1.1562472581863403,
+        0.014949583448469639
+      ],
+      "asset": "models/male/muscle_pronator_teres_gauche.glb"
+    },
+    "muscle_flexor_carpi_radialis_droit": {
+      "fma": [
+        "FMA38460"
+      ],
+      "source_triangles": 16722,
+      "pre_export_triangles": 2999,
+      "triangles": 2999,
+      "sha256_stl": {
+        "FMA38460": "b042d3e4b44b0cf11da4d9fe041e94d84f0fff433e628cb124feb8df526ea3df"
+      },
+      "sha256_glb": "45a1cd7b285b1e3c2b25041ac483ff21404c37725a3b1fdb2d75159367b91eb1",
+      "bounds_min": [
+        -0.2931397557258606,
+        0.8501430749893188,
+        -0.018917353823781013
+      ],
+      "bounds_max": [
+        -0.19893737137317657,
+        1.147831678390503,
+        0.051532965153455734
+      ],
+      "asset": "models/male/muscle_flexor_carpi_radialis_droit.glb"
+    },
+    "muscle_flexor_carpi_radialis_gauche": {
+      "fma": [
+        "FMA38461"
+      ],
+      "source_triangles": 15930,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38461": "4448471c7a1a3df8f1986a562cd5e4ab8b686d20f140e7cd0fbec0e848fde517"
+      },
+      "sha256_glb": "e8c49dabcbf79c2a5cdef23107096b32c1bb42025289e7625c8377735df49e66",
+      "bounds_min": [
+        0.19752146303653717,
+        0.8504336476325989,
+        -0.018669385462999344
+      ],
+      "bounds_max": [
+        0.29171308875083923,
+        1.1478089094161987,
+        0.05154230445623398
+      ],
+      "asset": "models/male/muscle_flexor_carpi_radialis_gauche.glb"
+    },
+    "muscle_palmaris_longus_droit": {
+      "fma": [
+        "FMA38463"
+      ],
+      "source_triangles": 44410,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38463": "336863bb3a1eee6f75ad743232c03445efb48c28c1fe240e5f582faac1c01664"
+      },
+      "sha256_glb": "6e1be9212203da25a8fffa7f01f60413c55e58f1cfe6cdcbfc61051cb4485214",
+      "bounds_min": [
+        -0.31314539909362793,
+        0.7989533543586731,
+        -0.018162105232477188
+      ],
+      "bounds_max": [
+        -0.19333909451961517,
+        1.1439616680145264,
+        0.06555107980966568
+      ],
+      "asset": "models/male/muscle_palmaris_longus_droit.glb"
+    },
+    "muscle_palmaris_longus_gauche": {
+      "fma": [
+        "FMA38464"
+      ],
+      "source_triangles": 43062,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38464": "d82e2758042c12d9917c73bec724b7cb72e2ed05b120289ef714c9216e0df535"
+      },
+      "sha256_glb": "2484d38a52bb3a393f61b4e3258bea9552f9e39102745c5cca8c319b7d7fde2b",
+      "bounds_min": [
+        0.19192494451999664,
+        0.7990179061889648,
+        -0.018219804391264915
+      ],
+      "bounds_max": [
+        0.3115987777709961,
+        1.143903374671936,
+        0.06560298800468445
+      ],
+      "asset": "models/male/muscle_palmaris_longus_gauche.glb"
+    },
+    "muscle_flexor_carpi_ulnaris_droit": {
+      "fma": [
+        "FMA38617",
+        "FMA38619"
+      ],
+      "source_triangles": 54346,
+      "pre_export_triangles": 5198,
+      "triangles": 5198,
+      "sha256_stl": {
+        "FMA38617": "52c118d24fa6a756c2dc30f6facad1f50c6c458815d5bf7a70f66eb26dd76644",
+        "FMA38619": "587d7310268c5ef9e6ae2d4798a759c25eb30cfa3c64a22458772ba123bde25f"
+      },
+      "sha256_glb": "14171c1433044d07582eb6c830eb3f79eaa9a98132773acbc728aee12d8d3da0",
+      "bounds_min": [
+        -0.26565980911254883,
+        0.8510987162590027,
+        -0.04436756670475006
+      ],
+      "bounds_max": [
+        -0.19184955954551697,
+        1.1381343603134155,
+        0.05159095674753189
+      ],
+      "asset": "models/male/muscle_flexor_carpi_ulnaris_droit.glb"
+    },
+    "muscle_flexor_carpi_ulnaris_gauche": {
+      "fma": [
+        "FMA38618",
+        "FMA38620"
+      ],
+      "source_triangles": 55042,
+      "pre_export_triangles": 5200,
+      "triangles": 5200,
+      "sha256_stl": {
+        "FMA38618": "a10bfb3a19b5f12cd5ac63d32bceff636351a8fb278ceb68bb60db33b800918d",
+        "FMA38620": "c46c956491ed9cc6bbf29147ccbcdbdf6ca4122896b1cf5923fd479278cc0001"
+      },
+      "sha256_glb": "ae8f4fd95e31c292a4afec2c5da97a65cdc75c50960f4b5fc1c660945d99be7d",
+      "bounds_min": [
+        0.1905045211315155,
+        0.8512678742408752,
+        -0.04430501535534859
+      ],
+      "bounds_max": [
+        0.26406988501548767,
+        1.1381999254226685,
+        0.0515383742749691
+      ],
+      "asset": "models/male/muscle_flexor_carpi_ulnaris_gauche.glb"
+    },
+    "muscle_flexor_digitorum_superficialis_droit": {
+      "fma": [
+        "FMA38638",
+        "FMA38640"
+      ],
+      "source_triangles": 140918,
+      "pre_export_triangles": 5200,
+      "triangles": 5200,
+      "sha256_stl": {
+        "FMA38638": "4194a008246d158149e6f7bd0aeb5db3c56e6116e746c893a101f77bd968fe25",
+        "FMA38640": "99d4d6f1835668f6141704684f8f5a2a470997f07f7a13d80701d091ac0ed3f6"
+      },
+      "sha256_glb": "f06bb2087bbb541a5d0a50549210ea7c368e0fc349f5b09c974169135c12c047",
+      "bounds_min": [
+        -0.3296562135219574,
+        0.7377180457115173,
+        -0.022783178836107254
+      ],
+      "bounds_max": [
+        -0.19225679337978363,
+        1.1430342197418213,
+        0.08519209176301956
+      ],
+      "asset": "models/male/muscle_flexor_digitorum_superficialis_droit.glb"
+    },
+    "muscle_flexor_digitorum_superficialis_gauche": {
+      "fma": [
+        "FMA38639",
+        "FMA38641"
+      ],
+      "source_triangles": 143588,
+      "pre_export_triangles": 5200,
+      "triangles": 5200,
+      "sha256_stl": {
+        "FMA38639": "2e3ce8a8256968a9181f2e3a3d22c0c50a2e3c79d053f576f207e30af9786fb0",
+        "FMA38641": "4b3809d0e9223a21449f8e92807d328a7717a29f3fc8d1e2bb071f3e65b480b6"
+      },
+      "sha256_glb": "faff497eae26dccd6560200bef6a839814f59bf8752e02fcdc2f71fb34b0a5dc",
+      "bounds_min": [
+        0.19083811342716217,
+        0.7375084161758423,
+        -0.022743497043848038
+      ],
+      "bounds_max": [
+        0.32821497321128845,
+        1.1432043313980103,
+        0.08524967730045319
+      ],
+      "asset": "models/male/muscle_flexor_digitorum_superficialis_gauche.glb"
+    },
+    "muscle_flexor_digitorum_profundus_droit": {
+      "fma": [
+        "FMA38479"
+      ],
+      "source_triangles": 71294,
+      "pre_export_triangles": 2998,
+      "triangles": 2998,
+      "sha256_stl": {
+        "FMA38479": "fe247eb3cf81286795bb7b88818c56edda9480f0a73764fd94c9ade434cc9ab0"
+      },
+      "sha256_glb": "68dad4bddde44672ca0d02009d23c44c4010a89c352e11bc21dd79e1413c1d9c",
+      "bounds_min": [
+        -0.3305297791957855,
+        0.7264701724052429,
+        -0.021673213690519333
+      ],
+      "bounds_max": [
+        -0.21996267139911652,
+        1.1062912940979004,
+        0.10562648624181747
+      ],
+      "asset": "models/male/muscle_flexor_digitorum_profundus_droit.glb"
+    },
+    "muscle_flexor_digitorum_profundus_gauche": {
+      "fma": [
+        "FMA38480"
+      ],
+      "source_triangles": 72594,
+      "pre_export_triangles": 2997,
+      "triangles": 2997,
+      "sha256_stl": {
+        "FMA38480": "26b7554bdb1d0fdf62a007603b796b80c79ddf10c19fb580bdbe604984eceba9"
+      },
+      "sha256_glb": "6c5d35b882df911e86ba42624397e6963a7af90db67f3f60c67706a783d59ee0",
+      "bounds_min": [
+        0.2183707058429718,
+        0.726530909538269,
+        -0.021610507741570473
+      ],
+      "bounds_max": [
+        0.3292315900325775,
+        1.1062736511230469,
+        0.10539683699607849
+      ],
+      "asset": "models/male/muscle_flexor_digitorum_profundus_gauche.glb"
+    },
+    "muscle_flexor_pollicis_longus_droit": {
+      "fma": [
+        "FMA38482"
+      ],
+      "source_triangles": 19048,
+      "pre_export_triangles": 2996,
+      "triangles": 2996,
+      "sha256_stl": {
+        "FMA38482": "32b4f2acaeb76620d4e323165c027b3858695f9215b794d1508fa8a878f0cc7e"
+      },
+      "sha256_glb": "b514fc2ae8b2257bf5cefc4857a092297773ea6174627907cedfa0fb7668e649",
+      "bounds_min": [
+        -0.3383064568042755,
+        0.8014296293258667,
+        -0.00111518451012671
+      ],
+      "bounds_max": [
+        -0.25716888904571533,
+        1.0495798587799072,
+        0.0829409658908844
+      ],
+      "asset": "models/male/muscle_flexor_pollicis_longus_droit.glb"
+    },
+    "muscle_flexor_pollicis_longus_gauche": {
+      "fma": [
+        "FMA38484"
+      ],
+      "source_triangles": 18698,
+      "pre_export_triangles": 2998,
+      "triangles": 2998,
+      "sha256_stl": {
+        "FMA38484": "5a5716817c923ae59d72f27719e95b36c6386d7ea930b633feb20650cd2d1a00"
+      },
+      "sha256_glb": "e4adbf051aca59cdb84966b6db609a310031334c8e61bf196ea337d1821c653f",
+      "bounds_min": [
+        0.2557603418827057,
+        0.8015618920326233,
+        -0.0010745945619419217
+      ],
+      "bounds_max": [
+        0.33675679564476013,
+        1.049540400505066,
+        0.08286866545677185
+      ],
+      "asset": "models/male/muscle_flexor_pollicis_longus_gauche.glb"
+    },
+    "muscle_pronator_quadratus_droit": {
+      "fma": [
+        "FMA38454"
+      ],
+      "source_triangles": 14666,
+      "pre_export_triangles": 2993,
+      "triangles": 2993,
+      "sha256_stl": {
+        "FMA38454": "636419c6c3f66a82aa71e4a42c8720c2231d1ebcdb81185a85a8426d081871f2"
+      },
+      "sha256_glb": "4f8ec02c5073191a5ccbb418ba4549827f8f685cb7da6819a6823f861cc305ae",
+      "bounds_min": [
+        -0.2932741045951843,
+        0.8925668597221375,
+        0.014533748850226402
+      ],
+      "bounds_max": [
+        -0.24394060671329498,
+        0.9470566511154175,
+        0.04046187922358513
+      ],
+      "asset": "models/male/muscle_pronator_quadratus_droit.glb"
+    },
+    "muscle_pronator_quadratus_gauche": {
+      "fma": [
+        "FMA38455"
+      ],
+      "source_triangles": 14436,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38455": "ee4b92fa77c6f54e949005cdcc396190fc07268fe7f01e9fe32f751db2667aa4"
+      },
+      "sha256_glb": "cfef03fa9fcd324fbf14971f51286c9fd9847a27a582771baf347884f0710843",
+      "bounds_min": [
+        0.24276509881019592,
+        0.892646312713623,
+        0.014554096385836601
+      ],
+      "bounds_max": [
+        0.2914464473724365,
+        0.9469578862190247,
+        0.040381625294685364
+      ],
+      "asset": "models/male/muscle_pronator_quadratus_gauche.glb"
+    },
+    "muscle_brachioradialis_droit": {
+      "fma": [
+        "FMA38486"
+      ],
+      "source_triangles": 73160,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38486": "40398de8e866a88962d98480a3c5a4487e61f0d5ac99c5064b1fdd3f6340f1f4"
+      },
+      "sha256_glb": "c35cb485c47dbbd452863c3265fb9aede42ab4ce242416e92065a60895c914d7",
+      "bounds_min": [
+        -0.30224496126174927,
+        0.881568193435669,
+        -0.0352853424847126
+      ],
+      "bounds_max": [
+        -0.22481606900691986,
+        1.2445919513702393,
+        0.036596063524484634
+      ],
+      "asset": "models/male/muscle_brachioradialis_droit.glb"
+    },
+    "muscle_brachioradialis_gauche": {
+      "fma": [
+        "FMA38487"
+      ],
+      "source_triangles": 73558,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38487": "c0c57bd4b20d9bf241e26d54a8d509fe64920a037e8001f6da2f226f3906ee24"
+      },
+      "sha256_glb": "2d274f08217333b1ce3061870db10a91f8a55ddaf56c110a601e5f31c58244bd",
+      "bounds_min": [
+        0.2233761101961136,
+        0.8817179799079895,
+        -0.03535715118050575
+      ],
+      "bounds_max": [
+        0.30075162649154663,
+        1.2444335222244263,
+        0.03686940297484398
+      ],
+      "asset": "models/male/muscle_brachioradialis_gauche.glb"
+    },
+    "muscle_extensor_carpi_radialis_longus_droit": {
+      "fma": [
+        "FMA38495"
+      ],
+      "source_triangles": 37140,
+      "pre_export_triangles": 2998,
+      "triangles": 2998,
+      "sha256_stl": {
+        "FMA38495": "981e5182dfe1f33d759f24c7a27503c95caa56e69ab6e209ec76197150e22398"
+      },
+      "sha256_glb": "105fddf427c01811b8af93c8c57e2dd53df204d25db7f2f6996a96e87b99a939",
+      "bounds_min": [
+        -0.29934829473495483,
+        0.8487322330474854,
+        -0.03841402009129524
+      ],
+      "bounds_max": [
+        -0.23738694190979004,
+        1.1953073740005493,
+        0.034650884568691254
+      ],
+      "asset": "models/male/muscle_extensor_carpi_radialis_longus_droit.glb"
+    },
+    "muscle_extensor_carpi_radialis_longus_gauche": {
+      "fma": [
+        "FMA38496"
+      ],
+      "source_triangles": 38276,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38496": "0dbbcfa65637b54f2052246cb975b5180055346c4caa960a2ccc4ae221e0337f"
+      },
+      "sha256_glb": "f2dd697d1c71ec3189b34b809915208e085791552678423a3058c720ae3d466c",
+      "bounds_min": [
+        0.23597632348537445,
+        0.8489101529121399,
+        -0.03843316063284874
+      ],
+      "bounds_max": [
+        0.2979797124862671,
+        1.1952624320983887,
+        0.03459593653678894
+      ],
+      "asset": "models/male/muscle_extensor_carpi_radialis_longus_gauche.glb"
+    },
+    "muscle_extensor_carpi_radialis_brevis_droit": {
+      "fma": [
+        "FMA38498"
+      ],
+      "source_triangles": 31496,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38498": "660ec157f7e9695c66896a7661da180e64a6b90e4f4b8fcf1269ba6b6af2f99b"
+      },
+      "sha256_glb": "995299b3728aecff9e45b53b3229c507f236484fea9ae9b1f592574591bb7442",
+      "bounds_min": [
+        -0.2939140796661377,
+        0.8451871871948242,
+        -0.041527923196554184
+      ],
+      "bounds_max": [
+        -0.2462119609117508,
+        1.1705870628356934,
+        0.029207304120063782
+      ],
+      "asset": "models/male/muscle_extensor_carpi_radialis_brevis_droit.glb"
+    },
+    "muscle_extensor_carpi_radialis_brevis_gauche": {
+      "fma": [
+        "FMA38499"
+      ],
+      "source_triangles": 33894,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38499": "28e8aaf6e6e40a4d9938971fc540217acf916c1568a9e19e2d843745aea8acc1"
+      },
+      "sha256_glb": "2973f2a8558394b4b78ed7d77015f51b50c6ff3812d1e491a64fd90464da33af",
+      "bounds_min": [
+        0.24480335414409637,
+        0.8451924920082092,
+        -0.04148884862661362
+      ],
+      "bounds_max": [
+        0.2924814522266388,
+        1.1705942153930664,
+        0.029098650440573692
+      ],
+      "asset": "models/male/muscle_extensor_carpi_radialis_brevis_gauche.glb"
+    },
+    "muscle_extensor_digitorum_droit": {
+      "fma": [
+        "FMA38501"
+      ],
+      "source_triangles": 64444,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38501": "f646030a212132b87c341b0b712c8bd2f70e4c1f9be5d36a944290a7e540aa75"
+      },
+      "sha256_glb": "5b5fce0b921933d363f2f7f6f059c3eff7836a85db5b27d637b2058f098d282b",
+      "bounds_min": [
+        -0.32853949069976807,
+        0.7398132681846619,
+        -0.046656008809804916
+      ],
+      "bounds_max": [
+        -0.24011516571044922,
+        1.1504313945770264,
+        0.07903623580932617
+      ],
+      "asset": "models/male/muscle_extensor_digitorum_droit.glb"
+    },
+    "muscle_extensor_digitorum_gauche": {
+      "fma": [
+        "FMA38502"
+      ],
+      "source_triangles": 63656,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38502": "0c88672b10eb9bd1f934a3193a3bbb6a93150b76cc49e7e535eab2fa91d9f94c"
+      },
+      "sha256_glb": "368a2b709f852d5e0dd5fb2476f13f354edefbc0c83366903447473f4ef8361c",
+      "bounds_min": [
+        0.23851598799228668,
+        0.740250289440155,
+        -0.04671688750386238
+      ],
+      "bounds_max": [
+        0.3270750939846039,
+        1.1503822803497314,
+        0.07909291237592697
+      ],
+      "asset": "models/male/muscle_extensor_digitorum_gauche.glb"
+    },
+    "muscle_extensor_digiti_minimi_droit": {
+      "fma": [
+        "FMA38504"
+      ],
+      "source_triangles": 21540,
+      "pre_export_triangles": 2999,
+      "triangles": 2999,
+      "sha256_stl": {
+        "FMA38504": "c26b1d8873c90e024f1023eb77a6ed690389b57e48d2d9ff80cd16f97fe4235e"
+      },
+      "sha256_glb": "d42bcd2d2cb55dc6d4e574039c0d37907ff8908a14688d75c3a725d9a28cd55f",
+      "bounds_min": [
+        -0.26219043135643005,
+        0.789932131767273,
+        -0.03756853565573692
+      ],
+      "bounds_max": [
+        -0.2446666955947876,
+        1.1396652460098267,
+        0.05868612229824066
+      ],
+      "asset": "models/male/muscle_extensor_digiti_minimi_droit.glb"
+    },
+    "muscle_extensor_digiti_minimi_gauche": {
+      "fma": [
+        "FMA38505"
+      ],
+      "source_triangles": 21510,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38505": "c42ccf99fc6b22e4b9c166e19e08763c8314c756a12f73c24f0f9e1dad91b16c"
+      },
+      "sha256_glb": "3051759871d941641540a674f9ac8fd1232208ba790220b73f8bf3b75fbf09ff",
+      "bounds_min": [
+        0.24328817427158356,
+        0.7899201512336731,
+        -0.037569645792245865
+      ],
+      "bounds_max": [
+        0.2607572376728058,
+        1.139545202255249,
+        0.05872414633631706
+      ],
+      "asset": "models/male/muscle_extensor_digiti_minimi_gauche.glb"
+    },
+    "muscle_extensor_carpi_ulnaris_droit": {
+      "fma": [
+        "BP45",
+        "BP47"
+      ],
+      "source_triangles": 48852,
+      "pre_export_triangles": 5157,
+      "triangles": 5157,
+      "sha256_stl": {
+        "BP45": "05136156af80a46094f36e054626e6ea8a48fec5b27e51f9469bd3794aaa8078",
+        "BP47": "84c8c8801f59f49a41452c0adea06f0402f8e9b1c56d20907b6aca480429ad02"
+      },
+      "sha256_glb": "741a368f90a451377502d4f5024d9f5fb31e9cce84be856c92fcd14db6b43a67",
+      "bounds_min": [
+        -0.255973756313324,
+        0.8401075005531311,
+        -0.04189513251185417
+      ],
+      "bounds_max": [
+        -0.23663704097270966,
+        1.1493852138519287,
+        0.04115758836269379
+      ],
+      "asset": "models/male/muscle_extensor_carpi_ulnaris_droit.glb"
+    },
+    "muscle_extensor_carpi_ulnaris_gauche": {
+      "fma": [
+        "BP44",
+        "BP46"
+      ],
+      "source_triangles": 49124,
+      "pre_export_triangles": 5200,
+      "triangles": 5200,
+      "sha256_stl": {
+        "BP44": "0a6289b261c457558b2302ccfeb9cc4eaade28f953365db0770dd4c454b1e8b9",
+        "BP46": "1953b4716243383cc0fb5e20c97289171a21fda0b4e45c8e32537eba2907d82f"
+      },
+      "sha256_glb": "9d21c23e070047b787679cd64d926c58bd9347cb91ca54a0728729b351b7cf66",
+      "bounds_min": [
+        0.2352086305618286,
+        0.8402257561683655,
+        -0.041972436010837555
+      ],
+      "bounds_max": [
+        0.2546502947807312,
+        1.1494200229644775,
+        0.04123373329639435
+      ],
+      "asset": "models/male/muscle_extensor_carpi_ulnaris_gauche.glb"
+    },
+    "muscle_supinator_droit": {
+      "fma": [
+        "FMA38513"
+      ],
+      "source_triangles": 27650,
+      "pre_export_triangles": 2998,
+      "triangles": 2998,
+      "sha256_stl": {
+        "FMA38513": "2b814e510ffc4e7bbb69ef5f75418d06ce217254cd4332471eda32571bdd0a5e"
+      },
+      "sha256_glb": "d249866f306fde87a858ee992aae9a53f2670267444f46a51712068c4f78e584",
+      "bounds_min": [
+        -0.27400264143943787,
+        1.013533115386963,
+        -0.03490930795669556
+      ],
+      "bounds_max": [
+        -0.23958714306354523,
+        1.146714448928833,
+        0.0018746693385764956
+      ],
+      "asset": "models/male/muscle_supinator_droit.glb"
+    },
+    "muscle_supinator_gauche": {
+      "fma": [
+        "FMA38514"
+      ],
+      "source_triangles": 26072,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38514": "d872f546e3fa8f3353fbfaa416d763cc2aa9f0395486a272bce9b2a36267e4cc"
+      },
+      "sha256_glb": "a712eb19634920cac8163318363af16cbcb6f6eae0e19ee5e6d1a17e4586241c",
+      "bounds_min": [
+        0.23818890750408173,
+        1.0139714479446411,
+        -0.03498153015971184
+      ],
+      "bounds_max": [
+        0.2725369334220886,
+        1.1465984582901,
+        0.001920057344250381
+      ],
+      "asset": "models/male/muscle_supinator_gauche.glb"
+    },
+    "muscle_abductor_pollicis_longus_droit": {
+      "fma": [
+        "FMA38516"
+      ],
+      "source_triangles": 24766,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38516": "3555c8a3f116caba220b18951e41a2dbf64ef2bfc50864aa0d33b7031bf15082"
+      },
+      "sha256_glb": "aa633f1de3daa52bd6c89c06e2dff87fc202d0b6eb03afcffc5ba9672c339da0",
+      "bounds_min": [
+        -0.31187009811401367,
+        0.8589956164360046,
+        -0.020204253494739532
+      ],
+      "bounds_max": [
+        -0.2452010065317154,
+        1.0544090270996094,
+        0.04622483626008034
+      ],
+      "asset": "models/male/muscle_abductor_pollicis_longus_droit.glb"
+    },
+    "muscle_abductor_pollicis_longus_gauche": {
+      "fma": [
+        "FMA38517"
+      ],
+      "source_triangles": 23666,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38517": "3ad8239d2f981034872d9eab989fff201825ecedadf427d7dbfae6cdb0291c05"
+      },
+      "sha256_glb": "c4de8b1f28ab19a791f6d898f3b6ba5ee11bc515009b583f560a55aa14cc24ca",
+      "bounds_min": [
+        0.24382904171943665,
+        0.8590524196624756,
+        -0.020128929987549782
+      ],
+      "bounds_max": [
+        0.3105064928531647,
+        1.0542868375778198,
+        0.046066343784332275
+      ],
+      "asset": "models/male/muscle_abductor_pollicis_longus_gauche.glb"
+    },
+    "muscle_extensor_pollicis_brevis_droit": {
+      "fma": [
+        "FMA38519"
+      ],
+      "source_triangles": 11732,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38519": "d97e3c00aa56608f479b5ca3173b1669bcd6a5e5b8a9b3d58353d08a5f3e1ca1"
+      },
+      "sha256_glb": "cd0bd2f5f8427b55e717329331941f29ade6ff13337d06d6a21fdf67c3d62e69",
+      "bounds_min": [
+        -0.3354898691177368,
+        0.826367199420929,
+        0.002391539281234145
+      ],
+      "bounds_max": [
+        -0.2532413899898529,
+        0.9725356698036194,
+        0.0635036751627922
+      ],
+      "asset": "models/male/muscle_extensor_pollicis_brevis_droit.glb"
+    },
+    "muscle_extensor_pollicis_brevis_gauche": {
+      "fma": [
+        "FMA38520"
+      ],
+      "source_triangles": 11624,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38520": "f2c378ea72e9c96df0fddd8b5635b4088a783af2ab16ce2c689891842b256afd"
+      },
+      "sha256_glb": "a4249209a4fb84454873b3478dd508bf91571ad67b59be92c43f55e57fd90bef",
+      "bounds_min": [
+        0.2517939805984497,
+        0.8265304565429688,
+        0.002410807413980365
+      ],
+      "bounds_max": [
+        0.3340539038181305,
+        0.9722709059715271,
+        0.06337066739797592
+      ],
+      "asset": "models/male/muscle_extensor_pollicis_brevis_gauche.glb"
+    },
+    "muscle_extensor_pollicis_longus_droit": {
+      "fma": [
+        "FMA38522"
+      ],
+      "source_triangles": 16234,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38522": "968720936b20f08bf45168d97ca5b5b7a1846d71cf47884cdc3f4a34c232d5c9"
+      },
+      "sha256_glb": "b7d0b7025550ad210525767da731e126413f019fc3f54f1f93e313a008faad83",
+      "bounds_min": [
+        -0.34424448013305664,
+        0.7989689111709595,
+        -0.014063150621950626
+      ],
+      "bounds_max": [
+        -0.24196983873844147,
+        1.016591191291809,
+        0.08025288581848145
+      ],
+      "asset": "models/male/muscle_extensor_pollicis_longus_droit.glb"
+    },
+    "muscle_extensor_pollicis_longus_gauche": {
+      "fma": [
+        "FMA38523"
+      ],
+      "source_triangles": 16072,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38523": "1427d3b21389564faf41b9287a735107694fca326f022348d973fd1e06cf10c0"
+      },
+      "sha256_glb": "96feef2a768bfb2af46144635d1e2c1d2bf060e8bf7e6c8e1896a3861d25f5a7",
+      "bounds_min": [
+        0.24062120914459229,
+        0.7990823984146118,
+        -0.013986834324896336
+      ],
+      "bounds_max": [
+        0.3428412675857544,
+        1.0164941549301147,
+        0.07999863475561142
+      ],
+      "asset": "models/male/muscle_extensor_pollicis_longus_gauche.glb"
+    },
+    "muscle_extensor_indicis_droit": {
+      "fma": [
+        "FMA38525"
+      ],
+      "source_triangles": 11670,
+      "pre_export_triangles": 2998,
+      "triangles": 2998,
+      "sha256_stl": {
+        "FMA38525": "6bd49ef83948199840a779333f27af2538ca0aa195894c27904669ed212018de"
+      },
+      "sha256_glb": "6a8b0dd2aaa9d5bff3478cb6a9d5969b1ea03bbf65ddeccfaeb66298a3c617da",
+      "bounds_min": [
+        -0.33145350217819214,
+        0.7298980951309204,
+        0.006833731662482023
+      ],
+      "bounds_max": [
+        -0.2474246621131897,
+        0.9444400072097778,
+        0.09120415151119232
+      ],
+      "asset": "models/male/muscle_extensor_indicis_droit.glb"
+    },
+    "muscle_extensor_indicis_gauche": {
+      "fma": [
+        "FMA38526"
+      ],
+      "source_triangles": 11518,
+      "pre_export_triangles": 3000,
+      "triangles": 3000,
+      "sha256_stl": {
+        "FMA38526": "9ecb6dbd15fcbacaeb38f370b991630ef707b7f9dd29444a260127622bb4b2f4"
+      },
+      "sha256_glb": "1c5bda8383f7cb9e157950959f2d97f477c6556257d2917c6572b28dc116e9c4",
+      "bounds_min": [
+        0.24593667685985565,
+        0.7298380136489868,
+        0.006872456055134535
+      ],
+      "bounds_max": [
+        0.32999294996261597,
+        0.9444013833999634,
+        0.0912635326385498
+      ],
+      "asset": "models/male/muscle_extensor_indicis_gauche.glb"
+    },
+    "muscle_abductor_pollicis_brevis_droit": {
+      "fma": [
+        "FMA37386"
+      ],
+      "source_triangles": 6352,
+      "pre_export_triangles": 1999,
+      "triangles": 1999,
+      "sha256_stl": {
+        "FMA37386": "9ea18d31ad37bc9be127d0ea00453bb2194a74c05a00d5c894cf6d685035da9d"
+      },
+      "sha256_glb": "cfdaaf9112627e2a39d145e554952a4cfa48b18856e282c40aef7603e8d57860",
+      "bounds_min": [
+        -0.32613351941108704,
+        0.8385729789733887,
+        0.036865636706352234
+      ],
+      "bounds_max": [
+        -0.2838033437728882,
+        0.8798887133598328,
+        0.06884407252073288
+      ],
+      "asset": "models/male/muscle_abductor_pollicis_brevis_droit.glb"
+    },
+    "muscle_abductor_pollicis_brevis_gauche": {
+      "fma": [
+        "FMA37387"
+      ],
+      "source_triangles": 6040,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA37387": "9f136ba0687c81f8783f68f94adbf5fe972d1e898c1d1235bd2877c908b88fe6"
+      },
+      "sha256_glb": "430823b22ac914595d8c9375272616e8c50ba8083f4432abb5367a59a02a5f16",
+      "bounds_min": [
+        0.28238627314567566,
+        0.8386381268501282,
+        0.03683594986796379
+      ],
+      "bounds_max": [
+        0.3246780335903168,
+        0.8799087405204773,
+        0.06889098882675171
+      ],
+      "asset": "models/male/muscle_abductor_pollicis_brevis_gauche.glb"
+    },
+    "muscle_flexor_pollicis_brevis_droit": {
+      "fma": [
+        "FMA65198",
+        "FMA46110"
+      ],
+      "source_triangles": 8214,
+      "pre_export_triangles": 3993,
+      "triangles": 3993,
+      "sha256_stl": {
+        "FMA65198": "50a7a4de989a234b601755be54391ed4b348c4502ecee8477a11c5bf3d15c620",
+        "FMA46110": "10d53ec8ca1c770cc47c92d260fa6fb3d5c3554c290b7f09d43b76118f612154"
+      },
+      "sha256_glb": "c5c10359712b4965305bd061ad6fb5514d93ceee03d73d7bd97badfb1f582777",
+      "bounds_min": [
+        -0.32553836703300476,
+        0.8350825905799866,
+        0.03919733315706253
+      ],
+      "bounds_max": [
+        -0.276153028011322,
+        0.8676432371139526,
+        0.07050731033086777
+      ],
+      "asset": "models/male/muscle_flexor_pollicis_brevis_droit.glb"
+    },
+    "muscle_flexor_pollicis_brevis_gauche": {
+      "fma": [
+        "FMA65199",
+        "FMA46111"
+      ],
+      "source_triangles": 7668,
+      "pre_export_triangles": 3998,
+      "triangles": 3998,
+      "sha256_stl": {
+        "FMA65199": "278be28df3df71757c84d38c94268c96f2417137a64fd48a487b11f7a05b6a56",
+        "FMA46111": "ecad429e5ad839ee5178ef38e196a79b80cf0f445e86001706c7eb22a9dad91a"
+      },
+      "sha256_glb": "e8ab5477565397af0c5d7a971cae1700149df8eee2659dc3587b8e78ad29c7c8",
+      "bounds_min": [
+        0.2751139998435974,
+        0.835127592086792,
+        0.03996742516756058
+      ],
+      "bounds_max": [
+        0.32402434945106506,
+        0.8675780892372131,
+        0.070511594414711
+      ],
+      "asset": "models/male/muscle_flexor_pollicis_brevis_gauche.glb"
+    },
+    "muscle_opponens_pollicis_droit": {
+      "fma": [
+        "FMA37390"
+      ],
+      "source_triangles": 7904,
+      "pre_export_triangles": 1994,
+      "triangles": 1994,
+      "sha256_stl": {
+        "FMA37390": "36af21d69e7f00386d76d64b39d28864310ac987b2f06b788ca38dd894403753"
+      },
+      "sha256_glb": "7e8860a0b56d152f3419a393ba4e950bc6763c99052a3eb0fc27f6a39fd7f111",
+      "bounds_min": [
+        -0.32950302958488464,
+        0.8428823351860046,
+        0.04482165351510048
+      ],
+      "bounds_max": [
+        -0.2782320976257324,
+        0.8775650262832642,
+        0.06502215564250946
+      ],
+      "asset": "models/male/muscle_opponens_pollicis_droit.glb"
+    },
+    "muscle_opponens_pollicis_gauche": {
+      "fma": [
+        "FMA37391"
+      ],
+      "source_triangles": 7582,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA37391": "f380ad869685ab500d8fb73feddfb198f7f9eff680055730972292afd19d6d04"
+      },
+      "sha256_glb": "554a0e0d22121037f5136214ceeeddf2b4ae4592e9a695184de6c056d3884fb3",
+      "bounds_min": [
+        0.2767701745033264,
+        0.8429766297340393,
+        0.04479870945215225
+      ],
+      "bounds_max": [
+        0.32798728346824646,
+        0.8775609731674194,
+        0.06494510173797607
+      ],
+      "asset": "models/male/muscle_opponens_pollicis_gauche.glb"
+    },
+    "muscle_adductor_pollicis_droit": {
+      "fma": [
+        "FMA46121",
+        "FMA46123"
+      ],
+      "source_triangles": 14884,
+      "pre_export_triangles": 3995,
+      "triangles": 3995,
+      "sha256_stl": {
+        "FMA46121": "ff4be1b1236360846ef87e6e76bcf63f33bb05de19ad469ae2d07707b420b3dd",
+        "FMA46123": "1f0e82de5bd7738007068ad5a61a338bc3878c430cf0a5125939f09e780490f8"
+      },
+      "sha256_glb": "99a14c20ba6c795e4cf16c7ce0ec53df440179c04cd694afd94187e6177ce8aa",
+      "bounds_min": [
+        -0.3232578933238983,
+        0.8050418496131897,
+        0.03701286017894745
+      ],
+      "bounds_max": [
+        -0.2763754725456238,
+        0.8601109981536865,
+        0.0628136619925499
+      ],
+      "asset": "models/male/muscle_adductor_pollicis_droit.glb"
+    },
+    "muscle_adductor_pollicis_gauche": {
+      "fma": [
+        "FMA46122",
+        "FMA46124"
+      ],
+      "source_triangles": 13604,
+      "pre_export_triangles": 4000,
+      "triangles": 4000,
+      "sha256_stl": {
+        "FMA46122": "662b10edbc3377bef1bae5b4587e5b8cac5f91b2d70309b0a605549917cc3e57",
+        "FMA46124": "c1cc682d310a63e0cb6daf7292c2be30c44dc2fafde53dacb5be5709119d5324"
+      },
+      "sha256_glb": "a2674b14c0ea2a2f050c041abb234dfc09858c4d558de1ef13ed99ef021cd194",
+      "bounds_min": [
+        0.2750227749347687,
+        0.8050979971885681,
+        0.03716788440942764
+      ],
+      "bounds_max": [
+        0.32182323932647705,
+        0.8600493669509888,
+        0.06272472441196442
+      ],
+      "asset": "models/male/muscle_adductor_pollicis_gauche.glb"
+    },
+    "muscle_abductor_digiti_minimi_droit": {
+      "fma": [
+        "FMA37396"
+      ],
+      "source_triangles": 7074,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA37396": "fa21af319ed8cebb3763d3b78198d2c6ca32eaff2eb8ead32898fdabefad6582"
+      },
+      "sha256_glb": "6d74ecaa595038997edc9fe0ddda5e691a62073efdc0efc7ea7dc3c09f4c3f99",
+      "bounds_min": [
+        -0.2567083239555359,
+        0.7955392599105835,
+        0.045147694647312164
+      ],
+      "bounds_max": [
+        -0.23782207071781158,
+        0.8653025031089783,
+        0.06509336084127426
+      ],
+      "asset": "models/male/muscle_abductor_digiti_minimi_droit.glb"
+    },
+    "muscle_abductor_digiti_minimi_gauche": {
+      "fma": [
+        "FMA37397"
+      ],
+      "source_triangles": 6870,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA37397": "629e68dbc0c94c1414005fbbff57cdc7f115b4e6a7c016f53a65a44a7b896382"
+      },
+      "sha256_glb": "372377d041b4d81d23c023393c1c239483d9b6d84189d0f7d4645d3371f1ade3",
+      "bounds_min": [
+        0.23642008006572723,
+        0.7958858609199524,
+        0.04509614035487175
+      ],
+      "bounds_max": [
+        0.2553600072860718,
+        0.8648389577865601,
+        0.06506305932998657
+      ],
+      "asset": "models/male/muscle_abductor_digiti_minimi_gauche.glb"
+    },
+    "muscle_flexor_digiti_minimi_brevis_droit": {
+      "fma": [
+        "FMA37398"
+      ],
+      "source_triangles": 3144,
+      "pre_export_triangles": 1999,
+      "triangles": 1999,
+      "sha256_stl": {
+        "FMA37398": "414a2fcddd896df16be67dfb2d411f48b0a5440109bfc88b137d95e8dddd2733"
+      },
+      "sha256_glb": "d5ab8947d063644b44de258429de6081cb7e60272f953f3a526dcd48a1b8af0c",
+      "bounds_min": [
+        -0.26301270723342896,
+        0.7979105114936829,
+        0.045158751308918
+      ],
+      "bounds_max": [
+        -0.2437017858028412,
+        0.8624613881111145,
+        0.06411944329738617
+      ],
+      "asset": "models/male/muscle_flexor_digiti_minimi_brevis_droit.glb"
+    },
+    "muscle_flexor_digiti_minimi_brevis_gauche": {
+      "fma": [
+        "FMA37399"
+      ],
+      "source_triangles": 3044,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA37399": "4523dc43c155c5cca8adb12507ecbb4f88f78446996496627565628192281ece"
+      },
+      "sha256_glb": "1cc1f09b0d0933ccb26cba5ef4c1dd48c936991804b1f75ac42a09ba28e31c3a",
+      "bounds_min": [
+        0.2422996312379837,
+        0.7983371019363403,
+        0.045205771923065186
+      ],
+      "bounds_max": [
+        0.2615668475627899,
+        0.8624982833862305,
+        0.06411515176296234
+      ],
+      "asset": "models/male/muscle_flexor_digiti_minimi_brevis_gauche.glb"
+    },
+    "muscle_opponens_digiti_minimi_droit": {
+      "fma": [
+        "FMA37400"
+      ],
+      "source_triangles": 4664,
+      "pre_export_triangles": 1999,
+      "triangles": 1999,
+      "sha256_stl": {
+        "FMA37400": "e2271162dc5ac9ec08a1ca13d905fc17e1927ec365dbb95edaaa2f5bff9ec09e"
+      },
+      "sha256_glb": "45293ae013ca6a8f4439ae16912ec0dd40e2de1cac9cd32c99b1b5acabbcdc5b",
+      "bounds_min": [
+        -0.2645908296108246,
+        0.8104995489120483,
+        0.04184394329786301
+      ],
+      "bounds_max": [
+        -0.24526260793209076,
+        0.8607549667358398,
+        0.05791379138827324
+      ],
+      "asset": "models/male/muscle_opponens_digiti_minimi_droit.glb"
+    },
+    "muscle_opponens_digiti_minimi_gauche": {
+      "fma": [
+        "FMA37401"
+      ],
+      "source_triangles": 4570,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA37401": "d6e2d5ec949d5f8be7f7d79bc652c366e1b9bcb11f48de05784f2c1d995b302b"
+      },
+      "sha256_glb": "6f8ef076e2e972d9cf7388ebaff4db6bbd09cf7762c48cfed64a4cff62d527e6",
+      "bounds_min": [
+        0.2439495176076889,
+        0.8112576603889465,
+        0.041946716606616974
+      ],
+      "bounds_max": [
+        0.2631632685661316,
+        0.8606789708137512,
+        0.057954091578722
+      ],
+      "asset": "models/male/muscle_opponens_digiti_minimi_gauche.glb"
+    },
+    "muscle_lumbricals_droit": {
+      "fma": [
+        "FMA42398"
+      ],
+      "source_triangles": 15236,
+      "pre_export_triangles": 1984,
+      "triangles": 1984,
+      "sha256_stl": {
+        "FMA42398": "902092900fad369366dfa61c94fd8933461d4ae5d30aa7148c57486c74179772"
+      },
+      "sha256_glb": "ff6894caf23fe69d8403d9c240c44f62b8ce90c231aa9ae73d56ef62ecfbb559",
+      "bounds_min": [
+        -0.32314926385879517,
+        0.7473886013031006,
+        0.04097018018364906
+      ],
+      "bounds_max": [
+        -0.2416592240333557,
+        0.8439593315124512,
+        0.07439874857664108
+      ],
+      "asset": "models/male/muscle_lumbricals_droit.glb"
+    },
+    "muscle_lumbricals_gauche": {
+      "fma": [
+        "FMA42399"
+      ],
+      "source_triangles": 14930,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA42399": "1438cbd065a9ecdf9d177a2abe78893e28c37c65505d0f181c1f7d5773bd82b5"
+      },
+      "sha256_glb": "644fe84818a10be5db2ae9feb17f96d27aec9648402204b75cb70be1cec5c7d5",
+      "bounds_min": [
+        0.2402970939874649,
+        0.7474559545516968,
+        0.04102255031466484
+      ],
+      "bounds_max": [
+        0.3191409409046173,
+        0.8437884449958801,
+        0.07447049766778946
+      ],
+      "asset": "models/male/muscle_lumbricals_gauche.glb"
+    },
+    "muscle_palmar_interossei_droit": {
+      "fma": [
+        "FMA42402"
+      ],
+      "source_triangles": 5564,
+      "pre_export_triangles": 1991,
+      "triangles": 1991,
+      "sha256_stl": {
+        "FMA42402": "6eb35e43d5547c8a2e8fb670e830c63a9c7274749a70a56257a747415305c8dd"
+      },
+      "sha256_glb": "8faa4ff59b825575c134189322b4e39807d7398d2461a833cb1c24aed1593b34",
+      "bounds_min": [
+        -0.30330890417099,
+        0.7804448008537292,
+        0.038380056619644165
+      ],
+      "bounds_max": [
+        -0.25243207812309265,
+        0.8357401490211487,
+        0.06215110793709755
+      ],
+      "asset": "models/male/muscle_palmar_interossei_droit.glb"
+    },
+    "muscle_palmar_interossei_gauche": {
+      "fma": [
+        "FMA42403"
+      ],
+      "source_triangles": 5364,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA42403": "9ab209d12129da920ab21d03dbd8adb2007b86ea8e26141058f0a6a1a448306c"
+      },
+      "sha256_glb": "20fff2716ff3aa681a2b148822404853eecf800914e8188ec5b147328a73335d",
+      "bounds_min": [
+        0.2510243356227875,
+        0.7805656790733337,
+        0.03856290876865387
+      ],
+      "bounds_max": [
+        0.30179914832115173,
+        0.8355410099029541,
+        0.062101855874061584
+      ],
+      "asset": "models/male/muscle_palmar_interossei_gauche.glb"
+    },
+    "muscle_dorsal_interossei_droit": {
+      "fma": [
+        "FMA42404"
+      ],
+      "source_triangles": 17328,
+      "pre_export_triangles": 1943,
+      "triangles": 1943,
+      "sha256_stl": {
+        "FMA42404": "2ef4ae7c1e54644f50a08de22e6f3199c764317b2a69fd046202a4724adaed13"
+      },
+      "sha256_glb": "572453f80484e05b7aeac24f4b0ac9f380dbff7a3a7ea4b1da0e2242e0314d76",
+      "bounds_min": [
+        -0.3201698958873749,
+        0.7814359664916992,
+        0.03266466408967972
+      ],
+      "bounds_max": [
+        -0.2532787024974823,
+        0.855445384979248,
+        0.06053048372268677
+      ],
+      "asset": "models/male/muscle_dorsal_interossei_droit.glb"
+    },
+    "muscle_dorsal_interossei_gauche": {
+      "fma": [
+        "FMA42405"
+      ],
+      "source_triangles": 16992,
+      "pre_export_triangles": 2000,
+      "triangles": 2000,
+      "sha256_stl": {
+        "FMA42405": "8c13f56242804b309e6d8dbe98879e91f3e042138bae06dbb5d844831907d5f0"
+      },
+      "sha256_glb": "20b2071dad6927794df51bec376d85c4d7d9b678cae3ec6aafca4ecbb981de85",
+      "bounds_min": [
+        0.2520424425601959,
+        0.7815863490104675,
+        0.03261129930615425
+      ],
+      "bounds_max": [
+        0.3188605010509491,
+        0.8555053472518921,
+        0.06055541709065437
+      ],
+      "asset": "models/male/muscle_dorsal_interossei_gauche.glb"
     }
   }
 }

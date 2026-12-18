@@ -11,8 +11,12 @@ args=sys.argv[sys.argv.index("--")+1:]
 source=Path(args[0]); root=Path(args[1]).resolve(); mapping=json.loads((root/"data/bodyparts3d_mapping.json").read_text())
 destination=root/"models/male";destination.mkdir(parents=True,exist_ok=True)
 manifest={}
-v10_sources_path=root/"data/bodyparts3d_v10_sources.json"
-v10_sources=json.loads(v10_sources_path.read_text())["files"] if v10_sources_path.exists() else {}
+verified_sources={}
+v11_zones={}
+for receipt in sorted((root/"data").glob("bodyparts3d_v*_sources.json")):
+ data=json.loads(receipt.read_text())
+ verified_sources.update(data["files"])
+ v11_zones.update(data.get("zones",{}))
 if "--only-new" in args[2:]:
  previous=json.loads((root/"data/bodyparts3d_manifest.json").read_text())
  # Preserve validated exports byte-for-byte; never skip a changed mapping.
@@ -26,11 +30,11 @@ SCALE=0.001075
 Y_OFFSET=85.0
 def read_stl(path):
  b=path.read_bytes()
- if path.stem in v10_sources:
-  expected=v10_sources[path.stem]
+ if path.stem in verified_sources:
+  expected=verified_sources[path.stem]
   actual_git=hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()
   if len(b)!=expected["size_bytes"] or actual_git!=expected["git_blob_sha1"] or hashlib.sha256(b).hexdigest()!=expected["sha256"]:
-   raise ValueError(f"V10 source mismatch: {path}")
+   raise ValueError(f"Source mismatch: {path}")
  if len(b)<84: raise ValueError(f"Bad STL {path}")
  n=struct.unpack_from("<I",b,80)[0]
  if len(b)!=84+n*50: raise ValueError(f"STL length mismatch {path}")
@@ -79,6 +83,7 @@ for part,ids in mapping.items():
   if part=="skin": goal=32000
   elif part=="heart": goal=10000
   elif part.startswith(("deltoid_","biceps_","triceps_","pectoralis_","rectus_","quadriceps_","hamstrings_","gastrocnemius_","latissimus_","gluteus_")): goal=3200 if len(ids)>1 else 4200
+  elif part.startswith("muscle_"): goal=2000 if v11_zones.get(part)=="hand" else 3000 if len(ids)==1 else 2600
   elif part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
   elif part in ("lung_droit","lung_gauche","small_intestine","colon"): goal=4800
   elif part in ("bronchi","pulmonary_arteries","pulmonary_veins"): goal=11000
@@ -100,6 +105,8 @@ for part,ids in mapping.items():
  if len(all_objects)>1:bpy.ops.object.join()
  obj=bpy.context.view_layer.objects.active
  obj.name=part
+ obj.data.validate(verbose=False, clean_customdata=True)
+ obj.data.update()
  triangles=sum(len(p.vertices)-2 for p in obj.data.polygons)
  coords=[v.co for v in obj.data.vertices]
  bmin=[min(v.x for v in coords),min(v.z for v in coords),-max(v.y for v in coords)]

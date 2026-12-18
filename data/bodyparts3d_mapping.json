@@ -923,5 +923,239 @@
   ],
   "skin": [
     "FMA7163"
+  ],
+  "muscle_supraspinatus_droit": [
+    "FMA32544"
+  ],
+  "muscle_supraspinatus_gauche": [
+    "FMA32545"
+  ],
+  "muscle_infraspinatus_droit": [
+    "FMA32547"
+  ],
+  "muscle_infraspinatus_gauche": [
+    "FMA32548"
+  ],
+  "muscle_teres_minor_droit": [
+    "FMA32553"
+  ],
+  "muscle_teres_minor_gauche": [
+    "FMA32554"
+  ],
+  "muscle_teres_major_droit": [
+    "FMA32551"
+  ],
+  "muscle_teres_major_gauche": [
+    "FMA32552"
+  ],
+  "muscle_subscapularis_droit": [
+    "FMA13414"
+  ],
+  "muscle_subscapularis_gauche": [
+    "FMA13415"
+  ],
+  "muscle_coracobrachialis_droit": [
+    "FMA37665"
+  ],
+  "muscle_coracobrachialis_gauche": [
+    "FMA37666"
+  ],
+  "muscle_brachialis_droit": [
+    "FMA37668"
+  ],
+  "muscle_brachialis_gauche": [
+    "FMA37669"
+  ],
+  "muscle_anconeus_droit": [
+    "FMA37705"
+  ],
+  "muscle_anconeus_gauche": [
+    "FMA37706"
+  ],
+  "muscle_pronator_teres_droit": [
+    "FMA38560",
+    "FMA38562"
+  ],
+  "muscle_pronator_teres_gauche": [
+    "FMA38561",
+    "FMA38563"
+  ],
+  "muscle_flexor_carpi_radialis_droit": [
+    "FMA38460"
+  ],
+  "muscle_flexor_carpi_radialis_gauche": [
+    "FMA38461"
+  ],
+  "muscle_palmaris_longus_droit": [
+    "FMA38463"
+  ],
+  "muscle_palmaris_longus_gauche": [
+    "FMA38464"
+  ],
+  "muscle_flexor_carpi_ulnaris_droit": [
+    "FMA38617",
+    "FMA38619"
+  ],
+  "muscle_flexor_carpi_ulnaris_gauche": [
+    "FMA38618",
+    "FMA38620"
+  ],
+  "muscle_flexor_digitorum_superficialis_droit": [
+    "FMA38638",
+    "FMA38640"
+  ],
+  "muscle_flexor_digitorum_superficialis_gauche": [
+    "FMA38639",
+    "FMA38641"
+  ],
+  "muscle_flexor_digitorum_profundus_droit": [
+    "FMA38479"
+  ],
+  "muscle_flexor_digitorum_profundus_gauche": [
+    "FMA38480"
+  ],
+  "muscle_flexor_pollicis_longus_droit": [
+    "FMA38482"
+  ],
+  "muscle_flexor_pollicis_longus_gauche": [
+    "FMA38484"
+  ],
+  "muscle_pronator_quadratus_droit": [
+    "FMA38454"
+  ],
+  "muscle_pronator_quadratus_gauche": [
+    "FMA38455"
+  ],
+  "muscle_brachioradialis_droit": [
+    "FMA38486"
+  ],
+  "muscle_brachioradialis_gauche": [
+    "FMA38487"
+  ],
+  "muscle_extensor_carpi_radialis_longus_droit": [
+    "FMA38495"
+  ],
+  "muscle_extensor_carpi_radialis_longus_gauche": [
+    "FMA38496"
+  ],
+  "muscle_extensor_carpi_radialis_brevis_droit": [
+    "FMA38498"
+  ],
+  "muscle_extensor_carpi_radialis_brevis_gauche": [
+    "FMA38499"
+  ],
+  "muscle_extensor_digitorum_droit": [
+    "FMA38501"
+  ],
+  "muscle_extensor_digitorum_gauche": [
+    "FMA38502"
+  ],
+  "muscle_extensor_digiti_minimi_droit": [
+    "FMA38504"
+  ],
+  "muscle_extensor_digiti_minimi_gauche": [
+    "FMA38505"
+  ],
+  "muscle_extensor_carpi_ulnaris_droit": [
+    "BP45",
+    "BP47"
+  ],
+  "muscle_extensor_carpi_ulnaris_gauche": [
+    "BP44",
+    "BP46"
+  ],
+  "muscle_supinator_droit": [
+    "FMA38513"
+  ],
+  "muscle_supinator_gauche": [
+    "FMA38514"
+  ],
+  "muscle_abductor_pollicis_longus_droit": [
+    "FMA38516"
+  ],
+  "muscle_abductor_pollicis_longus_gauche": [
+    "FMA38517"
+  ],
+  "muscle_extensor_pollicis_brevis_droit": [
+    "FMA38519"
+  ],
+  "muscle_extensor_pollicis_brevis_gauche": [
+    "FMA38520"
+  ],
+  "muscle_extensor_pollicis_longus_droit": [
+    "FMA38522"
+  ],
+  "muscle_extensor_pollicis_longus_gauche": [
+    "FMA38523"
+  ],
+  "muscle_extensor_indicis_droit": [
+    "FMA38525"
+  ],
+  "muscle_extensor_indicis_gauche": [
+    "FMA38526"
+  ],
+  "muscle_abductor_pollicis_brevis_droit": [
+    "FMA37386"
+  ],
+  "muscle_abductor_pollicis_brevis_gauche": [
+    "FMA37387"
+  ],
+  "muscle_flexor_pollicis_brevis_droit": [
+    "FMA65198",
+    "FMA46110"
+  ],
+  "muscle_flexor_pollicis_brevis_gauche": [
+    "FMA65199",
+    "FMA46111"
+  ],
+  "muscle_opponens_pollicis_droit": [
+    "FMA37390"
+  ],
+  "muscle_opponens_pollicis_gauche": [
+    "FMA37391"
+  ],
+  "muscle_adductor_pollicis_droit": [
+    "FMA46121",
+    "FMA46123"
+  ],
+  "muscle_adductor_pollicis_gauche": [
+    "FMA46122",
+    "FMA46124"
+  ],
+  "muscle_abductor_digiti_minimi_droit": [
+    "FMA37396"
+  ],
+  "muscle_abductor_digiti_minimi_gauche": [
+    "FMA37397"
+  ],
+  "muscle_flexor_digiti_minimi_brevis_droit": [
+    "FMA37398"
+  ],
+  "muscle_flexor_digiti_minimi_brevis_gauche": [
+    "FMA37399"
+  ],
+  "muscle_opponens_digiti_minimi_droit": [
+    "FMA37400"
+  ],
+  "muscle_opponens_digiti_minimi_gauche": [
+    "FMA37401"
+  ],
+  "muscle_lumbricals_droit": [
+    "FMA42398"
+  ],
+  "muscle_lumbricals_gauche": [
+    "FMA42399"
+  ],
+  "muscle_palmar_interossei_droit": [
+    "FMA42402"
+  ],
+  "muscle_palmar_interossei_gauche": [
+    "FMA42403"
+  ],
+  "muscle_dorsal_interossei_droit": [
+    "FMA42404"
+  ],
+  "muscle_dorsal_interossei_gauche": [
+    "FMA42405"
   ]
 }

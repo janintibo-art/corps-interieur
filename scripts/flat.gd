@@ -135,7 +135,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V10",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V11",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -380,6 +380,7 @@ func populate():
 	var candidates: Array = []
 	for p in atlas.catalog:
 		if p.sex != "both" and p.sex != atlas.sex: continue
+		if not atlas.groups.has(p.id): continue
 		if category_key != "" and p.system != category_key: continue
 		if atlas.source_only and not atlas.is_source(p.id): continue
 		if fav_only.button_pressed and not study.favorites.has(p.id): continue
@@ -442,7 +443,7 @@ func update_source_status():
 	if atlas.sex=="male":
 		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
 	else:
-		source_status.text="Modèle féminin schématique : maillages anatomiques féminins à intégrer."
+		source_status.text="Modèle féminin schématique. Muscles détaillés V11 disponibles sur le modèle masculin uniquement."
 	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
@@ -457,7 +458,11 @@ func toggle_mesh_only(on: bool):
 	else: reset_camera()
 
 func sync_layers():
-	if is_instance_valid(region_menu): region_menu.select(Model.REGIONS.keys().find(atlas.region_filter))
+	if is_instance_valid(region_menu):
+		var keys: Array=Model.REGIONS.keys()
+		for i in range(keys.size()):
+			region_menu.set_item_disabled(i,not atlas.region_available(keys[i]))
+		region_menu.select(keys.find(atlas.region_filter))
 	for k in layer_checks: layer_checks[k].set_pressed_no_signal(atlas.enabled[k])
 	update_source_status()
 
@@ -485,6 +490,9 @@ func preset(keys: Array):
 	if was_region: reset_camera()
 
 func choose_region(key: String):
+	if not atlas.region_available(key):
+		status.text="Région sans modèle disponible pour cette morphologie."
+		return
 	atlas.set_region(key)
 	query=""
 	search.text=""

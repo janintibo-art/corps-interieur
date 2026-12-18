@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V11
+366 maillages sourcés (199 os, 167 autres structures), 384 fiches (317 enrichies), 228 fiches avec liens. 94 muscles ou groupes musculaires sourcés dont 80 dans les membres supérieurs : 74 maillages supplémentaires d'épaules, bras, avant-bras et mains. Six régions détaillées. Les nouveaux maillages n'ont pas de substitut schématique féminin ; les régions indisponibles sont signalées. Les 292 anciens maillages demeurent inchangés. Le système musculaire reste incomplet : tronc profond, cou, visage, membres inférieurs et pieds à poursuivre.
+
 ## État en V10
 292 maillages (199 os sur 206, 93 autres structures), 310 fiches (243 enrichies), 128 fiches avec liens. Maillage source de la peau masculine, des vingt muscles ou groupes musculaires du catalogue, de la scapula gauche et de la paroi du cœur. Trois régions musculaires supplémentaires. Les muscles profonds et ceux des mains, pieds, avant-bras, cou et visage restent notamment à renseigner ; le cœur complet, l'encéphale complet, les sept os manquants et une morphologie féminine distincte restent au programme.
 
