@@ -1437,5 +1437,133 @@
   ],
   "muscle_dorsal_interossei_foot_gauche": [
     "FMA74141"
+  ],
+  "muscle_trapezius_droit": [
+    "FMA33581",
+    "FMA33584",
+    "FMA33586"
+  ],
+  "muscle_trapezius_gauche": [
+    "FMA33583",
+    "FMA33585",
+    "FMA33587"
+  ],
+  "muscle_rhomboid_major_droit": [
+    "FMA13381"
+  ],
+  "muscle_rhomboid_major_gauche": [
+    "FMA13382"
+  ],
+  "muscle_rhomboid_minor_droit": [
+    "FMA13383"
+  ],
+  "muscle_rhomboid_minor_gauche": [
+    "FMA13384"
+  ],
+  "muscle_serratus_anterior_droit": [
+    "FMA13398"
+  ],
+  "muscle_serratus_anterior_gauche": [
+    "FMA13399"
+  ],
+  "muscle_pectoralis_minor_droit": [
+    "FMA13375"
+  ],
+  "muscle_pectoralis_minor_gauche": [
+    "FMA13376"
+  ],
+  "muscle_subclavius_droit": [
+    "FMA13412"
+  ],
+  "muscle_subclavius_gauche": [
+    "FMA13411"
+  ],
+  "muscle_external_oblique_droit": [
+    "FMA13336"
+  ],
+  "muscle_external_oblique_gauche": [
+    "FMA13337"
+  ],
+  "muscle_internal_oblique_droit": [
+    "FMA13892"
+  ],
+  "muscle_internal_oblique_gauche": [
+    "FMA13893"
+  ],
+  "muscle_transversus_abdominis_droit": [
+    "FMA22344"
+  ],
+  "muscle_transversus_abdominis_gauche": [
+    "FMA22345"
+  ],
+  "muscle_quadratus_lumborum_droit": [
+    "FMA22348"
+  ],
+  "muscle_quadratus_lumborum_gauche": [
+    "FMA22349"
+  ],
+  "muscle_multifidus_droit": [
+    "FMA22878"
+  ],
+  "muscle_multifidus_gauche": [
+    "FMA22879"
+  ],
+  "muscle_longissimus_thoracis_droit": [
+    "FMA22751"
+  ],
+  "muscle_longissimus_thoracis_gauche": [
+    "FMA22753"
+  ],
+  "muscle_iliocostalis_lumborum_droit": [
+    "FMA22740"
+  ],
+  "muscle_iliocostalis_lumborum_gauche": [
+    "FMA22741"
+  ],
+  "muscle_splenius_capitis_droit": [
+    "FMA22728"
+  ],
+  "muscle_splenius_capitis_gauche": [
+    "FMA22729"
+  ],
+  "muscle_splenius_cervicis_droit": [
+    "FMA22726"
+  ],
+  "muscle_splenius_cervicis_gauche": [
+    "FMA22727"
+  ],
+  "muscle_sternocleidomastoid_droit": [
+    "FMA13408"
+  ],
+  "muscle_sternocleidomastoid_gauche": [
+    "FMA13409"
+  ],
+  "muscle_levator_scapulae_droit": [
+    "FMA32540"
+  ],
+  "muscle_levator_scapulae_gauche": [
+    "FMA32541"
+  ],
+  "muscle_longus_capitis_droit": [
+    "FMA46309"
+  ],
+  "muscle_longus_capitis_gauche": [
+    "FMA46310"
+  ],
+  "muscle_longus_colli_droit": [
+    "FMA46283",
+    "FMA46285",
+    "FMA46287"
+  ],
+  "muscle_longus_colli_gauche": [
+    "FMA46284",
+    "FMA46286",
+    "FMA46288"
+  ],
+  "muscle_semispinalis_capitis_droit": [
+    "FMA22876"
+  ],
+  "muscle_semispinalis_capitis_gauche": [
+    "FMA22877"
   ]
 }

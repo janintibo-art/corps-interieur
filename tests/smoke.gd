@@ -18,7 +18,7 @@ func run_test():
 	await process_frame
 	await physics_frame
 	var atlas = flat.atlas
-	check(atlas.catalog.size()==476,"476 entrées")
+	check(atlas.catalog.size()==516,"516 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -30,7 +30,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==458 and atlas.source_parts.size()==458,"458 structures importées")
+	check(atlas.source_manifest.size()==498 and atlas.source_parts.size()==498,"498 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -158,7 +158,7 @@ func run_test():
 	var muscle_count=0
 	for p in atlas.catalog:
 		if p.system=="muscles" and atlas.is_source(p.id): muscle_count+=1
-	check(muscle_count==186,"186 muscles et groupes musculaires sourcés")
+	check(muscle_count==226,"226 muscles et groupes musculaires sourcés")
 	for muscle in ["deltoid","biceps","triceps","pectoralis","rectus","quadriceps","hamstrings","gastrocnemius","latissimus","gluteus"]:
 		check(atlas.center_of(muscle+"_droit").x<0.0 and atlas.center_of(muscle+"_gauche").x>0.0,"latéralité musculaire "+muscle)
 	check(atlas.is_source("scapula_gauche") and atlas.is_source("skin") and atlas.is_source("heart"),"peau, scapula gauche et paroi cardiaque")
@@ -171,7 +171,7 @@ func run_test():
 	flat.on_detail_link("atlas:radius_droit")
 	check(atlas.isolated=="radius_droit" and atlas.groups.radius_droit.visible,"lien muscle-os")
 	flat.choose_region("muscles_trunk")
-	check(flat.rows.size()==6 and atlas.groups.pectoralis_gauche.visible and atlas.groups.rectus_droit.visible and not atlas.groups.biceps_droit.visible,"étude musculaire tronc")
+	check(flat.rows.size()==46 and atlas.groups.pectoralis_gauche.visible and atlas.groups.rectus_droit.visible and not atlas.groups.biceps_droit.visible,"étude musculaire tronc")
 	flat.choose_region("muscles_lower")
 	check(flat.rows.size()==100 and atlas.groups.gluteus_gauche.visible and atlas.groups.gastrocnemius_droit.visible and not atlas.groups.pectoralis_droit.visible,"étude musculaire membres inférieurs")
 	var muscle_bank: Array=flat.study.question_bank(atlas,"",atlas.region_filter)
@@ -243,6 +243,62 @@ func run_test():
 			var point=Vector3(foot_bounds.position.x+foot_bounds.size.x*i/9.0,foot_bounds.position.y+foot_bounds.size.y*j/9.0,1.0)
 			if atlas.pick(point,point-Vector3(0,0,2))=="muscle_abductor_hallucis_droit": foot_picked=true
 	check(foot_picked,"sélection précise de l'abducteur de l'hallux")
+	flat.choose_region("")
+	# V13: axial muscle regions and true graphic/zoom controls.
+	for pair in [["muscles_back",14,"muscle_multifidus_droit"],["muscles_chest",8,"muscle_pectoralis_minor_droit"],["muscles_abdomen",10,"muscle_transversus_abdominis_gauche"],["muscles_neck",14,"muscle_longus_colli_gauche"]]:
+		flat.choose_region(pair[0])
+		check(flat.rows.size()==pair[1] and atlas.groups[pair[2]].visible and not atlas.groups.muscle_soleus_droit.visible,"V13 région "+pair[0])
+	flat.select_part("muscle_longus_colli_gauche",true)
+	check(flat.details.text.contains("atlas:c1") and atlas.source_manifest.muscle_longus_colli_gauche.fma.size()==3,"long du cou et liens vertébraux")
+	var original_zoom: float=flat.distance
+	flat.change_zoom(2.0)
+	check(is_equal_approx(flat.distance,original_zoom*.5) and flat.zoom_caption.text=="200 %","zoom écran relatif")
+	flat.change_zoom(.5)
+	check(is_equal_approx(flat.distance,original_zoom),"zoom écran réversible")
+	var target_before: Vector3=flat.body_target
+	flat.pan_view(Vector2(30,0))
+	check(not flat.body_target.is_equal_approx(target_before),"déplacement latéral du cadrage")
+	flat.focus_region()
+	flat.zoom_slider.value=100
+	check(is_equal_approx(flat.distance,flat.MIN_DISTANCE),"curseur zoom fin")
+	flat.zoom_slider.value=0
+	check(is_equal_approx(flat.distance,flat.MAX_DISTANCE),"curseur zoom arrière")
+	flat.focus_region()
+	# Synthetic two-finger pinch: grows from 100 to 150 pixels.
+	var touch_a=InputEventScreenTouch.new()
+	touch_a.index=0; touch_a.position=Vector2(100,100); touch_a.pressed=true
+	var touch_b=InputEventScreenTouch.new()
+	touch_b.index=1; touch_b.position=Vector2(200,100); touch_b.pressed=true
+	flat.on_view_input(touch_a)
+	flat.on_view_input(touch_b)
+	var pinch_distance: float=flat.distance
+	var drag_b=InputEventScreenDrag.new()
+	drag_b.index=1; drag_b.position=Vector2(250,100); drag_b.relative=Vector2(50,0)
+	flat.on_view_input(drag_b)
+	check(is_equal_approx(flat.distance,pinch_distance/1.5),"pincement à deux doigts multiplie le zoom")
+	touch_b.pressed=false; flat.on_view_input(touch_b)
+	touch_a.pressed=false; flat.on_view_input(touch_a)
+	check(flat.fingers.is_empty(),"fin de geste multitouch")
+	flat.quality_device="pc"
+	for q in range(4):
+		flat.set_quality(q)
+		check(flat.viewport.msaa_3d==preload("res://scripts/quality.gd").MSAA[q] and flat.graphics_key.shadow_enabled==(q>=2) and flat.view.stretch_shrink==(2 if q==0 else 1),"profil graphique PC "+str(q))
+	flat.quality_device="phone"
+	flat.set_quality(3)
+	check(flat.quality_level==1 and not flat.graphics_key.shadow_enabled,"limitation automatique téléphone")
+	var controller=preload("res://scripts/quality.gd").new()
+	var level=1
+	for i in range(3): level=controller.next_phone_level(level,35)
+	check(level==0,"profil téléphone réduit après mesures lentes")
+	for i in range(8): level=controller.next_phone_level(level,60)
+	check(level==1,"profil téléphone récupère après mesures stables")
+	var Q=preload("res://scripts/quality.gd")
+	var settings_path="user://graphics_v13_test.cfg"
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(settings_path))
+	check(Q.save_level("pc",3,settings_path)==OK and Q.save_level("pcvr",0,settings_path)==OK and Q.load_level("pc",settings_path)==3 and Q.load_level("pcvr",settings_path)==0 and Q.load_level("quest",settings_path)==1,"préférences graphiques indépendantes")
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(settings_path))
+	flat.quality_device="pc"
+	flat.set_quality(2)
 	flat.choose_region("")
 	# V9: clipping plane in anatomical coordinates, selection and reversible materials.
 	flat.preset(["skeleton"])
@@ -354,7 +410,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==476 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==516 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -433,6 +489,23 @@ func run_test():
 		vr.command("region")
 		check(vr.atlas.region_filter==region,"VR région "+region)
 	check(vr.atlas.groups.muscle_abductor_hallucis_gauche.visible and not vr.atlas.groups.muscle_abductor_hallucis_droit.visible and vr.atlas.scale.x>1.0,"VR pied gauche cadré")
+	for region in ["muscles_back","muscles_chest","muscles_abdomen","muscles_neck"]:
+		vr.command("region")
+		check(vr.atlas.region_filter==region,"VR région "+region)
+	var vr_scale: float=vr.atlas.scale.x
+	var pivot: Vector3=vr.atlas.position+vr.atlas.basis*vr.zoom_anchor()
+	vr.command("zoom_plus")
+	check(is_equal_approx(vr.atlas.scale.x,vr_scale*1.2) and (vr.atlas.position+vr.atlas.basis*vr.zoom_anchor()).is_equal_approx(pivot),"VR zoom progressif sans déplacement du pivot")
+	vr.command("rotate_l")
+	check(is_equal_approx(vr.zoom_factor,1.2) and (vr.atlas.position+vr.atlas.basis*vr.zoom_anchor()).is_equal_approx(pivot),"VR conserve zoom et pivot après rotation")
+	vr.command("zoom_fit")
+	check(is_equal_approx(vr.atlas.scale.x,vr_scale),"VR retour zoom 100 %")
+	vr.quality_device="quest"
+	vr.set_quality(3)
+	check(vr.quality_level==2 and vr.get_viewport().msaa_3d==Viewport.MSAA_4X and not vr.graphics_key.shadow_enabled,"profil Quest plafond 4x sans ombres")
+	vr.quality_device="pcvr"
+	vr.set_quality(3)
+	check(vr.get_viewport().msaa_3d==Viewport.MSAA_8X and vr.graphics_key.shadow_enabled,"profil Ultra PCVR")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

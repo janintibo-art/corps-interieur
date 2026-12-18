@@ -258,6 +258,8 @@ from muscle_catalog_v11 import enrich_v11
 enrich_v11(parts, expansions, part)
 from muscle_catalog_v12 import enrich_v12
 enrich_v12(parts, expansions, part)
+from muscle_catalog_v13 import enrich_v13
+enrich_v13(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

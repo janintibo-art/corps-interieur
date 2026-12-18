@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V13
+498 maillages (199 os, 299 autres structures), 516 fiches (449 enrichies), 405 fiches avec liens. 226 muscles ou groupes. 40 nouveaux maillages du dos, thorax, abdomen et cou, quatre régions supplémentaires. Zoom continu écran et VR, profils graphiques indépendants, adaptation automatique sur téléphone. Préparer les mesures Quest 3, PCVR et Android réels. Les tissus du visage, plusieurs muscles profonds et intercostaux, les maillages féminins et la validation médicale restent à réaliser.
+
 ## État en V12
 458 maillages sourcés (199 os, 259 autres structures), 476 fiches (409 enrichies), 353 fiches avec liens. 186 muscles ou groupes musculaires, dont 100 dans les membres inférieurs. 92 nouveaux GLB et sept régions détaillées du bassin aux pieds. Les quatre lombricaux et trois interosseux plantaires de chaque pied sont individuels, les interosseux dorsaux groupés. Les anciens GLB ne sont pas modifiés. Les muscles du tronc profond, du visage et du cou restent à approfondir. La morphologie féminine distincte et les tests matériels restent à réaliser.
 

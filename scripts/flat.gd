@@ -1,5 +1,6 @@
 extends Control
 const Model = preload("res://scripts/atlas_model.gd")
+const Quality = preload("res://scripts/quality.gd")
 const Study = preload("res://scripts/study.gd")
 var atlas
 var cam: Camera3D
@@ -55,6 +56,24 @@ var slice_menu: OptionButton
 var slice_slider: HSlider
 var slice_invert: Button
 var slice_value: Label
+var quality_device := "pc"
+var quality_level := 2
+var graphics_menu: OptionButton
+var graphics_label: Label
+var quality_controller=Quality.new()
+var quality_elapsed := 0.0
+var graphics_key: DirectionalLight3D
+var graphics_fill: DirectionalLight3D
+var graphics_env: Environment
+var zoom_slider: HSlider
+var zoom_caption: Label
+var zoom_base := 2.45
+var panning := false
+var fingers: Dictionary = {}
+var touch_moved := false
+var touch_travel := 0.0
+const MIN_DISTANCE=.012
+const MAX_DISTANCE=4.5
 
 
 func style(bg: Color, border: Color, r: int = 12) -> StyleBoxFlat:
@@ -135,7 +154,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V12",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V13",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -218,7 +237,7 @@ func _ready():
 	sync_slice_controls()
 	cam = Camera3D.new()
 	cam.fov = 44
-	cam.near = 0.005
+	cam.near = .001
 	scene.add_child(cam)
 	cam.current = true
 	camera_update()
@@ -227,13 +246,51 @@ func _ready():
 	status = label("Glisser : tourner  ·  clic : sélectionner",14,Color("#92b9be"))
 	status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	status.clip_text=true
+	status.tooltip_text="Souris : glisser pour tourner, molette pour zoomer, clic droit ou milieu glissé pour déplacer le cadrage. Tactile : pincer ou écarter deux doigts, déplacer deux doigts pour cadrer."
 	status.text_overrun_behavior=TextServer.OVERRUN_TRIM_ELLIPSIS
-	controls.add_child(status)
-	controls.add_child(button("−",func(): distance=minf(4.0,distance*1.2); camera_update()))
-	controls.add_child(button("+",func(): distance=maxf(.018,distance/1.2); camera_update()))
+	mid.add_child(status)
+	controls.add_child(button("−",func(): change_zoom(1/1.2)))
+	zoom_slider=HSlider.new()
+	zoom_slider.min_value=0
+	zoom_slider.max_value=100
+	zoom_slider.step=.1
+	zoom_slider.custom_minimum_size.x=65
+	zoom_slider.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	zoom_slider.tooltip_text="Zoom continu"
+	zoom_slider.value_changed.connect(func(v): distance=MAX_DISTANCE*pow(MIN_DISTANCE/MAX_DISTANCE,v/100.0); camera_update())
+	controls.add_child(zoom_slider)
+	controls.add_child(button("+",func(): change_zoom(1.2)))
+	zoom_caption=label("100 %",13,Color("#91c9c4"))
+	controls.add_child(zoom_caption)
+	var reset_zoom_button=button("100 %",func(): distance=zoom_base; camera_update())
+	reset_zoom_button.tooltip_text="Revenir au cadrage initial de la région ou de la sélection."
+	controls.add_child(reset_zoom_button)
 	var full_button = button("Corps entier",func(): choose_region("") if atlas.region_filter!="" else reset_camera())
 	controls.add_child(full_button)
 	blocked_controls.append(full_button)
+	var graphics_row=HBoxContainer.new()
+	mid.add_child(graphics_row)
+	graphics_row.add_child(label("Qualité 3D",13))
+	graphics_menu=OptionButton.new()
+	graphics_menu.add_theme_font_size_override("font_size",13)
+	graphics_menu.tooltip_text="Éco : résolution 3D réduite ; Équilibrée : MSAA 2× ; Haute : MSAA 4× et ombres PC ; Ultra : MSAA 8× et ombres PC."
+	quality_device=Quality.platform(false)
+	quality_level=Quality.default_level(quality_device) if quality_device=="phone" else Quality.load_level(quality_device)
+	if quality_device=="phone":
+		Engine.max_fps=60
+		graphics_menu.add_item("Automatique")
+		graphics_menu.disabled=true
+	else:
+		for n in Quality.NAMES: graphics_menu.add_item(n)
+		graphics_menu.select(quality_level)
+		graphics_menu.item_selected.connect(func(n): set_quality(n,true))
+	graphics_row.add_child(graphics_menu)
+	graphics_label=label("",13,Color("#91c9c4"))
+	graphics_label.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	graphics_label.clip_text=true
+	graphics_row.add_child(graphics_label)
+	set_quality(quality_level)
+	camera_update()
 	# Catalogue + fiche
 	var right = box(content,"ENCYCLOPÉDIE",335)
 	search = LineEdit.new()
@@ -359,6 +416,7 @@ func setup_lights(scene: Node3D):
 	resource.ambient_light_color = Color("#d2ecf4")
 	resource.ambient_light_energy = 0.62
 	env.environment = resource
+	graphics_env=resource
 	scene.add_child(env)
 	for light_data in [[Vector3(-3,4,4),1.2,Color("#fdf0dd")],[Vector3(3,3,-4),0.8,Color("#ade7f0")]]:
 		var l = DirectionalLight3D.new()
@@ -367,6 +425,8 @@ func setup_lights(scene: Node3D):
 		scene.add_child(l)
 		l.position = light_data[0]
 		l.look_at(Vector3(0,0.9,0))
+		if not is_instance_valid(graphics_key): graphics_key=l
+		else: graphics_fill=l
 
 func simplified(s: String) -> String:
 	s=s.to_lower()
@@ -443,7 +503,7 @@ func update_source_status():
 	if atlas.sex=="male":
 		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
 	else:
-		source_status.text="Modèle féminin schématique. Muscles détaillés V11/V12 disponibles sur le modèle masculin uniquement."
+		source_status.text="Modèle féminin schématique. Muscles détaillés V11 à V13 disponibles sur le modèle masculin uniquement."
 	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
@@ -514,6 +574,7 @@ func focus_region():
 		return
 	body_target=b.get_center()
 	distance=clampf(maxf(b.size.x,maxf(b.size.y,b.size.z))*2.35,.055,2.65)
+	zoom_base=distance
 	yaw=0
 	pitch=.68 if atlas.region_filter.begins_with("foot_") or atlas.region_filter.begins_with("muscles_foot_") else 0.0
 	camera_update()
@@ -531,11 +592,13 @@ func focus_selected():
 	if atlas.selected != "":
 		body_target=atlas.center_of(atlas.selected)
 		distance=clampf(atlas.extent_of(atlas.selected)*2.3,.025,2.65)
+		zoom_base=distance
 		camera_update()
 
 func reset_camera():
 	body_target=Vector3(0,0.9,0)
 	distance=2.45
+	zoom_base=distance
 	yaw=0
 	pitch=0
 	camera_update()
@@ -557,33 +620,106 @@ func camera_update():
 	cam.position = body_target + Vector3(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))*distance
 	cam.look_at(body_target)
 	mode_label.text="Vue 3D · "+("Face" if abs(wrapf(yaw,-PI,PI))<0.25 else "Rotation")
+	if is_instance_valid(zoom_slider):
+		zoom_slider.set_value_no_signal(clampf(log(distance/MAX_DISTANCE)/log(MIN_DISTANCE/MAX_DISTANCE)*100.0,0,100))
+		zoom_caption.text=str(roundi(zoom_base/distance*100.0))+" %"
+
+func set_quality(level: int, persist: bool=false):
+	quality_level=clampi(level,0,1 if quality_device=="phone" else 3)
+	Quality.apply(quality_level,quality_device,viewport,graphics_key,graphics_fill,graphics_env,view)
+	if persist and Quality.save_level(quality_device,quality_level)!=OK:
+		status.text="Impossible d’enregistrer la qualité."
+	graphics_label.text=Quality.NAMES[quality_level]+" · "+str(Engine.get_frames_per_second())+" FPS"
+
+func _process(delta: float):
+	if not is_instance_valid(graphics_label): return
+	quality_elapsed+=delta
+	if quality_elapsed<2.0: return
+	quality_elapsed=0.0
+	var fps=float(Engine.get_frames_per_second())
+	if quality_device=="phone" and DisplayServer.get_name()!="headless":
+		var next=quality_controller.next_phone_level(quality_level,fps)
+		if next!=quality_level: set_quality(next)
+	graphics_label.text=Quality.NAMES[quality_level]+" · "+str(roundi(fps))+" FPS"
+
+func change_zoom(factor: float):
+	distance=clampf(distance/maxf(factor,.01),MIN_DISTANCE,MAX_DISTANCE)
+	camera_update()
+
+func pan_view(relative: Vector2):
+	var units=2.0*distance*tan(deg_to_rad(cam.fov*.5))/maxf(view.size.y,1.0)
+	body_target+=(-cam.global_basis.x*relative.x+cam.global_basis.y*relative.y)*units
+	camera_update()
+
+func pick_view(pos: Vector2):
+	if quiz_active: return
+	var v=pos*Vector2(viewport.size)/view.size
+	var from=cam.project_ray_origin(v)
+	var to=from+cam.project_ray_normal(v)*10.0
+	var hit=atlas.pick(from,to)
+	if hit!="": select_part(hit,false)
+
+func orbit_motion(relative: Vector2):
+	yaw-=relative.x*.008
+	pitch=clampf(pitch+relative.y*.008,-1.45,1.45)
+	camera_update()
 
 func on_view_input(event: InputEvent):
+	# Process real touch explicitly; discard synthesized mouse in the 3D view only.
+	if event is InputEventScreenTouch:
+		if event.pressed:
+			if fingers.is_empty():
+				touch_moved=false
+				touch_travel=0.0
+			fingers[event.index]=event.position
+			if fingers.size()>1: touch_moved=true
+		else:
+			if fingers.has(event.index) and fingers.size()==1 and not touch_moved and not event.canceled:
+				pick_view(event.position)
+			fingers.erase(event.index)
+		return
+	if event is InputEventScreenDrag:
+		if not fingers.has(event.index): return
+		if fingers.size()==2:
+			var keys=fingers.keys()
+			var old_a: Vector2=fingers[keys[0]]
+			var old_b: Vector2=fingers[keys[1]]
+			fingers[event.index]=event.position
+			var new_a: Vector2=fingers[keys[0]]
+			var new_b: Vector2=fingers[keys[1]]
+			var old_span=old_a.distance_to(old_b)
+			var new_span=new_a.distance_to(new_b)
+			if old_span>4 and new_span>4: change_zoom(new_span/old_span)
+			pan_view((new_a+new_b-old_a-old_b)*.5)
+			touch_moved=true
+		elif fingers.size()==1:
+			fingers[event.index]=event.position
+			touch_travel+=event.relative.length()
+			if touch_travel>8: touch_moved=true
+			orbit_motion(event.relative)
+		return
+	if event is InputEventMagnifyGesture:
+		change_zoom(event.factor)
+		return
+	if event.device==InputEvent.DEVICE_ID_EMULATION and DisplayServer.is_touchscreen_available(): return
 	if event is InputEventMouseButton:
-		if event.button_index == MOUSE_BUTTON_LEFT:
+		if event.button_index in [MOUSE_BUTTON_RIGHT,MOUSE_BUTTON_MIDDLE]:
+			panning=event.pressed
+		elif event.button_index==MOUSE_BUTTON_LEFT:
 			if event.pressed:
 				dragging=true
 				pressed_at=event.position
 				moved=0
 			else:
-				if dragging and moved<10 and not quiz_active:
-					var v = event.position * Vector2(viewport.size)/view.size
-					var from = cam.project_ray_origin(v)
-					var to = from+cam.project_ray_normal(v)*10.0
-					var hit = atlas.pick(from,to)
-					if hit!="": select_part(hit,false)
+				if dragging and moved<10: pick_view(event.position)
 				dragging=false
-		elif event.pressed and event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			distance=maxf(.018,distance/1.12)
-			camera_update()
-		elif event.pressed and event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			distance=minf(4.0,distance*1.12)
-			camera_update()
-	elif event is InputEventMouseMotion and dragging:
-		moved+=event.relative.length()
-		yaw-=event.relative.x*.008
-		pitch=clampf(pitch+event.relative.y*.008,-1.0,1.0)
-		camera_update()
+		elif event.pressed and event.button_index==MOUSE_BUTTON_WHEEL_UP: change_zoom(1.12)
+		elif event.pressed and event.button_index==MOUSE_BUTTON_WHEEL_DOWN: change_zoom(1/1.12)
+	elif event is InputEventMouseMotion:
+		if panning: pan_view(event.relative)
+		elif dragging:
+			moved+=event.relative.length()
+			orbit_motion(event.relative)
 
 func update_favorite_button():
 	favorite_button.disabled=atlas.selected==""
@@ -640,7 +776,7 @@ func start_quiz():
 		pop.close_requested.connect(pop.queue_free)
 		pop.popup_centered()
 		return
-	quiz_snapshot={"selected":atlas.selected,"isolated":atlas.isolated,"region":atlas.region_filter,"enabled":atlas.enabled.duplicate(),"hidden":atlas.hidden.duplicate(),"source_only":atlas.source_only,"body_target":body_target,"distance":distance,"yaw":yaw,"pitch":pitch,"slice_mode":atlas.slice_mode,"slice_fraction":atlas.slice_fraction,"slice_reverse":atlas.slice_reverse}
+	quiz_snapshot={"selected":atlas.selected,"isolated":atlas.isolated,"region":atlas.region_filter,"enabled":atlas.enabled.duplicate(),"hidden":atlas.hidden.duplicate(),"source_only":atlas.source_only,"body_target":body_target,"distance":distance,"zoom_base":zoom_base,"yaw":yaw,"pitch":pitch,"slice_mode":atlas.slice_mode,"slice_fraction":atlas.slice_fraction,"slice_reverse":atlas.slice_reverse}
 	quiz_questions=bank
 	atlas.set_slice(0)
 	sync_slice_controls()
@@ -733,6 +869,7 @@ func stop_quiz():
 	sync_slice_controls()
 	body_target=quiz_snapshot.body_target
 	distance=quiz_snapshot.distance
+	zoom_base=quiz_snapshot.get("zoom_base",distance)
 	yaw=quiz_snapshot.yaw
 	pitch=quiz_snapshot.pitch
 	camera_update()

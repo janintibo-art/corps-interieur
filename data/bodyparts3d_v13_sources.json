@@ -1,0 +1,513 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "muscle_trapezius_droit": [
+      "FMA33581",
+      "FMA33584",
+      "FMA33586"
+    ],
+    "muscle_trapezius_gauche": [
+      "FMA33583",
+      "FMA33585",
+      "FMA33587"
+    ],
+    "muscle_rhomboid_major_droit": [
+      "FMA13381"
+    ],
+    "muscle_rhomboid_major_gauche": [
+      "FMA13382"
+    ],
+    "muscle_rhomboid_minor_droit": [
+      "FMA13383"
+    ],
+    "muscle_rhomboid_minor_gauche": [
+      "FMA13384"
+    ],
+    "muscle_serratus_anterior_droit": [
+      "FMA13398"
+    ],
+    "muscle_serratus_anterior_gauche": [
+      "FMA13399"
+    ],
+    "muscle_pectoralis_minor_droit": [
+      "FMA13375"
+    ],
+    "muscle_pectoralis_minor_gauche": [
+      "FMA13376"
+    ],
+    "muscle_subclavius_droit": [
+      "FMA13412"
+    ],
+    "muscle_subclavius_gauche": [
+      "FMA13411"
+    ],
+    "muscle_external_oblique_droit": [
+      "FMA13336"
+    ],
+    "muscle_external_oblique_gauche": [
+      "FMA13337"
+    ],
+    "muscle_internal_oblique_droit": [
+      "FMA13892"
+    ],
+    "muscle_internal_oblique_gauche": [
+      "FMA13893"
+    ],
+    "muscle_transversus_abdominis_droit": [
+      "FMA22344"
+    ],
+    "muscle_transversus_abdominis_gauche": [
+      "FMA22345"
+    ],
+    "muscle_quadratus_lumborum_droit": [
+      "FMA22348"
+    ],
+    "muscle_quadratus_lumborum_gauche": [
+      "FMA22349"
+    ],
+    "muscle_multifidus_droit": [
+      "FMA22878"
+    ],
+    "muscle_multifidus_gauche": [
+      "FMA22879"
+    ],
+    "muscle_longissimus_thoracis_droit": [
+      "FMA22751"
+    ],
+    "muscle_longissimus_thoracis_gauche": [
+      "FMA22753"
+    ],
+    "muscle_iliocostalis_lumborum_droit": [
+      "FMA22740"
+    ],
+    "muscle_iliocostalis_lumborum_gauche": [
+      "FMA22741"
+    ],
+    "muscle_splenius_capitis_droit": [
+      "FMA22728"
+    ],
+    "muscle_splenius_capitis_gauche": [
+      "FMA22729"
+    ],
+    "muscle_splenius_cervicis_droit": [
+      "FMA22726"
+    ],
+    "muscle_splenius_cervicis_gauche": [
+      "FMA22727"
+    ],
+    "muscle_sternocleidomastoid_droit": [
+      "FMA13408"
+    ],
+    "muscle_sternocleidomastoid_gauche": [
+      "FMA13409"
+    ],
+    "muscle_levator_scapulae_droit": [
+      "FMA32540"
+    ],
+    "muscle_levator_scapulae_gauche": [
+      "FMA32541"
+    ],
+    "muscle_longus_capitis_droit": [
+      "FMA46309"
+    ],
+    "muscle_longus_capitis_gauche": [
+      "FMA46310"
+    ],
+    "muscle_longus_colli_droit": [
+      "FMA46283",
+      "FMA46285",
+      "FMA46287"
+    ],
+    "muscle_longus_colli_gauche": [
+      "FMA46284",
+      "FMA46286",
+      "FMA46288"
+    ],
+    "muscle_semispinalis_capitis_droit": [
+      "FMA22876"
+    ],
+    "muscle_semispinalis_capitis_gauche": [
+      "FMA22877"
+    ]
+  },
+  "zones": {
+    "muscle_trapezius_droit": "back",
+    "muscle_trapezius_gauche": "back",
+    "muscle_rhomboid_major_droit": "back",
+    "muscle_rhomboid_major_gauche": "back",
+    "muscle_rhomboid_minor_droit": "back",
+    "muscle_rhomboid_minor_gauche": "back",
+    "muscle_serratus_anterior_droit": "chest",
+    "muscle_serratus_anterior_gauche": "chest",
+    "muscle_pectoralis_minor_droit": "chest",
+    "muscle_pectoralis_minor_gauche": "chest",
+    "muscle_subclavius_droit": "chest",
+    "muscle_subclavius_gauche": "chest",
+    "muscle_external_oblique_droit": "abdomen",
+    "muscle_external_oblique_gauche": "abdomen",
+    "muscle_internal_oblique_droit": "abdomen",
+    "muscle_internal_oblique_gauche": "abdomen",
+    "muscle_transversus_abdominis_droit": "abdomen",
+    "muscle_transversus_abdominis_gauche": "abdomen",
+    "muscle_quadratus_lumborum_droit": "abdomen",
+    "muscle_quadratus_lumborum_gauche": "abdomen",
+    "muscle_multifidus_droit": "back",
+    "muscle_multifidus_gauche": "back",
+    "muscle_longissimus_thoracis_droit": "back",
+    "muscle_longissimus_thoracis_gauche": "back",
+    "muscle_iliocostalis_lumborum_droit": "back",
+    "muscle_iliocostalis_lumborum_gauche": "back",
+    "muscle_splenius_capitis_droit": "neck",
+    "muscle_splenius_capitis_gauche": "neck",
+    "muscle_splenius_cervicis_droit": "neck",
+    "muscle_splenius_cervicis_gauche": "neck",
+    "muscle_sternocleidomastoid_droit": "neck",
+    "muscle_sternocleidomastoid_gauche": "neck",
+    "muscle_levator_scapulae_droit": "neck",
+    "muscle_levator_scapulae_gauche": "neck",
+    "muscle_longus_capitis_droit": "neck",
+    "muscle_longus_capitis_gauche": "neck",
+    "muscle_longus_colli_droit": "neck",
+    "muscle_longus_colli_gauche": "neck",
+    "muscle_semispinalis_capitis_droit": "neck",
+    "muscle_semispinalis_capitis_gauche": "neck"
+  },
+  "files": {
+    "FMA13408": {
+      "name": "right sternocleidomastoid",
+      "path": "assets/BodyParts3D_data/stl/FMA13408.stl",
+      "size_bytes": 2565784,
+      "git_blob_sha1": "fade36e7f3d4c4c0c643c1a2dbc461ce4f184933",
+      "sha256": "f8b2c4b28041f155450654f43e00eed074191d580839c709e40ccfb0d1b56cbf"
+    },
+    "FMA13375": {
+      "name": "right pectoralis minor",
+      "path": "assets/BodyParts3D_data/stl/FMA13375.stl",
+      "size_bytes": 2268084,
+      "git_blob_sha1": "270ac1a45a1359e1afb5d8ed5e3d894ff951174a",
+      "sha256": "e0ca81a5a1bf6385912e9bccbb9c7b3108ef6e0f25f4322b52c472d85673e714"
+    },
+    "FMA32541": {
+      "name": "left levator scapulae",
+      "path": "assets/BodyParts3D_data/stl/FMA32541.stl",
+      "size_bytes": 1519284,
+      "git_blob_sha1": "2402349f2b07d039983b8da70fdd36e898a71758",
+      "sha256": "a673b124c48368c146935b1875c47ecfc2b400307018e6eaddbc26dac80bfb95"
+    },
+    "FMA22876": {
+      "name": "right semispinalis capitis",
+      "path": "assets/BodyParts3D_data/stl/FMA22876.stl",
+      "size_bytes": 1372784,
+      "git_blob_sha1": "9023783491d88e42348159848bfca2ac6d0a930f",
+      "sha256": "c038b5e7b4322e614bf821fa7021b6d549e629182391a9e29807d56979cc3dcf"
+    },
+    "FMA33583": {
+      "name": "ascending part of left trapezius",
+      "path": "assets/BodyParts3D_data/stl/FMA33583.stl",
+      "size_bytes": 3402484,
+      "git_blob_sha1": "c859ccfaae41c18afe60035d59d4cbec21484364",
+      "sha256": "985b24342ab981716b86990c1e3500178acd4f372b2cc9efb20a39cf3f245946"
+    },
+    "FMA13337": {
+      "name": "left external oblique",
+      "path": "assets/BodyParts3D_data/stl/FMA13337.stl",
+      "size_bytes": 27318584,
+      "git_blob_sha1": "17cc8d1451adbca755673c349be46ee15b1246df",
+      "sha256": "e547f9c79f38054909b408b2b1c6a2bb3ca11cf1eb605ef3e6a919888ea64e1b"
+    },
+    "FMA33584": {
+      "name": "transverse part of right trapezius",
+      "path": "assets/BodyParts3D_data/stl/FMA33584.stl",
+      "size_bytes": 1529284,
+      "git_blob_sha1": "2b901e2774cb088a7c4f08a0c6e21f78bb378b3f",
+      "sha256": "6b66893b66589a5f859afb82fd96e940745e1d8d3a9eeea65cb899d56d44cae2"
+    },
+    "FMA13376": {
+      "name": "left pectoralis minor",
+      "path": "assets/BodyParts3D_data/stl/FMA13376.stl",
+      "size_bytes": 2239984,
+      "git_blob_sha1": "75642c987faaca9cce10a740a0b0839cc537ec51",
+      "sha256": "636e4e31f7cfecda74e4b5c93dc7cd92d7b6716a532351785ffc898136f0d34a"
+    },
+    "FMA33587": {
+      "name": "descending part of left trapezius",
+      "path": "assets/BodyParts3D_data/stl/FMA33587.stl",
+      "size_bytes": 2245184,
+      "git_blob_sha1": "9012163602aeee312633c1caa307aa15267f7351",
+      "sha256": "612025b5d2d5db9b3bafd841f74433a65e4120d4a76c80602dfcbee42a7b6ea8"
+    },
+    "FMA22741": {
+      "name": "left iliocostalis lumborum",
+      "path": "assets/BodyParts3D_data/stl/FMA22741.stl",
+      "size_bytes": 5484684,
+      "git_blob_sha1": "76576a2de17695a95237df5ba615bfa3c9270df8",
+      "sha256": "78c9580a61e4b1a687817f8dc780b0a0afcdfed0f73b5cbd535776be6b0e946f"
+    },
+    "FMA22344": {
+      "name": "right transversus abdominis",
+      "path": "assets/BodyParts3D_data/stl/FMA22344.stl",
+      "size_bytes": 15663584,
+      "git_blob_sha1": "833f5ec088944ee7617a2d8f80d7b7f1da17d527",
+      "sha256": "0dd051312779e2dbd842ff3d5ddff9e39f181250cc94f1775ffc0b66385b311e"
+    },
+    "FMA13382": {
+      "name": "left rhomboid major",
+      "path": "assets/BodyParts3D_data/stl/FMA13382.stl",
+      "size_bytes": 2419984,
+      "git_blob_sha1": "eaad42155751e437aa60adf3f69ee6e4ea9bb515",
+      "sha256": "1e407cad7aed51a0fede7b92b8ee9889fd6078a8c3c496f296295e2739253da2"
+    },
+    "FMA13893": {
+      "name": "left internal oblique",
+      "path": "assets/BodyParts3D_data/stl/FMA13893.stl",
+      "size_bytes": 13209184,
+      "git_blob_sha1": "65ccb2847f42f669a8cbc7f482259ad8d569a735",
+      "sha256": "d73d78bf6703f3423a4241dfc63a3a065f306287bb05dc10a25b3a830b563503"
+    },
+    "FMA13411": {
+      "name": "left subclavius",
+      "path": "assets/BodyParts3D_data/stl/FMA13411.stl",
+      "size_bytes": 407784,
+      "git_blob_sha1": "2933957c34ae703745026a3c3a35dcb55a82eb12",
+      "sha256": "b29f2e308fabf0dbd2eb67477481cd21a67a5e9b15213c59c55c748b50f6f29f"
+    },
+    "FMA22877": {
+      "name": "left semispinalis capitis",
+      "path": "assets/BodyParts3D_data/stl/FMA22877.stl",
+      "size_bytes": 1369184,
+      "git_blob_sha1": "d55ba7595d0be46d59153c4a1c2354fd690c44f2",
+      "sha256": "dd503c5c1f2f1df7d7e4b23437745f7aa9fe22427a135154b68f84ccd065203c"
+    },
+    "FMA22740": {
+      "name": "right iliocostalis lumborum",
+      "path": "assets/BodyParts3D_data/stl/FMA22740.stl",
+      "size_bytes": 5377484,
+      "git_blob_sha1": "eeea5dcd2304adfc104e5bc7eef3e118f889620a",
+      "sha256": "f4d3975f32493f779125fda4237e5d505cef6595f12c53ee22bfd445b830ded8"
+    },
+    "FMA22728": {
+      "name": "right splenius capitis",
+      "path": "assets/BodyParts3D_data/stl/FMA22728.stl",
+      "size_bytes": 2663084,
+      "git_blob_sha1": "a18df6b474432c265f176bf478cd5472da188515",
+      "sha256": "dd56a4fb85e80d37a82caa3ea5d54d9fb5a89c215b0461976196f5c309829be4"
+    },
+    "FMA22878": {
+      "name": "right multifidus",
+      "path": "assets/BodyParts3D_data/stl/FMA22878.stl",
+      "size_bytes": 3699384,
+      "git_blob_sha1": "19f9bcb8ff2938a067cb136a3ba0755624771bf1",
+      "sha256": "9656e98befdf390ff2822835a105ed0797dffd5fc95863732ab43eeb909b8ed0"
+    },
+    "FMA32540": {
+      "name": "right levator scapulae",
+      "path": "assets/BodyParts3D_data/stl/FMA32540.stl",
+      "size_bytes": 1566884,
+      "git_blob_sha1": "0770a169252032a2fdf49dc1736bb6aab07e01d4",
+      "sha256": "4f3d8f0d4637815afcb228b1f3b1a8d74a606f5684a6a4ce59a967412d4d2a1c"
+    },
+    "FMA22879": {
+      "name": "left multifidus",
+      "path": "assets/BodyParts3D_data/stl/FMA22879.stl",
+      "size_bytes": 3555284,
+      "git_blob_sha1": "f40ef336e540391a60a6de3caebc5acd0921a1e8",
+      "sha256": "f4603f667435c9d1e63e4cdce29b17c9cd3f50fcd4cd40eef52d203a4c6d5ea2"
+    },
+    "FMA33586": {
+      "name": "descending part of right trapezius",
+      "path": "assets/BodyParts3D_data/stl/FMA33586.stl",
+      "size_bytes": 2322584,
+      "git_blob_sha1": "b61518993c6df4ad6d9ed6175fdc8cb4d1641e91",
+      "sha256": "aac65139b02cb45c0f3c2083f8b446939190c57bf37152c960f2d0477f766049"
+    },
+    "FMA13383": {
+      "name": "right rhomboid minor",
+      "path": "assets/BodyParts3D_data/stl/FMA13383.stl",
+      "size_bytes": 754684,
+      "git_blob_sha1": "5afb4da55ab2fdd355e4a0e86784888a61f47097",
+      "sha256": "98938b526e44428f82bcf967638139f401a26b200cd1d60ae155d9e565933f90"
+    },
+    "FMA13381": {
+      "name": "right rhomboid major",
+      "path": "assets/BodyParts3D_data/stl/FMA13381.stl",
+      "size_bytes": 2412784,
+      "git_blob_sha1": "48564c9cbd6ecd90d47ac67d83072a470e2c2c6f",
+      "sha256": "c95016bcd11dc17c063762f19874a1fec52e9db0d496667c6836fda77dcf9ede"
+    },
+    "FMA13399": {
+      "name": "left serratus anterior",
+      "path": "assets/BodyParts3D_data/stl/FMA13399.stl",
+      "size_bytes": 12411784,
+      "git_blob_sha1": "aef0e47bb6801f7dd1e730348ac5a44dac551ac1",
+      "sha256": "cae629443a29b9fe20ab1e08ece6c20ccd196b6cade94e9cb670c308f087c78d"
+    },
+    "FMA13412": {
+      "name": "right subclavius",
+      "path": "assets/BodyParts3D_data/stl/FMA13412.stl",
+      "size_bytes": 407784,
+      "git_blob_sha1": "f01ce31d9ec3d1802e1d44883c38df962f2040cb",
+      "sha256": "9fb319e63520d5b928587f3f664188a06b72d0a04e8e2f27ed3ed376e55ae7b0"
+    },
+    "FMA22349": {
+      "name": "left quadratus lumborum",
+      "path": "assets/BodyParts3D_data/stl/FMA22349.stl",
+      "size_bytes": 1280184,
+      "git_blob_sha1": "335916e456fcd487b2740f8af9063518fc781bad",
+      "sha256": "1761bf8813a1585d108260e16522c4f07088a9607c57dda16d05d3a854428212"
+    },
+    "FMA13384": {
+      "name": "left rhomboid minor",
+      "path": "assets/BodyParts3D_data/stl/FMA13384.stl",
+      "size_bytes": 753184,
+      "git_blob_sha1": "4c7ca1a533be8cfaac207aa9c48ddf48ef609f56",
+      "sha256": "16dca2793746b6b5f4a9307e682003c3be3758e9c425ad4646d1ce5e3d89bd0e"
+    },
+    "FMA46310": {
+      "name": "left longus capitis",
+      "path": "assets/BodyParts3D_data/stl/FMA46310.stl",
+      "size_bytes": 965084,
+      "git_blob_sha1": "79e3addf7b33e4a013baef06691a3a9bc89533a7",
+      "sha256": "a6b400a75209ea16e20e71f8cde2a05d2524e859a781b142f51d1c1a9cecc5e5"
+    },
+    "FMA13892": {
+      "name": "right internal oblique",
+      "path": "assets/BodyParts3D_data/stl/FMA13892.stl",
+      "size_bytes": 13320684,
+      "git_blob_sha1": "b1b06fa634328ec62bf9fe53028090c5b29a43e0",
+      "sha256": "40a5e17cfcb701b95139d0be4a4d6d6abe9be5444a693e8019344661ff186425"
+    },
+    "FMA22751": {
+      "name": "right longissimus thoracis",
+      "path": "assets/BodyParts3D_data/stl/FMA22751.stl",
+      "size_bytes": 5358084,
+      "git_blob_sha1": "45c84c08f60b333c430c06ba3914eeafd3728fef",
+      "sha256": "f2178fd17bec46ef87b888456aa7b3b39fc3d85fed5d9078910793da6c8f1f08"
+    },
+    "FMA22727": {
+      "name": "left splenius cervicis",
+      "path": "assets/BodyParts3D_data/stl/FMA22727.stl",
+      "size_bytes": 2227284,
+      "git_blob_sha1": "de1b577cc2da5a4e374ebae4c3e28ce9cea44d25",
+      "sha256": "5e20487ddcda958a4eaa05b83ca62c273a698b951856e863d25aba9b5779252f"
+    },
+    "FMA13409": {
+      "name": "left sternocleidomastoid",
+      "path": "assets/BodyParts3D_data/stl/FMA13409.stl",
+      "size_bytes": 2514584,
+      "git_blob_sha1": "04d092ef1e6ceaaf4957547ec34a04cda7043439",
+      "sha256": "bc0cc11c249b42be52864ed2b862a755d58cf044847034e803b05821ddbc7d24"
+    },
+    "FMA22753": {
+      "name": "left longissimus thoracis",
+      "path": "assets/BodyParts3D_data/stl/FMA22753.stl",
+      "size_bytes": 5259884,
+      "git_blob_sha1": "afd837f5d93a53316bd1dc2344951e0f8e56bb2b",
+      "sha256": "6f26551fd942a8dc28e43ed48b96eaf3922f7e8a07c63b13143260555d5b6200"
+    },
+    "FMA22729": {
+      "name": "left splenius capitis",
+      "path": "assets/BodyParts3D_data/stl/FMA22729.stl",
+      "size_bytes": 2662184,
+      "git_blob_sha1": "0259a61e66d6f7fb602c3f76b7c621d61b2896ee",
+      "sha256": "b2197b525f4f41af2d8218a479aba809f1fd587ff56a960d6f6d7f0a662b97a3"
+    },
+    "FMA13336": {
+      "name": "right external oblique",
+      "path": "assets/BodyParts3D_data/stl/FMA13336.stl",
+      "size_bytes": 27464784,
+      "git_blob_sha1": "01d085081bcbd3d1ccd1b5629965ec253f95ea61",
+      "sha256": "740cb96e8156ee5fb15ad333398e0166d3a6da08dcd5184ef6505d1287a21c82"
+    },
+    "FMA13398": {
+      "name": "right serratus anterior",
+      "path": "assets/BodyParts3D_data/stl/FMA13398.stl",
+      "size_bytes": 12432084,
+      "git_blob_sha1": "9d2511a1e92060455ddf04d8bc46b80349239b44",
+      "sha256": "39b6405d1329bf2c93fc6b645dac73d60af78215dd1c48c5fe191ac166a9faeb"
+    },
+    "FMA33581": {
+      "name": "ascending part of right trapezius",
+      "path": "assets/BodyParts3D_data/stl/FMA33581.stl",
+      "size_bytes": 3481684,
+      "git_blob_sha1": "f5b6539ecf7af3bfa76a438d25998195db27edc5",
+      "sha256": "c74f59a10b1bb42d578940ce25796abc8345f6cf9003722ba28f807aef845638"
+    },
+    "FMA46287": {
+      "name": "inferior oblique part of right longus colli",
+      "path": "assets/BodyParts3D_data/stl/FMA46287.stl",
+      "size_bytes": 558684,
+      "git_blob_sha1": "700dc286ffc03074ac97971af10a8a4d63c198a5",
+      "sha256": "ef0a8c75509259499448100092c887b9c976b6523507246f6eb765f89e276884"
+    },
+    "FMA33585": {
+      "name": "transverse part of left trapezius",
+      "path": "assets/BodyParts3D_data/stl/FMA33585.stl",
+      "size_bytes": 1514784,
+      "git_blob_sha1": "d095d566525cfb90f7a00d35f722cf9d86dba4cd",
+      "sha256": "a36fded775885d905d3a8d0ea8a85d5b37253c06e342fba70741a11380108f26"
+    },
+    "FMA22345": {
+      "name": "left transversus abdominis",
+      "path": "assets/BodyParts3D_data/stl/FMA22345.stl",
+      "size_bytes": 15643184,
+      "git_blob_sha1": "4e149415e9b318587dfa9c07da2e4efd0439ba3c",
+      "sha256": "48d4271a2e38edf1f9ca59acf655bb966ea179b395c87f6eb537174d4e5e04df"
+    },
+    "FMA22348": {
+      "name": "right quadratus lumborum",
+      "path": "assets/BodyParts3D_data/stl/FMA22348.stl",
+      "size_bytes": 1294884,
+      "git_blob_sha1": "a3776fb1a21e3e1656778b111fb7edb91b196454",
+      "sha256": "8c21623781466c87c16fa03b93cd00322f3a20afa4d5439c799978d4b5ce70c4"
+    },
+    "FMA46284": {
+      "name": "superior oblique part of left longus colli",
+      "path": "assets/BodyParts3D_data/stl/FMA46284.stl",
+      "size_bytes": 532484,
+      "git_blob_sha1": "34abaf389158a661712026e294537d4cd759c742",
+      "sha256": "b3b4f029d23a38cf34e5f50cf62b7d0e1a62d850400a67c553f5ee062b1bdd58"
+    },
+    "FMA46286": {
+      "name": "vertical intermediate part of left longus colli",
+      "path": "assets/BodyParts3D_data/stl/FMA46286.stl",
+      "size_bytes": 847784,
+      "git_blob_sha1": "f44aab2eed709fc516391d223fb59c71b6a926b0",
+      "sha256": "c98b1e8ecd2f768f21a28b2a08fc3cdc0a3ece4e50613f61ed3d558748f8521e"
+    },
+    "FMA46309": {
+      "name": "right longus capitis",
+      "path": "assets/BodyParts3D_data/stl/FMA46309.stl",
+      "size_bytes": 990084,
+      "git_blob_sha1": "420a615c5e57c97774dfbe59ba3be229dbdb8592",
+      "sha256": "c58b041c657613f76a998a933bb800d58d73e60c62078c9092a1841506b6bf24"
+    },
+    "FMA46285": {
+      "name": "vertical intermediate part of right longus colli",
+      "path": "assets/BodyParts3D_data/stl/FMA46285.stl",
+      "size_bytes": 871684,
+      "git_blob_sha1": "051eba63d09e57699f2002efa62545bcb76bb79b",
+      "sha256": "48b92384ed0946ddf9e776a418ed006a6667e8c6778794e14fbcccb274e99a26"
+    },
+    "FMA46283": {
+      "name": "superior oblique part of right longus colli",
+      "path": "assets/BodyParts3D_data/stl/FMA46283.stl",
+      "size_bytes": 583884,
+      "git_blob_sha1": "c6ed64df1a42c8466e6e490201cc2e460ccdedbc",
+      "sha256": "a76f9a2b8409d802dc8d62b6e7d3094a819ed3af6100a97143295c1c6abde793"
+    },
+    "FMA46288": {
+      "name": "inferior oblique part of left longus colli",
+      "path": "assets/BodyParts3D_data/stl/FMA46288.stl",
+      "size_bytes": 530984,
+      "git_blob_sha1": "2038addf7b7e14324619c21a9d65ca6e34929f20",
+      "sha256": "552b5c623c1eea70b2463133dc3458be7cc5aa19434289c31a9691dedc62806c"
+    },
+    "FMA22726": {
+      "name": "right splenius cervicis",
+      "path": "assets/BodyParts3D_data/stl/FMA22726.stl",
+      "size_bytes": 2227284,
+      "git_blob_sha1": "e695c85e56098fabfe0a5169f4d39c5876ba25be",
+      "sha256": "81f224a64ae0da59465058c4a788ee626974eecd4159d8381d876a9d7daddbb2"
+    }
+  }
+}

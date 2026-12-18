@@ -46,3 +46,9 @@ Principales sources de faits et pistes de lecture :
 - TeachMeAnatomy, muscles de la région glutéale et du pied : https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/ et https://teachmeanatomy.info/lower-limb/muscles/foot/
 - Textes français introductifs originaux, liens pour approfondissement ; pas de reproduction des figures ou du manuel.
 - 96 STL du miroir BodyParts3D 3.0 au commit épinglé, contrôlés par taille, Git SHA et SHA-256 avant conversion en 92 GLB. Journal `data/bodyparts3d_v12_sources.json`, empreintes, FMA et triangles exportés dans le manifeste global.
+
+## V13 — muscles axiaux et réglages graphiques
+- OpenStax Anatomy and Physiology 2e, sections 11.3, 11.4 et 11.5 : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back ; https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax ; https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+- TeachMeAnatomy : https://teachmeanatomy.info/back/muscles/intrinsic/ et https://teachmeanatomy.info/neck/muscles/prevertebral/. Descriptions françaises introductives originales, non validées médicalement.
+- 48 STL du miroir BodyParts3D 3.0 épinglé, vérifiés par taille, SHA Git et SHA-256 ; journal `data/bodyparts3d_v13_sources.json`.
+- API graphiques Godot 4.4 : https://docs.godotengine.org/en/4.4/classes/class_viewport.html et https://docs.godotengine.org/en/4.4/classes/class_openxrinterface.html.

@@ -1,4 +1,5 @@
 extends Node3D
+const Quality = preload("res://scripts/quality.gd")
 const Model = preload("res://scripts/atlas_model.gd")
 var atlas
 var origin: XROrigin3D
@@ -14,6 +15,15 @@ var page_index = 0
 var zoomed_part: bool = false
 var info_pages: Array[String] = []
 var related_pages: Dictionary = {}
+var quality_device := "pcvr"
+var quality_level := 1
+var quality_label: Label3D
+var zoom_label: Label3D
+var graphics_key: DirectionalLight3D
+var graphics_fill: DirectionalLight3D
+var graphics_env: Environment
+var zoom_factor := 1.0
+var report_elapsed := 0.0
 
 func _ready():
 	var env = WorldEnvironment.new()
@@ -24,11 +34,17 @@ func _ready():
 	resource.ambient_light_color = Color("#e6f4fb")
 	resource.ambient_light_energy = .8
 	env.environment=resource
+	graphics_env=resource
 	add_child(env)
 	var light = DirectionalLight3D.new()
 	light.rotation_degrees=Vector3(-45,-20,0)
 	light.light_energy=1.2
 	add_child(light)
+	graphics_key=light
+	graphics_fill=DirectionalLight3D.new()
+	graphics_fill.rotation_degrees=Vector3(-25,145,0)
+	graphics_fill.light_color=Color("#b5deef")
+	add_child(graphics_fill)
 	var floor_mesh=MeshInstance3D.new()
 	var plane=PlaneMesh.new()
 	plane.size=Vector2(12,12)
@@ -43,12 +59,13 @@ func _ready():
 	origin=XROrigin3D.new()
 	add_child(origin)
 	var c=XRCamera3D.new()
+	c.near=.02
 	origin.add_child(c)
 	left=make_controller("left_hand")
 	right=make_controller("right_hand")
 	model_title=make_label(Vector3(0,2.02,-1.8),"CORPS INTÉRIEUR",30,Color("#8de9d9"))
 	model_title.pixel_size=.004
-	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nMaillages source sur le modèle masculin.\nRégions : organes, muscles des bras, jambes et pieds.",24,Color("#f5ede1"))
+	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nMaillages source sur le modèle masculin.\nRégions : organes, muscles des membres, du tronc et du cou.",24,Color("#f5ede1"))
 	info.width=380
 	info.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
 	info.pixel_size=.0027
@@ -68,6 +85,35 @@ func _ready():
 	make_button(Vector3(.78,.23,-1.72),"Lien anatomique","related")
 	provenance=make_label(Vector3(0,.18,-1.72),"BodyParts3D / DBCLS · CC BY-SA 2.1 JP",16,Color("#e9b983"))
 	update_provenance()
+	# Additional controls in their own column; no camera/FOV alterations.
+	zoom_label=make_label(Vector3(1.55,1.93,-1.72),"Zoom 100 %",18,Color("#9be7dc"))
+	zoom_label.pixel_size=.0022
+	make_button(Vector3(1.55,1.68,-1.72),"Zoom +","zoom_plus")
+	make_button(Vector3(1.55,1.53,-1.72),"Zoom −","zoom_minus")
+	make_button(Vector3(1.55,1.38,-1.72),"Zoom 100 %","zoom_fit")
+	make_button(Vector3(1.55,1.13,-1.72),"Qualité 3D","quality")
+	quality_label=make_label(Vector3(1.55,.99,-1.72),"",18,Color("#9be7dc"))
+	quality_label.pixel_size=.0022
+	quality_device=Quality.platform(true)
+	quality_level=Quality.load_level(quality_device)
+	set_quality(quality_level)
+
+func set_quality(level: int, persist: bool=false):
+	quality_level=clampi(level,0,2 if quality_device=="quest" else 3)
+	Quality.apply(quality_level,quality_device,get_viewport(),graphics_key,graphics_fill,graphics_env)
+	if persist and Quality.save_level(quality_device,quality_level)!=OK:
+		info.text="Impossible d’enregistrer la qualité."
+	refresh_quality_label()
+
+func refresh_quality_label():
+	if is_instance_valid(quality_label):
+		quality_label.text=Quality.NAMES[quality_level]+"\n"+str(Engine.get_frames_per_second())+" FPS"
+
+func _process(delta: float):
+	report_elapsed+=delta
+	if report_elapsed>=2.0:
+		report_elapsed=0.0
+		refresh_quality_label()
 
 func make_label(pos: Vector3, txt: String, size: int, color: Color) -> Label3D:
 	var l=Label3D.new()
@@ -188,6 +234,8 @@ func browse(direction: int):
 	show_info(id)
 
 func frame_region():
+	zoom_factor=1.0
+	update_zoom_label()
 	atlas.scale=Vector3.ONE
 	atlas.position=Vector3(0,0,-1.8)
 	if atlas.region_filter=="": return
@@ -214,10 +262,33 @@ func zoom_selected():
 	atlas.scale=Vector3.ONE*factor
 	atlas.position=Vector3(0,1.3,-1.8)-atlas.basis*atlas.center_of(id)
 	zoomed_part=true
+	zoom_factor=1.0
+	update_zoom_label()
+
+func zoom_anchor() -> Vector3:
+	if zoomed_part and atlas.selected!="": return atlas.center_of(atlas.selected)
+	if atlas.region_filter!="": return atlas.region_bounds().get_center()
+	return Vector3(0,.9,0)
+
+func update_zoom_label():
+	if is_instance_valid(zoom_label): zoom_label.text="Zoom "+str(roundi(zoom_factor*100.0))+" %"
+
+func adjust_zoom(factor: float):
+	var next=clampf(zoom_factor*factor,.5,2.0)
+	var ratio=next/zoom_factor
+	# Keep the point under study fixed in world coordinates. No artificial player motion.
+	var anchor=zoom_anchor()
+	var world_anchor: Vector3=atlas.position+atlas.basis*anchor
+	atlas.scale*=ratio
+	atlas.position=world_anchor-atlas.basis*anchor
+	zoom_factor=next
+	update_zoom_label()
 
 func command(cmd: String):
 	if cmd in ["peel","organs","bones","sex","reset","source_only","region"]:
 		zoomed_part=false
+		zoom_factor=1.0
+		update_zoom_label()
 		atlas.scale=Vector3.ONE
 		atlas.position=Vector3(0,0,-1.8)
 	match cmd:
@@ -261,6 +332,10 @@ func command(cmd: String):
 			info_pages.clear()
 			info.text=Model.REGIONS[next_key]+"\n\nPointez une structure ou utilisez Précédent / Suivant."
 		"zoom": zoom_selected()
+		"zoom_plus": adjust_zoom(1.2)
+		"zoom_minus": adjust_zoom(1/1.2)
+		"zoom_fit": adjust_zoom(1/zoom_factor)
+		"quality": set_quality((quality_level+1)%(3 if quality_device=="quest" else 4),true)
 		"slice_axis":
 			var next_axis: int=(atlas.slice_mode+1)%4
 			atlas.set_slice(next_axis,atlas.slice_fraction,atlas.slice_reverse)
@@ -275,15 +350,17 @@ func command(cmd: String):
 	if is_instance_valid(slice_info): slice_info.text=atlas.slice_caption().replace(" · ","\n")
 
 func rotate_model(angle: float):
-	atlas.rotate_y(angle)
-	if zoomed_part and atlas.selected!="":
-		atlas.position=Vector3(0,1.3,-1.8)-atlas.basis*atlas.center_of(atlas.selected)
-	elif atlas.region_filter!="":
-		frame_region()
+	if zoomed_part or atlas.region_filter!="" or not is_equal_approx(zoom_factor,1.0):
+		var anchor=zoom_anchor()
+		var world_anchor: Vector3=atlas.position+atlas.basis*anchor
+		atlas.rotate_y(angle)
+		atlas.position=world_anchor-atlas.basis*anchor
+	else:
+		atlas.rotate_y(angle)
 
 func update_provenance():
 	if atlas.sex=="female":
-		provenance.text="Modèle féminin schématique · muscles V11/V12 sur homme"
+		provenance.text="Modèle féminin schématique · muscles V11 à V13 sur homme"
 	else:
 		provenance.text=("Sources seules · " if atlas.source_only else "Mode mixte · ")+"BodyParts3D / DBCLS CC BY-SA 2.1 JP"
 

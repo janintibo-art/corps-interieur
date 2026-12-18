@@ -54,6 +54,16 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "related": [
+      "muscle_trapezius_droit",
+      "muscle_trapezius_gauche",
+      "muscle_splenius_capitis_droit",
+      "muscle_splenius_capitis_gauche",
+      "muscle_longus_capitis_droit",
+      "muscle_longus_capitis_gauche",
+      "muscle_semispinalis_capitis_droit",
+      "muscle_semispinalis_capitis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'os occipital forme une partie de la base et de la paroi postérieure du crâne. Le foramen magnum permet notamment le passage de la moelle allongée vers la moelle épinière. Les condyles occipitaux s'articulent avec l'atlas."
   },
@@ -141,6 +151,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "related": [
+      "muscle_splenius_capitis_droit",
+      "muscle_sternocleidomastoid_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -170,6 +184,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "related": [
+      "muscle_splenius_capitis_gauche",
+      "muscle_sternocleidomastoid_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -915,6 +933,14 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_splenius_cervicis_droit",
+      "muscle_splenius_cervicis_gauche",
+      "muscle_levator_scapulae_droit",
+      "muscle_levator_scapulae_gauche",
+      "muscle_longus_colli_droit",
+      "muscle_longus_colli_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'atlas, première vertèbre cervicale, porte le crâne. Il possède des arcs antérieur et postérieur et des masses latérales. Il participe aux mouvements entre la tête et le rachis."
   },
@@ -944,6 +970,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_splenius_cervicis_droit",
+      "muscle_splenius_cervicis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'axis porte un processus odontoïde, autour duquel l'atlas peut tourner. Cette disposition contribue à la rotation de la tête."
   },
@@ -973,6 +1003,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_longus_capitis_droit",
+      "muscle_longus_capitis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1002,6 +1036,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_levator_scapulae_droit",
+      "muscle_levator_scapulae_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1060,6 +1098,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_longus_capitis_droit",
+      "muscle_longus_capitis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1089,6 +1131,18 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_trapezius_droit",
+      "muscle_trapezius_gauche",
+      "muscle_rhomboid_minor_droit",
+      "muscle_rhomboid_minor_gauche",
+      "muscle_splenius_capitis_droit",
+      "muscle_splenius_capitis_gauche",
+      "muscle_longus_colli_droit",
+      "muscle_longus_colli_gauche",
+      "muscle_semispinalis_capitis_droit",
+      "muscle_semispinalis_capitis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1118,6 +1172,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_rhomboid_minor_droit",
+      "muscle_rhomboid_minor_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1176,6 +1234,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_longus_colli_droit",
+      "muscle_longus_colli_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1234,6 +1296,14 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "muscle_rhomboid_major_droit",
+      "muscle_rhomboid_major_gauche",
+      "muscle_longissimus_thoracis_droit",
+      "muscle_longissimus_thoracis_gauche",
+      "muscle_splenius_cervicis_droit",
+      "muscle_splenius_cervicis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1439,7 +1509,11 @@
     "sex": "both",
     "related": [
       "latissimus_droit",
-      "latissimus_gauche"
+      "latissimus_gauche",
+      "muscle_trapezius_droit",
+      "muscle_trapezius_gauche",
+      "muscle_multifidus_droit",
+      "muscle_multifidus_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1474,7 +1548,11 @@
       "latissimus_droit",
       "latissimus_gauche",
       "muscle_psoas_major_droit",
-      "muscle_psoas_major_gauche"
+      "muscle_psoas_major_gauche",
+      "muscle_quadratus_lumborum_droit",
+      "muscle_quadratus_lumborum_gauche",
+      "muscle_longissimus_thoracis_droit",
+      "muscle_longissimus_thoracis_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1573,7 +1651,9 @@
     "sex": "both",
     "related": [
       "muscle_psoas_major_droit",
-      "muscle_psoas_major_gauche"
+      "muscle_psoas_major_gauche",
+      "muscle_quadratus_lumborum_droit",
+      "muscle_quadratus_lumborum_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1606,7 +1686,11 @@
     "sex": "both",
     "related": [
       "muscle_psoas_major_droit",
-      "muscle_psoas_major_gauche"
+      "muscle_psoas_major_gauche",
+      "muscle_multifidus_droit",
+      "muscle_multifidus_gauche",
+      "muscle_iliocostalis_lumborum_droit",
+      "muscle_iliocostalis_lumborum_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1639,7 +1723,9 @@
     "sex": "both",
     "related": [
       "muscle_piriformis_droit",
-      "muscle_piriformis_gauche"
+      "muscle_piriformis_gauche",
+      "muscle_multifidus_droit",
+      "muscle_multifidus_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sacrum est issu de la fusion de vertèbres sacrées. Sa base s'articule avec la cinquième vertèbre lombaire et ses surfaces latérales avec les os coxaux. Les foramens sacrés permettent le passage de structures nerveuses."
@@ -1704,7 +1790,11 @@
       "pectoralis_droit",
       "pectoralis_gauche",
       "rectus_droit",
-      "rectus_gauche"
+      "rectus_gauche",
+      "muscle_subclavius_droit",
+      "muscle_subclavius_gauche",
+      "muscle_sternocleidomastoid_droit",
+      "muscle_sternocleidomastoid_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sternum est formé d'un manubrium supérieur, d'un corps et d'un processus xiphoïde inférieur. Il reçoit en haut les clavicules. Les cartilages costaux antérieurs s'y attachent directement ou indirectement selon le niveau. Il constitue la partie antérieure de la cage thoracique."
@@ -4642,7 +4732,10 @@
     "sex": "both",
     "related": [
       "deltoid_droit",
-      "pectoralis_droit"
+      "pectoralis_droit",
+      "muscle_trapezius_droit",
+      "muscle_subclavius_droit",
+      "muscle_sternocleidomastoid_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La clavicule relie le manubrium du sternum à l'acromion de la scapula. Elle possède une forme courbe et soutient la ceinture scapulaire, maintenant l'épaule à distance du thorax.\nSes deux extrémités constituent des articulations qui accompagnent les mouvements du membre supérieur."
@@ -4676,7 +4769,10 @@
     "sex": "both",
     "related": [
       "deltoid_gauche",
-      "pectoralis_gauche"
+      "pectoralis_gauche",
+      "muscle_trapezius_gauche",
+      "muscle_subclavius_gauche",
+      "muscle_sternocleidomastoid_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La clavicule relie le manubrium du sternum à l'acromion de la scapula. Elle possède une forme courbe et soutient la ceinture scapulaire, maintenant l'épaule à distance du thorax.\nSes deux extrémités constituent des articulations qui accompagnent les mouvements du membre supérieur."
@@ -4719,7 +4815,13 @@
       "muscle_teres_minor_droit",
       "muscle_teres_major_droit",
       "muscle_subscapularis_droit",
-      "muscle_coracobrachialis_droit"
+      "muscle_coracobrachialis_droit",
+      "muscle_trapezius_droit",
+      "muscle_rhomboid_major_droit",
+      "muscle_rhomboid_minor_droit",
+      "muscle_serratus_anterior_droit",
+      "muscle_pectoralis_minor_droit",
+      "muscle_levator_scapulae_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."
@@ -4762,7 +4864,13 @@
       "muscle_teres_minor_gauche",
       "muscle_teres_major_gauche",
       "muscle_subscapularis_gauche",
-      "muscle_coracobrachialis_gauche"
+      "muscle_coracobrachialis_gauche",
+      "muscle_trapezius_gauche",
+      "muscle_rhomboid_major_gauche",
+      "muscle_rhomboid_minor_gauche",
+      "muscle_serratus_anterior_gauche",
+      "muscle_pectoralis_minor_gauche",
+      "muscle_levator_scapulae_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."
@@ -5398,7 +5506,12 @@
       "muscle_adductor_brevis_droit",
       "muscle_adductor_longus_droit",
       "muscle_adductor_magnus_droit",
-      "muscle_gracilis_droit"
+      "muscle_gracilis_droit",
+      "muscle_external_oblique_droit",
+      "muscle_internal_oblique_droit",
+      "muscle_transversus_abdominis_droit",
+      "muscle_quadratus_lumborum_droit",
+      "muscle_iliocostalis_lumborum_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'os coxal comprend l'ilion, l'ischion et le pubis ; ils fusionnent autour de l'acétabulum, qui reçoit la tête fémorale.\nIl s'articule en arrière avec le sacrum et en avant avec son homologue au niveau de la symphyse pubienne. Le bassin protège et soutient les viscères pelviens."
@@ -5464,7 +5577,12 @@
       "muscle_adductor_brevis_gauche",
       "muscle_adductor_longus_gauche",
       "muscle_adductor_magnus_gauche",
-      "muscle_gracilis_gauche"
+      "muscle_gracilis_gauche",
+      "muscle_external_oblique_gauche",
+      "muscle_internal_oblique_gauche",
+      "muscle_transversus_abdominis_gauche",
+      "muscle_quadratus_lumborum_gauche",
+      "muscle_iliocostalis_lumborum_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'os coxal comprend l'ilion, l'ischion et le pubis ; ils fusionnent autour de l'acétabulum, qui reçoit la tête fémorale.\nIl s'articule en arrière avec le sacrum et en avant avec son homologue au niveau de la symphyse pubienne. Le bassin protège et soutient les viscères pelviens."
@@ -9591,8 +9709,10 @@
       "clavicle_droit",
       "humerus_droit",
       "sternum",
-      "deltoid_droit"
+      "deltoid_droit",
+      "muscle_pectoralis_minor_droit"
     ],
+    "muscle_zone": "chest",
     "review_status": "introduction_non_validee",
     "detail": "Ce muscle superficiel couvre la partie antérieure du thorax. Ses fibres convergent vers l'humérus et contribuent à l'adduction et à la rotation médiale du bras."
   },
@@ -9630,8 +9750,10 @@
       "clavicle_gauche",
       "humerus_gauche",
       "sternum",
-      "deltoid_gauche"
+      "deltoid_gauche",
+      "muscle_pectoralis_minor_gauche"
     ],
+    "muscle_zone": "chest",
     "review_status": "introduction_non_validee",
     "detail": "Ce muscle superficiel couvre la partie antérieure du thorax. Ses fibres convergent vers l'humérus et contribuent à l'adduction et à la rotation médiale du bras."
   },
@@ -9667,8 +9789,11 @@
     "mesh_notes": "Maillage de la portion du muscle représentée dans la source ; tendons et fascias ne sont pas séparés.",
     "related": [
       "pelvis_droit",
-      "sternum"
+      "sternum",
+      "muscle_external_oblique_droit",
+      "muscle_transversus_abdominis_droit"
     ],
+    "muscle_zone": "abdomen",
     "review_status": "introduction_non_validee",
     "detail": "Long muscle pair de la paroi abdominale antérieure, entre le pubis et la région du sternum et des cartilages costaux. Les intersections tendineuses segmentent son aspect. Il participe à la flexion du tronc et à la tension de la paroi."
   },
@@ -9704,8 +9829,11 @@
     "mesh_notes": "Maillage de la portion du muscle représentée dans la source ; tendons et fascias ne sont pas séparés.",
     "related": [
       "pelvis_gauche",
-      "sternum"
+      "sternum",
+      "muscle_external_oblique_gauche",
+      "muscle_transversus_abdominis_gauche"
     ],
+    "muscle_zone": "abdomen",
     "review_status": "introduction_non_validee",
     "detail": "Long muscle pair de la paroi abdominale antérieure, entre le pubis et la région du sternum et des cartilages costaux. Les intersections tendineuses segmentent son aspect. Il participe à la flexion du tronc et à la tension de la paroi."
   },
@@ -10001,6 +10129,7 @@
       "l1",
       "muscle_teres_major_droit"
     ],
+    "muscle_zone": "back",
     "review_status": "introduction_non_validee",
     "detail": "Large muscle du dos dont les fibres convergent vers l'humérus. L'extension, l'adduction et la rotation médiale du bras font partie de ses actions."
   },
@@ -10042,6 +10171,7 @@
       "l1",
       "muscle_teres_major_gauche"
     ],
+    "muscle_zone": "back",
     "review_status": "introduction_non_validee",
     "detail": "Large muscle du dos dont les fibres convergent vers l'humérus. L'extension, l'adduction et la rotation médiale du bras font partie de ses actions."
   },
@@ -15396,7 +15526,8 @@
       "l3",
       "l4",
       "l5",
-      "femur_droit"
+      "femur_droit",
+      "muscle_quadratus_lumborum_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle long s'étendant des vertèbres lombaires vers le petit trochanter ; associé à l'iliaque."
@@ -15425,7 +15556,8 @@
       "l3",
       "l4",
       "l5",
-      "femur_gauche"
+      "femur_gauche",
+      "muscle_quadratus_lumborum_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle long s'étendant des vertèbres lombaires vers le petit trochanter ; associé à l'iliaque."
@@ -17705,5 +17837,1027 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle du 5e rayon du pied, représenté séparément dans la source."
+  },
+  {
+    "id": "muscle_trapezius_droit",
+    "name": "Trapèze · droit",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Surface postérieure du cou et du haut du dos · côté droit",
+    "function": "Mobilise et stabilise la scapula ; ses portions agissent différemment.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Trapèze trapezius ascending part of right trapezius transverse part of right trapezius descending part of right trapezius",
+    "mesh_notes": "Assemblage des composants disponibles ; les portions ne sont pas sélectionnables séparément.",
+    "related": [
+      "occipital",
+      "scapula_droit",
+      "clavicle_droit",
+      "c7",
+      "t12"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les portions ascendante, transverse et descendante sont réunies dans le maillage."
+  },
+  {
+    "id": "muscle_trapezius_gauche",
+    "name": "Trapèze · gauche",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Surface postérieure du cou et du haut du dos · côté gauche",
+    "function": "Mobilise et stabilise la scapula ; ses portions agissent différemment.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Trapèze trapezius ascending part of left trapezius transverse part of left trapezius descending part of left trapezius",
+    "mesh_notes": "Assemblage des composants disponibles ; les portions ne sont pas sélectionnables séparément.",
+    "related": [
+      "occipital",
+      "scapula_gauche",
+      "clavicle_gauche",
+      "c7",
+      "t12"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les portions ascendante, transverse et descendante sont réunies dans le maillage."
+  },
+  {
+    "id": "muscle_rhomboid_major_droit",
+    "name": "Grand rhomboïde · droit",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Sous le trapèze, entre rachis thoracique et bord médial de la scapula · côté droit",
+    "function": "Rétraction et stabilisation de la scapula.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Grand rhomboïde rhomboid major right rhomboid major",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "t5",
+      "scapula_droit",
+      "muscle_rhomboid_minor_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle plat, en profondeur du trapèze."
+  },
+  {
+    "id": "muscle_rhomboid_major_gauche",
+    "name": "Grand rhomboïde · gauche",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Sous le trapèze, entre rachis thoracique et bord médial de la scapula · côté gauche",
+    "function": "Rétraction et stabilisation de la scapula.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Grand rhomboïde rhomboid major left rhomboid major",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "t5",
+      "scapula_gauche",
+      "muscle_rhomboid_minor_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle plat, en profondeur du trapèze."
+  },
+  {
+    "id": "muscle_rhomboid_minor_droit",
+    "name": "Petit rhomboïde · droit",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Entre la région cervicothoracique et le bord médial de la scapula · côté droit",
+    "function": "Participe à la rétraction et à la stabilisation scapulaire.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Petit rhomboïde rhomboid minor right rhomboid minor",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_rhomboid_major_droit",
+      "c7",
+      "t1",
+      "scapula_droit",
+      "muscle_levator_scapulae_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Situé au-dessus du grand rhomboïde."
+  },
+  {
+    "id": "muscle_rhomboid_minor_gauche",
+    "name": "Petit rhomboïde · gauche",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Entre la région cervicothoracique et le bord médial de la scapula · côté gauche",
+    "function": "Participe à la rétraction et à la stabilisation scapulaire.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Petit rhomboïde rhomboid minor left rhomboid minor",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_rhomboid_major_gauche",
+      "c7",
+      "t1",
+      "scapula_gauche",
+      "muscle_levator_scapulae_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Situé au-dessus du grand rhomboïde."
+  },
+  {
+    "id": "muscle_serratus_anterior_droit",
+    "name": "Dentelé antérieur · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Paroi latérale du thorax, sous la scapula · côté droit",
+    "function": "Protraction de la scapula, rotation vers le haut et maintien contre le thorax.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "aliases": "Dentelé antérieur serratus anterior right serratus anterior",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "scapula_droit",
+      "muscle_pectoralis_minor_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ses faisceaux costaux forment une série de digitations."
+  },
+  {
+    "id": "muscle_serratus_anterior_gauche",
+    "name": "Dentelé antérieur · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Paroi latérale du thorax, sous la scapula · côté gauche",
+    "function": "Protraction de la scapula, rotation vers le haut et maintien contre le thorax.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "aliases": "Dentelé antérieur serratus anterior left serratus anterior",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "scapula_gauche",
+      "muscle_pectoralis_minor_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ses faisceaux costaux forment une série de digitations."
+  },
+  {
+    "id": "muscle_pectoralis_minor_droit",
+    "name": "Petit pectoral · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Sous le grand pectoral, entre côtes et processus coracoïde · côté droit",
+    "function": "Stabilise et attire la scapula en avant et vers le bas.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "aliases": "Petit pectoral pectoralis minor right pectoralis minor",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_serratus_anterior_droit",
+      "scapula_droit",
+      "pectoralis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle triangulaire profond de la région pectorale."
+  },
+  {
+    "id": "muscle_pectoralis_minor_gauche",
+    "name": "Petit pectoral · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Sous le grand pectoral, entre côtes et processus coracoïde · côté gauche",
+    "function": "Stabilise et attire la scapula en avant et vers le bas.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "aliases": "Petit pectoral pectoralis minor left pectoralis minor",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_serratus_anterior_gauche",
+      "scapula_gauche",
+      "pectoralis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle triangulaire profond de la région pectorale."
+  },
+  {
+    "id": "muscle_subclavius_droit",
+    "name": "Subclavier · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Sous la clavicule, près de la première côte · côté droit",
+    "function": "Participe au maintien et à l'abaissement de la clavicule.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "aliases": "Subclavier subclavius right subclavius",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "clavicle_droit",
+      "sternum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Petit muscle allongé de la région sous-claviculaire."
+  },
+  {
+    "id": "muscle_subclavius_gauche",
+    "name": "Subclavier · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Sous la clavicule, près de la première côte · côté gauche",
+    "function": "Participe au maintien et à l'abaissement de la clavicule.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "aliases": "Subclavier subclavius left subclavius",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "clavicle_gauche",
+      "sternum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Petit muscle allongé de la région sous-claviculaire."
+  },
+  {
+    "id": "muscle_external_oblique_droit",
+    "name": "Oblique externe de l’abdomen · droit",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Couche superficielle de la paroi abdominale latérale · côté droit",
+    "function": "Participe à la flexion, à la rotation opposée du tronc et à la compression abdominale.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Oblique externe de l’abdomen external oblique right external oblique",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "pelvis_droit",
+      "rectus_droit",
+      "muscle_internal_oblique_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les fibres descendent obliquement vers la partie médiale de la paroi."
+  },
+  {
+    "id": "muscle_external_oblique_gauche",
+    "name": "Oblique externe de l’abdomen · gauche",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Couche superficielle de la paroi abdominale latérale · côté gauche",
+    "function": "Participe à la flexion, à la rotation opposée du tronc et à la compression abdominale.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Oblique externe de l’abdomen external oblique left external oblique",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "pelvis_gauche",
+      "rectus_gauche",
+      "muscle_internal_oblique_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les fibres descendent obliquement vers la partie médiale de la paroi."
+  },
+  {
+    "id": "muscle_internal_oblique_droit",
+    "name": "Oblique interne de l’abdomen · droit",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Sous l’oblique externe, paroi abdominale latérale · côté droit",
+    "function": "Participe à la flexion, à la rotation du même côté et à la compression abdominale.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Oblique interne de l’abdomen internal oblique right internal oblique",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_external_oblique_droit",
+      "pelvis_droit",
+      "muscle_transversus_abdominis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Couche intermédiaire aux fibres orientées différemment de celles de l’oblique externe."
+  },
+  {
+    "id": "muscle_internal_oblique_gauche",
+    "name": "Oblique interne de l’abdomen · gauche",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Sous l’oblique externe, paroi abdominale latérale · côté gauche",
+    "function": "Participe à la flexion, à la rotation du même côté et à la compression abdominale.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Oblique interne de l’abdomen internal oblique left internal oblique",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_external_oblique_gauche",
+      "pelvis_gauche",
+      "muscle_transversus_abdominis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Couche intermédiaire aux fibres orientées différemment de celles de l’oblique externe."
+  },
+  {
+    "id": "muscle_transversus_abdominis_droit",
+    "name": "Transverse de l’abdomen · droit",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Couche profonde de la paroi abdominale antérolatérale · côté droit",
+    "function": "Comprime le contenu abdominal et participe à la stabilité du tronc.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Transverse de l’abdomen transversus abdominis right transversus abdominis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_internal_oblique_droit",
+      "pelvis_droit",
+      "rectus_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Fibres majoritairement transversales ; les aponévroses ne sont pas séparées ici."
+  },
+  {
+    "id": "muscle_transversus_abdominis_gauche",
+    "name": "Transverse de l’abdomen · gauche",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Couche profonde de la paroi abdominale antérolatérale · côté gauche",
+    "function": "Comprime le contenu abdominal et participe à la stabilité du tronc.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Transverse de l’abdomen transversus abdominis left transversus abdominis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_internal_oblique_gauche",
+      "pelvis_gauche",
+      "rectus_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Fibres majoritairement transversales ; les aponévroses ne sont pas séparées ici."
+  },
+  {
+    "id": "muscle_quadratus_lumborum_droit",
+    "name": "Carré des lombes · droit",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Paroi postérieure de l’abdomen entre le bassin et la douzième côte · côté droit",
+    "function": "Inclinaison latérale du tronc et stabilisation lombaire.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Carré des lombes quadratus lumborum right quadratus lumborum",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "pelvis_droit",
+      "l1",
+      "l4",
+      "muscle_psoas_major_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle profond proche des processus transverses lombaires."
+  },
+  {
+    "id": "muscle_quadratus_lumborum_gauche",
+    "name": "Carré des lombes · gauche",
+    "system": "muscles",
+    "region": "Paroi abdominale",
+    "location": "Paroi postérieure de l’abdomen entre le bassin et la douzième côte · côté gauche",
+    "function": "Inclinaison latérale du tronc et stabilisation lombaire.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "aliases": "Carré des lombes quadratus lumborum left quadratus lumborum",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "pelvis_gauche",
+      "l1",
+      "l4",
+      "muscle_psoas_major_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle profond proche des processus transverses lombaires."
+  },
+  {
+    "id": "muscle_multifidus_droit",
+    "name": "Multifide · droit",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "En profondeur des muscles du dos, le long du rachis · côté droit",
+    "function": "Stabilise les segments vertébraux et contribue à l’extension et à la rotation.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Multifide multifidus right multifidus",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "sacrum",
+      "l5",
+      "t12",
+      "muscle_longissimus_thoracis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Groupe de faisceaux courts reliant plusieurs étages vertébraux."
+  },
+  {
+    "id": "muscle_multifidus_gauche",
+    "name": "Multifide · gauche",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "En profondeur des muscles du dos, le long du rachis · côté gauche",
+    "function": "Stabilise les segments vertébraux et contribue à l’extension et à la rotation.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Multifide multifidus left multifidus",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "sacrum",
+      "l5",
+      "t12",
+      "muscle_longissimus_thoracis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Groupe de faisceaux courts reliant plusieurs étages vertébraux."
+  },
+  {
+    "id": "muscle_longissimus_thoracis_droit",
+    "name": "Longissimus du thorax · droit",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Région dorsolombaire, colonne intermédiaire des érecteurs du rachis · côté droit",
+    "function": "Extension et inclinaison latérale du rachis.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Longissimus du thorax longissimus thoracis right longissimus thoracis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_multifidus_droit",
+      "t5",
+      "l1",
+      "muscle_iliocostalis_lumborum_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Portion thoracique du longissimus, proche des côtes et des vertèbres."
+  },
+  {
+    "id": "muscle_longissimus_thoracis_gauche",
+    "name": "Longissimus du thorax · gauche",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Région dorsolombaire, colonne intermédiaire des érecteurs du rachis · côté gauche",
+    "function": "Extension et inclinaison latérale du rachis.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Longissimus du thorax longissimus thoracis left longissimus thoracis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_multifidus_gauche",
+      "t5",
+      "l1",
+      "muscle_iliocostalis_lumborum_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Portion thoracique du longissimus, proche des côtes et des vertèbres."
+  },
+  {
+    "id": "muscle_iliocostalis_lumborum_droit",
+    "name": "Ilio-costal des lombes · droit",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Colonne latérale des érecteurs du rachis, région dorsolombaire · côté droit",
+    "function": "Extension et inclinaison latérale du rachis.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Ilio-costal des lombes iliocostalis lumborum right iliocostalis lumborum",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_longissimus_thoracis_droit",
+      "pelvis_droit",
+      "l5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Portion lombaire de l’ilio-costal, près de la crête iliaque et des côtes inférieures."
+  },
+  {
+    "id": "muscle_iliocostalis_lumborum_gauche",
+    "name": "Ilio-costal des lombes · gauche",
+    "system": "muscles",
+    "region": "Dos",
+    "location": "Colonne latérale des érecteurs du rachis, région dorsolombaire · côté gauche",
+    "function": "Extension et inclinaison latérale du rachis.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "back",
+    "aliases": "Ilio-costal des lombes iliocostalis lumborum left iliocostalis lumborum",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_longissimus_thoracis_gauche",
+      "pelvis_gauche",
+      "l5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Portion lombaire de l’ilio-costal, près de la crête iliaque et des côtes inférieures."
+  },
+  {
+    "id": "muscle_splenius_capitis_droit",
+    "name": "Splénius de la tête · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Nuque, sous le trapèze · côté droit",
+    "function": "Extension de la tête, rotation et inclinaison du même côté.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Splénius de la tête splenius capitis right splenius capitis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "occipital",
+      "temporal_droit",
+      "c7",
+      "muscle_splenius_cervicis_droit",
+      "muscle_semispinalis_capitis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Faisceaux obliques vers la région mastoïdienne et occipitale."
+  },
+  {
+    "id": "muscle_splenius_capitis_gauche",
+    "name": "Splénius de la tête · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Nuque, sous le trapèze · côté gauche",
+    "function": "Extension de la tête, rotation et inclinaison du même côté.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Splénius de la tête splenius capitis left splenius capitis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "occipital",
+      "temporal_gauche",
+      "c7",
+      "muscle_splenius_cervicis_gauche",
+      "muscle_semispinalis_capitis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Faisceaux obliques vers la région mastoïdienne et occipitale."
+  },
+  {
+    "id": "muscle_splenius_cervicis_droit",
+    "name": "Splénius du cou · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Région postérieure du cou, sous le splénius de la tête · côté droit",
+    "function": "Extension, rotation et inclinaison cervicales.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Splénius du cou splenius cervicis right splenius cervicis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_splenius_capitis_droit",
+      "c1",
+      "c2",
+      "t5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Faisceaux vers les vertèbres cervicales supérieures."
+  },
+  {
+    "id": "muscle_splenius_cervicis_gauche",
+    "name": "Splénius du cou · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Région postérieure du cou, sous le splénius de la tête · côté gauche",
+    "function": "Extension, rotation et inclinaison cervicales.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Splénius du cou splenius cervicis left splenius cervicis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "muscle_splenius_capitis_gauche",
+      "c1",
+      "c2",
+      "t5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Faisceaux vers les vertèbres cervicales supérieures."
+  },
+  {
+    "id": "muscle_sternocleidomastoid_droit",
+    "name": "Sterno-cléido-mastoïdien · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Face antérolatérale du cou · côté droit",
+    "function": "Incline la tête du même côté et la fait tourner vers le côté opposé.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Sterno-cléido-mastoïdien sternocleidomastoid right sternocleidomastoid",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "sternum",
+      "clavicle_droit",
+      "temporal_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Relie sternum et clavicule à la région mastoïdienne."
+  },
+  {
+    "id": "muscle_sternocleidomastoid_gauche",
+    "name": "Sterno-cléido-mastoïdien · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Face antérolatérale du cou · côté gauche",
+    "function": "Incline la tête du même côté et la fait tourner vers le côté opposé.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Sterno-cléido-mastoïdien sternocleidomastoid left sternocleidomastoid",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "sternum",
+      "clavicle_gauche",
+      "temporal_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Relie sternum et clavicule à la région mastoïdienne."
+  },
+  {
+    "id": "muscle_levator_scapulae_droit",
+    "name": "Élévateur de la scapula · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Du cou supérieur au bord médial supérieur de la scapula · côté droit",
+    "function": "Élève la scapula et contribue à sa rotation vers le bas.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Élévateur de la scapula levator scapulae right levator scapulae",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "c1",
+      "c4",
+      "scapula_droit",
+      "muscle_rhomboid_minor_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle allongé reliant cervicales et scapula."
+  },
+  {
+    "id": "muscle_levator_scapulae_gauche",
+    "name": "Élévateur de la scapula · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Du cou supérieur au bord médial supérieur de la scapula · côté gauche",
+    "function": "Élève la scapula et contribue à sa rotation vers le bas.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Élévateur de la scapula levator scapulae left levator scapulae",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "c1",
+      "c4",
+      "scapula_gauche",
+      "muscle_rhomboid_minor_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle allongé reliant cervicales et scapula."
+  },
+  {
+    "id": "muscle_longus_capitis_droit",
+    "name": "Long de la tête · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Plan prévertébral profond, devant le rachis cervical · côté droit",
+    "function": "Contribue à la flexion de la tête.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Long de la tête longus capitis right longus capitis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "occipital",
+      "c3",
+      "c6",
+      "muscle_longus_colli_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle de la région cervicale profonde rejoignant la base du crâne."
+  },
+  {
+    "id": "muscle_longus_capitis_gauche",
+    "name": "Long de la tête · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Plan prévertébral profond, devant le rachis cervical · côté gauche",
+    "function": "Contribue à la flexion de la tête.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Long de la tête longus capitis left longus capitis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "occipital",
+      "c3",
+      "c6",
+      "muscle_longus_colli_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Muscle de la région cervicale profonde rejoignant la base du crâne."
+  },
+  {
+    "id": "muscle_longus_colli_droit",
+    "name": "Long du cou · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Plan prévertébral, en avant des vertèbres cervicales et thoraciques supérieures · côté droit",
+    "function": "Flexion et stabilisation cervicales.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Long du cou longus colli superior oblique part of right longus colli vertical intermediate part of right longus colli inferior oblique part of right longus colli",
+    "mesh_notes": "Assemblage des composants disponibles ; les portions ne sont pas sélectionnables séparément.",
+    "related": [
+      "muscle_longus_capitis_droit",
+      "c1",
+      "c7",
+      "t3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les portions obliques supérieure et inférieure et la portion verticale sont assemblées."
+  },
+  {
+    "id": "muscle_longus_colli_gauche",
+    "name": "Long du cou · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Plan prévertébral, en avant des vertèbres cervicales et thoraciques supérieures · côté gauche",
+    "function": "Flexion et stabilisation cervicales.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Long du cou longus colli superior oblique part of left longus colli vertical intermediate part of left longus colli inferior oblique part of left longus colli",
+    "mesh_notes": "Assemblage des composants disponibles ; les portions ne sont pas sélectionnables séparément.",
+    "related": [
+      "muscle_longus_capitis_gauche",
+      "c1",
+      "c7",
+      "t3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les portions obliques supérieure et inférieure et la portion verticale sont assemblées."
+  },
+  {
+    "id": "muscle_semispinalis_capitis_droit",
+    "name": "Semi-épineux de la tête · droit",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Nuque profonde, sous le splénius · côté droit",
+    "function": "Extension de la tête et contribution à la rotation opposée.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Semi-épineux de la tête semispinalis capitis right semispinalis capitis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "occipital",
+      "c7",
+      "muscle_splenius_capitis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Faisceaux longs vers l’os occipital."
+  },
+  {
+    "id": "muscle_semispinalis_capitis_gauche",
+    "name": "Semi-épineux de la tête · gauche",
+    "system": "muscles",
+    "region": "Cou musculaire",
+    "location": "Nuque profonde, sous le splénius · côté gauche",
+    "function": "Extension de la tête et contribution à la rotation opposée.",
+    "structure": "Muscle strié squelettique ou groupe de muscles.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "sex": "both",
+    "source_required": true,
+    "muscle_region": "trunk",
+    "muscle_zone": "neck",
+    "aliases": "Semi-épineux de la tête semispinalis capitis left semispinalis capitis",
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D ; les tendons ne sont pas isolés.",
+    "related": [
+      "occipital",
+      "c7",
+      "muscle_splenius_capitis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Faisceaux longs vers l’os occipital."
   }
 ]
