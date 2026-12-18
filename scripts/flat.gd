@@ -50,6 +50,11 @@ var quiz_score := 0
 var quiz_snapshot: Dictionary = {}
 var library_controls: Array[Control] = []
 var blocked_controls: Array[Control] = []
+var slice_bar: HBoxContainer
+var slice_menu: OptionButton
+var slice_slider: HSlider
+var slice_invert: Button
+var slice_value: Label
 
 
 func style(bg: Color, border: Color, r: int = 12) -> StyleBoxFlat:
@@ -130,7 +135,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V8",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V9",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -193,6 +198,7 @@ func _ready():
 	bar.add_child(button("Face",func(): yaw=0; pitch=0; camera_update()))
 	bar.add_child(button("Dos",func(): yaw=PI; pitch=0; camera_update()))
 	bar.add_child(button("Profil",func(): yaw=PI/2; pitch=0; camera_update()))
+	build_slice_bar(mid)
 	view = SubViewportContainer.new()
 	view.stretch = true
 	view.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -209,6 +215,7 @@ func _ready():
 	setup_lights(scene)
 	atlas = Model.new()
 	scene.add_child(atlas)
+	sync_slice_controls()
 	cam = Camera3D.new()
 	cam.fov = 44
 	cam.near = 0.005
@@ -289,6 +296,59 @@ func _ready():
 	populate()
 	clear_detail()
 	if startup_notice != "": status.text=startup_notice
+
+func build_slice_bar(parent: VBoxContainer):
+	slice_bar=HBoxContainer.new()
+	slice_bar.add_theme_constant_override("separation",6)
+	parent.add_child(slice_bar)
+	blocked_controls.append(slice_bar)
+	slice_menu=OptionButton.new()
+	for name_value in Model.SLICE_LABELS: slice_menu.add_item(name_value)
+	slice_menu.tooltip_text="Sagittale : gauche/droite · Frontale : avant/arrière · Transversale : haut/bas."
+	slice_menu.item_selected.connect(func(i): set_slice_mode(i))
+	slice_bar.add_child(slice_menu)
+	slice_slider=HSlider.new()
+	slice_slider.min_value=0
+	slice_slider.max_value=100
+	slice_slider.step=1
+	slice_slider.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	slice_slider.custom_minimum_size.x=65
+	slice_slider.tooltip_text="Déplacer le plan dans les structures visibles."
+	slice_slider.value_changed.connect(func(value): set_slice_fraction(value/100.0))
+	slice_bar.add_child(slice_slider)
+	slice_value=label("50 %",13,Color("#91c9c4"))
+	slice_value.custom_minimum_size.x=46
+	slice_bar.add_child(slice_value)
+	slice_invert=button("Inverser",func(): set_slice_side(slice_invert.button_pressed))
+	slice_invert.toggle_mode=true
+	slice_invert.tooltip_text="Conserver l’autre côté du plan."
+	slice_bar.add_child(slice_invert)
+
+func set_slice_mode(mode: int):
+	if not is_instance_valid(atlas): return
+	atlas.set_slice(mode,atlas.slice_fraction,atlas.slice_reverse)
+	sync_slice_controls()
+	if mode!=0: status.text="Coupe géométrique · surfaces ouvertes (sans tissu de section)"
+	else: status.text="Corps non découpé"
+
+func set_slice_fraction(fraction: float):
+	if not is_instance_valid(atlas): return
+	atlas.set_slice(atlas.slice_mode,fraction,atlas.slice_reverse)
+	sync_slice_controls()
+
+func set_slice_side(reversed: bool):
+	if not is_instance_valid(atlas): return
+	atlas.set_slice(atlas.slice_mode,atlas.slice_fraction,reversed)
+	sync_slice_controls()
+
+func sync_slice_controls():
+	slice_menu.select(atlas.slice_mode)
+	slice_slider.set_value_no_signal(atlas.slice_fraction*100.0)
+	slice_slider.editable=atlas.slice_mode!=0
+	slice_invert.disabled=atlas.slice_mode==0
+	slice_invert.set_pressed_no_signal(atlas.slice_reverse)
+	slice_value.text=str(roundi(atlas.slice_fraction*100.0))+" %"
+	update_source_status()
 
 func setup_lights(scene: Node3D):
 	var env = WorldEnvironment.new()
@@ -383,6 +443,7 @@ func update_source_status():
 		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
 	else:
 		source_status.text="Modèle féminin schématique : maillages anatomiques féminins à intégrer."
+	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
 
@@ -401,6 +462,8 @@ func sync_layers():
 	update_source_status()
 
 func switch_sex(s: String):
+	atlas.set_slice(0)
+	sync_slice_controls()
 	atlas.set_sex(s)
 	populate()
 	clear_detail()
@@ -470,6 +533,8 @@ func reset_camera():
 	camera_update()
 
 func reset_view():
+	atlas.set_slice(0)
+	sync_slice_controls()
 	phase=0
 	atlas.selected=""
 	atlas.set_source_only(false)
@@ -567,8 +632,10 @@ func start_quiz():
 		pop.close_requested.connect(pop.queue_free)
 		pop.popup_centered()
 		return
-	quiz_snapshot={"selected":atlas.selected,"isolated":atlas.isolated,"region":atlas.region_filter,"enabled":atlas.enabled.duplicate(),"hidden":atlas.hidden.duplicate(),"source_only":atlas.source_only,"body_target":body_target,"distance":distance,"yaw":yaw,"pitch":pitch}
+	quiz_snapshot={"selected":atlas.selected,"isolated":atlas.isolated,"region":atlas.region_filter,"enabled":atlas.enabled.duplicate(),"hidden":atlas.hidden.duplicate(),"source_only":atlas.source_only,"body_target":body_target,"distance":distance,"yaw":yaw,"pitch":pitch,"slice_mode":atlas.slice_mode,"slice_fraction":atlas.slice_fraction,"slice_reverse":atlas.slice_reverse}
 	quiz_questions=bank
+	atlas.set_slice(0)
+	sync_slice_controls()
 	quiz_index=0
 	quiz_score=0
 	quiz_active=true
@@ -653,7 +720,9 @@ func stop_quiz():
 	atlas.enabled=quiz_snapshot.enabled
 	atlas.hidden=quiz_snapshot.hidden
 	atlas.source_only=quiz_snapshot.source_only
+	atlas.set_slice(quiz_snapshot.slice_mode,quiz_snapshot.slice_fraction,quiz_snapshot.slice_reverse)
 	atlas.refresh()
+	sync_slice_controls()
 	body_target=quiz_snapshot.body_target
 	distance=quiz_snapshot.distance
 	yaw=quiz_snapshot.yaw

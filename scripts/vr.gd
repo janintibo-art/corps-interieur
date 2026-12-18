@@ -7,6 +7,7 @@ var left: XRController3D
 var info: Label3D
 var model_title: Label3D
 var provenance: Label3D
+var slice_info: Label3D
 var phase: int = 0
 var queued_controllers: Array[XRController3D] = []
 var page_index = 0
@@ -56,6 +57,11 @@ func _ready():
 	for row in [["Couche suivante","peel"],["Organes","organs"],["Squelette","bones"],["Homme / Femme","sex"],["Isoler","isolate"],["Masquer","hide"],["Tourner ←","rotate_l"],["Tourner →","rotate_r"],["Restaurer","reset"],["Zoom / retour","zoom"],["3D source seule","source_only"],["Région suivante","region"]]:
 		var i=["peel","organs","bones","sex","isolate","hide","rotate_l","rotate_r","reset","zoom","source_only","region"].find(row[1])
 		make_button(Vector3(-.72,1.84-i*.15,-1.66),row[0],row[1])
+	slice_info=make_label(Vector3(-1.22,1.93,-1.66),"Sans coupe",18,Color("#9be7dc"))
+	slice_info.pixel_size=.0022
+	for row in [["Coupe / axe","slice_axis"],["Plan −","slice_minus"],["Plan +","slice_plus"],["Inverser","slice_flip"],["Sans coupe","slice_clear"]]:
+		var i=["slice_axis","slice_minus","slice_plus","slice_flip","slice_clear"].find(row[1])
+		make_button(Vector3(-1.22,1.66-i*.15,-1.66),row[0],row[1])
 	make_button(Vector3(.78,.68,-1.72),"Fiche +","detail")
 	make_button(Vector3(.78,.53,-1.72),"Précédent","previous")
 	make_button(Vector3(.78,.38,-1.72),"Suivant","next")
@@ -121,8 +127,12 @@ func activate(controller: XRController3D):
 	if not controller.get_is_active(): return
 	var from=controller.global_position
 	var to=from-controller.global_transform.basis.z*5.0
-	var q=PhysicsRayQueryParameters3D.create(from,to,3)
-	var hit=get_world_3d().direct_space_state.intersect_ray(q)
+	var q=PhysicsRayQueryParameters3D.create(from,to,2)
+	var panel_hit: Dictionary=get_world_3d().direct_space_state.intersect_ray(q)
+	var part_hit: Dictionary=atlas.pick_hit(from,to)
+	var hit: Dictionary=panel_hit
+	if not part_hit.is_empty() and (panel_hit.is_empty() or from.distance_squared_to(part_hit.position)<from.distance_squared_to(panel_hit.position)):
+		hit=part_hit
 	if hit.has("collider"):
 		var c=hit.collider
 		if c.has_meta("command"): command(str(c.get_meta("command")))
@@ -220,7 +230,7 @@ func command(cmd: String):
 				3: atlas.show_preset(["skeleton"])
 		"organs": atlas.show_preset(["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"])
 		"bones": atlas.show_preset(["skeleton"])
-		"sex": atlas.set_sex("female" if atlas.sex=="male" else "male"); info_pages.clear(); info.text="Modèle "+("femme" if atlas.sex=="female" else "homme"); update_provenance()
+		"sex": atlas.set_slice(0); atlas.set_sex("female" if atlas.sex=="male" else "male"); info_pages.clear(); info.text="Modèle "+("femme" if atlas.sex=="female" else "homme"); update_provenance()
 		"isolate": atlas.isolate()
 		"hide": atlas.hide_selected()
 		"rotate_l": rotate_model(deg_to_rad(30))
@@ -246,7 +256,18 @@ func command(cmd: String):
 			info_pages.clear()
 			info.text=Model.REGIONS[next_key]+"\n\nPointez une structure ou utilisez Précédent / Suivant."
 		"zoom": zoom_selected()
-		"reset": atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
+		"slice_axis":
+			var next_axis: int=(atlas.slice_mode+1)%4
+			atlas.set_slice(next_axis,atlas.slice_fraction,atlas.slice_reverse)
+		"slice_minus":
+			if atlas.slice_mode!=0: atlas.set_slice(atlas.slice_mode,atlas.slice_fraction-0.1,atlas.slice_reverse)
+		"slice_plus":
+			if atlas.slice_mode!=0: atlas.set_slice(atlas.slice_mode,atlas.slice_fraction+0.1,atlas.slice_reverse)
+		"slice_flip":
+			if atlas.slice_mode!=0: atlas.set_slice(atlas.slice_mode,atlas.slice_fraction,not atlas.slice_reverse)
+		"slice_clear": atlas.set_slice(0)
+		"reset": atlas.set_slice(0); atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
+	if is_instance_valid(slice_info): slice_info.text=atlas.slice_caption().replace(" · ","\n")
 
 func rotate_model(angle: float):
 	atlas.rotate_y(angle)

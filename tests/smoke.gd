@@ -140,6 +140,50 @@ func run_test():
 	check(not atlas.groups.heart.visible,"masquer")
 	atlas.show_preset(["skeleton"])
 	check(atlas.hidden.is_empty() and atlas.groups.femur_droit.visible,"restaurer / squelette")
+	# V9: clipping plane in anatomical coordinates, selection and reversible materials.
+	flat.preset(["skeleton"])
+	flat.select_part("femur_droit",true)
+	atlas.isolate()
+	var cut_b: AABB=atlas.bounds_of("femur_droit")
+	flat.set_slice_mode(3)
+	flat.set_slice_fraction(.5)
+	check(atlas.slice_normal==Vector3.UP and is_equal_approx(atlas.slice_offset,cut_b.get_center().y),"coupe transversale centrée sur la structure visible")
+	check(flat.slice_slider.editable and flat.slice_menu.selected==3 and not flat.slice_invert.disabled,"commandes de coupe actives")
+	var below: Vector3=cut_b.position+cut_b.size*Vector3(.5,.2,.5)
+	var above: Vector3=cut_b.position+cut_b.size*Vector3(.5,.8,.5)
+	check(atlas.slice_contains(below) and not atlas.slice_contains(above),"demi-espace conservé")
+	var cross: Array=atlas.clipped_ray(above,below)
+	check(cross.size()==2 and absf(cross[0].y-atlas.slice_offset)<.00001,"rayon tronqué au plan de coupe")
+	check(atlas.clipped_ray(above,above+Vector3.BACK).is_empty(),"rayon dans la partie supprimée ignoré")
+	await physics_frame
+	await physics_frame
+	var cut_hit=false
+	for i in range(1,10):
+		for j in range(1,5):
+			var ray=Vector3(cut_b.position.x+cut_b.size.x*i*.1,cut_b.position.y+cut_b.size.y*j*.1,1.0)
+			if atlas.pick(ray,ray-Vector3(0,0,2))=="femur_droit": cut_hit=true
+	check(cut_hit,"sélection 3D préservée dans la partie conservée")
+	var removed_hit=false
+	for i in range(1,10):
+		var ray=Vector3(cut_b.position.x+cut_b.size.x*i*.1,above.y,1.0)
+		if atlas.pick(ray,ray-Vector3(0,0,2))!="": removed_hit=true
+	check(not removed_hit,"aucune sélection de géométrie masquée")
+	flat.set_slice_side(true)
+	check(not atlas.slice_contains(below) and atlas.slice_contains(above),"inversion du plan sans déplacement")
+	flat.set_slice_mode(1)
+	check(atlas.slice_normal==Vector3.LEFT and is_equal_approx(atlas.slice_offset,-cut_b.get_center().x),"coupe sagittale")
+	flat.set_slice_mode(2)
+	check(atlas.slice_normal==Vector3.FORWARD and is_equal_approx(atlas.slice_offset,-cut_b.get_center().z),"coupe frontale")
+	flat.set_slice_side(false)
+	flat.set_slice_fraction(0.0)
+	check(not atlas.slice_contains(cut_b.position),"extrémité du curseur masquant la structure")
+	flat.set_slice_fraction(1.0)
+	check(atlas.slice_contains(cut_b.end),"extrémité du curseur restituant la structure")
+	var meshes: Array=atlas.groups.femur_droit.find_children("*","MeshInstance3D",true,false)
+	check(not meshes.is_empty() and meshes[0].material_override is ShaderMaterial,"matériau de coupe appliqué")
+	flat.set_slice_mode(0)
+	check(atlas.slice_mode==0 and not flat.slice_slider.editable and meshes[0].material_override is StandardMaterial3D,"retour aux véritables matériaux de l'atlas")
+	flat.set_slice_fraction(.5)
 	# V8: offline favorites and four-choice 3D quiz.
 	flat.select_part("femur_droit",true)
 	flat.toggle_favorite()
@@ -159,7 +203,11 @@ func run_test():
 	var previous_region: String=atlas.region_filter
 	var previous_id: String=atlas.selected
 	var previous_distance: float=flat.distance
+	flat.set_slice_mode(1)
+	flat.set_slice_fraction(.35)
+	flat.set_slice_side(true)
 	flat.start_quiz()
+	check(atlas.slice_mode==0 and not flat.slice_bar.visible,"le quiz ne découpe pas les modèles")
 	check(flat.quiz_active and flat.quiz_questions.size()==10,"quiz dix questions de la main")
 	var quiz_ids={}
 	for q in flat.quiz_questions:
@@ -178,6 +226,8 @@ func run_test():
 	check(flat.quiz_score==9 and flat.quiz_title.text=="Quiz terminé","score exact et double réponse ignorée")
 	flat.advance_quiz()
 	check(not flat.quiz_active and atlas.region_filter==previous_region and atlas.selected==previous_id and is_equal_approx(flat.distance,previous_distance),"retour à l’état de l’atlas")
+	check(atlas.slice_mode==1 and is_equal_approx(atlas.slice_fraction,.35) and atlas.slice_reverse and flat.slice_bar.visible,"coupe restaurée après le quiz")
+	flat.set_slice_mode(0)
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(flat.study_path))
 	flat.switch_sex("female")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
@@ -232,6 +282,26 @@ func run_test():
 	vr.atlas.choose("valve_mitral",true)
 	vr.show_info("valve_mitral")
 	check(not vr.related_pages.is_empty(),"fiches et liens cardiaques VR")
+	vr.command("slice_axis")
+	check(vr.atlas.slice_mode==1 and vr.slice_info.text.contains("Sagittale"),"commande VR plan sagittal")
+	vr.command("slice_plus")
+	check(is_equal_approx(vr.atlas.slice_fraction,.6),"commande VR déplacement du plan")
+	vr.command("slice_flip")
+	check(vr.atlas.slice_reverse,"commande VR inversion")
+	vr.command("slice_axis")
+	check(vr.atlas.slice_mode==2,"commande VR plan frontal")
+	var retained_local: Vector3=vr.atlas.slice_normal*(vr.atlas.slice_offset-.05)
+	var rejected_local: Vector3=vr.atlas.slice_normal*(vr.atlas.slice_offset+.05)
+	vr.rotate_model(.35)
+	await process_frame
+	await process_frame
+	var clipped: Array=vr.atlas.clipped_ray(vr.atlas.global_transform*rejected_local,vr.atlas.global_transform*retained_local)
+	check(clipped.size()==2 and vr.atlas.slice_contains(vr.atlas.global_transform.affine_inverse()*clipped[0]),"coupe VR attachée au repère anatomique après rotation")
+	check(vr.atlas.slice_last_transform.is_equal_approx(vr.atlas.global_transform),"plan graphique synchronisé au modèle VR")
+	vr.command("slice_axis")
+	check(vr.atlas.slice_mode==3,"commande VR plan transversal")
+	vr.command("slice_clear")
+	check(vr.atlas.slice_mode==0 and vr.slice_info.text=="Sans coupe","commande VR annuler la coupe")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

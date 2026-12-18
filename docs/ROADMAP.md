@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V9
+Trois plans de coupe géométriques mobiles, inversion du côté conservé, sélection dans le demi-espace visible, interface écran et commandes spatiales VR. Les coupes s’adaptent à la région et aux couches visibles ; elles ne génèrent pas de tissus de section. Les 310 fiches et les 269 maillages sont inchangés. Le quiz suspend puis restaure le plan. Les tests de rendu GPU et sur casque restent à réaliser.
+
 ## État en V8
 Les données et les 269 maillages V7 sont conservés. Le mode écran propose désormais un filtre par favoris persistants et un quiz 3D de quatre choix sur une sélection de maillages sourcés (10 questions au maximum) ; correction, score et retour à l’atlas. Le mode VR reste inchangé.
 

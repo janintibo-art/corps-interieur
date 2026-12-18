@@ -1,4 +1,7 @@
 extends Node3D
+const CUT_SHADER = preload("res://shaders/anatomical_cut.gdshader")
+const SLICE_LABELS = ["Sans coupe","Sagittale","Frontale","Transversale"]
+const SLICE_AXES = [Vector3.ZERO,Vector3.RIGHT,Vector3.BACK,Vector3.UP]
 const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "cardio":"Cardiovasculaire", "respiratory":"Respiratoire", "digestive":"Digestif", "urinary":"Urinaire", "nervous":"Nerveux", "lymphatic":"Lymphatique", "endocrine":"Endocrinien", "reproductive":"Reproducteur"}
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
@@ -20,8 +23,16 @@ var source_parts: Dictionary = {}
 var real_bounds: Dictionary = {}
 var source_only: bool = false
 var selected_mat: StandardMaterial3D
+var slice_mode: int = 0
+var slice_fraction: float = 0.5
+var slice_reverse: bool = false
+var slice_normal: Vector3 = Vector3.RIGHT
+var slice_offset: float = 0.0
+var slice_materials: Dictionary = {}
+var slice_last_transform: Transform3D = Transform3D.IDENTITY
 
 func _ready():
+	set_process(false)
 	for k in LAYERS:
 		enabled[k] = k == "skin"
 		var mat = StandardMaterial3D.new()
@@ -122,7 +133,10 @@ func register_imported(node: Node, p: Dictionary, group: Node3D):
 		body.set_meta("part_id",p.id)
 		node.add_child(body)
 		var shape = CollisionShape3D.new()
-		shape.shape = node.mesh.create_trimesh_shape()
+		var collision_mesh = node.mesh.create_trimesh_shape()
+		if collision_mesh is ConcavePolygonShape3D:
+			collision_mesh.backface_collision = true
+		shape.shape = collision_mesh
 		body.add_child(shape)
 	for c in node.get_children():
 		if not c is StaticBody3D:
@@ -257,7 +271,86 @@ func refresh():
 			show_it=false
 		g.visible = show_it
 		var part_mat = materials[material_key(p)] if is_source(id) else schematic_materials[material_key(p)]
-		update_child(g, show_it, selected_mat if selected == id else part_mat)
+		var final_material: StandardMaterial3D = selected_mat if selected == id else part_mat
+		update_child(g, show_it, cut_material(final_material) if slice_mode!=0 else final_material)
+	if slice_mode!=0: recalculate_slice()
+
+func cut_material(base: StandardMaterial3D) -> ShaderMaterial:
+	var key: int=base.get_instance_id()
+	if slice_materials.has(key): return slice_materials[key]
+	var material := ShaderMaterial.new()
+	material.shader=CUT_SHADER
+	material.set_shader_parameter("base_color",base.albedo_color)
+	material.set_shader_parameter("surface_roughness",base.roughness)
+	var glow: Color=base.emission*base.emission_energy_multiplier if base.emission_enabled else Color.BLACK
+	material.set_shader_parameter("glow_color",Vector3(glow.r,glow.g,glow.b))
+	slice_materials[key]=material
+	return material
+
+func visible_bounds() -> AABB:
+	var found := false
+	var result := AABB()
+	for id in groups:
+		if not groups[id].visible: continue
+		var b: AABB=bounds_of(id)
+		result=result.merge(b) if found else b
+		found=true
+	return result if found else AABB(Vector3(-0.4,0.0,-0.2),Vector3(0.8,1.8,0.4))
+
+func set_slice(mode: int, fraction: float=0.5, reversed: bool=false):
+	var was_active: bool=slice_mode!=0
+	slice_mode=clampi(mode,0,3)
+	slice_fraction=clampf(fraction,0.0,1.0)
+	slice_reverse=reversed
+	set_process(slice_mode!=0)
+	if was_active!=(slice_mode!=0):
+		refresh()
+	elif slice_mode!=0:
+		recalculate_slice()
+
+func recalculate_slice():
+	if slice_mode==0: return
+	var axis: Vector3=SLICE_AXES[slice_mode]
+	var b: AABB=visible_bounds()
+	var low: float=axis.dot(b.position)
+	var high: float=axis.dot(b.end)
+	# Tiny margins guarantee that the two endpoints can reveal/hide the whole view.
+	var padding: float=maxf((high-low)*0.005,0.00005)
+	var coordinate: float=lerpf(low-padding,high+padding,slice_fraction)
+	slice_normal=-axis if slice_reverse else axis
+	slice_offset=slice_normal.dot(axis*coordinate)
+	sync_slice_shader()
+
+func sync_slice_shader():
+	var world_normal: Vector3=(global_transform.basis.inverse().transposed()*slice_normal).normalized()
+	var world_origin: Vector3=global_transform*(slice_normal*slice_offset)
+	var world_distance: float=world_normal.dot(world_origin)
+	for material in slice_materials.values():
+		material.set_shader_parameter("cut_normal",world_normal)
+		material.set_shader_parameter("cut_distance",world_distance)
+	slice_last_transform=global_transform
+
+func _process(_delta):
+	if slice_mode!=0 and not global_transform.is_equal_approx(slice_last_transform):
+		sync_slice_shader()
+
+func slice_caption() -> String:
+	if slice_mode==0: return SLICE_LABELS[0]
+	return SLICE_LABELS[slice_mode]+" · "+str(roundi(slice_fraction*100.0))+" % · côté "+("+" if slice_reverse else "−")
+
+func slice_contains(local_point: Vector3) -> bool:
+	return slice_mode==0 or slice_normal.dot(local_point)<=slice_offset+0.000001
+
+func clipped_ray(from: Vector3, to: Vector3) -> Array:
+	# Clip the ray in model coordinates to the retained half-space.
+	if slice_mode==0: return [from,to]
+	var inv: Transform3D=global_transform.affine_inverse()
+	var a: float=slice_normal.dot(inv*from)-slice_offset
+	var b: float=slice_normal.dot(inv*to)-slice_offset
+	if a>0.0 and b>0.0: return []
+	if a<=0.0 and b<=0.0: return [from,to]
+	var crossing: Vector3=from.lerp(to,clampf(a/(a-b),0.0,1.0))
+	return [crossing,to] if a>0.0 else [from,crossing]
 
 func update_child(node: Node, active: bool, mat: Material):
 	if node is StaticBody3D:
@@ -345,9 +438,16 @@ func extent_of(id: String) -> float:
 func center_of(id: String) -> Vector3:
 	return bounds_of(id).get_center()
 
+func pick_hit(from: Vector3, to: Vector3) -> Dictionary:
+	var segment: Array=clipped_ray(from,to)
+	if segment.is_empty() or segment[0].is_equal_approx(segment[1]): return {}
+	var query = PhysicsRayQueryParameters3D.create(segment[0],segment[1],1)
+	query.hit_back_faces=true
+	var hit: Dictionary=get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.has("collider") and hit.collider.has_meta("part_id") and slice_contains(global_transform.affine_inverse()*hit.position):
+		return hit
+	return {}
+
 func pick(from: Vector3, to: Vector3) -> String:
-	var query = PhysicsRayQueryParameters3D.create(from,to,1)
-	var hit = get_world_3d().direct_space_state.intersect_ray(query)
-	if hit.has("collider") and hit.collider.has_meta("part_id"):
-		return str(hit.collider.get_meta("part_id"))
-	return ""
+	var hit: Dictionary=pick_hit(from,to)
+	return str(hit.collider.get_meta("part_id")) if not hit.is_empty() else ""

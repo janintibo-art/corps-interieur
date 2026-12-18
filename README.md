@@ -1,13 +1,21 @@
-# Corps Intérieur — V8
+# Corps Intérieur — V9
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V8 est une étape vers un atlas pédagogique complet. Le catalogue contient 310 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 222 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V9 est une étape vers un atlas pédagogique complet. Le catalogue contient 310 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 222 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
 Cette version intègre 269 maillages indépendants dérivés de BodyParts3D 3.0 (adulte masculin), avec 551 503 triangles au total. Les sources, transformations et licences sont documentées dans `models/LICENSE_BODY_PARTS_3D.txt` et dans le manifeste. Les 106 os des mains et des pieds sont désormais tous maillés, et 198 des 206 os usuels du squelette le sont. 71 maillages concernent d’autres structures, dont les poumons assemblés à partir de leurs lobes, l’arbre bronchique, le pancréas, l’intestin grêle, le côlon, les uretères, des vaisseaux et des structures nerveuses. La V7 ajoute 19 maillages source : artères coronaires droite et gauche (segments disponibles), sinus coronaire, grande veine cardiaque, valves mitrale, tricuspide et pulmonaire, muscles papillaires des deux ventricules, thalamus, hippocampes, amygdales, lobes occipitaux, hypothalamus et aqueduc cérébral. Le cœur complet et l’encéphale complet restent schématiques ; la valve aortique et les quatre cavités cardiaques sont des repères schématiques. Les vaisseaux et certains assemblages de primitives sont partiels. Il manque les six osselets auditifs, le coccyx et la scapula gauche dans la géométrie sourcée. Les structures non importées et le mannequin féminin demeurent schématiques ; les géométries réelles et schématiques sont distinguées dans les fiches et par un filtre. Les relations entre ces deux familles de géométrie restent approximatives. Le logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
-La mise à jour V8 est incrémentale : appliquer au dépôt V7 (ne pas remplacer le projet entier par cette archive). Les modèles et le catalogue anatomique V7 sont inchangés.
+La mise à jour V9 est incrémentale : appliquer au dépôt V8 (ne pas remplacer le projet entier par cette archive). Les modèles et les 310 fiches anatomiques hérités de V7 sont inchangés.
+
+## Nouveautés V9 — Plans de coupe interactifs (écran et VR)
+- Trois plans orthogonaux solidaires du modèle : sagittal (gauche/droite), frontal (avant/arrière), transversal (haut/bas).
+- Sur écran : choisissez le plan au-dessus de la vue 3D, déplacez son curseur de 0 à 100 % et utilisez Inverser pour conserver l'autre côté. L'intervalle s'adapte aux structures visibles, à la région et à une éventuelle isolation.
+- Sur casque VR : cinq commandes spatiales à gauche du panneau existant : Coupe / axe (cycle Sans coupe → Sagittale → Frontale → Transversale), Plan − / Plan + (déplacement par 10 %), Inverser et Sans coupe. Le plan reste attaché à l'anatomie lors de la rotation et du zoom.
+- La sélection des modèles par rayon est limitée au demi-espace conservé. Pour les primitives schématiques, les volumes de collision restent approximatifs ; utilisez la fiche ou faites pivoter le modèle si nécessaire.
+- Les matériaux, les couleurs des systèmes et le statut des maillages sont conservés. Désactiver la coupe restaure la vue d'origine. Le quiz V8 suspend temporairement la coupe et la restaure au retour.
+- **Ce sont des coupes visuelles de maillages** : elles ne génèrent pas une surface anatomique ou histologique au niveau du plan, ne correspondent pas à un scanner médical et ne dévoilent que les structures réellement présentes dans la scène. Pas de nouveau maillage en V9. Les réglages de coupe ne sont pas sauvegardés entre deux sessions.
 
 ## Nouveautés V8 — Apprentissage (Windows et Android)
 - Ajouter ou retirer des favoris avec les boutons ☆ / ★ de la fiche sélectionnée. Ils sont mémorisés hors connexion dans le fichier de préférences utilisateur `user://study_v8.cfg`, et le filtre Favoris seuls ne montre que les fiches enregistrées et compatibles avec les autres filtres.
@@ -56,7 +64,7 @@ Résultat attendu : TESTS_OK. Ce test n'établit pas le fonctionnement sur le ma
 - models/male/ : 269 maillages GLB sous licence CC BY-SA 2.1 JP.
 - data/bodyparts3d_manifest.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/import_bodyparts3d.py : conversion reproductible des STL sources.
-- docs/ : guide, feuille de route, sources et tests V8.
+- docs/ : guide, feuille de route, sources et tests V9.
 
 ## Avertissement de qualité
-Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V8 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub sont à confirmer.
+Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V9 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.
