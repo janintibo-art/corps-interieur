@@ -1,24 +1,26 @@
-# Corps Intérieur — V1
+# Corps Intérieur — V4
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V1 est un prototype pédagogique du moteur d'exploration, non un atlas médical abouti. Les 254 fiches de démarrage comprennent les 206 os du squelette adulte de référence, 20 muscles de démonstration et 28 autres structures (dont des organes et la peau). Les noms, fonctions et localisations constituent une introduction ; 8 fiches comportent un niveau de détail supplémentaire. Le nombre habituel de 206 os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V4 est une étape vers un atlas pédagogique complet. Le catalogue contient 259 fiches introductives, dont les 206 os usuels du squelette adulte, et des descriptions enrichies de plusieurs structures. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Toutes les géométries sont des primitives schématiques originales, volontairement signalées comme telles. Elles ne représentent ni des scans ni des modèles anatomiques validés. Les deux morphologies sont des mannequins de travail avec un sous-ensemble des organes reproducteurs ; le squelette et la majorité des systèmes sont partagés. Pas de diagnostic ni de conseil médical. Aucun contenu provenant de patients.
+Cette version intègre 98 maillages indépendants dérivés de BodyParts3D 3.0 (adulte masculin), avec 209 719 triangles au total. Les sources, transformations et licences sont documentées dans `models/LICENSE_BODY_PARTS_3D.txt` et dans le manifeste. Les structures non importées et le mannequin féminin demeurent schématiques ; les géométries réelles et schématiques sont distinguées dans les fiches et par un filtre. Les relations entre ces deux familles de géométrie restent approximatives. Le logiciel n'est ni validé médicalement ni destiné au diagnostic.
+
+La mise à jour V4 est incrémentale : appliquer au dépôt V3 (ne pas remplacer le projet entier par cette archive).
 
 ## Fonctionnalités écran
 - Homme / Femme, rotation libre, vues face/dos/profil, zoom, peau/muscles/organes/squelette.
 - Activation indépendante de 11 systèmes, sélection de structures via clic/toucher ou catalogue.
-- Recherche par nom ou région (accents facultatifs), filtre par système.
+- Recherche par nom, région ou identifiant FMA (accents facultatifs), filtre par système et filtre « Maillages anatomiques seuls ».
 - Fiche liée au modèle : localisation, fonction, structure, détail le cas échéant, lien bibliographique.
-- Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur l'élément.
+- Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur les limites du maillage importé.
 - Interface paysage, souris/toucher simulé, catalogue entièrement hors connexion. Ouvrir un lien bibliographique nécessite Internet.
 
 ## VR expérimentale
 - Projet partagé ; scène OpenXR distincte, origine/caméra/sticks.
 - Mannequin 3D en face du visiteur, pièces sélectionnables via rayon et gâchette.
-- Panneaux spatiaux : couches, organes, squelette, sexe, isolation, masquage, rotation, zoom, restauration.
+- Panneaux spatiaux : couches, organes, squelette, sexe, isolation, masquage, rotation, zoom, restauration et filtre des maillages anatomiques.
 - Précédent/suivant dans le système actif, pagination des fiches longues.
 - Aucun déplacement artificiel obligatoire. Hand tracking, passthrough et saisie par clavier VR restent à développer.
 - Test matériel requis : Quest 3 autonome et PCVR via Link/Air Link ou autre runtime OpenXR compatible. Si le runtime n'est pas disponible, la version PC VR revient en mode écran avec un message.
@@ -38,12 +40,15 @@ Résultat attendu : TESTS_OK. Ce test n'établit pas le fonctionnement sur le ma
 
 ## Arborescence
 - data/catalog.json : catalogue en français et géométries de test.
-- scripts/generate_catalog.py : générateur reproductible des données V1.
+- scripts/generate_catalog.py : générateur reproductible du catalogue.
 - scripts/atlas_model.gd : modèles, couches, sélection, intégration glTF.
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- docs/ : guide, feuille de route et sources.
+- models/male/ : 98 maillages GLB sous licence CC BY-SA 2.1 JP.
+- data/bodyparts3d_manifest.json : identifiants FMA, provenance, empreintes et limites.
+- scripts/import_bodyparts3d.py : conversion reproductible des STL sources.
+- docs/ : guide, feuille de route, sources et tests V4.
 
 ## Avertissement de qualité
-Il faut remplacer les formes primitives par des réseaux de maillages indépendants et valider les descriptions auprès d'une personne qualifiée en anatomie avant de présenter l'application comme une référence. Les tests V1 sont logiques, pas une validation médicale, graphique ou matérielle. Aucun modèle importé, APK ni EXE n'est présent dans le ZIP.
+Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V4 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE.

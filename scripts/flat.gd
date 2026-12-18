@@ -24,6 +24,9 @@ var phase = 0
 var mode_label: Label
 var ids: Array[String] = []
 var source_button: Button
+var mesh_source_button: Button
+var mesh_only: CheckButton
+var source_status: Label
 var current_source = ""
 var action_buttons: Array[Button] = []
 var startup_notice = ""
@@ -110,6 +113,7 @@ func _ready():
 	sex_button.add_item("Femme")
 	sex_button.item_selected.connect(func(i): switch_sex("male" if i == 0 else "female"))
 	header.add_child(sex_button)
+	header.add_child(button("Crédits 3D",open_credits))
 	header.add_child(button("Réinitialiser",reset_view))
 	var content = HBoxContainer.new()
 	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -117,7 +121,7 @@ func _ready():
 	all.add_child(content)
 	var left = box(content,"SYSTÈMES",250)
 	var scroll = ScrollContainer.new()
-	scroll.custom_minimum_size.y = 270
+	scroll.custom_minimum_size.y = 210
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	left.add_child(scroll)
@@ -131,11 +135,16 @@ func _ready():
 		cb.toggled.connect(func(on): atlas.set_layer(k,on); sync_layers())
 		checks.add_child(cb)
 		layer_checks[k] = cb
+	mesh_only=CheckButton.new()
+	mesh_only.text="Maillages anatomiques seuls"
+	mesh_only.add_theme_font_size_override("font_size",13)
+	mesh_only.toggled.connect(toggle_mesh_only)
+	left.add_child(mesh_only)
 	left.add_child(button("Retirer une couche",peel))
 	left.add_child(button("Voir les organes",func(): preset(["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"])))
 	left.add_child(button("Squelette complet",func(): preset(["skeleton"])))
 	left.add_child(button("Restaurer tout",func(): atlas.hidden.clear(); atlas.isolated=""; atlas.refresh()))
-	var hint = label("Les couleurs distinguent les systèmes. Activez plusieurs couches si nécessaire.",14,Color("#91b0b7"))
+	var hint = label("Formes schématiques atténuées. Le filtre 3D affiche seulement les maillages source.",13,Color("#91b0b7"))
 	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	left.add_child(hint)
 	# Center view
@@ -176,6 +185,8 @@ func _ready():
 	mid.add_child(controls)
 	status = label("Glisser : tourner  ·  clic : sélectionner",14,Color("#92b9be"))
 	status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	status.clip_text=true
+	status.text_overrun_behavior=TextServer.OVERRUN_TRIM_ELLIPSIS
 	controls.add_child(status)
 	controls.add_child(button("−",func(): distance=minf(4.0,distance*1.2); camera_update()))
 	controls.add_child(button("+",func(): distance=maxf(.035,distance/1.2); camera_update()))
@@ -195,7 +206,7 @@ func _ready():
 	category.item_selected.connect(func(i): category_key=ids[i]; populate())
 	right.add_child(category)
 	list = ItemList.new()
-	list.custom_minimum_size.y = 135
+	list.custom_minimum_size.y = 120
 	list.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	list.size_flags_stretch_ratio = 1.0
 	list.item_selected.connect(func(i): select_part(rows[i],true))
@@ -203,21 +214,29 @@ func _ready():
 	details = RichTextLabel.new()
 	details.bbcode_enabled = true
 	details.selection_enabled = true
-	details.custom_minimum_size.y = 175
+	details.custom_minimum_size.y = 145
 	details.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	details.size_flags_stretch_ratio = 1.5
 	right.add_child(details)
 	var actions = HBoxContainer.new()
 	right.add_child(actions)
-	for pair_value in [["Isoler",func(): atlas.isolate(); focus_selected()],["Masquer",func(): atlas.hide_selected(); status.text="Structure masquée"],["Zoom",focus_selected]]:
+	for pair_value in [["Examiner",func(): atlas.isolate(); focus_selected()],["Masquer",func(): atlas.hide_selected(); status.text="Structure masquée"],["Zoom",focus_selected]]:
 		var b = button(pair_value[0],pair_value[1])
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		actions.add_child(b)
 		action_buttons.append(b)
 	source_button = button("Source de la fiche",func(): if current_source!="": OS.shell_open(current_source))
-	right.add_child(source_button)
-	var note = label("Maillages schématiques, non validés médicalement.",12,Color("#f0ba83"))
-	all.add_child(note)
+	var source_row = HBoxContainer.new()
+	right.add_child(source_row)
+	source_button.text="Source fiche"
+	source_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	source_row.add_child(source_button)
+	mesh_source_button=button("Source 3D",func(): OS.shell_open("https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"))
+	mesh_source_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	source_row.add_child(mesh_source_button)
+	source_status = label("",12,Color("#e9bf88"))
+	all.add_child(source_status)
+	update_source_status()
 	populate()
 	clear_detail()
 	if startup_notice != "": status.text=startup_notice
@@ -253,35 +272,58 @@ func populate():
 	for p in atlas.catalog:
 		if p.sex != "both" and p.sex != atlas.sex: continue
 		if category_key != "" and p.system != category_key: continue
+		if atlas.source_only and not atlas.is_source(p.id): continue
 		var text_to_search: String = p.name+" "+p.region+" "+p.location
+		if atlas.is_source(p.id): text_to_search+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].fma))
 		if not simplified(text_to_search).contains(simplified(query.strip_edges())): continue
 		candidates.append(p)
 	candidates.sort_custom(func(a,b): return simplified(a.name)<simplified(b.name))
 	for p in candidates:
 		rows.append(p.id)
-		list.add_item(p.name)
+		list.add_item(p.name+("  ·  3D" if atlas.is_source(p.id) else ""))
+		if atlas.is_source(p.id): list.set_item_custom_fg_color(rows.size()-1,Color("#94ecdb"))
 		if p.id == atlas.selected: list.select(rows.size()-1)
 	list.tooltip_text = str(rows.size())+" structures"
 
 func select_part(id: String, reveal: bool):
 	atlas.choose(id,reveal)
+	if atlas.selected!=id: return
 	var p = atlas.index[id]
-	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+"\n\n[color=#e8b37e]Fiche introductive V1 · représentation schématique.[/color]"
+	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+"\n\n[color=#e8b37e][b]Modèle 3D[/b]\n"+atlas.source_description(id)+"[/color]"+("\nBodyParts3D © DBCLS · dérivé CC BY-SA 2.1 JP." if atlas.is_source(id) else "")+"\n\n[color=#96b9bf]Texte pédagogique, non validé médicalement.[/color]"
 	current_source = p.source
 	source_button.disabled=false
+	mesh_source_button.disabled=not atlas.is_source(id)
 	for b in action_buttons: b.disabled=false
 	status.text = p.name
 	sync_layers()
 	if id in rows: list.select(rows.find(id))
 
 func clear_detail():
-	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue inclut les 206 os du squelette adulte de référence, des muscles et les principaux organes. Les formes sont des schémas de travail."
+	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte 259 entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre 98 maillages anatomiques issus de BodyParts3D ; le reste demeure schématique."
 	for b in action_buttons: b.disabled=true
 	source_button.disabled=true
+	mesh_source_button.disabled=true
 	current_source=""
+
+func update_source_status():
+	if not is_instance_valid(atlas) or not is_instance_valid(source_status): return
+	if atlas.sex=="male":
+		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
+	else:
+		source_status.text="Modèle féminin schématique : maillages anatomiques féminins à intégrer."
+	mesh_only.disabled=atlas.source_parts.is_empty()
+	mesh_only.set_pressed_no_signal(atlas.source_only)
+
+func toggle_mesh_only(on: bool):
+	atlas.set_source_only(on)
+	sync_layers()
+	populate()
+	if atlas.selected=="": clear_detail()
+	reset_camera()
 
 func sync_layers():
 	for k in layer_checks: layer_checks[k].set_pressed_no_signal(atlas.enabled[k])
+	update_source_status()
 
 func switch_sex(s: String):
 	atlas.set_sex(s)
@@ -319,6 +361,7 @@ func reset_camera():
 func reset_view():
 	phase=0
 	atlas.selected=""
+	atlas.set_source_only(false)
 	preset(["skin"])
 	clear_detail()
 	populate()
@@ -357,3 +400,17 @@ func on_view_input(event: InputEvent):
 		yaw-=event.relative.x*.008
 		pitch=clampf(pitch+event.relative.y*.008,-1.0,1.0)
 		camera_update()
+
+func open_credits():
+	var pop=AcceptDialog.new()
+	pop.title="Provenance et licences des modèles 3D"
+	pop.ok_button_text="Fermer"
+	add_child(pop)
+	var txt=RichTextLabel.new()
+	txt.custom_minimum_size=Vector2(650,400)
+	txt.text=FileAccess.get_file_as_string("res://models/LICENSE_BODY_PARTS_3D.txt")
+	txt.selection_enabled=true
+	pop.add_child(txt)
+	pop.confirmed.connect(pop.queue_free)
+	pop.close_requested.connect(pop.queue_free)
+	pop.popup_centered(Vector2i(700,500))

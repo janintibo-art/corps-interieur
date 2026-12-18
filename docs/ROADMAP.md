@@ -3,10 +3,13 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V4
+98 maillages anatomiques sources masculins importés ; 259 fiches introductives, dont les 206 os. Filtre de provenance, sélection et cadrage des maillages opérationnels en tests locaux. La morphologie féminine, le reste des maillages, les tests matériels et la validation médicale demeurent à réaliser. Les étapes ci-dessous décrivent des axes de travail, et non des versions déjà complètes.
+
 ## V1 — socle
 Le catalogue actuel est volontairement incomplet : 206 os individuels du modèle adulte de référence ; 20 muscles ; 28 autres structures, avec textes introductifs et 8 exemples affinés. Onze groupes affichables. Maquette de formes synthétiques à remplacer.
 
-## V2 — qualité des modèles
+## Axe — qualité des modèles
 - Examiner les droits de BodyParts3D (base de géométries anatomiques adulte masculin) et Z-Anatomy (dérivé enrichi). Vérifier source, version, licence de chaque asset, droits commerciaux éventuels et crédits ; aucune importation automatique non vérifiée.
 - Trouver une seconde morphologie féminine complète et licenciée, avec alignement anatomique commun ; ne pas supposer que la géométrie masculine peut simplement être déformée pour la créer.
 - Importer un maillage réellement indépendant par os et organe ; table correspondances identifiants internes/FMA/terminologie anatomique française/latin.
@@ -14,7 +17,7 @@ Le catalogue actuel est volontairement incomplet : 206 os individuels du modèle
 - Créer des LOD, matériaux cohérents et compression glTF. Charger les ensembles à la demande. Sur Quest : définir un budget mémoire/triangles/draw calls après mesures sur casque, stabiliser le temps de rendu avant d'ajouter davantage de structures.
 - Remplacer le cadrage schématique par les vraies limites de géométrie importée ; revoir la sélection, la transparence et les coupes.
 
-## V3 — corpus encyclopédique approfondi
+## Axe — corpus encyclopédique approfondi
 Étoffer systématiquement :
 1. Tégumentaire (peau, annexes, hypoderme)
 2. Squelettique (206 os habituels, cartilages, articulations)
@@ -31,7 +34,7 @@ En transversal : fascias et ligaments, tissus, petites structures, variations, m
 
 Schéma recommandé pour une fiche validée : identifiant stable, noms et synonymes FR/latin, multiples systèmes, côté/sexes applicables, localisation/orientation, morphologie et sous-structures, rapports, vascularisation, innervation, fonction, histologie, variations, liens vers voisins et références sourcées, date de revue et statut (brouillon, vérifié, validé). La pathologie devra faire l'objet d'une validation indépendante et ne pas se substituer à la consultation médicale.
 
-## V4 — apprentissage et immersion
+## Axe — apprentissage et immersion
 - Coupe sagittale, frontale, transversale ; sections d'organes en 3D.
 - Vue éclatée, opacité variable, solo et empilement de couches, favoris et historique.
 - Animations pédagogiques : rythme cardiaque, respiration, mouvements articulaires, voies circulatoires.

@@ -1,0 +1,17 @@
+CRÉDITS — Maillages anatomiques V4
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+Licence actuelle du dépôt officiel : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+Licence : https://creativecommons.org/licenses/by/4.0/
+
+Les fichiers STL dérivés utilisés ont été distribués par Kevin-Mattheus Moerman sous CC Attribution-ShareAlike 2.1 Japan. Les GLB dérivés de ces STL dans Corps Intérieur sont redistribués sous CC BY-SA 2.1 Japan.
+Attribution du miroir : BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan.
+Licence des modèles dérivés : https://creativecommons.org/licenses/by-sa/2.1/jp/
+Source miroir épinglée : https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl
+
+Version de la base : BodyParts3D 3.0 / 20110915, adulte masculin.
+Références : Mitsuhashi et al., BodyParts3D: 3D structure database for anatomical concepts, Nucleic Acids Research (2009), DOI https://doi.org/10.1093/nar/gkn613 ; données https://doi.org/10.18908/lsdba.nbdc00837-000.
+
+Modifications Corps Intérieur : soudure des sommets identiques, réduction des triangles, lissage des normales, conversion STL vers GLB et changement d'axes avec échelle et origine communes au mannequin de travail. Le sternum réunit trois pièces sources. Les maillages ne représentent pas un patient, ne sont pas un outil diagnostique et le repère du mannequin n'est pas une échelle clinique. Les 98 structures sources conservent leurs relations dans le repère commun ; les autres formes restent des schémas non validés anatomiquement. Ne pas utiliser les modèles importés comme géométrie féminine.
+
+Le code de Corps Intérieur et les autres éléments ne sont pas des dérivés de ces maillages. Les droits et conditions des géométries importées restent applicables séparément.

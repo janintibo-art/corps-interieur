@@ -1,0 +1,298 @@
+{
+  "frontal": [
+    "FMA52734"
+  ],
+  "occipital": [
+    "FMA52735"
+  ],
+  "sphenoid": [
+    "FMA52736"
+  ],
+  "ethmoid": [
+    "FMA52740"
+  ],
+  "vomer": [
+    "FMA9710"
+  ],
+  "mandible": [
+    "FMA52748"
+  ],
+  "hyoid": [
+    "FMA52749"
+  ],
+  "sacrum": [
+    "FMA16202"
+  ],
+  "sternum": [
+    "FMA7486",
+    "FMA7487",
+    "FMA7488"
+  ],
+  "trachea": [
+    "FMA7394"
+  ],
+  "liver": [
+    "FMA7197"
+  ],
+  "stomach": [
+    "FMA7148"
+  ],
+  "bladder": [
+    "FMA15900"
+  ],
+  "spleen": [
+    "FMA7196"
+  ],
+  "gallbladder": [
+    "FMA7202"
+  ],
+  "esophagus": [
+    "FMA7131"
+  ],
+  "appendix": [
+    "FMA14542"
+  ],
+  "rectum_organ": [
+    "FMA14544"
+  ],
+  "parietal_droit": [
+    "FMA52788"
+  ],
+  "parietal_gauche": [
+    "FMA52789"
+  ],
+  "temporal_droit": [
+    "FMA52738"
+  ],
+  "temporal_gauche": [
+    "FMA52739"
+  ],
+  "maxilla_droit": [
+    "FMA53649"
+  ],
+  "maxilla_gauche": [
+    "FMA53650"
+  ],
+  "zygomatic_droit": [
+    "FMA52892"
+  ],
+  "zygomatic_gauche": [
+    "FMA52893"
+  ],
+  "nasal_droit": [
+    "FMA53647"
+  ],
+  "nasal_gauche": [
+    "FMA53648"
+  ],
+  "clavicle_droit": [
+    "FMA13322"
+  ],
+  "clavicle_gauche": [
+    "FMA13323"
+  ],
+  "humerus_droit": [
+    "FMA23130"
+  ],
+  "humerus_gauche": [
+    "FMA23131"
+  ],
+  "radius_droit": [
+    "FMA23464"
+  ],
+  "radius_gauche": [
+    "FMA23465"
+  ],
+  "ulna_droit": [
+    "FMA23467"
+  ],
+  "ulna_gauche": [
+    "FMA23468"
+  ],
+  "femur_droit": [
+    "FMA24474"
+  ],
+  "femur_gauche": [
+    "FMA24475"
+  ],
+  "tibia_droit": [
+    "FMA24477"
+  ],
+  "tibia_gauche": [
+    "FMA24478"
+  ],
+  "fibula_droit": [
+    "FMA24480"
+  ],
+  "fibula_gauche": [
+    "FMA24481"
+  ],
+  "pelvis_droit": [
+    "FMA16586"
+  ],
+  "pelvis_gauche": [
+    "FMA16587"
+  ],
+  "patella_droit": [
+    "FMA24486"
+  ],
+  "patella_gauche": [
+    "FMA24487"
+  ],
+  "kidney_droit": [
+    "FMA7204"
+  ],
+  "kidney_gauche": [
+    "FMA7205"
+  ],
+  "adrenal_droit": [
+    "FMA15629"
+  ],
+  "adrenal_gauche": [
+    "FMA15630"
+  ],
+  "c1": [
+    "FMA12519"
+  ],
+  "c2": [
+    "FMA12520"
+  ],
+  "c3": [
+    "FMA12521"
+  ],
+  "c4": [
+    "FMA12522"
+  ],
+  "c5": [
+    "FMA12523"
+  ],
+  "c6": [
+    "FMA12524"
+  ],
+  "c7": [
+    "FMA12525"
+  ],
+  "t1": [
+    "FMA9165"
+  ],
+  "t2": [
+    "FMA9187"
+  ],
+  "t3": [
+    "FMA9209"
+  ],
+  "t4": [
+    "FMA9248"
+  ],
+  "t5": [
+    "FMA9922"
+  ],
+  "t6": [
+    "FMA9945"
+  ],
+  "t7": [
+    "FMA9968"
+  ],
+  "t8": [
+    "FMA9991"
+  ],
+  "t9": [
+    "FMA10014"
+  ],
+  "t10": [
+    "FMA10037"
+  ],
+  "t11": [
+    "FMA10059"
+  ],
+  "t12": [
+    "FMA10081"
+  ],
+  "l1": [
+    "FMA13072"
+  ],
+  "l2": [
+    "FMA13073"
+  ],
+  "l3": [
+    "FMA13074"
+  ],
+  "l4": [
+    "FMA13075"
+  ],
+  "l5": [
+    "FMA13076"
+  ],
+  "rib_1_droite": [
+    "FMA7857"
+  ],
+  "rib_1_gauche": [
+    "FMA7987"
+  ],
+  "rib_2_droite": [
+    "FMA7882"
+  ],
+  "rib_2_gauche": [
+    "FMA8012"
+  ],
+  "rib_3_droite": [
+    "FMA7909"
+  ],
+  "rib_3_gauche": [
+    "FMA8039"
+  ],
+  "rib_4_droite": [
+    "FMA7957"
+  ],
+  "rib_4_gauche": [
+    "FMA8148"
+  ],
+  "rib_5_droite": [
+    "FMA8066"
+  ],
+  "rib_5_gauche": [
+    "FMA8093"
+  ],
+  "rib_6_droite": [
+    "FMA8175"
+  ],
+  "rib_6_gauche": [
+    "FMA8202"
+  ],
+  "rib_7_droite": [
+    "FMA8229"
+  ],
+  "rib_7_gauche": [
+    "FMA8256"
+  ],
+  "rib_8_droite": [
+    "FMA8283"
+  ],
+  "rib_8_gauche": [
+    "FMA8310"
+  ],
+  "rib_9_droite": [
+    "FMA8364"
+  ],
+  "rib_9_gauche": [
+    "FMA8391"
+  ],
+  "rib_10_droite": [
+    "FMA8445"
+  ],
+  "rib_10_gauche": [
+    "FMA8472"
+  ],
+  "rib_11_droite": [
+    "FMA8531"
+  ],
+  "rib_11_gauche": [
+    "FMA8532"
+  ],
+  "rib_12_droite": [
+    "FMA8533"
+  ],
+  "rib_12_gauche": [
+    "FMA8534"
+  ]
+}

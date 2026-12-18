@@ -11,6 +11,11 @@ var selected: String = ""
 var isolated: String = ""
 var sex: String = "male"
 var materials: Dictionary = {}
+var schematic_materials: Dictionary = {}
+var source_manifest: Dictionary = {}
+var source_parts: Dictionary = {}
+var real_bounds: Dictionary = {}
+var source_only: bool = false
 var selected_mat: StandardMaterial3D
 
 func _ready():
@@ -20,11 +25,18 @@ func _ready():
 		mat.albedo_color = Color.html(COLORS[k])
 		mat.roughness = 0.65
 		materials[k] = mat
+		var schematic = mat.duplicate()
+		if k != "skin":
+			schematic.albedo_color = mat.albedo_color.lerp(Color("#798f96"), 0.53)
+		schematic_materials[k] = schematic
 	selected_mat = StandardMaterial3D.new()
 	selected_mat.albedo_color = Color("#58f3cf")
 	selected_mat.emission_enabled = true
 	selected_mat.emission = Color("#1c887f")
 	selected_mat.emission_energy_multiplier = 0.2
+	var imported_manifest = JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_manifest.json"))
+	if imported_manifest is Dictionary:
+		source_manifest = imported_manifest.get("parts",{})
 	var data = JSON.parse_string(FileAccess.get_file_as_string("res://data/catalog.json"))
 	if data is Array:
 		catalog = data
@@ -40,6 +52,8 @@ func rebuild():
 		remove_child(g)
 		g.queue_free()
 	groups.clear()
+	source_parts.clear()
+	real_bounds.clear()
 	for p in catalog:
 		if p.sex != "both" and p.sex != sex:
 			continue
@@ -47,29 +61,43 @@ func rebuild():
 		group.name = p.id
 		add_child(group)
 		groups[p.id] = group
-		for s in p.shapes:
-			make_piece(group, s, p)
-		# Optional real, independently validated models override schematic geometry.
+		# The supplied source meshes describe one adult male, never substitute
+		# these assets for an explicitly female anatomical model.
 		var path = "res://models/" + sex + "/" + p.id + ".glb"
-		if not ResourceLoader.exists(path): path = "res://models/" + p.id + ".glb"
+		if not ResourceLoader.exists(path):
+			path = "res://models/" + p.id + ".glb"
+		var imported = false
 		if ResourceLoader.exists(path):
 			var packed = load(path)
 			if packed is PackedScene:
-				for c in group.get_children():
-					group.remove_child(c)
-					c.queue_free()
 				var mesh_scene = packed.instantiate()
 				group.add_child(mesh_scene)
 				register_imported(mesh_scene, p, group)
-		if p.id == "skin" and sex == "female":
-			for x in [-1,1]:
-				make_piece(group,{"type":"ellipsoid","center":[x*0.075,1.365,0.083],"size":[0.125,0.12,0.10]},p)
+				imported = real_bounds.has(p.id)
+				if imported and sex=="male" and source_manifest.has(p.id):
+					source_parts[p.id]=source_manifest[p.id]
+				if not imported:
+					group.remove_child(mesh_scene)
+					mesh_scene.queue_free()
+		if not imported:
+			for shape_data in p.shapes:
+				make_piece(group, shape_data, p)
+			if p.id == "skin" and sex == "female":
+				for x in [-1,1]:
+					make_piece(group,{"type":"ellipsoid","center":[x*0.075,1.365,0.083],"size":[0.125,0.12,0.10]},p)
+	if source_parts.is_empty(): source_only=false
 	refresh()
 
 func register_imported(node: Node, p: Dictionary, group: Node3D):
 	if node is MeshInstance3D and node.mesh:
 		node.set_meta("pick_mesh",true)
 		node.material_override = materials[p.system]
+		# Union all transformed mesh AABBs in the group's anatomical coordinates.
+		var transformed: AABB = (group.global_transform.affine_inverse() * node.global_transform) * node.mesh.get_aabb()
+		if real_bounds.has(p.id):
+			real_bounds[p.id] = real_bounds[p.id].merge(transformed)
+		else:
+			real_bounds[p.id] = transformed
 		var body = StaticBody3D.new()
 		body.set_meta("part_id",p.id)
 		node.add_child(body)
@@ -79,6 +107,27 @@ func register_imported(node: Node, p: Dictionary, group: Node3D):
 	for c in node.get_children():
 		if not c is StaticBody3D:
 			register_imported(c,p,group)
+
+func is_source(id: String) -> bool:
+	return source_parts.has(id)
+
+func source_description(id: String) -> String:
+	if is_source(id):
+		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
+		return "BodyParts3D 3.0 • "+fma+" • maillage adapté et réduit"
+	return "Représentation schématique : maillage anatomique à intégrer."
+
+func set_source_only(value: bool):
+	source_only = value and not source_parts.is_empty()
+	isolated=""
+	if source_only:
+		if selected!="" and not is_source(selected): selected=""
+		var any_active=false
+		for id in source_parts:
+			if enabled.get(index[id].system,false): any_active=true
+		if not any_active:
+			for k in LAYERS: enabled[k]=k=="skeleton"
+	refresh()
 
 func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
 	var body = StaticBody3D.new()
@@ -126,9 +175,10 @@ func refresh():
 	for id in groups:
 		var g: Node3D = groups[id]
 		var p = index[id]
-		var show_it = not hidden.has(id) and (id == isolated if isolated != "" else enabled.get(p.system,false))
+		var show_it = not hidden.has(id) and (not source_only or is_source(id)) and (id == isolated if isolated != "" else enabled.get(p.system,false))
 		g.visible = show_it
-		update_child(g, show_it, selected_mat if selected == id else materials[p.system])
+		var part_mat = materials[p.system] if is_source(id) else schematic_materials[p.system]
+		update_child(g, show_it, selected_mat if selected == id else part_mat)
 
 func update_child(node: Node, active: bool, mat: Material):
 	if node is StaticBody3D:
@@ -140,6 +190,7 @@ func update_child(node: Node, active: bool, mat: Material):
 
 func set_sex(value: String):
 	sex = value
+	source_only=false
 	selected = ""
 	isolated = ""
 	hidden.clear()
@@ -160,7 +211,7 @@ func show_preset(layers: Array):
 	refresh()
 
 func choose(id: String, reveal: bool = true):
-	if not index.has(id) or not groups.has(id):
+	if not index.has(id) or not groups.has(id) or (source_only and not is_source(id)):
 		return
 	selected = id
 	if reveal:
@@ -185,6 +236,7 @@ func hide_selected():
 		refresh()
 
 func bounds_of(id: String) -> AABB:
+	if real_bounds.has(id): return real_bounds[id]
 	if not index.has(id): return AABB(Vector3(-.2,.0,-.2),Vector3(.4,1.8,.4))
 	var bounds := AABB()
 	var first = true

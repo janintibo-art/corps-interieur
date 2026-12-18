@@ -1,0 +1,2075 @@
+{
+  "dataset": "BodyParts3D 3.0 / 20110915 (male adult)",
+  "source_repo": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl",
+  "archive_doi": "https://doi.org/10.18908/lsdba.nbdc00837-000",
+  "license": "CC BY-SA 2.1 Japan (mirror-derived meshes)",
+  "normalization": {
+    "scale_from_mm": 0.001075,
+    "y_source_offset_mm": 85.0,
+    "axes": "X, Z, -Y; uniform scale to schematic body stage"
+  },
+  "parts": {
+    "frontal": {
+      "fma": [
+        "FMA52734"
+      ],
+      "source_triangles": 33062,
+      "triangles": 3500,
+      "sha256_stl": {
+        "FMA52734": "0791c2e2dde886005d3d5997b75a05353d3ae20d908fc74ab820a58520d26f46"
+      },
+      "bounds_min": [
+        -0.06430922448635101,
+        1.643839955329895,
+        0.03247907757759094
+      ],
+      "bounds_max": [
+        0.06298623979091644,
+        1.7546385526657104,
+        0.10447612404823303
+      ],
+      "asset": "models/male/frontal.glb"
+    },
+    "occipital": {
+      "fma": [
+        "FMA52735"
+      ],
+      "source_triangles": 27812,
+      "triangles": 3500,
+      "sha256_stl": {
+        "FMA52735": "22467369bae988b5afc2699c631f3ae0d2db2ef65a624ccb5c6a259d767415b5"
+      },
+      "bounds_min": [
+        -0.06319180876016617,
+        1.6000598669052124,
+        -0.09378554672002792
+      ],
+      "bounds_max": [
+        0.06141044571995735,
+        1.7089921236038208,
+        0.027160262688994408
+      ],
+      "asset": "models/male/occipital.glb"
+    },
+    "sphenoid": {
+      "fma": [
+        "FMA52736"
+      ],
+      "source_triangles": 15322,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52736": "76e95b3525d5e94964f5ed5308e8234f78945b9c2ffdc6065e5d3a6e2dc08777"
+      },
+      "bounds_min": [
+        -0.05735912173986435,
+        1.601340413093567,
+        0.016068996861577034
+      ],
+      "bounds_max": [
+        0.056013356894254684,
+        1.6721627712249756,
+        0.07192222028970718
+      ],
+      "asset": "models/male/sphenoid.glb"
+    },
+    "ethmoid": {
+      "fma": [
+        "FMA52740"
+      ],
+      "source_triangles": 7774,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52740": "732b19d2f1784564cdcbe3dd892eebbc1d0274a62491fecb3779186371faaf93"
+      },
+      "bounds_min": [
+        -0.021761784330010414,
+        1.619518756866455,
+        0.047983329743146896
+      ],
+      "bounds_max": [
+        0.01689891889691353,
+        1.6569809913635254,
+        0.09384863823652267
+      ],
+      "asset": "models/male/ethmoid.glb"
+    },
+    "vomer": {
+      "fma": [
+        "FMA9710"
+      ],
+      "source_triangles": 2422,
+      "triangles": 2422,
+      "sha256_stl": {
+        "FMA9710": "8504c22ef2017bf56768f1127d607ccb0947dab8b2893e546d0ececc76d28d9b"
+      },
+      "bounds_min": [
+        -0.0066778999753296375,
+        1.6070711612701416,
+        0.03566635027527809
+      ],
+      "bounds_max": [
+        0.0037329804617911577,
+        1.6321725845336914,
+        0.09929559379816055
+      ],
+      "asset": "models/male/vomer.glb"
+    },
+    "mandible": {
+      "fma": [
+        "FMA52748"
+      ],
+      "source_triangles": 21658,
+      "triangles": 3500,
+      "sha256_stl": {
+        "FMA52748": "e0321ce797a06e8e14fea22261084262cf28099172224e22f44a60d66c42a888"
+      },
+      "bounds_min": [
+        -0.0546836331486702,
+        1.5433157682418823,
+        0.015644999220967293
+      ],
+      "bounds_max": [
+        0.05325765535235405,
+        1.6291555166244507,
+        0.10099438577890396
+      ],
+      "asset": "models/male/mandible.glb"
+    },
+    "hyoid": {
+      "fma": [
+        "FMA52749"
+      ],
+      "source_triangles": 5534,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52749": "6fb62b5be3fa82ee49daaebc00368eda788d113bacfee742a066b41aad17621b"
+      },
+      "bounds_min": [
+        -0.023218849673867226,
+        1.53836190700531,
+        0.01700599491596222
+      ],
+      "bounds_max": [
+        0.02183026820421219,
+        1.5587177276611328,
+        0.05445776879787445
+      ],
+      "asset": "models/male/hyoid.glb"
+    },
+    "sacrum": {
+      "fma": [
+        "FMA16202"
+      ],
+      "source_triangles": 44416,
+      "triangles": 3500,
+      "sha256_stl": {
+        "FMA16202": "d52dac1add057e05699c3c767736ab45c9c426ab0eebd438e20cd4f0768ee3d8"
+      },
+      "bounds_min": [
+        -0.06475634127855301,
+        0.8498730063438416,
+        -0.0852440595626831
+      ],
+      "bounds_max": [
+        0.06698432564735413,
+        1.0062116384506226,
+        0.010345906019210815
+      ],
+      "asset": "models/male/sacrum.glb"
+    },
+    "sternum": {
+      "fma": [
+        "FMA7486",
+        "FMA7487",
+        "FMA7488"
+      ],
+      "source_triangles": 35884,
+      "triangles": 7800,
+      "sha256_stl": {
+        "FMA7486": "1d503e4a4b7b7090bb43ced9870d8bf8c618c4cc6c88f9570a6a3c0962b6597b",
+        "FMA7487": "33488974f006fbf6404b7c3b095fac3502cd4c2abc787293eaf21e4c84193a90",
+        "FMA7488": "1cf0972021a6dc32d12b5d9da6bd4f3f68ba79005d3590ef550cb416b9cc1431"
+      },
+      "bounds_min": [
+        -0.03039051778614521,
+        1.2566680908203125,
+        0.046714477241039276
+      ],
+      "bounds_max": [
+        0.02897041290998459,
+        1.4472813606262207,
+        0.13071632385253906
+      ],
+      "asset": "models/male/sternum.glb"
+    },
+    "trachea": {
+      "fma": [
+        "FMA7394"
+      ],
+      "source_triangles": 13870,
+      "triangles": 2599,
+      "sha256_stl": {
+        "FMA7394": "6cc38ce5ad2602ba214ef47e9bc94f7f44ef650772258caeee7060e20f6deda0"
+      },
+      "bounds_min": [
+        -0.014485256746411324,
+        1.3965195417404175,
+        -0.008301031775772572
+      ],
+      "bounds_max": [
+        0.013304196298122406,
+        1.5231844186782837,
+        0.036919038742780685
+      ],
+      "asset": "models/male/trachea.glb"
+    },
+    "liver": {
+      "fma": [
+        "FMA7197"
+      ],
+      "source_triangles": 19416,
+      "triangles": 3500,
+      "sha256_stl": {
+        "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+      },
+      "bounds_min": [
+        -0.12683972716331482,
+        1.107565999031067,
+        -0.045812953263521194
+      ],
+      "bounds_max": [
+        0.08716664463281631,
+        1.2945924997329712,
+        0.11554145067930222
+      ],
+      "asset": "models/male/liver.glb"
+    },
+    "stomach": {
+      "fma": [
+        "FMA7148"
+      ],
+      "source_triangles": 9384,
+      "triangles": 3500,
+      "sha256_stl": {
+        "FMA7148": "a6764d20879cf7ba1acd8284c1b0255b20111d8bd3b92838cf97600e6f3d9065"
+      },
+      "bounds_min": [
+        -0.02959391102194786,
+        1.1412253379821777,
+        -0.005044928751885891
+      ],
+      "bounds_max": [
+        0.12277227640151978,
+        1.2705655097961426,
+        0.11888077855110168
+      ],
+      "asset": "models/male/stomach.glb"
+    },
+    "bladder": {
+      "fma": [
+        "FMA15900"
+      ],
+      "source_triangles": 4016,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA15900": "7a6badc84de63ac6c62acc8c2de1084c19885df1cbceb17ae02354c000a45b68"
+      },
+      "bounds_min": [
+        -0.03974119573831558,
+        0.8487691283226013,
+        -0.03129933774471283
+      ],
+      "bounds_max": [
+        0.038289811462163925,
+        0.904163122177124,
+        0.057749003171920776
+      ],
+      "asset": "models/male/bladder.glb"
+    },
+    "spleen": {
+      "fma": [
+        "FMA7196"
+      ],
+      "source_triangles": 9016,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7196": "72c0248b1e35490c66a0d0bde0ecdde6a362f3940a5bb6d3e770718ff5eeb94a"
+      },
+      "bounds_min": [
+        0.045698560774326324,
+        1.1514514684677124,
+        -0.03959694877266884
+      ],
+      "bounds_max": [
+        0.12511169910430908,
+        1.2413840293884277,
+        0.06712344288825989
+      ],
+      "asset": "models/male/spleen.glb"
+    },
+    "gallbladder": {
+      "fma": [
+        "FMA7202"
+      ],
+      "source_triangles": 13846,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7202": "10576dcce2d437622b5d951a0edaae53648d80814706b5b2fac1044627ce8d95"
+      },
+      "bounds_min": [
+        -0.07828528434038162,
+        1.13814377784729,
+        0.047736864537000656
+      ],
+      "bounds_max": [
+        -0.03972587361931801,
+        1.1876364946365356,
+        0.09454993158578873
+      ],
+      "asset": "models/male/gallbladder.glb"
+    },
+    "esophagus": {
+      "fma": [
+        "FMA7131"
+      ],
+      "source_triangles": 2642,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7131": "7783e109c2f4c81936632e1662686c9081460f4be2b5f1f51f8ebd439d0e464f"
+      },
+      "bounds_min": [
+        -0.010867820121347904,
+        1.253708004951477,
+        -0.02320236898958683
+      ],
+      "bounds_max": [
+        0.016993599012494087,
+        1.5217807292938232,
+        0.025127051398158073
+      ],
+      "asset": "models/male/esophagus.glb"
+    },
+    "appendix": {
+      "fma": [
+        "FMA14542"
+      ],
+      "source_triangles": 690,
+      "triangles": 690,
+      "sha256_stl": {
+        "FMA14542": "a33df099870c84b9fa131d8b5167dda0f8efc8e56d2788b0061101fd10a7d370"
+      },
+      "bounds_min": [
+        -0.09022528678178787,
+        0.9566532373428345,
+        0.04353105276823044
+      ],
+      "bounds_max": [
+        -0.03822356089949608,
+        0.9746336936950684,
+        0.05549687519669533
+      ],
+      "asset": "models/male/appendix.glb"
+    },
+    "rectum_organ": {
+      "fma": [
+        "FMA14544"
+      ],
+      "source_triangles": 8824,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA14544": "dcbca766ae18f7404082fa34a7a33ed805dd07917ef28097e01e78b4c531df4f"
+      },
+      "bounds_min": [
+        -0.024011485278606415,
+        0.8127022385597229,
+        -0.06448141485452652
+      ],
+      "bounds_max": [
+        0.022294461727142334,
+        0.9547789096832275,
+        0.0008427567663602531
+      ],
+      "asset": "models/male/rectum_organ.glb"
+    },
+    "parietal_droit": {
+      "fma": [
+        "FMA52788"
+      ],
+      "source_triangles": 29734,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52788": "b2bb58e09216066e45af9d74894b8974cbe84bc3a0fa4db5b614670272d5c428"
+      },
+      "bounds_min": [
+        -0.07817380875349045,
+        1.6406421661376953,
+        -0.09048637747764587
+      ],
+      "bounds_max": [
+        0.005320018623024225,
+        1.7609971761703491,
+        0.05447936803102493
+      ],
+      "asset": "models/male/parietal_droit.glb"
+    },
+    "parietal_gauche": {
+      "fma": [
+        "FMA52789"
+      ],
+      "source_triangles": 30250,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52789": "fbff8a906a4a96ff287b842c5a14ebbee2d96c2df6d554608861b011836a1346"
+      },
+      "bounds_min": [
+        -0.008144228719174862,
+        1.640600323677063,
+        -0.090799480676651
+      ],
+      "bounds_max": [
+        0.07696572691202164,
+        1.7610048055648804,
+        0.058144569396972656
+      ],
+      "asset": "models/male/parietal_gauche.glb"
+    },
+    "temporal_droit": {
+      "fma": [
+        "FMA52738"
+      ],
+      "source_triangles": 11274,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52738": "c4d134473a62f43ab18efa415f394ff6c01a07ca14664a640a4ba787eaa6cadc"
+      },
+      "bounds_min": [
+        -0.0760311409831047,
+        1.597887396812439,
+        -0.04004741460084915
+      ],
+      "bounds_max": [
+        -0.012836510315537453,
+        1.6754885911941528,
+        0.06045215576887131
+      ],
+      "asset": "models/male/temporal_droit.glb"
+    },
+    "temporal_gauche": {
+      "fma": [
+        "FMA52739"
+      ],
+      "source_triangles": 11208,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52739": "c42357deb26fb0468d7a2f4b471e7e7d8e7363cc5abe7e6d90e982c3d1ae449f"
+      },
+      "bounds_min": [
+        0.011373200453817844,
+        1.5979255437850952,
+        -0.040009211748838425
+      ],
+      "bounds_max": [
+        0.0746176689863205,
+        1.6754889488220215,
+        0.06029241532087326
+      ],
+      "asset": "models/male/temporal_gauche.glb"
+    },
+    "maxilla_droit": {
+      "fma": [
+        "FMA53649"
+      ],
+      "source_triangles": 14148,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA53649": "a83de38623317730c5f6c47be8c98b1fd7780b23317d09ca35e1f4f0735dd02e"
+      },
+      "bounds_min": [
+        -0.048540301620960236,
+        1.5861705541610718,
+        0.05554710701107979
+      ],
+      "bounds_max": [
+        3.11944677378051e-05,
+        1.6568043231964111,
+        0.11158132553100586
+      ],
+      "asset": "models/male/maxilla_droit.glb"
+    },
+    "maxilla_gauche": {
+      "fma": [
+        "FMA53650"
+      ],
+      "source_triangles": 14506,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA53650": "875a8fafabc5df5c11d9cdc6c99ac37326c7f77c5ab5987e8d5b3d00e0d8b907"
+      },
+      "bounds_min": [
+        -0.0036892113275825977,
+        1.5861256122589111,
+        0.05297289788722992
+      ],
+      "bounds_max": [
+        0.04660048335790634,
+        1.6568374633789062,
+        0.11028999835252762
+      ],
+      "asset": "models/male/maxilla_gauche.glb"
+    },
+    "zygomatic_droit": {
+      "fma": [
+        "FMA52892"
+      ],
+      "source_triangles": 4612,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA52892": "a7af6f93c52cd816c3b5f134811ebe1cba5766e0ab170747cff37c089cbcc001"
+      },
+      "bounds_min": [
+        -0.06565063446760178,
+        1.6031278371810913,
+        0.04787929728627205
+      ],
+      "bounds_max": [
+        -0.03358161076903343,
+        1.6602585315704346,
+        0.08845409750938416
+      ],
+      "asset": "models/male/zygomatic_droit.glb"
+    },
+    "zygomatic_gauche": {
+      "fma": [
+        "FMA52893"
+      ],
+      "source_triangles": 4560,
+      "triangles": 2598,
+      "sha256_stl": {
+        "FMA52893": "a47bff85f4f2fbde1ed67cdb79688414616f9ca05187425bc2ffa1b841295feb"
+      },
+      "bounds_min": [
+        0.03210766986012459,
+        1.603083610534668,
+        0.04784727841615677
+      ],
+      "bounds_max": [
+        0.06421318650245667,
+        1.6602144241333008,
+        0.08843901008367538
+      ],
+      "asset": "models/male/zygomatic_gauche.glb"
+    },
+    "nasal_droit": {
+      "fma": [
+        "FMA53647"
+      ],
+      "source_triangles": 1024,
+      "triangles": 1024,
+      "sha256_stl": {
+        "FMA53647": "a2c4e73f0346df903e9fcc4c7522c2ce9a82fd65f2f8f2993867812306577303"
+      },
+      "bounds_min": [
+        -0.009397919289767742,
+        1.62398099899292,
+        0.09642858058214188
+      ],
+      "bounds_max": [
+        -0.0004705597530119121,
+        1.6566288471221924,
+        0.11827795207500458
+      ],
+      "asset": "models/male/nasal_droit.glb"
+    },
+    "nasal_gauche": {
+      "fma": [
+        "FMA53648"
+      ],
+      "source_triangles": 1124,
+      "triangles": 1124,
+      "sha256_stl": {
+        "FMA53648": "576a778c98145cbe676ca7c97f599430f8f52ed367ba4907d7ab1ebb720bb5ca"
+      },
+      "bounds_min": [
+        -0.0029128307942301035,
+        1.6246260404586792,
+        0.09610607475042343
+      ],
+      "bounds_max": [
+        0.0075531005859375,
+        1.6569297313690186,
+        0.1168331578373909
+      ],
+      "asset": "models/male/nasal_gauche.glb"
+    },
+    "clavicle_droit": {
+      "fma": [
+        "FMA13322"
+      ],
+      "source_triangles": 5112,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA13322": "f340050375ea4397a85082fb7bd68ea553d52f4718656599804ecf8f4c7768be"
+      },
+      "bounds_min": [
+        -0.16125831007957458,
+        1.4316388368606567,
+        -0.04059462249279022
+      ],
+      "bounds_max": [
+        -0.012309101410210133,
+        1.4693611860275269,
+        0.06639280170202255
+      ],
+      "asset": "models/male/clavicle_droit.glb"
+    },
+    "clavicle_gauche": {
+      "fma": [
+        "FMA13323"
+      ],
+      "source_triangles": 5140,
+      "triangles": 2598,
+      "sha256_stl": {
+        "FMA13323": "ec68d362926061c62c2b7493fb6554941d78250f27ecdf744375659050bdc7ee"
+      },
+      "bounds_min": [
+        0.01086635235697031,
+        1.4316786527633667,
+        -0.040570955723524094
+      ],
+      "bounds_max": [
+        0.15982107818126678,
+        1.4693344831466675,
+        0.06640531867742538
+      ],
+      "asset": "models/male/clavicle_gauche.glb"
+    },
+    "humerus_droit": {
+      "fma": [
+        "FMA23130"
+      ],
+      "source_triangles": 16268,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA23130": "6e26ad2b9794b136000abe2cc0b54cade989b943214e2149732cc2db2e337dce"
+      },
+      "bounds_min": [
+        -0.25980550050735474,
+        1.1175371408462524,
+        -0.04068063199520111
+      ],
+      "bounds_max": [
+        -0.15117067098617554,
+        1.4480382204055786,
+        0.012706712819635868
+      ],
+      "asset": "models/male/humerus_droit.glb"
+    },
+    "humerus_gauche": {
+      "fma": [
+        "FMA23131"
+      ],
+      "source_triangles": 16492,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA23131": "a0650a72c481093ee8c3b1fe7cf8ad97b2d63875685e1acf608dec7a5e031748"
+      },
+      "bounds_min": [
+        0.14979220926761627,
+        1.117403507232666,
+        -0.0406392402946949
+      ],
+      "bounds_max": [
+        0.25837865471839905,
+        1.4479269981384277,
+        0.012618636712431908
+      ],
+      "asset": "models/male/humerus_gauche.glb"
+    },
+    "radius_droit": {
+      "fma": [
+        "FMA23464"
+      ],
+      "source_triangles": 2804,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA23464": "23eed49ade9f558406782b47decee325d12ee9e1d5ef661a051a0516a142dfa3"
+      },
+      "bounds_min": [
+        -0.3012590706348419,
+        0.877236545085907,
+        -0.03000088408589363
+      ],
+      "bounds_max": [
+        -0.23685581982135773,
+        1.1238802671432495,
+        0.04177740588784218
+      ],
+      "asset": "models/male/radius_droit.glb"
+    },
+    "radius_gauche": {
+      "fma": [
+        "FMA23465"
+      ],
+      "source_triangles": 2714,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA23465": "1a09c41034b916d138696db3266bf66f159f3770f9446f45a9a198db4486ae07"
+      },
+      "bounds_min": [
+        0.23546047508716583,
+        0.8772848844528198,
+        -0.029968097805976868
+      ],
+      "bounds_max": [
+        0.29981210827827454,
+        1.123805046081543,
+        0.041677746921777725
+      ],
+      "asset": "models/male/radius_gauche.glb"
+    },
+    "ulna_droit": {
+      "fma": [
+        "FMA23467"
+      ],
+      "source_triangles": 3592,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA23467": "c6074d69a2ccbcef6db2fb8bf758b44a5f6438b035da3399d6efb41b9d759a03"
+      },
+      "bounds_min": [
+        -0.2667170763015747,
+        0.8763756155967712,
+        -0.0479004941880703
+      ],
+      "bounds_max": [
+        -0.21203090250492096,
+        1.1426390409469604,
+        0.037691645324230194
+      ],
+      "asset": "models/male/ulna_droit.glb"
+    },
+    "ulna_gauche": {
+      "fma": [
+        "FMA23468"
+      ],
+      "source_triangles": 3538,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA23468": "1284c72ce602b533b97cfb24fa73a72342cc049ebf6a6f8e709b686cdb828ed6"
+      },
+      "bounds_min": [
+        0.2107085883617401,
+        0.8764077425003052,
+        -0.047822605818510056
+      ],
+      "bounds_max": [
+        0.2653390169143677,
+        1.1426283121109009,
+        0.037723615765571594
+      ],
+      "asset": "models/male/ulna_gauche.glb"
+    },
+    "femur_droit": {
+      "fma": [
+        "FMA24474"
+      ],
+      "source_triangles": 12990,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA24474": "a47d03f9a1064bab3db90876e05729924e8c4667c78c1e6373fb42d191cd5563"
+      },
+      "bounds_min": [
+        -0.15578852593898773,
+        0.4328917860984802,
+        -0.04794607311487198
+      ],
+      "bounds_max": [
+        -0.03598490357398987,
+        0.9064565300941467,
+        0.03336256369948387
+      ],
+      "asset": "models/male/femur_droit.glb"
+    },
+    "femur_gauche": {
+      "fma": [
+        "FMA24475"
+      ],
+      "source_triangles": 13202,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA24475": "31a0bc2939b51bca3edec6704702cebe9f9119f8d7fdbdae67c3417777bbe47e"
+      },
+      "bounds_min": [
+        0.03445010259747505,
+        0.43319493532180786,
+        -0.04793030768632889
+      ],
+      "bounds_max": [
+        0.15430697798728943,
+        0.9064176678657532,
+        0.03347441181540489
+      ],
+      "asset": "models/male/femur_gauche.glb"
+    },
+    "tibia_droit": {
+      "fma": [
+        "FMA24477"
+      ],
+      "source_triangles": 6850,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA24477": "93c9c1b04dff757fc170e7e6bdd682f94816579c18c2fe0aa2170371c24635c2"
+      },
+      "bounds_min": [
+        -0.12367109209299088,
+        0.0640343725681305,
+        -0.05170009657740593
+      ],
+      "bounds_max": [
+        -0.04183659702539444,
+        0.43672576546669006,
+        0.019296830520033836
+      ],
+      "asset": "models/male/tibia_droit.glb"
+    },
+    "tibia_gauche": {
+      "fma": [
+        "FMA24478"
+      ],
+      "source_triangles": 6822,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA24478": "fa05a615a99e861a3967debaf6357bfc7a24213a26dd1e1970ffcbb1d68b86f7"
+      },
+      "bounds_min": [
+        0.04047490656375885,
+        0.06404895335435867,
+        -0.05174540355801582
+      ],
+      "bounds_max": [
+        0.12224439531564713,
+        0.43654489517211914,
+        0.01927276886999607
+      ],
+      "asset": "models/male/tibia_gauche.glb"
+    },
+    "fibula_droit": {
+      "fma": [
+        "FMA24480"
+      ],
+      "source_triangles": 4622,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA24480": "972e74cb7f9d774c8dbf477542414acba7d02358fb090726a1ec2ffa57a44357"
+      },
+      "bounds_min": [
+        -0.13603909313678741,
+        0.04337421804666519,
+        -0.04834769666194916
+      ],
+      "bounds_max": [
+        -0.09992856532335281,
+        0.4206804037094116,
+        -0.01391888502985239
+      ],
+      "asset": "models/male/fibula_droit.glb"
+    },
+    "fibula_gauche": {
+      "fma": [
+        "FMA24481"
+      ],
+      "source_triangles": 4544,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA24481": "d7555b41d63678b6f5d45c4d4487cce3715411c16edab75532f51f48c8a6b39d"
+      },
+      "bounds_min": [
+        0.09852179139852524,
+        0.04336432367563248,
+        -0.0484137162566185
+      ],
+      "bounds_max": [
+        0.1346072107553482,
+        0.4207271933555603,
+        -0.014020813629031181
+      ],
+      "asset": "models/male/fibula_gauche.glb"
+    },
+    "pelvis_droit": {
+      "fma": [
+        "FMA16586"
+      ],
+      "source_triangles": 9716,
+      "triangles": 2598,
+      "sha256_stl": {
+        "FMA16586": "8e039b8dc53d82fda8d89045a97f0ee28022f1906b2c285204417859d9027693"
+      },
+      "bounds_min": [
+        -0.1410403549671173,
+        0.8157861828804016,
+        -0.07658493518829346
+      ],
+      "bounds_max": [
+        -0.0037455535493791103,
+        1.0392154455184937,
+        0.07235926389694214
+      ],
+      "asset": "models/male/pelvis_droit.glb"
+    },
+    "pelvis_gauche": {
+      "fma": [
+        "FMA16587"
+      ],
+      "source_triangles": 9470,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA16587": "456552349a088b72f8e1b06660b93e005b7ffcebe713a0e38ea88f806535dbc7"
+      },
+      "bounds_min": [
+        0.004512861371040344,
+        0.8164157271385193,
+        -0.07650242000818253
+      ],
+      "bounds_max": [
+        0.14177484810352325,
+        1.0398534536361694,
+        0.0722508579492569
+      ],
+      "asset": "models/male/pelvis_gauche.glb"
+    },
+    "patella_droit": {
+      "fma": [
+        "FMA24486"
+      ],
+      "source_triangles": 1334,
+      "triangles": 1334,
+      "sha256_stl": {
+        "FMA24486": "bf7bcd3d2b546a06e5d5be1cec4540a2a228c28501d50397b2f72e5a4e543aab"
+      },
+      "bounds_min": [
+        -0.11312655359506607,
+        0.42683088779449463,
+        0.009518587030470371
+      ],
+      "bounds_max": [
+        -0.06798633188009262,
+        0.4695492684841156,
+        0.03350667282938957
+      ],
+      "asset": "models/male/patella_droit.glb"
+    },
+    "patella_gauche": {
+      "fma": [
+        "FMA24487"
+      ],
+      "source_triangles": 1338,
+      "triangles": 1338,
+      "sha256_stl": {
+        "FMA24487": "cf198828035679bf6cc9b4049c79e16b63e0c60ff807f4edb04c218b86551d89"
+      },
+      "bounds_min": [
+        0.066599041223526,
+        0.42688143253326416,
+        0.009564598090946674
+      ],
+      "bounds_max": [
+        0.11168282479047775,
+        0.4695127010345459,
+        0.03354215249419212
+      ],
+      "asset": "models/male/patella_gauche.glb"
+    },
+    "kidney_droit": {
+      "fma": [
+        "FMA7204"
+      ],
+      "source_triangles": 12394,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7204": "c69330266787669e89ef343ea294ca3fdcf0205382079c4b38e1b7252863d6f3"
+      },
+      "bounds_min": [
+        -0.10267383605241776,
+        1.0745209455490112,
+        -0.043207623064517975
+      ],
+      "bounds_max": [
+        -0.03807157278060913,
+        1.1844089031219482,
+        0.013843885622918606
+      ],
+      "asset": "models/male/kidney_droit.glb"
+    },
+    "kidney_gauche": {
+      "fma": [
+        "FMA7205"
+      ],
+      "source_triangles": 15358,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7205": "b93be6a9ef9fa237bb1231b5c895cd938b25920266bb1400537b4319f4a35cdb"
+      },
+      "bounds_min": [
+        0.026443660259246826,
+        1.0907304286956787,
+        -0.034957315772771835
+      ],
+      "bounds_max": [
+        0.09153253585100174,
+        1.2014330625534058,
+        0.012432223185896873
+      ],
+      "asset": "models/male/kidney_gauche.glb"
+    },
+    "adrenal_droit": {
+      "fma": [
+        "FMA15629"
+      ],
+      "source_triangles": 9874,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA15629": "d95183a434b4f62d8ebcfe34fff67ede03b13e989fcb76b7bb2899d34aaf1e25"
+      },
+      "bounds_min": [
+        -0.06291518360376358,
+        1.1502885818481445,
+        -0.03208263963460922
+      ],
+      "bounds_max": [
+        -0.025823034346103668,
+        1.1988383531570435,
+        -0.005008886568248272
+      ],
+      "asset": "models/male/adrenal_droit.glb"
+    },
+    "adrenal_gauche": {
+      "fma": [
+        "FMA15630"
+      ],
+      "source_triangles": 19788,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA15630": "b13f1d7441cbada25aeb9b076e72f9ed26f2b64d1907c9be24ec7f1c95ea90b8"
+      },
+      "bounds_min": [
+        0.01981905847787857,
+        1.1575676202774048,
+        -0.031159494072198868
+      ],
+      "bounds_max": [
+        0.05367079749703407,
+        1.216917872428894,
+        0.0044499849900603294
+      ],
+      "asset": "models/male/adrenal_gauche.glb"
+    },
+    "c1": {
+      "fma": [
+        "FMA12519"
+      ],
+      "source_triangles": 6172,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12519": "cc959122b7875a65d78597d89134fdb2f59a7c0f60d2e781c399db4010208f81"
+      },
+      "bounds_min": [
+        -0.045515090227127075,
+        1.5814744234085083,
+        -0.034234046936035156
+      ],
+      "bounds_max": [
+        0.04508299380540848,
+        1.602357268333435,
+        0.017178626731038094
+      ],
+      "asset": "models/male/c1.glb"
+    },
+    "c2": {
+      "fma": [
+        "FMA12520"
+      ],
+      "source_triangles": 6870,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12520": "9e2a940db7b4bf921f97b63ed5aa549f675effe55af2cc81ad8589331309f896"
+      },
+      "bounds_min": [
+        -0.028527628630399704,
+        1.5561591386795044,
+        -0.040766485035419464
+      ],
+      "bounds_max": [
+        0.02739119343459606,
+        1.6010215282440186,
+        0.014343448914587498
+      ],
+      "asset": "models/male/c2.glb"
+    },
+    "c3": {
+      "fma": [
+        "FMA12521"
+      ],
+      "source_triangles": 5278,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12521": "1147f621766b9dce37b21a827f552c5669afaaf49531aab8d7b0df6f374233d1"
+      },
+      "bounds_min": [
+        -0.030122561380267143,
+        1.5400625467300415,
+        -0.04235869273543358
+      ],
+      "bounds_max": [
+        0.028986278921365738,
+        1.567802906036377,
+        0.014006175100803375
+      ],
+      "asset": "models/male/c3.glb"
+    },
+    "c4": {
+      "fma": [
+        "FMA12522"
+      ],
+      "source_triangles": 4224,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12522": "34ea19b8f1c42e91c96f1ce19c520c2f72cda372c5373b15f85dc102e8da8208"
+      },
+      "bounds_min": [
+        -0.030846698209643364,
+        1.527024269104004,
+        -0.041402120143175125
+      ],
+      "bounds_max": [
+        0.029103584587574005,
+        1.553112506866455,
+        0.013689442537724972
+      ],
+      "asset": "models/male/c4.glb"
+    },
+    "c5": {
+      "fma": [
+        "FMA12523"
+      ],
+      "source_triangles": 4754,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12523": "e33ae49024283758ff60e48d14eeacf123fb79c48730e275951222e0fd91739c"
+      },
+      "bounds_min": [
+        -0.032658591866493225,
+        1.5148835182189941,
+        -0.04653599113225937
+      ],
+      "bounds_max": [
+        0.03038765862584114,
+        1.5385245084762573,
+        0.012412009760737419
+      ],
+      "asset": "models/male/c5.glb"
+    },
+    "c6": {
+      "fma": [
+        "FMA12524"
+      ],
+      "source_triangles": 6350,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12524": "449c209bd191ce4a0fbd32b422d48d0ab73142427b336dde45688f08f06455c6"
+      },
+      "bounds_min": [
+        -0.032541029155254364,
+        1.4989570379257202,
+        -0.056073881685733795
+      ],
+      "bounds_max": [
+        0.030725974589586258,
+        1.5247342586517334,
+        0.010628603398799896
+      ],
+      "asset": "models/male/c6.glb"
+    },
+    "c7": {
+      "fma": [
+        "FMA12525"
+      ],
+      "source_triangles": 5222,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA12525": "083c2e5aa6876089f4b9fa43aaa1cb2ce5284ba5b49cb1700b8dbdaca89729b7"
+      },
+      "bounds_min": [
+        -0.03773026913404465,
+        1.4831784963607788,
+        -0.06686925143003464
+      ],
+      "bounds_max": [
+        0.03362333029508591,
+        1.512230634689331,
+        0.006612822413444519
+      ],
+      "asset": "models/male/c7.glb"
+    },
+    "t1": {
+      "fma": [
+        "FMA9165"
+      ],
+      "source_triangles": 5614,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9165": "ca7d411ee7e536c64f37ab217a151b9edfa4fbd7fdc80994ddb8e2a895a14cff"
+      },
+      "bounds_min": [
+        -0.04105878621339798,
+        1.466598629951477,
+        -0.07314098626375198
+      ],
+      "bounds_max": [
+        0.03583334758877754,
+        1.4986591339111328,
+        0.002041296334937215
+      ],
+      "asset": "models/male/t1.glb"
+    },
+    "t2": {
+      "fma": [
+        "FMA9187"
+      ],
+      "source_triangles": 8360,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9187": "819eee72d2b2582a6ac99757371a451ae22496311cbffbc7fd8a5027c51316a4"
+      },
+      "bounds_min": [
+        -0.03969154134392738,
+        1.4458552598953247,
+        -0.07920859009027481
+      ],
+      "bounds_max": [
+        0.03551995009183884,
+        1.4830210208892822,
+        -0.003113340586423874
+      ],
+      "asset": "models/male/t2.glb"
+    },
+    "t3": {
+      "fma": [
+        "FMA9209"
+      ],
+      "source_triangles": 8910,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9209": "3fb7d0c13bb268aba5bd60d3ebb6cc8fa0b2c3e265003d103cb126164b89653c"
+      },
+      "bounds_min": [
+        -0.03651128709316254,
+        1.4204415082931519,
+        -0.09062254428863525
+      ],
+      "bounds_max": [
+        0.032193705439567566,
+        1.4634243249893188,
+        -0.009451668709516525
+      ],
+      "asset": "models/male/t3.glb"
+    },
+    "t4": {
+      "fma": [
+        "FMA9248"
+      ],
+      "source_triangles": 8930,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9248": "807493e20e64589561133744080d1d1259417b54a355f03b302aac2deb6aa2d9"
+      },
+      "bounds_min": [
+        -0.03747805580496788,
+        1.3950525522232056,
+        -0.09130953997373581
+      ],
+      "bounds_max": [
+        0.036101240664720535,
+        1.442183256149292,
+        -0.016260791569948196
+      ],
+      "asset": "models/male/t4.glb"
+    },
+    "t5": {
+      "fma": [
+        "FMA9922"
+      ],
+      "source_triangles": 9834,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9922": "c4d79d935d42cebc31350995d2b1270aa33c9d00afab8b965ac9571dbca89e86"
+      },
+      "bounds_min": [
+        -0.040017444640398026,
+        1.3601632118225098,
+        -0.0901346355676651
+      ],
+      "bounds_max": [
+        0.03473002463579178,
+        1.4165621995925903,
+        -0.020260628312826157
+      ],
+      "asset": "models/male/t5.glb"
+    },
+    "t6": {
+      "fma": [
+        "FMA9945"
+      ],
+      "source_triangles": 4896,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9945": "591757ab8228e95d93733e276f424b240ce9e050cf7bf7ec10775c35004f908b"
+      },
+      "bounds_min": [
+        -0.04022317752242088,
+        1.3214422464370728,
+        -0.09049975872039795
+      ],
+      "bounds_max": [
+        0.03480711206793785,
+        1.3874092102050781,
+        -0.020868437364697456
+      ],
+      "asset": "models/male/t6.glb"
+    },
+    "t7": {
+      "fma": [
+        "FMA9968"
+      ],
+      "source_triangles": 10740,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9968": "e1ee58047e8e28646aeb1d94a4afa20395aed9573509de6a659db31ddfa8b8fd"
+      },
+      "bounds_min": [
+        -0.04059627652168274,
+        1.2923593521118164,
+        -0.08839685469865799
+      ],
+      "bounds_max": [
+        0.03660418465733528,
+        1.3574961423873901,
+        -0.01913631148636341
+      ],
+      "asset": "models/male/t7.glb"
+    },
+    "t8": {
+      "fma": [
+        "FMA9991"
+      ],
+      "source_triangles": 5206,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA9991": "80b1dc4d2ef0c3e2828d9fb56c4f079d3b8007531c0ac21069f9e47bc784bb0f"
+      },
+      "bounds_min": [
+        -0.037151265889406204,
+        1.2618032693862915,
+        -0.09061090648174286
+      ],
+      "bounds_max": [
+        0.03504897654056549,
+        1.3257194757461548,
+        -0.013780634850263596
+      ],
+      "asset": "models/male/t8.glb"
+    },
+    "t9": {
+      "fma": [
+        "FMA10014"
+      ],
+      "source_triangles": 11286,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA10014": "9b44be02a7fc5a136a79d77bbbaa8d7c1642df160b281a8a7220f338db954d2f"
+      },
+      "bounds_min": [
+        -0.038377854973077774,
+        1.2351077795028687,
+        -0.08677675575017929
+      ],
+      "bounds_max": [
+        0.03561946749687195,
+        1.2940897941589355,
+        -0.007755470462143421
+      ],
+      "asset": "models/male/t9.glb"
+    },
+    "t10": {
+      "fma": [
+        "FMA10037"
+      ],
+      "source_triangles": 11928,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA10037": "a7453a5baca48e378e8bdbdfd1cf3733e9a84445f7139e43605b5997f29c7083"
+      },
+      "bounds_min": [
+        -0.03982306271791458,
+        1.2014702558517456,
+        -0.08215721696615219
+      ],
+      "bounds_max": [
+        0.03596869856119156,
+        1.263325810432434,
+        -0.0008479274692945182
+      ],
+      "asset": "models/male/t10.glb"
+    },
+    "t11": {
+      "fma": [
+        "FMA10059"
+      ],
+      "source_triangles": 5652,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA10059": "fbdbd603ced5d3e0cb29597deb56bd2e84788228d1cb2c8b056f9709b23759cd"
+      },
+      "bounds_min": [
+        -0.030712245032191277,
+        1.1743204593658447,
+        -0.07418318837881088
+      ],
+      "bounds_max": [
+        0.028186561539769173,
+        1.2317174673080444,
+        0.008300665766000748
+      ],
+      "asset": "models/male/t11.glb"
+    },
+    "t12": {
+      "fma": [
+        "FMA10081"
+      ],
+      "source_triangles": 6038,
+      "triangles": 1798,
+      "sha256_stl": {
+        "FMA10081": "a5c83982e93be05165e2aa51eb2ae9abcd92b6bfbb9abb076bca29aa17ecad74"
+      },
+      "bounds_min": [
+        -0.024974986910820007,
+        1.1430492401123047,
+        -0.06657466292381287
+      ],
+      "bounds_max": [
+        0.023675275966525078,
+        1.1998062133789062,
+        0.017711879685521126
+      ],
+      "asset": "models/male/t12.glb"
+    },
+    "l1": {
+      "fma": [
+        "FMA13072"
+      ],
+      "source_triangles": 12946,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA13072": "fc7e0f70a87808629ee655a344e986d741c6111d2664f2b245685d523e5e143a"
+      },
+      "bounds_min": [
+        -0.03955696150660515,
+        1.104012370109558,
+        -0.05989059433341026
+      ],
+      "bounds_max": [
+        0.03522326797246933,
+        1.165818691253662,
+        0.0266400333493948
+      ],
+      "asset": "models/male/l1.glb"
+    },
+    "l2": {
+      "fma": [
+        "FMA13073"
+      ],
+      "source_triangles": 6946,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA13073": "230f9a1ca9efae14e7223bba05e49b2093a486103a29fe67b7907aba41b8ad28"
+      },
+      "bounds_min": [
+        -0.04431997984647751,
+        1.0785902738571167,
+        -0.05495299771428108
+      ],
+      "bounds_max": [
+        0.04039303585886955,
+        1.1306793689727783,
+        0.032213181257247925
+      ],
+      "asset": "models/male/l2.glb"
+    },
+    "l3": {
+      "fma": [
+        "FMA13074"
+      ],
+      "source_triangles": 14750,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA13074": "8b04d8e2e380daba38d00333658cc0809a0ab8ce8fd7cb7634615628715592fb"
+      },
+      "bounds_min": [
+        -0.044085822999477386,
+        1.0484038591384888,
+        -0.05500402674078941
+      ],
+      "bounds_max": [
+        0.04169939085841179,
+        1.097435712814331,
+        0.03410014882683754
+      ],
+      "asset": "models/male/l3.glb"
+    },
+    "l4": {
+      "fma": [
+        "FMA13075"
+      ],
+      "source_triangles": 15426,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA13075": "3464b94d03d42e43bf5ba01a741b7677bec8113a8359eb4a2caec960c6cf341c"
+      },
+      "bounds_min": [
+        -0.04682987928390503,
+        1.0201328992843628,
+        -0.055151741951704025
+      ],
+      "bounds_max": [
+        0.04529666155576706,
+        1.0666465759277344,
+        0.03284032642841339
+      ],
+      "asset": "models/male/l4.glb"
+    },
+    "l5": {
+      "fma": [
+        "FMA13076"
+      ],
+      "source_triangles": 17282,
+      "triangles": 1800,
+      "sha256_stl": {
+        "FMA13076": "244f54f1388b1cb02014a6de9c1b32ef40d398967bc8e17ed56b46c637fe11c1"
+      },
+      "bounds_min": [
+        -0.0558721162378788,
+        0.9825410842895508,
+        -0.059847380965948105
+      ],
+      "bounds_max": [
+        0.05268922820687294,
+        1.0353683233261108,
+        0.026622919365763664
+      ],
+      "asset": "models/male/l5.glb"
+    },
+    "rib_1_droite": {
+      "fma": [
+        "FMA7857"
+      ],
+      "source_triangles": 14194,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA7857": "60aaf884bbba890b825cc96036ab3af04ab8ba9a8d283752ba5c86105927b265"
+      },
+      "bounds_min": [
+        -0.07475047558546066,
+        1.4298090934753418,
+        -0.021094761788845062
+      ],
+      "bounds_max": [
+        -0.017567439004778862,
+        1.4916198253631592,
+        0.05247653275728226
+      ],
+      "asset": "models/male/rib_1_droite.glb"
+    },
+    "rib_1_gauche": {
+      "fma": [
+        "FMA7987"
+      ],
+      "source_triangles": 15464,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA7987": "47054d1d5654d7612a853d28529784a04719235c7162c20f3c11b14778735526"
+      },
+      "bounds_min": [
+        0.014299444854259491,
+        1.4301880598068237,
+        -0.020905574783682823
+      ],
+      "bounds_max": [
+        0.07225151360034943,
+        1.4915987253189087,
+        0.05243832990527153
+      ],
+      "asset": "models/male/rib_1_gauche.glb"
+    },
+    "rib_2_droite": {
+      "fma": [
+        "FMA7882"
+      ],
+      "source_triangles": 23694,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA7882": "be841be06ebe7f2554655e222a5c5237a40103335816eb6c2d51dae28bb9a7b0"
+      },
+      "bounds_min": [
+        -0.10409602522850037,
+        1.3859963417053223,
+        -0.033327966928482056
+      ],
+      "bounds_max": [
+        -0.018650682643055916,
+        1.4810336828231812,
+        0.08324582874774933
+      ],
+      "asset": "models/male/rib_2_droite.glb"
+    },
+    "rib_2_gauche": {
+      "fma": [
+        "FMA8012"
+      ],
+      "source_triangles": 25304,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8012": "f6aadf30d7b507bd545fdcbb4f43630fc331c652fe1c4024d75380c1dfae45e6"
+      },
+      "bounds_min": [
+        0.01613638363778591,
+        1.386017918586731,
+        -0.033695075660943985
+      ],
+      "bounds_max": [
+        0.10158281028270721,
+        1.482669711112976,
+        0.08318115770816803
+      ],
+      "asset": "models/male/rib_2_gauche.glb"
+    },
+    "rib_3_droite": {
+      "fma": [
+        "FMA7909"
+      ],
+      "source_triangles": 30860,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA7909": "942b53665d37f1541b49772e092d557ffee0407fa917205eb204c612c707710a"
+      },
+      "bounds_min": [
+        -0.11778786033391953,
+        1.3503100872039795,
+        -0.051434680819511414
+      ],
+      "bounds_max": [
+        -0.018413111567497253,
+        1.4603749513626099,
+        0.09338028728961945
+      ],
+      "asset": "models/male/rib_3_droite.glb"
+    },
+    "rib_3_gauche": {
+      "fma": [
+        "FMA8039"
+      ],
+      "source_triangles": 31212,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8039": "344b8098d9d10c0fb24bc11cd5f1cf41aba35070c4344d84b9a9b9b01026d394"
+      },
+      "bounds_min": [
+        0.01594839245080948,
+        1.3502898216247559,
+        -0.05146743357181549
+      ],
+      "bounds_max": [
+        0.11535482853651047,
+        1.4603729248046875,
+        0.0933719277381897
+      ],
+      "asset": "models/male/rib_3_gauche.glb"
+    },
+    "rib_4_droite": {
+      "fma": [
+        "FMA7957"
+      ],
+      "source_triangles": 38488,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA7957": "f09aed293efeaca491348e4b0d68aba243ad69b12da16c99ca0af8dfdbbe1537"
+      },
+      "bounds_min": [
+        -0.13117845356464386,
+        1.3157680034637451,
+        -0.06637522578239441
+      ],
+      "bounds_max": [
+        -0.017163433134555817,
+        1.4375585317611694,
+        0.11047456413507462
+      ],
+      "asset": "models/male/rib_4_droite.glb"
+    },
+    "rib_4_gauche": {
+      "fma": [
+        "FMA8148"
+      ],
+      "source_triangles": 37922,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8148": "477e7de3c896937eb7df14760a63c0003cdeb6de9ae156d02a46da960081456f"
+      },
+      "bounds_min": [
+        0.014650535769760609,
+        1.3153325319290161,
+        -0.06628274917602539
+      ],
+      "bounds_max": [
+        0.12870831787586212,
+        1.4376592636108398,
+        0.11043189465999603
+      ],
+      "asset": "models/male/rib_4_gauche.glb"
+    },
+    "rib_5_droite": {
+      "fma": [
+        "FMA8066"
+      ],
+      "source_triangles": 41634,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8066": "692ce079c288c646d05f30bd656554c2ea5efb382390a2cfa5f1f3215a57fb4c"
+      },
+      "bounds_min": [
+        -0.13733819127082825,
+        1.2779762744903564,
+        -0.07696335017681122
+      ],
+      "bounds_max": [
+        -0.016766412183642387,
+        1.4091463088989258,
+        0.12012045830488205
+      ],
+      "asset": "models/male/rib_5_droite.glb"
+    },
+    "rib_5_gauche": {
+      "fma": [
+        "FMA8093"
+      ],
+      "source_triangles": 41568,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8093": "c795ccae604bc9ffa90b607c04135548e6c6febcbe2276fb19a29167d4f2591e"
+      },
+      "bounds_min": [
+        0.014292305335402489,
+        1.278061032295227,
+        -0.07691626250743866
+      ],
+      "bounds_max": [
+        0.13487088680267334,
+        1.4090901613235474,
+        0.12007158994674683
+      ],
+      "asset": "models/male/rib_5_gauche.glb"
+    },
+    "rib_6_droite": {
+      "fma": [
+        "FMA8175"
+      ],
+      "source_triangles": 44634,
+      "triangles": 1398,
+      "sha256_stl": {
+        "FMA8175": "c7ceddf05e6f5b31a51f5cd5017659f10496fc004007052c45c0fddce2cbcf90"
+      },
+      "bounds_min": [
+        -0.14518672227859497,
+        1.2409732341766357,
+        -0.08749701082706451
+      ],
+      "bounds_max": [
+        -0.01704135723412037,
+        1.3852314949035645,
+        0.11674117296934128
+      ],
+      "asset": "models/male/rib_6_droite.glb"
+    },
+    "rib_6_gauche": {
+      "fma": [
+        "FMA8202"
+      ],
+      "source_triangles": 44434,
+      "triangles": 1398,
+      "sha256_stl": {
+        "FMA8202": "1230ade55f5abf93769e38411a2e6cb72a8e480a9335bfff21a0ef4c3ef78a1c"
+      },
+      "bounds_min": [
+        0.014590832404792309,
+        1.2409389019012451,
+        -0.08741384744644165
+      ],
+      "bounds_max": [
+        0.14266090095043182,
+        1.385250449180603,
+        0.1167341023683548
+      ],
+      "asset": "models/male/rib_6_gauche.glb"
+    },
+    "rib_7_droite": {
+      "fma": [
+        "FMA8229"
+      ],
+      "source_triangles": 43146,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8229": "035891a2b0a602bc07206e6a560c43ace3270f9111fda00d3407a95991a69e3f"
+      },
+      "bounds_min": [
+        -0.1481199860572815,
+        1.2052596807479858,
+        -0.08656249195337296
+      ],
+      "bounds_max": [
+        -0.01771942526102066,
+        1.3555322885513306,
+        0.10246524959802628
+      ],
+      "asset": "models/male/rib_7_droite.glb"
+    },
+    "rib_7_gauche": {
+      "fma": [
+        "FMA8256"
+      ],
+      "source_triangles": 44062,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8256": "48a8cb5f072ee227097420c8af4707f1a2cae82127b3b11f846a6a80d8a66803"
+      },
+      "bounds_min": [
+        0.015346933156251907,
+        1.2054187059402466,
+        -0.08658039569854736
+      ],
+      "bounds_max": [
+        0.14567254483699799,
+        1.3555141687393188,
+        0.10237603634595871
+      ],
+      "asset": "models/male/rib_7_gauche.glb"
+    },
+    "rib_8_droite": {
+      "fma": [
+        "FMA8283"
+      ],
+      "source_triangles": 36646,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8283": "bb77ea1b25858457b67e2be43a09077a2de0e2a3c662c3bc2b1528f28b458b84"
+      },
+      "bounds_min": [
+        -0.14141914248466492,
+        1.1676325798034668,
+        -0.0864960104227066
+      ],
+      "bounds_max": [
+        -0.018742244690656662,
+        1.3253692388534546,
+        0.08363858610391617
+      ],
+      "asset": "models/male/rib_8_droite.glb"
+    },
+    "rib_8_gauche": {
+      "fma": [
+        "FMA8310"
+      ],
+      "source_triangles": 37134,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8310": "89a351122e11281fb5f2ac6a6b7d7d79ca3c6c04f5be19cfcb9264988b3c9c33"
+      },
+      "bounds_min": [
+        0.016253318637609482,
+        1.1677671670913696,
+        -0.08650948107242584
+      ],
+      "bounds_max": [
+        0.13897620141506195,
+        1.3253463506698608,
+        0.08362992107868195
+      ],
+      "asset": "models/male/rib_8_gauche.glb"
+    },
+    "rib_9_droite": {
+      "fma": [
+        "FMA8364"
+      ],
+      "source_triangles": 34278,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8364": "22f08d07eb9edcd51a3de7d3bb59df3cf848cc091808ec9e7080a937620a06fe"
+      },
+      "bounds_min": [
+        -0.13956879079341888,
+        1.1348261833190918,
+        -0.08330751955509186
+      ],
+      "bounds_max": [
+        -0.01953202113509178,
+        1.2963417768478394,
+        0.054513949900865555
+      ],
+      "asset": "models/male/rib_9_droite.glb"
+    },
+    "rib_9_gauche": {
+      "fma": [
+        "FMA8391"
+      ],
+      "source_triangles": 36020,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8391": "b912e0b9e6238b00620a657d299db5f08fcfb7cc359ac56f80d8c5c45a93a3a4"
+      },
+      "bounds_min": [
+        0.017092952504754066,
+        1.1349031925201416,
+        -0.08330314606428146
+      ],
+      "bounds_max": [
+        0.1370369791984558,
+        1.2963272333145142,
+        0.054483022540807724
+      ],
+      "asset": "models/male/rib_9_gauche.glb"
+    },
+    "rib_10_droite": {
+      "fma": [
+        "FMA8445"
+      ],
+      "source_triangles": 31010,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8445": "74b03c2cd1d227d262d848aa0564b2022f1944bcaf6d3b469cceb5310da07c70"
+      },
+      "bounds_min": [
+        -0.13753771781921387,
+        1.1022616624832153,
+        -0.07485542446374893
+      ],
+      "bounds_max": [
+        -0.019929880276322365,
+        1.265432596206665,
+        0.03906139358878136
+      ],
+      "asset": "models/male/rib_10_droite.glb"
+    },
+    "rib_10_gauche": {
+      "fma": [
+        "FMA8472"
+      ],
+      "source_triangles": 31758,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8472": "73ceca00c9334232a2ee2221eb03fbc75f7b37cfc45e3762dc867571e1ca67b9"
+      },
+      "bounds_min": [
+        0.017433039844036102,
+        1.1023054122924805,
+        -0.07489674538373947
+      ],
+      "bounds_max": [
+        0.13506317138671875,
+        1.2655231952667236,
+        0.03900532051920891
+      ],
+      "asset": "models/male/rib_10_gauche.glb"
+    },
+    "rib_11_droite": {
+      "fma": [
+        "FMA8531"
+      ],
+      "source_triangles": 22428,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8531": "e2bc61ccb59923b00048f093cb5d105c5a4a03f5d4cabce2be147df0192af269"
+      },
+      "bounds_min": [
+        -0.12528790533542633,
+        1.088226318359375,
+        -0.06758829951286316
+      ],
+      "bounds_max": [
+        -0.02143455296754837,
+        1.2256451845169067,
+        0.016883540898561478
+      ],
+      "asset": "models/male/rib_11_droite.glb"
+    },
+    "rib_11_gauche": {
+      "fma": [
+        "FMA8532"
+      ],
+      "source_triangles": 22826,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8532": "1e744600b93e628619746faa6921a3b72b955c437dc4b35a1dbff0421776ac6b"
+      },
+      "bounds_min": [
+        0.018910609185695648,
+        1.0882513523101807,
+        -0.06761614978313446
+      ],
+      "bounds_max": [
+        0.12276627123355865,
+        1.2256042957305908,
+        0.016894947737455368
+      ],
+      "asset": "models/male/rib_11_gauche.glb"
+    },
+    "rib_12_droite": {
+      "fma": [
+        "FMA8533"
+      ],
+      "source_triangles": 13262,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8533": "eb47b3d7b6b8440a90fe27f333c8f30f72c6ae82694f4d0737ca6279b04e0b74"
+      },
+      "bounds_min": [
+        -0.08960971236228943,
+        1.0855491161346436,
+        -0.057064831256866455
+      ],
+      "bounds_max": [
+        -0.020860513672232628,
+        1.187433123588562,
+        -0.010877308435738087
+      ],
+      "asset": "models/male/rib_12_droite.glb"
+    },
+    "rib_12_gauche": {
+      "fma": [
+        "FMA8534"
+      ],
+      "source_triangles": 13726,
+      "triangles": 1400,
+      "sha256_stl": {
+        "FMA8534": "47df6f4c18e72581fa78b08aa83326321d8179a3b363743a7e40697f645cd679"
+      },
+      "bounds_min": [
+        0.019478805363178253,
+        1.0855554342269897,
+        -0.057041846215724945
+      ],
+      "bounds_max": [
+        0.08817128092050552,
+        1.1874312162399292,
+        -0.010859623551368713
+      ],
+      "asset": "models/male/rib_12_gauche.glb"
+    }
+  }
+}

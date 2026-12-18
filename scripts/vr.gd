@@ -6,6 +6,7 @@ var right: XRController3D
 var left: XRController3D
 var info: Label3D
 var model_title: Label3D
+var provenance: Label3D
 var phase: int = 0
 var queued_controllers: Array[XRController3D] = []
 var page_index = 0
@@ -44,19 +45,20 @@ func _ready():
 	right=make_controller("right_hand")
 	model_title=make_label(Vector3(0,2.02,-1.8),"CORPS INTÉRIEUR",30,Color("#8de9d9"))
 	model_title.pixel_size=.004
-	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nPrototype schématique.",24,Color("#f5ede1"))
+	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nMaillages source sur le modèle masculin.",24,Color("#f5ede1"))
 	info.width=380
 	info.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
 	info.pixel_size=.0027
 	info.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
 	info.vertical_alignment=VERTICAL_ALIGNMENT_TOP
-	for row in [["Couche suivante","peel"],["Organes","organs"],["Squelette","bones"],["Homme / Femme","sex"],["Isoler","isolate"],["Masquer","hide"],["Tourner ←","rotate_l"],["Tourner →","rotate_r"],["Restaurer","reset"],["Zoom / retour","zoom"]]:
-		var i=["peel","organs","bones","sex","isolate","hide","rotate_l","rotate_r","reset","zoom"].find(row[1])
+	for row in [["Couche suivante","peel"],["Organes","organs"],["Squelette","bones"],["Homme / Femme","sex"],["Isoler","isolate"],["Masquer","hide"],["Tourner ←","rotate_l"],["Tourner →","rotate_r"],["Restaurer","reset"],["Zoom / retour","zoom"],["3D source seule","source_only"]]:
+		var i=["peel","organs","bones","sex","isolate","hide","rotate_l","rotate_r","reset","zoom","source_only"].find(row[1])
 		make_button(Vector3(-.72,1.84-i*.15,-1.66),row[0],row[1])
 	make_button(Vector3(.78,.68,-1.72),"Fiche +","detail")
 	make_button(Vector3(.78,.53,-1.72),"Précédent","previous")
 	make_button(Vector3(.78,.38,-1.72),"Suivant","next")
-	make_label(Vector3(0,.14,-1.72),"Modèle schématique de démonstration",20,Color("#e9b983"))
+	provenance=make_label(Vector3(0,.18,-1.72),"BodyParts3D / DBCLS · CC BY-SA 2.1 JP",16,Color("#e9b983"))
+	update_provenance()
 
 func make_label(pos: Vector3, txt: String, size: int, color: Color) -> Label3D:
 	var l=Label3D.new()
@@ -133,6 +135,7 @@ func show_info(id: String):
 	if p.detail!="":
 		for paragraph in p.detail.split("\n"):
 			info_pages.append(p.name+"\n\n"+paragraph)
+	info_pages.append(p.name+"\n\n"+atlas.source_description(id)+("\n\nBodyParts3D © DBCLS. Dérivés CC BY-SA 2.1 JP. Maillages réduits et alignés." if atlas.is_source(id) else "")+"\n\nÀ titre pédagogique.")
 	page_index=0
 	render_page()
 
@@ -143,7 +146,7 @@ func render_page():
 func browse(direction: int):
 	var available: Array[String]=[]
 	for p in atlas.catalog:
-		if atlas.groups.has(p.id) and atlas.enabled.get(p.system,false):
+		if atlas.groups.has(p.id) and atlas.enabled.get(p.system,false) and (not atlas.source_only or atlas.is_source(p.id)):
 			available.append(p.id)
 	if available.is_empty(): return
 	var i=available.find(atlas.selected)
@@ -169,7 +172,7 @@ func zoom_selected():
 	atlas.position=Vector3(0,1.3,-1.8)-atlas.basis*atlas.center_of(id)
 
 func command(cmd: String):
-	if cmd in ["peel","organs","bones","sex","reset"]:
+	if cmd in ["peel","organs","bones","sex","reset","source_only"]:
 		atlas.scale=Vector3.ONE
 		atlas.position=Vector3(0,0,-1.8)
 	match cmd:
@@ -182,7 +185,7 @@ func command(cmd: String):
 				3: atlas.show_preset(["skeleton"])
 		"organs": atlas.show_preset(["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"])
 		"bones": atlas.show_preset(["skeleton"])
-		"sex": atlas.set_sex("female" if atlas.sex=="male" else "male"); info.text="Modèle "+("femme" if atlas.sex=="female" else "homme")
+		"sex": atlas.set_sex("female" if atlas.sex=="male" else "male"); info_pages.clear(); info.text="Modèle "+("femme" if atlas.sex=="female" else "homme"); update_provenance()
 		"isolate": atlas.isolate()
 		"hide": atlas.hide_selected()
 		"rotate_l": atlas.rotate_y(deg_to_rad(30))
@@ -193,5 +196,17 @@ func command(cmd: String):
 			if not info_pages.is_empty():
 				page_index=(page_index+1)%info_pages.size()
 				render_page()
+		"source_only":
+			atlas.set_source_only(not atlas.source_only)
+			info_pages.clear()
+			info.text="Sources 3D uniquement" if atlas.source_only else "Mode mixte" if atlas.sex=="male" else "Pas de maillages féminins importés."
+			update_provenance()
 		"zoom": zoom_selected()
-		"reset": atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info.text="Pointez une structure et pressez la gâchette."
+		"reset": atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
+
+func update_provenance():
+	if atlas.sex=="female":
+		provenance.text="Modèle féminin schématique"
+	else:
+		provenance.text=("Sources seules · " if atlas.source_only else "Mode mixte · ")+"BodyParts3D / DBCLS CC BY-SA 2.1 JP"
+
