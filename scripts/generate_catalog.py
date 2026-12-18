@@ -170,6 +170,83 @@ expansions.update({
 "appendix":("23-5-the-small-and-large-intestines","L'appendice s'attache au cæcum. Sa forme et son orientation sont variables. La paroi comporte des éléments du tissu lymphoïde associé à l'intestin."),
 "rectum_organ":("23-5-the-small-and-large-intestines","Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation.")
 })
+# V5: dedicated descriptions for each wrist/hand/foot bone, preserving stable IDs.
+carpal_detail = [
+ ("Scaphoïde","Rangée proximale, côté du pouce.","Sa forme allongée franchit la transition entre les deux rangées du carpe ; il participe aux articulations avec le radius et les os voisins."),
+ ("Lunatum (semi-lunaire)","Rangée proximale, au centre du poignet.","Sa face proximale convexe regarde le radius. Sa concavité distale reçoit le capitatum ; il accompagne les mouvements de flexion et d'extension."),
+ ("Triquétrum (pyramidal)","Rangée proximale, du côté ulnaire.","Il s'articule notamment avec le lunatum et l'hamatum. Le pisiforme s'appuie sur sa face palmaire."),
+ ("Pisiforme","Face palmaire du triquétrum.","Petit os sésamoïde situé dans le tendon du fléchisseur ulnaire du carpe. Il contribue au levier de ce muscle et forme un relief palpable au bord interne du poignet."),
+ ("Trapèze","Rangée distale, sous le premier métacarpien.","Son articulation en selle avec la base du premier métacarpien facilite l'opposition du pouce. Il contribue aussi à la stabilité de la colonne radiale du carpe."),
+ ("Trapézoïde","Rangée distale, à la base de l'index.","Enchâssé entre le trapèze et le capitatum, il contribue à la stabilité de la base du deuxième métacarpien."),
+ ("Capitatum (grand os)","Centre de la rangée distale.","Sa partie arrondie proximale s'engage entre les os de la rangée proximale. Il est notamment en rapport avec la base du troisième métacarpien."),
+ ("Hamatum (os crochu)","Rangée distale, côté des quatrième et cinquième métacarpiens.","Son crochet se projette vers la paume et sert de repère pour les tissus du bord ulnaire. Il participe aux articulations des rayons de l'annulaire et du petit doigt.")
+]
+tarsal_detail = [
+ ("Talus (astragale)","Entre la jambe et le calcanéus.","Sa trochlée s'emboîte dans la mortaise tibio-fibulaire. Il transmet les charges au calcanéus et à l'avant du pied par l'intermédiaire du naviculaire."),
+ ("Calcanéus (calcaneum)","Sous le talus, à l'arrière du pied.","Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde."),
+ ("Naviculaire (scaphoïde du pied)","Côté médial du médio-pied, en avant du talus.","Il s'interpose entre la tête du talus et les cunéiformes. Il participe à la continuité de la voûte longitudinale médiale."),
+ ("Cuboïde","Côté latéral du médio-pied.","Interposé entre le calcanéus et les métatarsiens latéraux, il contribue au soutien du bord externe du pied. Une gouttière plantaire guide le tendon du long fibulaire."),
+ ("Cunéiforme médial","Médio-pied, du côté du premier rayon.","Il relie le naviculaire à la région de la base du premier métatarsien. Sa géométrie participe à la stabilité de la voûte médiale."),
+ ("Cunéiforme intermédiaire","Entre les deux autres cunéiformes.","Sa face distale se rapporte principalement au deuxième métatarsien. Il contribue à l'organisation du centre de la voûte transversale."),
+ ("Cunéiforme latéral","Médio-pied, près du cuboïde.","Il est notamment en rapport avec le troisième métatarsien. Il relie la région centrale du tarse à l'avant-pied.")
+]
+hand_digits=["pouce","index","majeur","annulaire","auriculaire"]
+foot_digits=["hallux (gros orteil)","deuxième orteil","troisième orteil","quatrième orteil","cinquième orteil"]
+hand_roles=[
+ "Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts.",
+ "Le deuxième rayon est relativement stable à sa base et participe à la pince de précision.",
+ "Le troisième rayon forme un axe central de la main pendant la préhension.",
+ "Le quatrième rayon participe à l'enroulement de la paume lors de la prise.",
+ "Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
+]
+foot_roles=[
+ "Le premier rayon contribue fortement à l'appui antérieur et à la propulsion.",
+ "Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied.",
+ "Le troisième rayon contribue à distribuer les pressions sous l'avant-pied.",
+ "Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol.",
+ "La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
+]
+idx={p["id"]:p for p in parts}
+for side in ("droit","gauche"):
+    side_name="droite" if side=="droit" else "gauche"
+    for prefix,data,src,region in [("carp",carpal_detail,"8-2-bones-of-the-upper-limb","Main"),("tars",tarsal_detail,"8-4-bones-of-the-lower-limb","Pied")]:
+        for i,(name,loc,detail) in enumerate(data):
+            id=f"{prefix}_{side}_{i}"
+            idx[id]["aliases"]=name
+            idx[id]["location"]=loc+" Côté "+side+"."
+            expansions[id]=(src,"Morphologie et rapports : "+detail+"\nRôle : "+("cet os accompagne la mobilité ou la stabilité du complexe du poignet." if prefix=="carp" else "cet os participe aux appuis et aux articulations du pied."))
+    for limb,digits,roles,src in [("hand",hand_digits,hand_roles,"8-2-bones-of-the-upper-limb"),("foot",foot_digits,foot_roles,"8-4-bones-of-the-lower-limb")]:
+        for digit,(name,role) in enumerate(zip(digits,roles),1):
+            id=f"meta_{limb}_{side}_{digit}"
+            idx[id]["aliases"]=name
+            idx[id]["location"]=("Paume" if limb=="hand" else "Avant-pied")+", rayon "+str(digit)+" ("+name+"), côté "+side+"."
+            detail=("La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt." if limb=="hand" else "La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil.")
+            expansions[id]=(src,"Architecture : "+detail+" La diaphyse relie ces deux extrémités.\nRôle : "+role)
+            stages=["proximale","distale"] if digit==1 else ["proximale","moyenne","distale"]
+            for j,stage in enumerate(stages):
+                id=f"ph_{limb}_{side}_{digit}_{j}"
+                p=idx[id]
+                p["aliases"]=name+" "+stage
+                p["name"]="Phalange "+stage+" · "+name+" · "+side
+                p["location"]=("Doigt : " if limb=="hand" else "Orteil : ")+name+", côté "+side+"."
+                if stage=="proximale":
+                    relation="Sa base s'articule avec la tête du "+("métacarpien" if limb=="hand" else "métatarsien")+" correspondant. Sa tête rencontre la phalange suivante."
+                elif stage=="moyenne":
+                    relation="Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes."
+                else:
+                    relation="Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal."
+                special="Il n'existe normalement que deux phalanges dans ce rayon." if digit==1 else "Ce rayon comporte habituellement trois phalanges (des variations sont possibles)."
+                expansions[id]=(src,"Rapports : "+relation+"\nOrganisation : "+special+" "+role)
+    for bone_id,name,loc,detail in [
+        ("scapula","Omoplate","Arrière de la ceinture scapulaire.","La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."),
+        ("lacrimal","Os lacrymal","Paroi interne de l'orbite.","Sa région antérieure participe à la fosse du sac lacrymal. Il est entouré notamment par le maxillaire et l'ethmoïde."),
+        ("palatine","Os palatin","Arrière de la cavité nasale.","Sa lame horizontale complète le palais dur ; sa lame perpendiculaire participe à la paroi de la cavité nasale."),
+        ("concha","Cornet nasal inférieur","Paroi latérale de la cavité nasale.","Cette lame osseuse incurvée est indépendante de l'ethmoïde. Elle soutient la muqueuse qui participe au réchauffement et à l'humidification de l'air.")
+    ]:
+        id=f"{bone_id}_{side}"
+        idx[id]["aliases"]=name
+        idx[id]["location"]=loc+" Côté "+side+"."
+        expansions[id]=("8-1-the-pectoral-girdle" if bone_id=="scapula" else "7-2-the-skull",detail)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

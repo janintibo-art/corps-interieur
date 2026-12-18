@@ -2070,6 +2070,2379 @@
         -0.010859623551368713
       ],
       "asset": "models/male/rib_12_gauche.glb"
+    },
+    "carp_droit_0": {
+      "fma": [
+        "FMA24435"
+      ],
+      "source_triangles": 1074,
+      "triangles": 1074,
+      "sha256_stl": {
+        "FMA24435": "106d5be5a72229257a9ba41a543a4f42d18eae0513b45e0cd21e8e34d62518b6"
+      },
+      "bounds_min": [
+        -0.294294148683548,
+        0.866958498954773,
+        0.02430575154721737
+      ],
+      "bounds_max": [
+        -0.26867151260375977,
+        0.8838596343994141,
+        0.04091449826955795
+      ],
+      "asset": "models/male/carp_droit_0.glb"
+    },
+    "carp_droit_1": {
+      "fma": [
+        "FMA24437"
+      ],
+      "source_triangles": 864,
+      "triangles": 864,
+      "sha256_stl": {
+        "FMA24437": "4b35077cf6a5711e1dfdd39a07734d792f0c84ce19b3b8cc942e2ad4838ef8ea"
+      },
+      "bounds_min": [
+        -0.2725565731525421,
+        0.8680033683776855,
+        0.02343284711241722
+      ],
+      "bounds_max": [
+        -0.2545890212059021,
+        0.8819912672042847,
+        0.041464898735284805
+      ],
+      "asset": "models/male/carp_droit_1.glb"
+    },
+    "carp_droit_2": {
+      "fma": [
+        "FMA24439"
+      ],
+      "source_triangles": 704,
+      "triangles": 704,
+      "sha256_stl": {
+        "FMA24439": "bb2139a7289e784de0ff2db5e1adcc9bd8f5c9c0d4418c0b885d379c97e8e319"
+      },
+      "bounds_min": [
+        -0.2617345452308655,
+        0.8589959144592285,
+        0.027499577030539513
+      ],
+      "bounds_max": [
+        -0.24961285293102264,
+        0.8739814162254333,
+        0.04439857602119446
+      ],
+      "asset": "models/male/carp_droit_2.glb"
+    },
+    "carp_droit_3": {
+      "fma": [
+        "FMA24441"
+      ],
+      "source_triangles": 396,
+      "triangles": 396,
+      "sha256_stl": {
+        "FMA24441": "1357a32fd5fc1bb826a122dc67f5c795644516300ce53aae6e9b106da1997a19"
+      },
+      "bounds_min": [
+        -0.25898146629333496,
+        0.859929084777832,
+        0.04111660271883011
+      ],
+      "bounds_max": [
+        -0.24977731704711914,
+        0.8726462721824646,
+        0.052762068808078766
+      ],
+      "asset": "models/male/carp_droit_3.glb"
+    },
+    "carp_droit_4": {
+      "fma": [
+        "FMA24443"
+      ],
+      "source_triangles": 1026,
+      "triangles": 1026,
+      "sha256_stl": {
+        "FMA24443": "c28bb9f078fa7e1f164e549449c8025201a31965c47df0546476c84bb13cffaf"
+      },
+      "bounds_min": [
+        -0.3036971688270569,
+        0.8557107448577881,
+        0.031091146171092987
+      ],
+      "bounds_max": [
+        -0.28524264693260193,
+        0.8773655295372009,
+        0.049444619566202164
+      ],
+      "asset": "models/male/carp_droit_4.glb"
+    },
+    "carp_droit_5": {
+      "fma": [
+        "FMA23725"
+      ],
+      "source_triangles": 616,
+      "triangles": 616,
+      "sha256_stl": {
+        "FMA23725": "db19cf9ed7c2e97266255c03615458913b8c970d3b6e44eb015a756e4c839e5c"
+      },
+      "bounds_min": [
+        -0.29459404945373535,
+        0.8524502515792847,
+        0.026620225980877876
+      ],
+      "bounds_max": [
+        -0.2824035584926605,
+        0.8661199808120728,
+        0.042913999408483505
+      ],
+      "asset": "models/male/carp_droit_5.glb"
+    },
+    "carp_droit_6": {
+      "fma": [
+        "FMA24446"
+      ],
+      "source_triangles": 1284,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24446": "4f717f2fba9b0cb432da64921d7aeaab2709d97129f39b6538c6ea147e68977d"
+      },
+      "bounds_min": [
+        -0.2850222587585449,
+        0.8517310619354248,
+        0.02317592315375805
+      ],
+      "bounds_max": [
+        -0.2675696313381195,
+        0.8761637210845947,
+        0.042035721242427826
+      ],
+      "asset": "models/male/carp_droit_6.glb"
+    },
+    "carp_droit_7": {
+      "fma": [
+        "FMA24448"
+      ],
+      "source_triangles": 1150,
+      "triangles": 1150,
+      "sha256_stl": {
+        "FMA24448": "28fc3501dc45884187c91738d368194820d0fa8fc5c421cc40525e0c71665e7d"
+      },
+      "bounds_min": [
+        -0.27167075872421265,
+        0.8507807850837708,
+        0.024228353053331375
+      ],
+      "bounds_max": [
+        -0.25462019443511963,
+        0.8718034625053406,
+        0.04871147871017456
+      ],
+      "asset": "models/male/carp_droit_7.glb"
+    },
+    "tars_droit_0": {
+      "fma": [
+        "FMA24482"
+      ],
+      "source_triangles": 5962,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24482": "625cc6b5432ab75846d6c63db6f762ebe2e0dfa17eee25066945d88a4e62fa50"
+      },
+      "bounds_min": [
+        -0.10448331385850906,
+        0.03755759075284004,
+        -0.05510265752673149
+      ],
+      "bounds_max": [
+        -0.06043190136551857,
+        0.0751093178987503,
+        0.0066984291188418865
+      ],
+      "asset": "models/male/tars_droit_0.glb"
+    },
+    "tars_droit_1": {
+      "fma": [
+        "FMA24497"
+      ],
+      "source_triangles": 5448,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24497": "77d434acd7647cccecd7aaa0b7cb1e8e2565063e4980d9dc72895b7574db5803"
+      },
+      "bounds_min": [
+        -0.11116305738687515,
+        -0.002486760262399912,
+        -0.08158479630947113
+      ],
+      "bounds_max": [
+        -0.061724189668893814,
+        0.051110412925481796,
+        -0.0027108031790703535
+      ],
+      "asset": "models/male/tars_droit_1.glb"
+    },
+    "tars_droit_2": {
+      "fma": [
+        "FMA24500"
+      ],
+      "source_triangles": 3022,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24500": "3c1bc357a7327fb28dad1e35c3a1a5d5eceda2201128ef30af3cd16ca3187744"
+      },
+      "bounds_min": [
+        -0.10200336575508118,
+        0.03762815520167351,
+        -0.001878172974102199
+      ],
+      "bounds_max": [
+        -0.059419646859169006,
+        0.06475353240966797,
+        0.023159727454185486
+      ],
+      "asset": "models/male/tars_droit_2.glb"
+    },
+    "tars_droit_3": {
+      "fma": [
+        "FMA24528"
+      ],
+      "source_triangles": 3634,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24528": "cef9143d612fbcb1fecced3b21bbe5665271899637535463bbd103521c08e5a6"
+      },
+      "bounds_min": [
+        -0.12126387655735016,
+        0.01602269895374775,
+        -0.0109323188662529
+      ],
+      "bounds_max": [
+        -0.08727695047855377,
+        0.048109106719493866,
+        0.025066684931516647
+      ],
+      "asset": "models/male/tars_droit_3.glb"
+    },
+    "tars_droit_4": {
+      "fma": [
+        "FMA24521"
+      ],
+      "source_triangles": 4114,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24521": "336488dd6a1eabcecb3e72ec5b021918e1dc8d8cee93f8aa1088a2ee7d8eaf97"
+      },
+      "bounds_min": [
+        -0.0912584513425827,
+        0.02253163792192936,
+        0.012689637951552868
+      ],
+      "bounds_max": [
+        -0.06510861963033676,
+        0.056293755769729614,
+        0.04721522331237793
+      ],
+      "asset": "models/male/tars_droit_4.glb"
+    },
+    "tars_droit_5": {
+      "fma": [
+        "FMA24523"
+      ],
+      "source_triangles": 1948,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24523": "9b2d4d3fd3523d089f6427d65e8e0373fb1fc53ebebcc4019703bbea364c4404"
+      },
+      "bounds_min": [
+        -0.1018434539437294,
+        0.03425716608762741,
+        0.013618659228086472
+      ],
+      "bounds_max": [
+        -0.08149925619363785,
+        0.059396907687187195,
+        0.037536293268203735
+      ],
+      "asset": "models/male/tars_droit_5.glb"
+    },
+    "tars_droit_6": {
+      "fma": [
+        "FMA24525"
+      ],
+      "source_triangles": 2702,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24525": "7cd5fcf314e5f09db3739b2f8246cf93a0b23e3c088cf6c271db4a2f797cae5b"
+      },
+      "bounds_min": [
+        -0.11455009132623672,
+        0.027563050389289856,
+        0.007125363685190678
+      ],
+      "bounds_max": [
+        -0.08930572122335434,
+        0.055612556636333466,
+        0.034963879734277725
+      ],
+      "asset": "models/male/tars_droit_6.glb"
+    },
+    "meta_hand_droit_1": {
+      "fma": [
+        "FMA24464"
+      ],
+      "source_triangles": 2434,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24464": "5bca353b5b387b71fd6a9b3a588b08303a32cbf924a9c0bc7dc700024808624c"
+      },
+      "bounds_min": [
+        -0.33368489146232605,
+        0.8283012509346008,
+        0.03707723319530487
+      ],
+      "bounds_max": [
+        -0.29329913854599,
+        0.8684072494506836,
+        0.07008955627679825
+      ],
+      "asset": "models/male/meta_hand_droit_1.glb"
+    },
+    "ph_hand_droit_1_0": {
+      "fma": [
+        "FMA24450"
+      ],
+      "source_triangles": 1368,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24450": "12066c799d3468b5d697a87b6fcf0b35e71c68df5e030053ecdd3d39c2259dec"
+      },
+      "bounds_min": [
+        -0.3434571325778961,
+        0.801543653011322,
+        0.057768285274505615
+      ],
+      "bounds_max": [
+        -0.3216152787208557,
+        0.8358629941940308,
+        0.08191929757595062
+      ],
+      "asset": "models/male/ph_hand_droit_1_0.glb"
+    },
+    "ph_hand_droit_1_1": {
+      "fma": [
+        "FMA24459"
+      ],
+      "source_triangles": 1040,
+      "triangles": 1040,
+      "sha256_stl": {
+        "FMA24459": "a9aa0c6acb7269cc5a81632a00b06ceb8a33cd2fe078634239da5a7f53ea1602"
+      },
+      "bounds_min": [
+        -0.34899982810020447,
+        0.784034013748169,
+        0.07348377257585526
+      ],
+      "bounds_max": [
+        -0.33416590094566345,
+        0.8091439008712769,
+        0.09100735187530518
+      ],
+      "asset": "models/male/ph_hand_droit_1_1.glb"
+    },
+    "meta_foot_droit_1": {
+      "fma": [
+        "FMA24507"
+      ],
+      "source_triangles": 4886,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24507": "51b6599b27339126c194f753364883bc37c63f43325b04e61733ce9203438ae2"
+      },
+      "bounds_min": [
+        -0.09027286618947983,
+        0.0009578078170306981,
+        0.035477153956890106
+      ],
+      "bounds_max": [
+        -0.06760219484567642,
+        0.04772268980741501,
+        0.10165200382471085
+      ],
+      "asset": "models/male/meta_foot_droit_1.glb"
+    },
+    "ph_foot_droit_1_0": {
+      "fma": [
+        "FMA43253"
+      ],
+      "source_triangles": 2106,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA43253": "41f037dcecbe342831931c61db090272d88765c531c75675d9efa08e49074520"
+      },
+      "bounds_min": [
+        -0.09558932483196259,
+        -0.0024887416511774063,
+        0.09695792198181152
+      ],
+      "bounds_max": [
+        -0.06817761808633804,
+        0.016279226168990135,
+        0.1329714059829712
+      ],
+      "asset": "models/male/ph_foot_droit_1_0.glb"
+    },
+    "ph_foot_droit_1_1": {
+      "fma": [
+        "FMA32650"
+      ],
+      "source_triangles": 1606,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32650": "caf9a776cb2355ca7697137967185b9572aee764597c6c0ec4f8c517fbca4144"
+      },
+      "bounds_min": [
+        -0.09901298582553864,
+        -0.00403000321239233,
+        0.1259669065475464
+      ],
+      "bounds_max": [
+        -0.07737269997596741,
+        0.008051378652453423,
+        0.15395396947860718
+      ],
+      "asset": "models/male/ph_foot_droit_1_1.glb"
+    },
+    "meta_hand_droit_2": {
+      "fma": [
+        "FMA24466"
+      ],
+      "source_triangles": 3218,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24466": "3541c67a2864e4e72f56fe2a0c01aaa5d87346e55864e92a0360b32991892fe7"
+      },
+      "bounds_min": [
+        -0.3154665231704712,
+        0.7837507128715515,
+        0.030377840623259544
+      ],
+      "bounds_max": [
+        -0.28196290135383606,
+        0.8571658134460449,
+        0.05821613222360611
+      ],
+      "asset": "models/male/meta_hand_droit_2.glb"
+    },
+    "ph_hand_droit_2_0": {
+      "fma": [
+        "FMA24451"
+      ],
+      "source_triangles": 1664,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24451": "29ac3a5b3459b99e81e4da835f4aa909b647f1fbb187423e53aa3e57315253ff"
+      },
+      "bounds_min": [
+        -0.3263135552406311,
+        0.7481690645217896,
+        0.0486835278570652
+      ],
+      "bounds_max": [
+        -0.30248892307281494,
+        0.7887952327728271,
+        0.07355149835348129
+      ],
+      "asset": "models/male/ph_hand_droit_2_0.glb"
+    },
+    "ph_hand_droit_2_1": {
+      "fma": [
+        "FMA24455"
+      ],
+      "source_triangles": 1140,
+      "triangles": 1140,
+      "sha256_stl": {
+        "FMA24455": "b44a016e7a7798587ad694405a65275931c904e3cf2d55dd64061cbecbabe2ab"
+      },
+      "bounds_min": [
+        -0.3329285681247711,
+        0.7321728467941284,
+        0.06717352569103241
+      ],
+      "bounds_max": [
+        -0.31709596514701843,
+        0.7544059753417969,
+        0.08967434614896774
+      ],
+      "asset": "models/male/ph_hand_droit_2_1.glb"
+    },
+    "ph_hand_droit_2_2": {
+      "fma": [
+        "FMA24460"
+      ],
+      "source_triangles": 656,
+      "triangles": 656,
+      "sha256_stl": {
+        "FMA24460": "7f5f76eb2982eb79bbf51ed626f722abe0d8ceb6e678e433d6732a71187b61db"
+      },
+      "bounds_min": [
+        -0.3354247212409973,
+        0.7224010229110718,
+        0.08699867874383926
+      ],
+      "bounds_max": [
+        -0.32450056076049805,
+        0.737434983253479,
+        0.10541234910488129
+      ],
+      "asset": "models/male/ph_hand_droit_2_2.glb"
+    },
+    "meta_foot_droit_2": {
+      "fma": [
+        "FMA24509"
+      ],
+      "source_triangles": 3258,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24509": "0f3a7fec8e4a22b416f6c9d2f5c3afdc03ebcfc5439ac3934fe99e63a8dbdfed"
+      },
+      "bounds_min": [
+        -0.1070881187915802,
+        -0.00015813107893336564,
+        0.029094399884343147
+      ],
+      "bounds_max": [
+        -0.08870182931423187,
+        0.051873479038476944,
+        0.10249543935060501
+      ],
+      "asset": "models/male/meta_foot_droit_2.glb"
+    },
+    "ph_foot_droit_2_0": {
+      "fma": [
+        "FMA32634"
+      ],
+      "source_triangles": 1362,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32634": "837aa1c3a88edeab564b748524e7e4b4097a5a3088e8ea8250ad572b538e941a"
+      },
+      "bounds_min": [
+        -0.11367383599281311,
+        -0.0005929022445343435,
+        0.0995652824640274
+      ],
+      "bounds_max": [
+        -0.09493798017501831,
+        0.01289656013250351,
+        0.13026849925518036
+      ],
+      "asset": "models/male/ph_foot_droit_2_0.glb"
+    },
+    "ph_foot_droit_2_1": {
+      "fma": [
+        "FMA32642"
+      ],
+      "source_triangles": 652,
+      "triangles": 652,
+      "sha256_stl": {
+        "FMA32642": "0d90e6b2cebc5bd549c003f231ba97c2f13a86ff4785008b3af0e4139debb2af"
+      },
+      "bounds_min": [
+        -0.11642894893884659,
+        -0.0018111600074917078,
+        0.12723377346992493
+      ],
+      "bounds_max": [
+        -0.10355152934789658,
+        0.00773663492873311,
+        0.14559046924114227
+      ],
+      "asset": "models/male/ph_foot_droit_2_1.glb"
+    },
+    "ph_foot_droit_2_2": {
+      "fma": [
+        "FMA32652"
+      ],
+      "source_triangles": 466,
+      "triangles": 466,
+      "sha256_stl": {
+        "FMA32652": "47942ff087e7cb277b675426762d6462816e3c91ca956aa0026f91bb2dffb023"
+      },
+      "bounds_min": [
+        -0.11824462562799454,
+        -0.004285723902285099,
+        0.14255574345588684
+      ],
+      "bounds_max": [
+        -0.10736734420061111,
+        0.0037287557497620583,
+        0.15678337216377258
+      ],
+      "asset": "models/male/ph_foot_droit_2_2.glb"
+    },
+    "meta_hand_droit_3": {
+      "fma": [
+        "FMA24468"
+      ],
+      "source_triangles": 3018,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24468": "f8d96b418c20308dc76868621875a3b029f9d6f072621efa37045dceb2730d5e"
+      },
+      "bounds_min": [
+        -0.29367002844810486,
+        0.7856541275978088,
+        0.025306876748800278
+      ],
+      "bounds_max": [
+        -0.27189385890960693,
+        0.855233371257782,
+        0.05833461508154869
+      ],
+      "asset": "models/male/meta_hand_droit_3.glb"
+    },
+    "ph_hand_droit_3_0": {
+      "fma": [
+        "FMA24452"
+      ],
+      "source_triangles": 1968,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24452": "648823478862684fe11a5c647b02ae7892f634a3d56ff402c71b89e91aed33ec"
+      },
+      "bounds_min": [
+        -0.298999160528183,
+        0.7465754747390747,
+        0.049839772284030914
+      ],
+      "bounds_max": [
+        -0.2792699635028839,
+        0.7904947996139526,
+        0.08131837844848633
+      ],
+      "asset": "models/male/ph_hand_droit_3_0.glb"
+    },
+    "ph_hand_droit_3_1": {
+      "fma": [
+        "FMA24456"
+      ],
+      "source_triangles": 1476,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24456": "43d9601a373cf165c2e2bd604638186eda9ccded8f4418cc4aa382183cd5c2c2"
+      },
+      "bounds_min": [
+        -0.30201050639152527,
+        0.7230716347694397,
+        0.07424164563417435
+      ],
+      "bounds_max": [
+        -0.2871292531490326,
+        0.7504843473434448,
+        0.09915154427289963
+      ],
+      "asset": "models/male/ph_hand_droit_3_1.glb"
+    },
+    "ph_hand_droit_3_2": {
+      "fma": [
+        "FMA24461"
+      ],
+      "source_triangles": 640,
+      "triangles": 640,
+      "sha256_stl": {
+        "FMA24461": "5a2321e130f03d57b18e6cc725c9129b8e8398385f06403d8e6228a3f959756a"
+      },
+      "bounds_min": [
+        -0.3027630150318146,
+        0.7129701375961304,
+        0.09603728353977203
+      ],
+      "bounds_max": [
+        -0.29242148995399475,
+        0.7275900840759277,
+        0.11484654992818832
+      ],
+      "asset": "models/male/ph_hand_droit_3_2.glb"
+    },
+    "meta_foot_droit_3": {
+      "fma": [
+        "FMA24511"
+      ],
+      "source_triangles": 3030,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24511": "c2cafb7b5ed9fc111043d833ccf04d98ec05c2266388c7b4a6d62e4ded7b1dcf"
+      },
+      "bounds_min": [
+        -0.12168087810277939,
+        -0.00029245964833535254,
+        0.027805421501398087
+      ],
+      "bounds_max": [
+        -0.09752712398767471,
+        0.046095769852399826,
+        0.0984785258769989
+      ],
+      "asset": "models/male/meta_foot_droit_3.glb"
+    },
+    "ph_foot_droit_3_0": {
+      "fma": [
+        "FMA32636"
+      ],
+      "source_triangles": 1222,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32636": "800eb86838258189babb00a19f1ca59fdcabae9368aceaa294ad0d5bdff14e2e"
+      },
+      "bounds_min": [
+        -0.12860175967216492,
+        -0.0014548726612702012,
+        0.09303587675094604
+      ],
+      "bounds_max": [
+        -0.11147427558898926,
+        0.011289434507489204,
+        0.12447855621576309
+      ],
+      "asset": "models/male/ph_foot_droit_3_0.glb"
+    },
+    "ph_foot_droit_3_1": {
+      "fma": [
+        "FMA32644"
+      ],
+      "source_triangles": 634,
+      "triangles": 634,
+      "sha256_stl": {
+        "FMA32644": "eaaca0c069e9bf87a510a90f2b65d71f3b5e9eb352a517778a51d35843b54aab"
+      },
+      "bounds_min": [
+        -0.13151979446411133,
+        -0.002836215542629361,
+        0.12148144841194153
+      ],
+      "bounds_max": [
+        -0.1198517456650734,
+        0.005978085566312075,
+        0.1396511048078537
+      ],
+      "asset": "models/male/ph_foot_droit_3_1.glb"
+    },
+    "ph_foot_droit_3_2": {
+      "fma": [
+        "FMA32654"
+      ],
+      "source_triangles": 334,
+      "triangles": 334,
+      "sha256_stl": {
+        "FMA32654": "884aeb353b3ddd9487e4c7f6710c3cf6b97d9b4ca05f535340737b9932a71970"
+      },
+      "bounds_min": [
+        -0.13319572806358337,
+        -0.00419820798560977,
+        0.1369732767343521
+      ],
+      "bounds_max": [
+        -0.12395180016756058,
+        0.0022043196950107813,
+        0.149456188082695
+      ],
+      "asset": "models/male/ph_foot_droit_3_2.glb"
+    },
+    "meta_hand_droit_4": {
+      "fma": [
+        "FMA24470"
+      ],
+      "source_triangles": 2306,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24470": "5b9338a2d75680e92abbdc2c539d36ae8dd6f634ea3a026f2a6b33c071fb8e35"
+      },
+      "bounds_min": [
+        -0.27371615171432495,
+        0.790528416633606,
+        0.029190396890044212
+      ],
+      "bounds_max": [
+        -0.2600545883178711,
+        0.8551972508430481,
+        0.05743509158492088
+      ],
+      "asset": "models/male/meta_hand_droit_4.glb"
+    },
+    "ph_hand_droit_4_0": {
+      "fma": [
+        "FMA24453"
+      ],
+      "source_triangles": 1620,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24453": "3f36cfec72db8d90f89069910d0a1981c0e22b621fd4a7f9c6ad5d1517d2e15e"
+      },
+      "bounds_min": [
+        -0.2737896144390106,
+        0.7526386976242065,
+        0.05038954317569733
+      ],
+      "bounds_max": [
+        -0.25900620222091675,
+        0.7948992252349854,
+        0.07877170294523239
+      ],
+      "asset": "models/male/ph_hand_droit_4_0.glb"
+    },
+    "ph_hand_droit_4_1": {
+      "fma": [
+        "FMA24457"
+      ],
+      "source_triangles": 1350,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24457": "929519bef218c8e53a80751a46fa69ef3ac301b8dd278e3156d7600431618e85"
+      },
+      "bounds_min": [
+        -0.2745184600353241,
+        0.7309666872024536,
+        0.07276101410388947
+      ],
+      "bounds_max": [
+        -0.2614443004131317,
+        0.7568634748458862,
+        0.0988849401473999
+      ],
+      "asset": "models/male/ph_hand_droit_4_1.glb"
+    },
+    "ph_hand_droit_4_2": {
+      "fma": [
+        "FMA24462"
+      ],
+      "source_triangles": 452,
+      "triangles": 452,
+      "sha256_stl": {
+        "FMA24462": "9e14b18953b97f741d9ab5a0b05f786d6474cda29a13f06072d188b3ff978291"
+      },
+      "bounds_min": [
+        -0.2734498977661133,
+        0.7256304025650024,
+        0.09663498401641846
+      ],
+      "bounds_max": [
+        -0.26438120007514954,
+        0.7356418371200562,
+        0.11382851749658585
+      ],
+      "asset": "models/male/ph_hand_droit_4_2.glb"
+    },
+    "meta_foot_droit_4": {
+      "fma": [
+        "FMA24513"
+      ],
+      "source_triangles": 2918,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24513": "247fc29a7b2e30c4bc047cfee0d5bf0d37ffdc0c9f33dcb4decc9e177dacd2ae"
+      },
+      "bounds_min": [
+        -0.13419486582279205,
+        -0.001223045983351767,
+        0.01761355809867382
+      ],
+      "bounds_max": [
+        -0.10275399684906006,
+        0.03729819133877754,
+        0.08907049149274826
+      ],
+      "asset": "models/male/meta_foot_droit_4.glb"
+    },
+    "ph_foot_droit_4_0": {
+      "fma": [
+        "FMA32638"
+      ],
+      "source_triangles": 1094,
+      "triangles": 1094,
+      "sha256_stl": {
+        "FMA32638": "64c39e9073ddaed053b978d539eca2d91ae4827808b38918b67bef58e877d2a0"
+      },
+      "bounds_min": [
+        -0.14266109466552734,
+        -0.003638466354459524,
+        0.08494435250759125
+      ],
+      "bounds_max": [
+        -0.12360672652721405,
+        0.010646520182490349,
+        0.11215260624885559
+      ],
+      "asset": "models/male/ph_foot_droit_4_0.glb"
+    },
+    "ph_foot_droit_4_1": {
+      "fma": [
+        "FMA32646"
+      ],
+      "source_triangles": 520,
+      "triangles": 520,
+      "sha256_stl": {
+        "FMA32646": "adeb430f41fd03025bc8afe1e63dbd07ec95a2f81918748f961d462290bd01e9"
+      },
+      "bounds_min": [
+        -0.14592371881008148,
+        -0.0037956421729177237,
+        0.10989724844694138
+      ],
+      "bounds_max": [
+        -0.1342814713716507,
+        0.004876210354268551,
+        0.1245226338505745
+      ],
+      "asset": "models/male/ph_foot_droit_4_1.glb"
+    },
+    "ph_foot_droit_4_2": {
+      "fma": [
+        "FMA32656"
+      ],
+      "source_triangles": 362,
+      "triangles": 362,
+      "sha256_stl": {
+        "FMA32656": "f573a3df27af5424fd81f439d1dc039c0d057607cceed1e62556b690e540eb2d"
+      },
+      "bounds_min": [
+        -0.14706429839134216,
+        -0.004441985860466957,
+        0.1218179240822792
+      ],
+      "bounds_max": [
+        -0.13786230981349945,
+        0.003241006750613451,
+        0.13396863639354706
+      ],
+      "asset": "models/male/ph_foot_droit_4_2.glb"
+    },
+    "meta_hand_droit_5": {
+      "fma": [
+        "FMA24472"
+      ],
+      "source_triangles": 2178,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24472": "4359ea925a821e599ed8f65bd02f3d6754144718f8724ef155177c38b9b79480"
+      },
+      "bounds_min": [
+        -0.264579176902771,
+        0.7978704571723938,
+        0.033558692783117294
+      ],
+      "bounds_max": [
+        -0.24268049001693726,
+        0.8571545481681824,
+        0.06006636470556259
+      ],
+      "asset": "models/male/meta_hand_droit_5.glb"
+    },
+    "ph_hand_droit_5_0": {
+      "fma": [
+        "FMA24454"
+      ],
+      "source_triangles": 1208,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24454": "bf7d8f3cd4dcc1bef6487551a87d703e5a6b2b5ce856bc8c941edd5e90519bc9"
+      },
+      "bounds_min": [
+        -0.25503623485565186,
+        0.7671167850494385,
+        0.05345330014824867
+      ],
+      "bounds_max": [
+        -0.23943904042243958,
+        0.8023703098297119,
+        0.07624437659978867
+      ],
+      "asset": "models/male/ph_hand_droit_5_0.glb"
+    },
+    "ph_hand_droit_5_1": {
+      "fma": [
+        "FMA24458"
+      ],
+      "source_triangles": 900,
+      "triangles": 900,
+      "sha256_stl": {
+        "FMA24458": "d67f25f614d977663d141628d01bdefcd55b0624dc90b3aee91dc96abac1942f"
+      },
+      "bounds_min": [
+        -0.248539999127388,
+        0.7500436305999756,
+        0.07101558148860931
+      ],
+      "bounds_max": [
+        -0.2359979748725891,
+        0.7713274955749512,
+        0.08905837684869766
+      ],
+      "asset": "models/male/ph_hand_droit_5_1.glb"
+    },
+    "ph_hand_droit_5_2": {
+      "fma": [
+        "FMA24463"
+      ],
+      "source_triangles": 466,
+      "triangles": 465,
+      "sha256_stl": {
+        "FMA24463": "520090dc80d537f973295acd49e070f3e094c4d5a48ef708e36a2b98a351d0d7"
+      },
+      "bounds_min": [
+        -0.24494735896587372,
+        0.7383756041526794,
+        0.08543131500482559
+      ],
+      "bounds_max": [
+        -0.23597539961338043,
+        0.7521044015884399,
+        0.1008317694067955
+      ],
+      "asset": "models/male/ph_hand_droit_5_2.glb"
+    },
+    "meta_foot_droit_5": {
+      "fma": [
+        "FMA24515"
+      ],
+      "source_triangles": 3432,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24515": "edf22a71963bb66a060acf7d965a94e5c7538784e34639322cfea8ef466d515e"
+      },
+      "bounds_min": [
+        -0.14849738776683807,
+        -0.0037772865034639835,
+        -0.0008143127197399735
+      ],
+      "bounds_max": [
+        -0.10987333953380585,
+        0.028785113245248795,
+        0.07600714266300201
+      ],
+      "asset": "models/male/meta_foot_droit_5.glb"
+    },
+    "ph_foot_droit_5_0": {
+      "fma": [
+        "FMA32640"
+      ],
+      "source_triangles": 1148,
+      "triangles": 1148,
+      "sha256_stl": {
+        "FMA32640": "01533ba075bd1c07db584d2e409ff2b84fac4d39a4674d703b47c285df4e37bc"
+      },
+      "bounds_min": [
+        -0.15546004474163055,
+        -0.0038514884654432535,
+        0.07106072455644608
+      ],
+      "bounds_max": [
+        -0.136353000998497,
+        0.007023942191153765,
+        0.09898385405540466
+      ],
+      "asset": "models/male/ph_foot_droit_5_0.glb"
+    },
+    "ph_foot_droit_5_1": {
+      "fma": [
+        "FMA230986"
+      ],
+      "source_triangles": 294,
+      "triangles": 294,
+      "sha256_stl": {
+        "FMA230986": "b7602b14d0ead2a93c9fdf977e39dbbbe85283e71ecb05326119040b4c0cda1e"
+      },
+      "bounds_min": [
+        -0.15627920627593994,
+        -0.003999021369963884,
+        0.09688545763492584
+      ],
+      "bounds_max": [
+        -0.1473330557346344,
+        0.002874248893931508,
+        0.10505867749452591
+      ],
+      "asset": "models/male/ph_foot_droit_5_1.glb"
+    },
+    "ph_foot_droit_5_2": {
+      "fma": [
+        "FMA32658"
+      ],
+      "source_triangles": 274,
+      "triangles": 274,
+      "sha256_stl": {
+        "FMA32658": "6357c99acb389ae30089ca7702ec0f465c2704c763234efc64ec963bee79b77f"
+      },
+      "bounds_min": [
+        -0.1572950780391693,
+        -0.00448382506147027,
+        0.10294414311647415
+      ],
+      "bounds_max": [
+        -0.14908315241336823,
+        0.0015097300056368113,
+        0.11431657522916794
+      ],
+      "asset": "models/male/ph_foot_droit_5_2.glb"
+    },
+    "scapula_droit": {
+      "fma": [
+        "FMA13395"
+      ],
+      "source_triangles": 113256,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA13395": "c0a3afd469db1fec9527bb81ec1f0956876d3d64d3acbf3a083619d4e7ce297b"
+      },
+      "bounds_min": [
+        -0.18135777115821838,
+        1.2915618419647217,
+        -0.1035795509815216
+      ],
+      "bounds_max": [
+        -0.06376796215772629,
+        1.4618533849716187,
+        0.015098290517926216
+      ],
+      "asset": "models/male/scapula_droit.glb"
+    },
+    "lacrimal_droit": {
+      "fma": [
+        "FMA53645"
+      ],
+      "source_triangles": 1114,
+      "triangles": 1114,
+      "sha256_stl": {
+        "FMA53645": "19849965bec68b62f2d6c08968ab1d421cddd433f65e7d7e60fedaa4b5cf3466"
+      },
+      "bounds_min": [
+        -0.018474305048584938,
+        1.623368263244629,
+        0.07786332815885544
+      ],
+      "bounds_max": [
+        -0.007389775477349758,
+        1.6495659351348877,
+        0.09318099170923233
+      ],
+      "asset": "models/male/lacrimal_droit.glb"
+    },
+    "palatine_droit": {
+      "fma": [
+        "FMA53655"
+      ],
+      "source_triangles": 3592,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA53655": "318b033125aa504ed5583e61c4a6808a7fd998835d2dceef9df17c327726582b"
+      },
+      "bounds_min": [
+        -0.028870441019535065,
+        1.5930640697479248,
+        0.039588913321495056
+      ],
+      "bounds_max": [
+        -0.0012978690210729837,
+        1.6348462104797363,
+        0.07628225535154343
+      ],
+      "asset": "models/male/palatine_droit.glb"
+    },
+    "concha_droit": {
+      "fma": [
+        "FMA54737"
+      ],
+      "source_triangles": 1616,
+      "triangles": 1616,
+      "sha256_stl": {
+        "FMA54737": "7797ac8cb5c391b89091f704b810ee72d0a2e6f2bc31e088d9d9732c12606acf"
+      },
+      "bounds_min": [
+        -0.016144027933478355,
+        1.6015242338180542,
+        0.05630635470151901
+      ],
+      "bounds_max": [
+        -0.00523067032918334,
+        1.6249592304229736,
+        0.09236937761306763
+      ],
+      "asset": "models/male/concha_droit.glb"
+    },
+    "carp_gauche_0": {
+      "fma": [
+        "FMA24436"
+      ],
+      "source_triangles": 1070,
+      "triangles": 1070,
+      "sha256_stl": {
+        "FMA24436": "4b90712feb46eabd324c6daf33941c5278ac4148955a4cfa3bedf635c16c6360"
+      },
+      "bounds_min": [
+        0.26728907227516174,
+        0.866956353187561,
+        0.024304676800966263
+      ],
+      "bounds_max": [
+        0.2929030954837799,
+        0.8838564157485962,
+        0.04089299961924553
+      ],
+      "asset": "models/male/carp_gauche_0.glb"
+    },
+    "carp_gauche_1": {
+      "fma": [
+        "FMA24438"
+      ],
+      "source_triangles": 866,
+      "triangles": 866,
+      "sha256_stl": {
+        "FMA24438": "e8fa993ebe8f750a8539a973e322062aacc1dab363195df349469f0214b33620"
+      },
+      "bounds_min": [
+        0.25317323207855225,
+        0.8680055737495422,
+        0.023428548127412796
+      ],
+      "bounds_max": [
+        0.2711451053619385,
+        0.8819536566734314,
+        0.04145307093858719
+      ],
+      "asset": "models/male/carp_gauche_1.glb"
+    },
+    "carp_gauche_2": {
+      "fma": [
+        "FMA24440"
+      ],
+      "source_triangles": 698,
+      "triangles": 698,
+      "sha256_stl": {
+        "FMA24440": "700d0d3efc9e72f4a42177dda7d30daa938df45dc3331d67ce1c5d172dc212d4"
+      },
+      "bounds_min": [
+        0.2481400966644287,
+        0.8590453863143921,
+        0.027584504336118698
+      ],
+      "bounds_max": [
+        0.2602940499782562,
+        0.8739749789237976,
+        0.04429967328906059
+      ],
+      "asset": "models/male/carp_gauche_2.glb"
+    },
+    "carp_gauche_3": {
+      "fma": [
+        "FMA24442"
+      ],
+      "source_triangles": 396,
+      "triangles": 396,
+      "sha256_stl": {
+        "FMA24442": "4bed2908c30a0ef0a96268f704a93c404a6fcb053ee845f161a1f1d1b1b80ed9"
+      },
+      "bounds_min": [
+        0.2484002560377121,
+        0.8598484396934509,
+        0.04112304747104645
+      ],
+      "bounds_max": [
+        0.25755923986434937,
+        0.8726291060447693,
+        0.052682530134916306
+      ],
+      "asset": "models/male/carp_gauche_3.glb"
+    },
+    "carp_gauche_4": {
+      "fma": [
+        "FMA24444"
+      ],
+      "source_triangles": 1058,
+      "triangles": 1058,
+      "sha256_stl": {
+        "FMA24444": "df95c324cc99d203af2e6e2f047507f22f431f08a7752da3c8284f13b6c5cf7f"
+      },
+      "bounds_min": [
+        0.28384944796562195,
+        0.8557129502296448,
+        0.031115874648094177
+      ],
+      "bounds_max": [
+        0.3022749423980713,
+        0.8772968053817749,
+        0.04942634701728821
+      ],
+      "asset": "models/male/carp_gauche_4.glb"
+    },
+    "carp_gauche_5": {
+      "fma": [
+        "FMA24445"
+      ],
+      "source_triangles": 612,
+      "triangles": 612,
+      "sha256_stl": {
+        "FMA24445": "61e40b4ffc000ef88c46d89dd96ed1a33b39541f3eaca9dafbd9759a0b596005"
+      },
+      "bounds_min": [
+        0.28106626868247986,
+        0.8524556159973145,
+        0.026690103113651276
+      ],
+      "bounds_max": [
+        0.29315251111984253,
+        0.8661017417907715,
+        0.04279467463493347
+      ],
+      "asset": "models/male/carp_gauche_5.glb"
+    },
+    "carp_gauche_6": {
+      "fma": [
+        "FMA24447"
+      ],
+      "source_triangles": 1278,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24447": "12a19ece9ad1da0a26a652164db1f14a93b6832fd59f9a2ac6a4ccc3e04959c5"
+      },
+      "bounds_min": [
+        0.26616784930229187,
+        0.8517278432846069,
+        0.02313077263534069
+      ],
+      "bounds_max": [
+        0.28354522585868835,
+        0.8761110305786133,
+        0.042002949863672256
+      ],
+      "asset": "models/male/carp_gauche_6.glb"
+    },
+    "carp_gauche_7": {
+      "fma": [
+        "FMA24449"
+      ],
+      "source_triangles": 1130,
+      "triangles": 1130,
+      "sha256_stl": {
+        "FMA24449": "1cb3e8073124b501718ba75a3517223e213e9e4a2c9f362970eab488edb251e0"
+      },
+      "bounds_min": [
+        0.25321730971336365,
+        0.8508227467536926,
+        0.024183202534914017
+      ],
+      "bounds_max": [
+        0.2702571451663971,
+        0.8717766404151917,
+        0.04871362820267677
+      ],
+      "asset": "models/male/carp_gauche_7.glb"
+    },
+    "tars_gauche_0": {
+      "fma": [
+        "FMA24483"
+      ],
+      "source_triangles": 5924,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24483": "d6eb1d7cbed570f0cb804adbc39db35f78f86cfb53728a2ecff2495268f3f421"
+      },
+      "bounds_min": [
+        0.058959703892469406,
+        0.037618860602378845,
+        -0.055072933435440063
+      ],
+      "bounds_max": [
+        0.10293689370155334,
+        0.07502676546573639,
+        0.006719936151057482
+      ],
+      "asset": "models/male/tars_gauche_0.glb"
+    },
+    "tars_gauche_1": {
+      "fma": [
+        "FMA24498"
+      ],
+      "source_triangles": 5652,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24498": "f69e8c2030d72e872df538829dd304cde20dc85ed180100e755ba18fb04f00bc"
+      },
+      "bounds_min": [
+        0.060399819165468216,
+        -0.002601363928988576,
+        -0.08156578987836838
+      ],
+      "bounds_max": [
+        0.10978544503450394,
+        0.05113065242767334,
+        -0.002744194120168686
+      ],
+      "asset": "models/male/tars_gauche_1.glb"
+    },
+    "tars_gauche_2": {
+      "fma": [
+        "FMA24501"
+      ],
+      "source_triangles": 3096,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24501": "442afd4ff41c2e42780deef0904120c912034f10a44a91d3d0f8c0058eceef20"
+      },
+      "bounds_min": [
+        0.05802157148718834,
+        0.037702735513448715,
+        -0.0017835322069004178
+      ],
+      "bounds_max": [
+        0.10060817003250122,
+        0.06474144011735916,
+        0.023169860243797302
+      ],
+      "asset": "models/male/tars_gauche_2.glb"
+    },
+    "tars_gauche_3": {
+      "fma": [
+        "FMA24529"
+      ],
+      "source_triangles": 3804,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24529": "6601d4e85466636c13be7fa291659e675b84a5158383a35fb65a48ff5f4fae6f"
+      },
+      "bounds_min": [
+        0.08587072044610977,
+        0.016006991267204285,
+        -0.010776831768453121
+      ],
+      "bounds_max": [
+        0.11982370167970657,
+        0.04800654575228691,
+        0.025042301043868065
+      ],
+      "asset": "models/male/tars_gauche_3.glb"
+    },
+    "tars_gauche_4": {
+      "fma": [
+        "FMA24522"
+      ],
+      "source_triangles": 4210,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24522": "3d13c37191ccd80f3f3cf7599297f97e208fcfe4a2b0dac54bd58779adaf0627"
+      },
+      "bounds_min": [
+        0.06373447179794312,
+        0.022495603188872337,
+        0.012721819803118706
+      ],
+      "bounds_max": [
+        0.08988423645496368,
+        0.05630051717162132,
+        0.047254934906959534
+      ],
+      "asset": "models/male/tars_gauche_4.glb"
+    },
+    "tars_gauche_5": {
+      "fma": [
+        "FMA24524"
+      ],
+      "source_triangles": 2106,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24524": "a4a1ccd068251de97708368d860b62dfaff4dba59ff3adf46f27b640f4543704"
+      },
+      "bounds_min": [
+        0.08013144880533218,
+        0.034276239573955536,
+        0.013664282858371735
+      ],
+      "bounds_max": [
+        0.10042328387498856,
+        0.059331782162189484,
+        0.03750695288181305
+      ],
+      "asset": "models/male/tars_gauche_5.glb"
+    },
+    "tars_gauche_6": {
+      "fma": [
+        "FMA24526"
+      ],
+      "source_triangles": 2968,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24526": "625c4ec563e2a40206f4860775a8e62d0e2945a57d5aef1e670bc4c7a544daa7"
+      },
+      "bounds_min": [
+        0.08795031160116196,
+        0.02758282795548439,
+        0.00711290817707777
+      ],
+      "bounds_max": [
+        0.11314783245325089,
+        0.05564039945602417,
+        0.03494662046432495
+      ],
+      "asset": "models/male/tars_gauche_6.glb"
+    },
+    "meta_hand_gauche_1": {
+      "fma": [
+        "FMA24465"
+      ],
+      "source_triangles": 2480,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24465": "6fc4f3724073e247f86bf290c6a63aac7baff4e50d3cc28dac77b6bec5ca8444"
+      },
+      "bounds_min": [
+        0.2919173240661621,
+        0.8283228278160095,
+        0.03711424395442009
+      ],
+      "bounds_max": [
+        0.3322751224040985,
+        0.8683780431747437,
+        0.07007928192615509
+      ],
+      "asset": "models/male/meta_hand_gauche_1.glb"
+    },
+    "ph_hand_gauche_1_0": {
+      "fma": [
+        "FMA65470"
+      ],
+      "source_triangles": 1314,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA65470": "3ca7d68ada2e272dfcac9b207083e4b1efeb2292f19ea4fffc92531ddc27f511"
+      },
+      "bounds_min": [
+        0.32019007205963135,
+        0.8016071319580078,
+        0.057867251336574554
+      ],
+      "bounds_max": [
+        0.3420257270336151,
+        0.8358522653579712,
+        0.08191393315792084
+      ],
+      "asset": "models/male/ph_hand_gauche_1_0.glb"
+    },
+    "ph_hand_gauche_1_1": {
+      "fma": [
+        "FMA23951"
+      ],
+      "source_triangles": 988,
+      "triangles": 988,
+      "sha256_stl": {
+        "FMA23951": "52fd4afd10c00f9affa71345e046ca2b5153bacfa46f9f18a4be28fb25ad28e8"
+      },
+      "bounds_min": [
+        0.3327544331550598,
+        0.784155547618866,
+        0.0735955759882927
+      ],
+      "bounds_max": [
+        0.34756362438201904,
+        0.8091116547584534,
+        0.09091490507125854
+      ],
+      "asset": "models/male/ph_hand_gauche_1_1.glb"
+    },
+    "meta_foot_gauche_1": {
+      "fma": [
+        "FMA24508"
+      ],
+      "source_triangles": 4860,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24508": "2ddda1bab95e221d554d72e0dfaf48b86d3a1c3513583131ef84b9b82717a4de"
+      },
+      "bounds_min": [
+        0.0662989392876625,
+        0.000987667590379715,
+        0.03548505902290344
+      ],
+      "bounds_max": [
+        0.0888960063457489,
+        0.04771459475159645,
+        0.10171875357627869
+      ],
+      "asset": "models/male/meta_foot_gauche_1.glb"
+    },
+    "ph_foot_gauche_1_0": {
+      "fma": [
+        "FMA43254"
+      ],
+      "source_triangles": 2194,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA43254": "d87a1b3005c029b270260a3380e817b6204b545dec9373649a713c1b04897c24"
+      },
+      "bounds_min": [
+        0.06682393699884415,
+        -0.0024099715519696474,
+        0.09706282615661621
+      ],
+      "bounds_max": [
+        0.09418386220932007,
+        0.016265422105789185,
+        0.13290773332118988
+      ],
+      "asset": "models/male/ph_foot_gauche_1_0.glb"
+    },
+    "ph_foot_gauche_1_1": {
+      "fma": [
+        "FMA32651"
+      ],
+      "source_triangles": 1594,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32651": "e458177c7ea9def14dc65216030204067edf0c4b2f5b1fa63413b444992df019"
+      },
+      "bounds_min": [
+        0.07598675787448883,
+        -0.004023413173854351,
+        0.12599407136440277
+      ],
+      "bounds_max": [
+        0.09759301692247391,
+        0.00802006945014,
+        0.15401330590248108
+      ],
+      "asset": "models/male/ph_foot_gauche_1_1.glb"
+    },
+    "meta_hand_gauche_2": {
+      "fma": [
+        "FMA24467"
+      ],
+      "source_triangles": 3264,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24467": "effb3dcd7e12b211bc21402eec8db023cfb9e05cbd0fe16f210a0c318428ec0d"
+      },
+      "bounds_min": [
+        0.280527263879776,
+        0.783704936504364,
+        0.03036622330546379
+      ],
+      "bounds_max": [
+        0.3140515089035034,
+        0.8571353554725647,
+        0.05825243145227432
+      ],
+      "asset": "models/male/meta_hand_gauche_2.glb"
+    },
+    "ph_hand_gauche_2_0": {
+      "fma": [
+        "FMA71915"
+      ],
+      "source_triangles": 1684,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA71915": "906b9e7614f4bb4a65099514c33c666ef5f94dba4137e8b64df0a86d780fddd6"
+      },
+      "bounds_min": [
+        0.30112436413764954,
+        0.7481301426887512,
+        0.0486847460269928
+      ],
+      "bounds_max": [
+        0.32486072182655334,
+        0.7888038158416748,
+        0.07352354377508163
+      ],
+      "asset": "models/male/ph_hand_gauche_2_0.glb"
+    },
+    "ph_hand_gauche_2_1": {
+      "fma": [
+        "FMA23938"
+      ],
+      "source_triangles": 1138,
+      "triangles": 1138,
+      "sha256_stl": {
+        "FMA23938": "45ff711aa61d6df7080eae929bd7c4e477ee1e801cbef07d38bbd20169ac37dc"
+      },
+      "bounds_min": [
+        0.31567373871803284,
+        0.7321760654449463,
+        0.06719932705163956
+      ],
+      "bounds_max": [
+        0.3315074145793915,
+        0.7543812394142151,
+        0.08964747935533524
+      ],
+      "asset": "models/male/ph_hand_gauche_2_1.glb"
+    },
+    "ph_hand_gauche_2_2": {
+      "fma": [
+        "FMA23953"
+      ],
+      "source_triangles": 650,
+      "triangles": 650,
+      "sha256_stl": {
+        "FMA23953": "d71a78b9ca7645866f2a2fca1907317dfc923ddfacb39cda867647f3c267e3ea"
+      },
+      "bounds_min": [
+        0.3230697512626648,
+        0.722434401512146,
+        0.08698254823684692
+      ],
+      "bounds_max": [
+        0.3339594900608063,
+        0.7373682856559753,
+        0.10536182671785355
+      ],
+      "asset": "models/male/ph_hand_gauche_2_2.glb"
+    },
+    "meta_foot_gauche_2": {
+      "fma": [
+        "FMA24510"
+      ],
+      "source_triangles": 3388,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24510": "c3b9e6c2fc8091e47d122aa5f1831fbc8bf8016e447d73a11c19a7a233b6d18d"
+      },
+      "bounds_min": [
+        0.08736563473939896,
+        -0.00011223190085729584,
+        0.029150381684303284
+      ],
+      "bounds_max": [
+        0.105644091963768,
+        0.05177406594157219,
+        0.10255569219589233
+      ],
+      "asset": "models/male/meta_foot_gauche_2.glb"
+    },
+    "ph_foot_gauche_2_0": {
+      "fma": [
+        "FMA32635"
+      ],
+      "source_triangles": 1416,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32635": "4da8c99e1dc8f405b5ec776a33bf30d70c379f45c8388e6db1ad66d936e0905e"
+      },
+      "bounds_min": [
+        0.09353644400835037,
+        -0.0005682343617081642,
+        0.09962737560272217
+      ],
+      "bounds_max": [
+        0.11225687712430954,
+        0.012891399674117565,
+        0.13026894629001617
+      ],
+      "asset": "models/male/ph_foot_gauche_2_0.glb"
+    },
+    "ph_foot_gauche_2_1": {
+      "fma": [
+        "FMA32643"
+      ],
+      "source_triangles": 686,
+      "triangles": 686,
+      "sha256_stl": {
+        "FMA32643": "04104428a3dfd3ac67bf2123ede0ca1d824727cc55bfe743fa1fb6f8af20e81b"
+      },
+      "bounds_min": [
+        0.1021554172039032,
+        -0.0018105042399838567,
+        0.12723270058631897
+      ],
+      "bounds_max": [
+        0.11498629301786423,
+        0.007739795837551355,
+        0.14554639160633087
+      ],
+      "asset": "models/male/ph_foot_gauche_2_1.glb"
+    },
+    "ph_foot_gauche_2_2": {
+      "fma": [
+        "FMA32653"
+      ],
+      "source_triangles": 482,
+      "triangles": 482,
+      "sha256_stl": {
+        "FMA32653": "0c00998531f7ade85eb9de448afcaf05fea491dd2e3067ebdae7622e2878ec1d"
+      },
+      "bounds_min": [
+        0.10595759004354477,
+        -0.004240208771079779,
+        0.14259229600429535
+      ],
+      "bounds_max": [
+        0.11686646938323975,
+        0.0036990856751799583,
+        0.15676510334014893
+      ],
+      "asset": "models/male/ph_foot_gauche_2_2.glb"
+    },
+    "meta_hand_gauche_3": {
+      "fma": [
+        "FMA24469"
+      ],
+      "source_triangles": 3040,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24469": "3bd755e9e19febcd8829da0c4b3540606a1ddcda6e1fe63fb148ddf41b342141"
+      },
+      "bounds_min": [
+        0.27054738998413086,
+        0.785668671131134,
+        0.025327099487185478
+      ],
+      "bounds_max": [
+        0.2922569811344147,
+        0.8552076816558838,
+        0.05834593251347542
+      ],
+      "asset": "models/male/meta_hand_gauche_3.glb"
+    },
+    "ph_hand_gauche_3_0": {
+      "fma": [
+        "FMA71908"
+      ],
+      "source_triangles": 1974,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA71908": "d5028ed8251d30dc76d16f519da2054dffa3b303dda9eb33e9a7ce58cc1c01a7"
+      },
+      "bounds_min": [
+        0.27786704897880554,
+        0.7465888261795044,
+        0.04986502230167389
+      ],
+      "bounds_max": [
+        0.2975786626338959,
+        0.7904960513114929,
+        0.0812859907746315
+      ],
+      "asset": "models/male/ph_hand_gauche_3_0.glb"
+    },
+    "ph_hand_gauche_3_1": {
+      "fma": [
+        "FMA23940"
+      ],
+      "source_triangles": 1496,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA23940": "bbe9fedfd2ce0210b7cec0dbdac53f3ec857a96d4340e9926dc7ad3c9a123e82"
+      },
+      "bounds_min": [
+        0.2857305705547333,
+        0.7230814099311829,
+        0.07423443347215652
+      ],
+      "bounds_max": [
+        0.3005850613117218,
+        0.7504757642745972,
+        0.09915086627006531
+      ],
+      "asset": "models/male/ph_hand_gauche_3_1.glb"
+    },
+    "ph_hand_gauche_3_2": {
+      "fma": [
+        "FMA23955"
+      ],
+      "source_triangles": 634,
+      "triangles": 634,
+      "sha256_stl": {
+        "FMA23955": "b283012428c0bce98b50e158560baa94bf86b7b0d000e717ab5a726cdfef66ad"
+      },
+      "bounds_min": [
+        0.29097670316696167,
+        0.7130313515663147,
+        0.09604264795780182
+      ],
+      "bounds_max": [
+        0.3013826906681061,
+        0.7275793552398682,
+        0.11479279398918152
+      ],
+      "asset": "models/male/ph_hand_gauche_3_2.glb"
+    },
+    "meta_foot_gauche_3": {
+      "fma": [
+        "FMA24512"
+      ],
+      "source_triangles": 3228,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24512": "9239942bf7878cd8132c0bc6d88dc0dabeb4d963ffffdaa60010ef9f57e4089d"
+      },
+      "bounds_min": [
+        0.09616968035697937,
+        -0.00019995009643025696,
+        0.027847174555063248
+      ],
+      "bounds_max": [
+        0.12023531645536423,
+        0.046017374843358994,
+        0.09848646074533463
+      ],
+      "asset": "models/male/meta_foot_gauche_3.glb"
+    },
+    "ph_foot_gauche_3_0": {
+      "fma": [
+        "FMA32637"
+      ],
+      "source_triangles": 1258,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32637": "277d6f2d4124832bf23414f98bccf378cd47396dc2d8a7c8d1108cef2e2ffd96"
+      },
+      "bounds_min": [
+        0.11010472476482391,
+        -0.001414861180819571,
+        0.09308639168739319
+      ],
+      "bounds_max": [
+        0.12717357277870178,
+        0.011297927238047123,
+        0.12445811927318573
+      ],
+      "asset": "models/male/ph_foot_gauche_3_0.glb"
+    },
+    "ph_foot_gauche_3_1": {
+      "fma": [
+        "FMA32645"
+      ],
+      "source_triangles": 638,
+      "triangles": 638,
+      "sha256_stl": {
+        "FMA32645": "f4aa40882a462f3a745246429a7505de62768055442110afdd22adf1aae388ce"
+      },
+      "bounds_min": [
+        0.11844779551029205,
+        -0.002821853384375572,
+        0.12149650603532791
+      ],
+      "bounds_max": [
+        0.13009434938430786,
+        0.005959090776741505,
+        0.13963820040225983
+      ],
+      "asset": "models/male/ph_foot_gauche_3_1.glb"
+    },
+    "ph_foot_gauche_3_2": {
+      "fma": [
+        "FMA32655"
+      ],
+      "source_triangles": 354,
+      "triangles": 354,
+      "sha256_stl": {
+        "FMA32655": "0478a76fc42ab91c72e734400831e816fa615994453a9b6c04ed77065c6bff50"
+      },
+      "bounds_min": [
+        0.12248119711875916,
+        -0.004171451553702354,
+        0.13702166080474854
+      ],
+      "bounds_max": [
+        0.13183048367500305,
+        0.002191656269133091,
+        0.1494271457195282
+      ],
+      "asset": "models/male/ph_foot_gauche_3_2.glb"
+    },
+    "meta_hand_gauche_4": {
+      "fma": [
+        "FMA24471"
+      ],
+      "source_triangles": 2270,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24471": "26b62312ffb7f3949d7def62fc31728df6a2daff3fd94919b9511b12eaa80722"
+      },
+      "bounds_min": [
+        0.2586853802204132,
+        0.7905259728431702,
+        0.029206108301877975
+      ],
+      "bounds_max": [
+        0.2723136246204376,
+        0.8551806807518005,
+        0.05749410763382912
+      ],
+      "asset": "models/male/meta_hand_gauche_4.glb"
+    },
+    "ph_hand_gauche_4_0": {
+      "fma": [
+        "FMA71916"
+      ],
+      "source_triangles": 1616,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA71916": "490d733e1d3196cca3fd01141868a0cfa65e39e5f9cabecd3bd4ed8b27176596"
+      },
+      "bounds_min": [
+        0.2575914263725281,
+        0.7526666522026062,
+        0.05040336400270462
+      ],
+      "bounds_max": [
+        0.2723534107208252,
+        0.7948877215385437,
+        0.07876525819301605
+      ],
+      "asset": "models/male/ph_hand_gauche_4_0.glb"
+    },
+    "ph_hand_gauche_4_1": {
+      "fma": [
+        "FMA23942"
+      ],
+      "source_triangles": 1344,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA23942": "056727b803dc93d354943b43b3839bb45e20628e8d0fa3e1797a45a2b3d744e9"
+      },
+      "bounds_min": [
+        0.2600543200969696,
+        0.7309623956680298,
+        0.07276099920272827
+      ],
+      "bounds_max": [
+        0.27304139733314514,
+        0.7568677067756653,
+        0.09886130690574646
+      ],
+      "asset": "models/male/ph_hand_gauche_4_1.glb"
+    },
+    "ph_hand_gauche_4_2": {
+      "fma": [
+        "FMA23957"
+      ],
+      "source_triangles": 448,
+      "triangles": 448,
+      "sha256_stl": {
+        "FMA23957": "8de40a0952bac8c96bc5f84af0c07e163f649453625c88a89eb326a20b61414d"
+      },
+      "bounds_min": [
+        0.26296862959861755,
+        0.7255927324295044,
+        0.09657154977321625
+      ],
+      "bounds_max": [
+        0.27204057574272156,
+        0.7355601787567139,
+        0.113584503531456
+      ],
+      "asset": "models/male/ph_hand_gauche_4_2.glb"
+    },
+    "meta_foot_gauche_4": {
+      "fma": [
+        "FMA24514"
+      ],
+      "source_triangles": 3118,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24514": "a8241bd9b964423ae6954ba93c942ef73610c9896c5b7484e58bd0a2503b5d8a"
+      },
+      "bounds_min": [
+        0.10138890892267227,
+        -0.0011838455684483051,
+        0.017718669027090073
+      ],
+      "bounds_max": [
+        0.13277919590473175,
+        0.037266895174980164,
+        0.08905712515115738
+      ],
+      "asset": "models/male/meta_foot_gauche_4.glb"
+    },
+    "ph_foot_gauche_4_0": {
+      "fma": [
+        "FMA32639"
+      ],
+      "source_triangles": 1166,
+      "triangles": 1166,
+      "sha256_stl": {
+        "FMA32639": "4524e26cdf94fcce9860ba4fa6b2c5f1146d896a567da00b4904870805673708"
+      },
+      "bounds_min": [
+        0.12219846993684769,
+        -0.0036104198079556227,
+        0.08503035455942154
+      ],
+      "bounds_max": [
+        0.1412055492401123,
+        0.010632534511387348,
+        0.11214292794466019
+      ],
+      "asset": "models/male/ph_foot_gauche_4_0.glb"
+    },
+    "ph_foot_gauche_4_1": {
+      "fma": [
+        "FMA32647"
+      ],
+      "source_triangles": 546,
+      "triangles": 546,
+      "sha256_stl": {
+        "FMA32647": "9306b09f5b76600b751ae07bf6c187343bb275264e79a746f012624e49ec2f41"
+      },
+      "bounds_min": [
+        0.13287214934825897,
+        -0.003806585678830743,
+        0.10987359285354614
+      ],
+      "bounds_max": [
+        0.144503653049469,
+        0.004874372389167547,
+        0.12451725453138351
+      ],
+      "asset": "models/male/ph_foot_gauche_4_1.glb"
+    },
+    "ph_foot_gauche_4_2": {
+      "fma": [
+        "FMA32657"
+      ],
+      "source_triangles": 364,
+      "triangles": 364,
+      "sha256_stl": {
+        "FMA32657": "c02024cd29e3275ba007d4aa9a33d64b2f7bdfbffefd5945630a881c5cb9af61"
+      },
+      "bounds_min": [
+        0.13645726442337036,
+        -0.004450586158782244,
+        0.12186844646930695
+      ],
+      "bounds_max": [
+        0.14567971229553223,
+        0.003235277021303773,
+        0.13396543264389038
+      ],
+      "asset": "models/male/ph_foot_gauche_4_2.glb"
+    },
+    "meta_hand_gauche_5": {
+      "fma": [
+        "FMA24473"
+      ],
+      "source_triangles": 2146,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24473": "fd9f01dfbfc98f33296c5b898d9efd018fd866a3543d861b22a9b888af848e07"
+      },
+      "bounds_min": [
+        0.24128539860248566,
+        0.7978623509407043,
+        0.033545706421136856
+      ],
+      "bounds_max": [
+        0.26322269439697266,
+        0.8571265339851379,
+        0.060133662074804306
+      ],
+      "asset": "models/male/meta_hand_gauche_5.glb"
+    },
+    "ph_hand_gauche_5_0": {
+      "fma": [
+        "FMA66791"
+      ],
+      "source_triangles": 1178,
+      "triangles": 1178,
+      "sha256_stl": {
+        "FMA66791": "74b692eed46bc7b2bc619dce7e7426a97be2b644bfefcc57e4ef6983237a68c7"
+      },
+      "bounds_min": [
+        0.2380899339914322,
+        0.7671210765838623,
+        0.053469423204660416
+      ],
+      "bounds_max": [
+        0.2536225914955139,
+        0.8022854328155518,
+        0.07618417590856552
+      ],
+      "asset": "models/male/ph_hand_gauche_5_0.glb"
+    },
+    "ph_hand_gauche_5_1": {
+      "fma": [
+        "FMA23944"
+      ],
+      "source_triangles": 884,
+      "triangles": 884,
+      "sha256_stl": {
+        "FMA23944": "b25e93df5087f35d0713d4c8802c85361dec01c9b8b21e896dfb5d0c563894b8"
+      },
+      "bounds_min": [
+        0.23458756506443024,
+        0.7500576376914978,
+        0.07100266963243484
+      ],
+      "bounds_max": [
+        0.24708229303359985,
+        0.7713243365287781,
+        0.08903580904006958
+      ],
+      "asset": "models/male/ph_hand_gauche_5_1.glb"
+    },
+    "ph_hand_gauche_5_2": {
+      "fma": [
+        "FMA23959"
+      ],
+      "source_triangles": 454,
+      "triangles": 454,
+      "sha256_stl": {
+        "FMA23959": "6c86d5a47e140b03c9119e733d6ee244b028ec9eb51fd18f2fc4ecf1693164e6"
+      },
+      "bounds_min": [
+        0.23460692167282104,
+        0.7383949756622314,
+        0.08556677401065826
+      ],
+      "bounds_max": [
+        0.24353480339050293,
+        0.7520764470100403,
+        0.10071137547492981
+      ],
+      "asset": "models/male/ph_hand_gauche_5_2.glb"
+    },
+    "meta_foot_gauche_5": {
+      "fma": [
+        "FMA24516"
+      ],
+      "source_triangles": 3688,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA24516": "fc045d11ba300c69c0af23d03a8fef87be3375c3d9ecc28ed1a9cc8d26e916bf"
+      },
+      "bounds_min": [
+        0.10841582715511322,
+        -0.003748678369447589,
+        -0.0007256206590682268
+      ],
+      "bounds_max": [
+        0.14708493649959564,
+        0.028661426156759262,
+        0.07598477602005005
+      ],
+      "asset": "models/male/meta_foot_gauche_5.glb"
+    },
+    "ph_foot_gauche_5_0": {
+      "fma": [
+        "FMA32641"
+      ],
+      "source_triangles": 1206,
+      "triangles": 1200,
+      "sha256_stl": {
+        "FMA32641": "1c2a7e94492fcb669ed3cb625e7c985a8f5fafa55ba4752056c6d7815115c57e"
+      },
+      "bounds_min": [
+        0.13496625423431396,
+        -0.003860206576064229,
+        0.07107792794704437
+      ],
+      "bounds_max": [
+        0.15402385592460632,
+        0.007084711920469999,
+        0.09892579913139343
+      ],
+      "asset": "models/male/ph_foot_gauche_5_0.glb"
+    },
+    "ph_foot_gauche_5_1": {
+      "fma": [
+        "FMA230988"
+      ],
+      "source_triangles": 302,
+      "triangles": 302,
+      "sha256_stl": {
+        "FMA230988": "0d991dce7d639f18c2c0b18db7f11db92c90fbe9eb61f7ddc4aaf0b0591e0892"
+      },
+      "bounds_min": [
+        0.14594414830207825,
+        -0.003967395052313805,
+        0.09684783220291138
+      ],
+      "bounds_max": [
+        0.15484192967414856,
+        0.002800665097311139,
+        0.10504470020532608
+      ],
+      "asset": "models/male/ph_foot_gauche_5_1.glb"
+    },
+    "ph_foot_gauche_5_2": {
+      "fma": [
+        "FMA32659"
+      ],
+      "source_triangles": 284,
+      "triangles": 284,
+      "sha256_stl": {
+        "FMA32659": "d5b5043cd075c5dea5cc232ee569251f086748546f9167ff4e777e40fde289a3"
+      },
+      "bounds_min": [
+        0.14775553345680237,
+        -0.004460250027477741,
+        0.10290653258562088
+      ],
+      "bounds_max": [
+        0.15585564076900482,
+        0.0014520453987643123,
+        0.11428109556436539
+      ],
+      "asset": "models/male/ph_foot_gauche_5_2.glb"
+    },
+    "lacrimal_gauche": {
+      "fma": [
+        "FMA53646"
+      ],
+      "source_triangles": 1152,
+      "triangles": 1152,
+      "sha256_stl": {
+        "FMA53646": "9c3dc16643b4d11476b055f6785775a725d6e1cdf7497e26d4c634fda446e010"
+      },
+      "bounds_min": [
+        0.007168121170252562,
+        1.620455026626587,
+        0.07730431854724884
+      ],
+      "bounds_max": [
+        0.018375834450125694,
+        1.6502432823181152,
+        0.09199312329292297
+      ],
+      "asset": "models/male/lacrimal_gauche.glb"
+    },
+    "palatine_gauche": {
+      "fma": [
+        "FMA53656"
+      ],
+      "source_triangles": 3642,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA53656": "1ac7ac814f39eb834d2f175002825085c6b04ecc94751ec247ab7c0161cabe37"
+      },
+      "bounds_min": [
+        -0.0036768820136785507,
+        1.5921825170516968,
+        0.03673606738448143
+      ],
+      "bounds_max": [
+        0.024049362167716026,
+        1.6331722736358643,
+        0.07840190827846527
+      ],
+      "asset": "models/male/palatine_gauche.glb"
+    },
+    "concha_gauche": {
+      "fma": [
+        "FMA54738"
+      ],
+      "source_triangles": 1484,
+      "triangles": 1484,
+      "sha256_stl": {
+        "FMA54738": "b5433ce863c424e22f113062e23812b81afbbdacac33b5afa73ecab03b6ebeff"
+      },
+      "bounds_min": [
+        0.0027603420894593,
+        1.6049965620040894,
+        0.059058353304862976
+      ],
+      "bounds_max": [
+        0.0135433878749609,
+        1.6212397813796997,
+        0.09552773088216782
+      ],
+      "asset": "models/male/concha_gauche.glb"
     }
   }
 }

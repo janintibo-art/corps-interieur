@@ -2,7 +2,7 @@
 Usage:
  blender -b --python scripts/import_bodyparts3d.py -- /path/to/validated/stls .
 Reads data/bodyparts3d_mapping.json; each input file FMA*.stl is individually
-identified in the pinned BodyParts3D mirror. See models/LICENSE_BODY_PARTS_3D.md.
+identified in the pinned BodyParts3D mirror. See models/LICENSE_BODY_PARTS_3D.txt.
 """
 import bpy, sys, json, struct, hashlib, math
 from pathlib import Path
@@ -11,6 +11,12 @@ args=sys.argv[sys.argv.index("--")+1:]
 source=Path(args[0]); root=Path(args[1]).resolve(); mapping=json.loads((root/"data/bodyparts3d_mapping.json").read_text())
 destination=root/"models/male";destination.mkdir(parents=True,exist_ok=True)
 manifest={}
+if "--only-new" in args[2:]:
+ previous=json.loads((root/"data/bodyparts3d_manifest.json").read_text())
+ # Preserve validated exports byte-for-byte; never skip a changed mapping.
+ for part,record in previous["parts"].items():
+  if mapping.get(part)==record["fma"] and (root/record["asset"]).exists():
+   manifest[part]=record
 # One uniform body-space transform, no individual repositioning:
 # (source X,Y,Z mm) -> Godot (X, Z, -Y) in normalized scene metres.
 # Blend coordinates are Z-up; glTF export performs Y-up conversion.
@@ -38,6 +44,7 @@ def read_stl(path):
  return verts,faces,n,hashlib.sha256(b).hexdigest()
 
 for part,ids in mapping.items():
+ if part in manifest: continue
  bpy.ops.object.select_all(action="SELECT");bpy.ops.object.delete(use_global=False)
  total_input=0; hashes={};all_objects=[]
  for fma in ids:
@@ -46,7 +53,8 @@ for part,ids in mapping.items():
   mesh=bpy.data.meshes.new(fma);mesh.from_pydata(verts,[],faces);mesh.validate();mesh.update()
   obj=bpy.data.objects.new(fma,mesh);bpy.context.collection.objects.link(obj)
   # preserve fine shapes, target a practical mesh budget for mobile.
-  if part.startswith("rib_"): goal=1400
+  if part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
+  elif part.startswith("rib_"): goal=1400
   elif part[0] in "ctl" and part[1:].isdigit(): goal=1800
   elif part in ("frontal","occipital","sacrum","mandible","liver","stomach"): goal=3500
   else: goal=2600

@@ -7,6 +7,7 @@ var view: SubViewportContainer
 var list: ItemList
 var search: LineEdit
 var category: OptionButton
+var region_menu: OptionButton
 var details: RichTextLabel
 var status: Label
 var layer_checks: Dictionary = {}
@@ -132,7 +133,7 @@ func _ready():
 		var cb = CheckButton.new()
 		cb.text = Model.LABELS[k]
 		cb.button_pressed = k == "skin"
-		cb.toggled.connect(func(on): atlas.set_layer(k,on); sync_layers())
+		cb.toggled.connect(func(on): set_system(k,on))
 		checks.add_child(cb)
 		layer_checks[k] = cb
 	mesh_only=CheckButton.new()
@@ -143,6 +144,11 @@ func _ready():
 	left.add_child(button("Retirer une couche",peel))
 	left.add_child(button("Voir les organes",func(): preset(["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"])))
 	left.add_child(button("Squelette complet",func(): preset(["skeleton"])))
+	region_menu=OptionButton.new()
+	region_menu.add_theme_font_size_override("font_size",14)
+	for k in Model.REGIONS: region_menu.add_item("Régions du squelette" if k=="" else Model.REGIONS[k])
+	region_menu.item_selected.connect(func(i): choose_region(Model.REGIONS.keys()[i]))
+	left.add_child(region_menu)
 	left.add_child(button("Restaurer tout",func(): atlas.hidden.clear(); atlas.isolated=""; atlas.refresh()))
 	var hint = label("Formes schématiques atténuées. Le filtre 3D affiche seulement les maillages source.",13,Color("#91b0b7"))
 	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -189,8 +195,8 @@ func _ready():
 	status.text_overrun_behavior=TextServer.OVERRUN_TRIM_ELLIPSIS
 	controls.add_child(status)
 	controls.add_child(button("−",func(): distance=minf(4.0,distance*1.2); camera_update()))
-	controls.add_child(button("+",func(): distance=maxf(.035,distance/1.2); camera_update()))
-	controls.add_child(button("Corps entier",reset_camera))
+	controls.add_child(button("+",func(): distance=maxf(.018,distance/1.2); camera_update()))
+	controls.add_child(button("Corps entier",func(): choose_region("") if atlas.region_filter!="" else reset_camera()))
 	# Catalogue + fiche
 	var right = box(content,"ENCYCLOPÉDIE",335)
 	search = LineEdit.new()
@@ -273,9 +279,10 @@ func populate():
 		if p.sex != "both" and p.sex != atlas.sex: continue
 		if category_key != "" and p.system != category_key: continue
 		if atlas.source_only and not atlas.is_source(p.id): continue
-		var text_to_search: String = p.name+" "+p.region+" "+p.location
+		if not atlas.matches_region(p.id,atlas.region_filter): continue
+		var text_to_search: String = p.name+" "+p.region+" "+p.location+" "+p.get("aliases","")
 		if atlas.is_source(p.id): text_to_search+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].fma))
-		if not simplified(text_to_search).contains(simplified(query.strip_edges())): continue
+		if not query.strip_edges().is_empty() and not simplified(text_to_search).contains(simplified(query.strip_edges())): continue
 		candidates.append(p)
 	candidates.sort_custom(func(a,b): return simplified(a.name)<simplified(b.name))
 	for p in candidates:
@@ -299,7 +306,7 @@ func select_part(id: String, reveal: bool):
 	if id in rows: list.select(rows.find(id))
 
 func clear_detail():
-	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte 259 entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre 98 maillages anatomiques issus de BodyParts3D ; le reste demeure schématique."
+	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte 259 entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Choisissez une région du squelette pour étudier une main, un pied ou le crâne. Le reste demeure schématique."
 	for b in action_buttons: b.disabled=true
 	source_button.disabled=true
 	mesh_source_button.disabled=true
@@ -319,9 +326,11 @@ func toggle_mesh_only(on: bool):
 	sync_layers()
 	populate()
 	if atlas.selected=="": clear_detail()
-	reset_camera()
+	if atlas.region_filter!="": focus_region()
+	else: reset_camera()
 
 func sync_layers():
+	if is_instance_valid(region_menu): region_menu.select(Model.REGIONS.keys().find(atlas.region_filter))
 	for k in layer_checks: layer_checks[k].set_pressed_no_signal(atlas.enabled[k])
 	update_source_status()
 
@@ -332,9 +341,45 @@ func switch_sex(s: String):
 	reset_camera()
 	sync_layers()
 
+func set_system(key: String,on: bool):
+	var was_region: bool = atlas.region_filter!=""
+	atlas.set_layer(key,on)
+	sync_layers()
+	populate()
+	if was_region: reset_camera()
+
 func preset(keys: Array):
+	var was_region: bool = atlas.region_filter!=""
 	atlas.show_preset(keys)
 	sync_layers()
+	populate()
+	if was_region: reset_camera()
+
+func choose_region(key: String):
+	atlas.set_region(key)
+	query=""
+	search.text=""
+	category_key=""
+	category.select(0)
+	sync_layers()
+	populate()
+	clear_detail()
+	if key=="":
+		reset_camera()
+	else:
+		focus_region()
+		status.text=Model.REGIONS[key]+" · "+str(rows.size())+" structures"
+	
+func focus_region():
+	var b: AABB = atlas.region_bounds()
+	if b.size.length()<.001:
+		reset_camera()
+		return
+	body_target=b.get_center()
+	distance=clampf(maxf(b.size.x,maxf(b.size.y,b.size.z))*2.35,.055,2.65)
+	yaw=0
+	pitch=.68 if atlas.region_filter.begins_with("foot_") else 0.0
+	camera_update()
 
 func peel():
 	phase = (phase+1)%4
@@ -348,7 +393,7 @@ func peel():
 func focus_selected():
 	if atlas.selected != "":
 		body_target=atlas.center_of(atlas.selected)
-		distance=clampf(atlas.extent_of(atlas.selected)*2.3,.055,2.65)
+		distance=clampf(atlas.extent_of(atlas.selected)*2.3,.025,2.65)
 		camera_update()
 
 func reset_camera():
@@ -390,7 +435,7 @@ func on_view_input(event: InputEvent):
 					if hit!="": select_part(hit,false)
 				dragging=false
 		elif event.pressed and event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			distance=maxf(.035,distance/1.12)
+			distance=maxf(.018,distance/1.12)
 			camera_update()
 		elif event.pressed and event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
 			distance=minf(4.0,distance*1.12)

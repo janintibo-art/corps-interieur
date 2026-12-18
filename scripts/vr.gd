@@ -10,6 +10,7 @@ var provenance: Label3D
 var phase: int = 0
 var queued_controllers: Array[XRController3D] = []
 var page_index = 0
+var zoomed_part: bool = false
 var info_pages: Array[String] = []
 
 func _ready():
@@ -51,8 +52,8 @@ func _ready():
 	info.pixel_size=.0027
 	info.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
 	info.vertical_alignment=VERTICAL_ALIGNMENT_TOP
-	for row in [["Couche suivante","peel"],["Organes","organs"],["Squelette","bones"],["Homme / Femme","sex"],["Isoler","isolate"],["Masquer","hide"],["Tourner ←","rotate_l"],["Tourner →","rotate_r"],["Restaurer","reset"],["Zoom / retour","zoom"],["3D source seule","source_only"]]:
-		var i=["peel","organs","bones","sex","isolate","hide","rotate_l","rotate_r","reset","zoom","source_only"].find(row[1])
+	for row in [["Couche suivante","peel"],["Organes","organs"],["Squelette","bones"],["Homme / Femme","sex"],["Isoler","isolate"],["Masquer","hide"],["Tourner ←","rotate_l"],["Tourner →","rotate_r"],["Restaurer","reset"],["Zoom / retour","zoom"],["3D source seule","source_only"],["Région suivante","region"]]:
+		var i=["peel","organs","bones","sex","isolate","hide","rotate_l","rotate_r","reset","zoom","source_only","region"].find(row[1])
 		make_button(Vector3(-.72,1.84-i*.15,-1.66),row[0],row[1])
 	make_button(Vector3(.78,.68,-1.72),"Fiche +","detail")
 	make_button(Vector3(.78,.53,-1.72),"Précédent","previous")
@@ -146,33 +147,48 @@ func render_page():
 func browse(direction: int):
 	var available: Array[String]=[]
 	for p in atlas.catalog:
-		if atlas.groups.has(p.id) and atlas.enabled.get(p.system,false) and (not atlas.source_only or atlas.is_source(p.id)):
+		if atlas.groups.has(p.id) and atlas.enabled.get(p.system,false) and atlas.matches_region(p.id,atlas.region_filter) and (not atlas.source_only or atlas.is_source(p.id)):
 			available.append(p.id)
 	if available.is_empty(): return
 	var i=available.find(atlas.selected)
 	var id=available[posmod(i+direction,available.size())]
-	if not is_equal_approx(atlas.scale.x,1.0): zoom_selected()
+	if zoomed_part: zoom_selected()
 	atlas.isolated=""
 	atlas.hidden.erase(id)
 	atlas.choose(id,false)
 	show_info(id)
 
+func frame_region():
+	atlas.scale=Vector3.ONE
+	atlas.position=Vector3(0,0,-1.8)
+	if atlas.region_filter=="": return
+	var b: AABB = atlas.region_bounds()
+	var extent: float = maxf(b.size.x,maxf(b.size.y,b.size.z))
+	if extent<.001: return
+	var factor=clampf(.62/extent,.6,10.0)
+	atlas.scale=Vector3.ONE*factor
+	atlas.position=Vector3(0,1.3,-1.8)-atlas.basis*b.get_center()
+
 func zoom_selected():
-	if not is_equal_approx(atlas.scale.x,1.0):
-		atlas.scale=Vector3.ONE
-		atlas.position=Vector3(0,0,-1.8)
+	if zoomed_part:
+		zoomed_part=false
+		atlas.isolated=""
+		atlas.refresh()
+		frame_region()
 		return
 	if atlas.selected=="": return
 	var id=atlas.selected
 	atlas.isolated=id
 	atlas.hidden.erase(id)
 	atlas.refresh()
-	var factor=clampf(.55/atlas.extent_of(id),1.0,12.0)
+	var factor=clampf(.55/atlas.extent_of(id),1.0,45.0)
 	atlas.scale=Vector3.ONE*factor
 	atlas.position=Vector3(0,1.3,-1.8)-atlas.basis*atlas.center_of(id)
+	zoomed_part=true
 
 func command(cmd: String):
-	if cmd in ["peel","organs","bones","sex","reset","source_only"]:
+	if cmd in ["peel","organs","bones","sex","reset","source_only","region"]:
+		zoomed_part=false
 		atlas.scale=Vector3.ONE
 		atlas.position=Vector3(0,0,-1.8)
 	match cmd:
@@ -188,8 +204,8 @@ func command(cmd: String):
 		"sex": atlas.set_sex("female" if atlas.sex=="male" else "male"); info_pages.clear(); info.text="Modèle "+("femme" if atlas.sex=="female" else "homme"); update_provenance()
 		"isolate": atlas.isolate()
 		"hide": atlas.hide_selected()
-		"rotate_l": atlas.rotate_y(deg_to_rad(30))
-		"rotate_r": atlas.rotate_y(deg_to_rad(-30))
+		"rotate_l": rotate_model(deg_to_rad(30))
+		"rotate_r": rotate_model(deg_to_rad(-30))
 		"next": browse(1)
 		"previous": browse(-1)
 		"detail":
@@ -201,8 +217,23 @@ func command(cmd: String):
 			info_pages.clear()
 			info.text="Sources 3D uniquement" if atlas.source_only else "Mode mixte" if atlas.sex=="male" else "Pas de maillages féminins importés."
 			update_provenance()
+			frame_region()
+		"region":
+			var keys: Array = Model.REGIONS.keys()
+			var next_key: String = keys[(keys.find(atlas.region_filter)+1)%keys.size()]
+			atlas.set_region(next_key)
+			frame_region()
+			info_pages.clear()
+			info.text=Model.REGIONS[next_key]+"\n\nPointez un os ou utilisez Précédent / Suivant."
 		"zoom": zoom_selected()
 		"reset": atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
+
+func rotate_model(angle: float):
+	atlas.rotate_y(angle)
+	if zoomed_part and atlas.selected!="":
+		atlas.position=Vector3(0,1.3,-1.8)-atlas.basis*atlas.center_of(atlas.selected)
+	elif atlas.region_filter!="":
+		frame_region()
 
 func update_provenance():
 	if atlas.sex=="female":

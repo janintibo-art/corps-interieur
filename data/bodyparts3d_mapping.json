@@ -294,5 +294,344 @@
   ],
   "rib_12_gauche": [
     "FMA8534"
+  ],
+  "carp_droit_0": [
+    "FMA24435"
+  ],
+  "carp_droit_1": [
+    "FMA24437"
+  ],
+  "carp_droit_2": [
+    "FMA24439"
+  ],
+  "carp_droit_3": [
+    "FMA24441"
+  ],
+  "carp_droit_4": [
+    "FMA24443"
+  ],
+  "carp_droit_5": [
+    "FMA23725"
+  ],
+  "carp_droit_6": [
+    "FMA24446"
+  ],
+  "carp_droit_7": [
+    "FMA24448"
+  ],
+  "tars_droit_0": [
+    "FMA24482"
+  ],
+  "tars_droit_1": [
+    "FMA24497"
+  ],
+  "tars_droit_2": [
+    "FMA24500"
+  ],
+  "tars_droit_3": [
+    "FMA24528"
+  ],
+  "tars_droit_4": [
+    "FMA24521"
+  ],
+  "tars_droit_5": [
+    "FMA24523"
+  ],
+  "tars_droit_6": [
+    "FMA24525"
+  ],
+  "meta_hand_droit_1": [
+    "FMA24464"
+  ],
+  "ph_hand_droit_1_0": [
+    "FMA24450"
+  ],
+  "ph_hand_droit_1_1": [
+    "FMA24459"
+  ],
+  "meta_foot_droit_1": [
+    "FMA24507"
+  ],
+  "ph_foot_droit_1_0": [
+    "FMA43253"
+  ],
+  "ph_foot_droit_1_1": [
+    "FMA32650"
+  ],
+  "meta_hand_droit_2": [
+    "FMA24466"
+  ],
+  "ph_hand_droit_2_0": [
+    "FMA24451"
+  ],
+  "ph_hand_droit_2_1": [
+    "FMA24455"
+  ],
+  "ph_hand_droit_2_2": [
+    "FMA24460"
+  ],
+  "meta_foot_droit_2": [
+    "FMA24509"
+  ],
+  "ph_foot_droit_2_0": [
+    "FMA32634"
+  ],
+  "ph_foot_droit_2_1": [
+    "FMA32642"
+  ],
+  "ph_foot_droit_2_2": [
+    "FMA32652"
+  ],
+  "meta_hand_droit_3": [
+    "FMA24468"
+  ],
+  "ph_hand_droit_3_0": [
+    "FMA24452"
+  ],
+  "ph_hand_droit_3_1": [
+    "FMA24456"
+  ],
+  "ph_hand_droit_3_2": [
+    "FMA24461"
+  ],
+  "meta_foot_droit_3": [
+    "FMA24511"
+  ],
+  "ph_foot_droit_3_0": [
+    "FMA32636"
+  ],
+  "ph_foot_droit_3_1": [
+    "FMA32644"
+  ],
+  "ph_foot_droit_3_2": [
+    "FMA32654"
+  ],
+  "meta_hand_droit_4": [
+    "FMA24470"
+  ],
+  "ph_hand_droit_4_0": [
+    "FMA24453"
+  ],
+  "ph_hand_droit_4_1": [
+    "FMA24457"
+  ],
+  "ph_hand_droit_4_2": [
+    "FMA24462"
+  ],
+  "meta_foot_droit_4": [
+    "FMA24513"
+  ],
+  "ph_foot_droit_4_0": [
+    "FMA32638"
+  ],
+  "ph_foot_droit_4_1": [
+    "FMA32646"
+  ],
+  "ph_foot_droit_4_2": [
+    "FMA32656"
+  ],
+  "meta_hand_droit_5": [
+    "FMA24472"
+  ],
+  "ph_hand_droit_5_0": [
+    "FMA24454"
+  ],
+  "ph_hand_droit_5_1": [
+    "FMA24458"
+  ],
+  "ph_hand_droit_5_2": [
+    "FMA24463"
+  ],
+  "meta_foot_droit_5": [
+    "FMA24515"
+  ],
+  "ph_foot_droit_5_0": [
+    "FMA32640"
+  ],
+  "ph_foot_droit_5_1": [
+    "FMA230986"
+  ],
+  "ph_foot_droit_5_2": [
+    "FMA32658"
+  ],
+  "scapula_droit": [
+    "FMA13395"
+  ],
+  "lacrimal_droit": [
+    "FMA53645"
+  ],
+  "palatine_droit": [
+    "FMA53655"
+  ],
+  "concha_droit": [
+    "FMA54737"
+  ],
+  "carp_gauche_0": [
+    "FMA24436"
+  ],
+  "carp_gauche_1": [
+    "FMA24438"
+  ],
+  "carp_gauche_2": [
+    "FMA24440"
+  ],
+  "carp_gauche_3": [
+    "FMA24442"
+  ],
+  "carp_gauche_4": [
+    "FMA24444"
+  ],
+  "carp_gauche_5": [
+    "FMA24445"
+  ],
+  "carp_gauche_6": [
+    "FMA24447"
+  ],
+  "carp_gauche_7": [
+    "FMA24449"
+  ],
+  "tars_gauche_0": [
+    "FMA24483"
+  ],
+  "tars_gauche_1": [
+    "FMA24498"
+  ],
+  "tars_gauche_2": [
+    "FMA24501"
+  ],
+  "tars_gauche_3": [
+    "FMA24529"
+  ],
+  "tars_gauche_4": [
+    "FMA24522"
+  ],
+  "tars_gauche_5": [
+    "FMA24524"
+  ],
+  "tars_gauche_6": [
+    "FMA24526"
+  ],
+  "meta_hand_gauche_1": [
+    "FMA24465"
+  ],
+  "ph_hand_gauche_1_0": [
+    "FMA65470"
+  ],
+  "ph_hand_gauche_1_1": [
+    "FMA23951"
+  ],
+  "meta_foot_gauche_1": [
+    "FMA24508"
+  ],
+  "ph_foot_gauche_1_0": [
+    "FMA43254"
+  ],
+  "ph_foot_gauche_1_1": [
+    "FMA32651"
+  ],
+  "meta_hand_gauche_2": [
+    "FMA24467"
+  ],
+  "ph_hand_gauche_2_0": [
+    "FMA71915"
+  ],
+  "ph_hand_gauche_2_1": [
+    "FMA23938"
+  ],
+  "ph_hand_gauche_2_2": [
+    "FMA23953"
+  ],
+  "meta_foot_gauche_2": [
+    "FMA24510"
+  ],
+  "ph_foot_gauche_2_0": [
+    "FMA32635"
+  ],
+  "ph_foot_gauche_2_1": [
+    "FMA32643"
+  ],
+  "ph_foot_gauche_2_2": [
+    "FMA32653"
+  ],
+  "meta_hand_gauche_3": [
+    "FMA24469"
+  ],
+  "ph_hand_gauche_3_0": [
+    "FMA71908"
+  ],
+  "ph_hand_gauche_3_1": [
+    "FMA23940"
+  ],
+  "ph_hand_gauche_3_2": [
+    "FMA23955"
+  ],
+  "meta_foot_gauche_3": [
+    "FMA24512"
+  ],
+  "ph_foot_gauche_3_0": [
+    "FMA32637"
+  ],
+  "ph_foot_gauche_3_1": [
+    "FMA32645"
+  ],
+  "ph_foot_gauche_3_2": [
+    "FMA32655"
+  ],
+  "meta_hand_gauche_4": [
+    "FMA24471"
+  ],
+  "ph_hand_gauche_4_0": [
+    "FMA71916"
+  ],
+  "ph_hand_gauche_4_1": [
+    "FMA23942"
+  ],
+  "ph_hand_gauche_4_2": [
+    "FMA23957"
+  ],
+  "meta_foot_gauche_4": [
+    "FMA24514"
+  ],
+  "ph_foot_gauche_4_0": [
+    "FMA32639"
+  ],
+  "ph_foot_gauche_4_1": [
+    "FMA32647"
+  ],
+  "ph_foot_gauche_4_2": [
+    "FMA32657"
+  ],
+  "meta_hand_gauche_5": [
+    "FMA24473"
+  ],
+  "ph_hand_gauche_5_0": [
+    "FMA66791"
+  ],
+  "ph_hand_gauche_5_1": [
+    "FMA23944"
+  ],
+  "ph_hand_gauche_5_2": [
+    "FMA23959"
+  ],
+  "meta_foot_gauche_5": [
+    "FMA24516"
+  ],
+  "ph_foot_gauche_5_0": [
+    "FMA32641"
+  ],
+  "ph_foot_gauche_5_1": [
+    "FMA230988"
+  ],
+  "ph_foot_gauche_5_2": [
+    "FMA32659"
+  ],
+  "lacrimal_gauche": [
+    "FMA53646"
+  ],
+  "palatine_gauche": [
+    "FMA53656"
+  ],
+  "concha_gauche": [
+    "FMA54738"
   ]
 }

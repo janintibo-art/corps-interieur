@@ -352,7 +352,7 @@
     "name": "Os lacrymal droit",
     "system": "skeleton",
     "region": "Tête",
-    "location": "Paroi médiale de l'orbite · côté droit",
+    "location": "Paroi interne de l'orbite. Côté droit.",
     "function": "Participe à la région de drainage des larmes.",
     "structure": "Petit os fin de l'orbite.",
     "clinical": "",
@@ -373,15 +373,16 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "aliases": "Os lacrymal",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Sa région antérieure participe à la fosse du sac lacrymal. Il est entouré notamment par le maxillaire et l'ethmoïde."
   },
   {
     "id": "lacrimal_gauche",
     "name": "Os lacrymal gauche",
     "system": "skeleton",
     "region": "Tête",
-    "location": "Paroi médiale de l'orbite · côté gauche",
+    "location": "Paroi interne de l'orbite. Côté gauche.",
     "function": "Participe à la région de drainage des larmes.",
     "structure": "Petit os fin de l'orbite.",
     "clinical": "",
@@ -402,15 +403,16 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "aliases": "Os lacrymal",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Sa région antérieure participe à la fosse du sac lacrymal. Il est entouré notamment par le maxillaire et l'ethmoïde."
   },
   {
     "id": "palatine_droit",
     "name": "Os palatin droit",
     "system": "skeleton",
     "region": "Tête",
-    "location": "Arrière du palais dur · côté droit",
+    "location": "Arrière de la cavité nasale. Côté droit.",
     "function": "Contribue au palais et à la cavité nasale.",
     "structure": "Os facial pair.",
     "clinical": "",
@@ -431,15 +433,16 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "aliases": "Os palatin",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Sa lame horizontale complète le palais dur ; sa lame perpendiculaire participe à la paroi de la cavité nasale."
   },
   {
     "id": "palatine_gauche",
     "name": "Os palatin gauche",
     "system": "skeleton",
     "region": "Tête",
-    "location": "Arrière du palais dur · côté gauche",
+    "location": "Arrière de la cavité nasale. Côté gauche.",
     "function": "Contribue au palais et à la cavité nasale.",
     "structure": "Os facial pair.",
     "clinical": "",
@@ -460,15 +463,16 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "aliases": "Os palatin",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Sa lame horizontale complète le palais dur ; sa lame perpendiculaire participe à la paroi de la cavité nasale."
   },
   {
     "id": "concha_droit",
     "name": "Cornet nasal inférieur droit",
     "system": "skeleton",
     "region": "Tête",
-    "location": "Paroi latérale de la cavité nasale · côté droit",
+    "location": "Paroi latérale de la cavité nasale. Côté droit.",
     "function": "Contribue à conditionner l'air inspiré.",
     "structure": "Os facial indépendant des cornets de l'ethmoïde.",
     "clinical": "",
@@ -489,15 +493,16 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "aliases": "Cornet nasal inférieur",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Cette lame osseuse incurvée est indépendante de l'ethmoïde. Elle soutient la muqueuse qui participe au réchauffement et à l'humidification de l'air."
   },
   {
     "id": "concha_gauche",
     "name": "Cornet nasal inférieur gauche",
     "system": "skeleton",
     "region": "Tête",
-    "location": "Paroi latérale de la cavité nasale · côté gauche",
+    "location": "Paroi latérale de la cavité nasale. Côté gauche.",
     "function": "Contribue à conditionner l'air inspiré.",
     "structure": "Os facial indépendant des cornets de l'ethmoïde.",
     "clinical": "",
@@ -518,8 +523,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
+    "aliases": "Cornet nasal inférieur",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Cette lame osseuse incurvée est indépendante de l'ethmoïde. Elle soutient la muqueuse qui participe au réchauffement et à l'humidification de l'air."
   },
   {
     "id": "malleus_droit",
@@ -4635,7 +4641,7 @@
     "name": "Scapula droite",
     "system": "skeleton",
     "region": "Épaule",
-    "location": "Arrière de l'épaule · côté droit",
+    "location": "Arrière de la ceinture scapulaire. Côté droit.",
     "function": "Participe à l'articulation de l'épaule.",
     "structure": "Os plat avec glène, épine et acromion.",
     "clinical": "",
@@ -4655,17 +4661,18 @@
         "radius": 0.027
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "sex": "both",
+    "aliases": "Omoplate",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."
   },
   {
     "id": "scapula_gauche",
     "name": "Scapula gauche",
     "system": "skeleton",
     "region": "Épaule",
-    "location": "Arrière de l'épaule · côté gauche",
+    "location": "Arrière de la ceinture scapulaire. Côté gauche.",
     "function": "Participe à l'articulation de l'épaule.",
     "structure": "Os plat avec glène, épine et acromion.",
     "clinical": "",
@@ -4685,10 +4692,11 @@
         "radius": 0.027
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "sex": "both",
+    "aliases": "Omoplate",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."
   },
   {
     "id": "humerus_droit",
@@ -5199,7 +5207,7 @@
     "name": "Scaphoïde du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Rangée proximale, côté du pouce. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5218,17 +5226,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Scaphoïde",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa forme allongée franchit la transition entre les deux rangées du carpe ; il participe aux articulations avec le radius et les os voisins.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_1",
     "name": "Lunatum du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Rangée proximale, au centre du poignet. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5247,17 +5256,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Lunatum (semi-lunaire)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa face proximale convexe regarde le radius. Sa concavité distale reçoit le capitatum ; il accompagne les mouvements de flexion et d'extension.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_2",
     "name": "Triquétrum du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Rangée proximale, du côté ulnaire. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5276,17 +5286,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Triquétrum (pyramidal)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il s'articule notamment avec le lunatum et l'hamatum. Le pisiforme s'appuie sur sa face palmaire.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_3",
     "name": "Pisiforme du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Face palmaire du triquétrum. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5305,17 +5316,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Pisiforme",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Petit os sésamoïde situé dans le tendon du fléchisseur ulnaire du carpe. Il contribue au levier de ce muscle et forme un relief palpable au bord interne du poignet.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_4",
     "name": "Trapèze du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Rangée distale, sous le premier métacarpien. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5334,17 +5346,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Trapèze",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Son articulation en selle avec la base du premier métacarpien facilite l'opposition du pouce. Il contribue aussi à la stabilité de la colonne radiale du carpe.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_5",
     "name": "Trapézoïde du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Rangée distale, à la base de l'index. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5363,17 +5376,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Trapézoïde",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Enchâssé entre le trapèze et le capitatum, il contribue à la stabilité de la base du deuxième métacarpien.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_6",
     "name": "Capitatum du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Centre de la rangée distale. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5392,17 +5406,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Capitatum (grand os)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa partie arrondie proximale s'engage entre les os de la rangée proximale. Il est notamment en rapport avec la base du troisième métacarpien.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_droit_7",
     "name": "Hamatum du carpe droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté droit",
+    "location": "Rangée distale, côté des quatrième et cinquième métacarpiens. Côté droit.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -5421,17 +5436,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Hamatum (os crochu)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Son crochet se projette vers la paume et sert de repère pour les tissus du bord ulnaire. Il participe aux articulations des rayons de l'annulaire et du petit doigt.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "tars_droit_0",
     "name": "Talus droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Entre la jambe et le calcanéus. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5450,17 +5466,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Talus (astragale)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa trochlée s'emboîte dans la mortaise tibio-fibulaire. Il transmet les charges au calcanéus et à l'avant du pied par l'intermédiaire du naviculaire.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_droit_1",
     "name": "Calcanéus droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Sous le talus, à l'arrière du pied. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5479,17 +5496,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Calcanéus (calcaneum)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_droit_2",
     "name": "Naviculaire droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Côté médial du médio-pied, en avant du talus. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5508,17 +5526,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Naviculaire (scaphoïde du pied)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il s'interpose entre la tête du talus et les cunéiformes. Il participe à la continuité de la voûte longitudinale médiale.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_droit_3",
     "name": "Cuboïde droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Côté latéral du médio-pied. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5537,17 +5556,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cuboïde",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Interposé entre le calcanéus et les métatarsiens latéraux, il contribue au soutien du bord externe du pied. Une gouttière plantaire guide le tendon du long fibulaire.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_droit_4",
     "name": "Cunéiforme médial droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Médio-pied, du côté du premier rayon. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5566,17 +5586,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cunéiforme médial",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il relie le naviculaire à la région de la base du premier métatarsien. Sa géométrie participe à la stabilité de la voûte médiale.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_droit_5",
     "name": "Cunéiforme intermédiaire droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Entre les deux autres cunéiformes. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5595,17 +5616,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cunéiforme intermédiaire",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa face distale se rapporte principalement au deuxième métatarsien. Il contribue à l'organisation du centre de la voûte transversale.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_droit_6",
     "name": "Cunéiforme latéral droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté droit",
+    "location": "Médio-pied, près du cuboïde. Côté droit.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -5624,17 +5646,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cunéiforme latéral",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il est notamment en rapport avec le troisième métatarsien. Il relie la région centrale du tarse à l'avant-pied.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "meta_hand_droit_1",
     "name": "Métacarpien 1 droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 1 du côté droit",
+    "location": "Paume, rayon 1 (pouce), côté droit.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -5654,17 +5677,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "pouce",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts."
   },
   {
     "id": "meta_foot_droit_1",
     "name": "Métatarsien 1 droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 1 du côté droit",
+    "location": "Avant-pied, rayon 1 (hallux (gros orteil)), côté droit.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -5684,17 +5708,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "hallux (gros orteil)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le premier rayon contribue fortement à l'appui antérieur et à la propulsion."
   },
   {
     "id": "ph_hand_droit_1_0",
-    "name": "Phalange proximale du doigt 1 droit",
+    "name": "Phalange proximale · pouce · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 1, côté droit",
+    "location": "Doigt : pouce, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5714,17 +5739,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "pouce proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts."
   },
   {
     "id": "ph_hand_droit_1_1",
-    "name": "Phalange distale du doigt 1 droit",
+    "name": "Phalange distale · pouce · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 1, côté droit",
+    "location": "Doigt : pouce, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5744,17 +5770,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "pouce distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts."
   },
   {
     "id": "ph_foot_droit_1_0",
-    "name": "Phalange proximale du doigt de pied 1 droit",
+    "name": "Phalange proximale · hallux (gros orteil) · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 1, côté droit",
+    "location": "Orteil : hallux (gros orteil), côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5774,17 +5801,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "hallux (gros orteil) proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon contribue fortement à l'appui antérieur et à la propulsion."
   },
   {
     "id": "ph_foot_droit_1_1",
-    "name": "Phalange distale du doigt de pied 1 droit",
+    "name": "Phalange distale · hallux (gros orteil) · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 1, côté droit",
+    "location": "Orteil : hallux (gros orteil), côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5804,17 +5832,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "hallux (gros orteil) distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon contribue fortement à l'appui antérieur et à la propulsion."
   },
   {
     "id": "meta_hand_droit_2",
     "name": "Métacarpien 2 droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 2 du côté droit",
+    "location": "Paume, rayon 2 (index), côté droit.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -5834,17 +5863,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "meta_foot_droit_2",
     "name": "Métatarsien 2 droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 2 du côté droit",
+    "location": "Avant-pied, rayon 2 (deuxième orteil), côté droit.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -5864,17 +5894,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "ph_hand_droit_2_0",
-    "name": "Phalange proximale du doigt 2 droit",
+    "name": "Phalange proximale · index · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 2, côté droit",
+    "location": "Doigt : index, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5894,17 +5925,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "ph_hand_droit_2_1",
-    "name": "Phalange moyenne du doigt 2 droit",
+    "name": "Phalange moyenne · index · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 2, côté droit",
+    "location": "Doigt : index, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5924,17 +5956,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "ph_hand_droit_2_2",
-    "name": "Phalange distale du doigt 2 droit",
+    "name": "Phalange distale · index · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 2, côté droit",
+    "location": "Doigt : index, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5954,17 +5987,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "ph_foot_droit_2_0",
-    "name": "Phalange proximale du doigt de pied 2 droit",
+    "name": "Phalange proximale · deuxième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 2, côté droit",
+    "location": "Orteil : deuxième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -5984,17 +6018,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "ph_foot_droit_2_1",
-    "name": "Phalange moyenne du doigt de pied 2 droit",
+    "name": "Phalange moyenne · deuxième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 2, côté droit",
+    "location": "Orteil : deuxième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6014,17 +6049,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "ph_foot_droit_2_2",
-    "name": "Phalange distale du doigt de pied 2 droit",
+    "name": "Phalange distale · deuxième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 2, côté droit",
+    "location": "Orteil : deuxième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6044,17 +6080,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "meta_hand_droit_3",
     "name": "Métacarpien 3 droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 3 du côté droit",
+    "location": "Paume, rayon 3 (majeur), côté droit.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -6074,17 +6111,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "meta_foot_droit_3",
     "name": "Métatarsien 3 droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 3 du côté droit",
+    "location": "Avant-pied, rayon 3 (troisième orteil), côté droit.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -6104,17 +6142,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "ph_hand_droit_3_0",
-    "name": "Phalange proximale du doigt 3 droit",
+    "name": "Phalange proximale · majeur · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 3, côté droit",
+    "location": "Doigt : majeur, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6134,17 +6173,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "ph_hand_droit_3_1",
-    "name": "Phalange moyenne du doigt 3 droit",
+    "name": "Phalange moyenne · majeur · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 3, côté droit",
+    "location": "Doigt : majeur, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6164,17 +6204,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "ph_hand_droit_3_2",
-    "name": "Phalange distale du doigt 3 droit",
+    "name": "Phalange distale · majeur · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 3, côté droit",
+    "location": "Doigt : majeur, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6194,17 +6235,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "ph_foot_droit_3_0",
-    "name": "Phalange proximale du doigt de pied 3 droit",
+    "name": "Phalange proximale · troisième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 3, côté droit",
+    "location": "Orteil : troisième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6224,17 +6266,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "ph_foot_droit_3_1",
-    "name": "Phalange moyenne du doigt de pied 3 droit",
+    "name": "Phalange moyenne · troisième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 3, côté droit",
+    "location": "Orteil : troisième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6254,17 +6297,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "ph_foot_droit_3_2",
-    "name": "Phalange distale du doigt de pied 3 droit",
+    "name": "Phalange distale · troisième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 3, côté droit",
+    "location": "Orteil : troisième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6284,17 +6328,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "meta_hand_droit_4",
     "name": "Métacarpien 4 droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 4 du côté droit",
+    "location": "Paume, rayon 4 (annulaire), côté droit.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -6314,17 +6359,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "meta_foot_droit_4",
     "name": "Métatarsien 4 droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 4 du côté droit",
+    "location": "Avant-pied, rayon 4 (quatrième orteil), côté droit.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -6344,17 +6390,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "ph_hand_droit_4_0",
-    "name": "Phalange proximale du doigt 4 droit",
+    "name": "Phalange proximale · annulaire · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 4, côté droit",
+    "location": "Doigt : annulaire, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6374,17 +6421,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "ph_hand_droit_4_1",
-    "name": "Phalange moyenne du doigt 4 droit",
+    "name": "Phalange moyenne · annulaire · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 4, côté droit",
+    "location": "Doigt : annulaire, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6404,17 +6452,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "ph_hand_droit_4_2",
-    "name": "Phalange distale du doigt 4 droit",
+    "name": "Phalange distale · annulaire · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 4, côté droit",
+    "location": "Doigt : annulaire, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6434,17 +6483,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "ph_foot_droit_4_0",
-    "name": "Phalange proximale du doigt de pied 4 droit",
+    "name": "Phalange proximale · quatrième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 4, côté droit",
+    "location": "Orteil : quatrième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6464,17 +6514,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "ph_foot_droit_4_1",
-    "name": "Phalange moyenne du doigt de pied 4 droit",
+    "name": "Phalange moyenne · quatrième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 4, côté droit",
+    "location": "Orteil : quatrième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6494,17 +6545,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "ph_foot_droit_4_2",
-    "name": "Phalange distale du doigt de pied 4 droit",
+    "name": "Phalange distale · quatrième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 4, côté droit",
+    "location": "Orteil : quatrième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6524,17 +6576,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "meta_hand_droit_5",
     "name": "Métacarpien 5 droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 5 du côté droit",
+    "location": "Paume, rayon 5 (auriculaire), côté droit.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -6554,17 +6607,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "meta_foot_droit_5",
     "name": "Métatarsien 5 droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 5 du côté droit",
+    "location": "Avant-pied, rayon 5 (cinquième orteil), côté droit.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -6584,17 +6638,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "ph_hand_droit_5_0",
-    "name": "Phalange proximale du doigt 5 droit",
+    "name": "Phalange proximale · auriculaire · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 5, côté droit",
+    "location": "Doigt : auriculaire, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6614,17 +6669,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "ph_hand_droit_5_1",
-    "name": "Phalange moyenne du doigt 5 droit",
+    "name": "Phalange moyenne · auriculaire · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 5, côté droit",
+    "location": "Doigt : auriculaire, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6644,17 +6700,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "ph_hand_droit_5_2",
-    "name": "Phalange distale du doigt 5 droit",
+    "name": "Phalange distale · auriculaire · droit",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 5, côté droit",
+    "location": "Doigt : auriculaire, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6674,17 +6731,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "ph_foot_droit_5_0",
-    "name": "Phalange proximale du doigt de pied 5 droit",
+    "name": "Phalange proximale · cinquième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 5, côté droit",
+    "location": "Orteil : cinquième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6704,17 +6762,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "ph_foot_droit_5_1",
-    "name": "Phalange moyenne du doigt de pied 5 droit",
+    "name": "Phalange moyenne · cinquième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 5, côté droit",
+    "location": "Orteil : cinquième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6734,17 +6793,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "ph_foot_droit_5_2",
-    "name": "Phalange distale du doigt de pied 5 droit",
+    "name": "Phalange distale · cinquième orteil · droit",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 5, côté droit",
+    "location": "Orteil : cinquième orteil, côté droit.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -6764,17 +6824,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "carp_gauche_0",
     "name": "Scaphoïde du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Rangée proximale, côté du pouce. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6793,17 +6854,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Scaphoïde",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa forme allongée franchit la transition entre les deux rangées du carpe ; il participe aux articulations avec le radius et les os voisins.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_1",
     "name": "Lunatum du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Rangée proximale, au centre du poignet. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6822,17 +6884,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Lunatum (semi-lunaire)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa face proximale convexe regarde le radius. Sa concavité distale reçoit le capitatum ; il accompagne les mouvements de flexion et d'extension.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_2",
     "name": "Triquétrum du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Rangée proximale, du côté ulnaire. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6851,17 +6914,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Triquétrum (pyramidal)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il s'articule notamment avec le lunatum et l'hamatum. Le pisiforme s'appuie sur sa face palmaire.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_3",
     "name": "Pisiforme du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Face palmaire du triquétrum. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6880,17 +6944,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Pisiforme",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Petit os sésamoïde situé dans le tendon du fléchisseur ulnaire du carpe. Il contribue au levier de ce muscle et forme un relief palpable au bord interne du poignet.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_4",
     "name": "Trapèze du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Rangée distale, sous le premier métacarpien. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6909,17 +6974,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Trapèze",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Son articulation en selle avec la base du premier métacarpien facilite l'opposition du pouce. Il contribue aussi à la stabilité de la colonne radiale du carpe.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_5",
     "name": "Trapézoïde du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Rangée distale, à la base de l'index. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6938,17 +7004,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Trapézoïde",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Enchâssé entre le trapèze et le capitatum, il contribue à la stabilité de la base du deuxième métacarpien.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_6",
     "name": "Capitatum du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Centre de la rangée distale. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6967,17 +7034,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Capitatum (grand os)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa partie arrondie proximale s'engage entre les os de la rangée proximale. Il est notamment en rapport avec la base du troisième métacarpien.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "carp_gauche_7",
     "name": "Hamatum du carpe gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Région du poignet, côté gauche",
+    "location": "Rangée distale, côté des quatrième et cinquième métacarpiens. Côté gauche.",
     "function": "Contribue aux articulations et à la stabilité du poignet.",
     "structure": "Petit os du carpe, disposé parmi deux rangées d'os.",
     "clinical": "",
@@ -6996,17 +7064,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "Hamatum (os crochu)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Son crochet se projette vers la paume et sert de repère pour les tissus du bord ulnaire. Il participe aux articulations des rayons de l'annulaire et du petit doigt.\nRôle : cet os accompagne la mobilité ou la stabilité du complexe du poignet."
   },
   {
     "id": "tars_gauche_0",
     "name": "Talus gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Entre la jambe et le calcanéus. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7025,17 +7094,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Talus (astragale)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa trochlée s'emboîte dans la mortaise tibio-fibulaire. Il transmet les charges au calcanéus et à l'avant du pied par l'intermédiaire du naviculaire.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_gauche_1",
     "name": "Calcanéus gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Sous le talus, à l'arrière du pied. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7054,17 +7124,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Calcanéus (calcaneum)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_gauche_2",
     "name": "Naviculaire gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Côté médial du médio-pied, en avant du talus. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7083,17 +7154,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Naviculaire (scaphoïde du pied)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il s'interpose entre la tête du talus et les cunéiformes. Il participe à la continuité de la voûte longitudinale médiale.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_gauche_3",
     "name": "Cuboïde gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Côté latéral du médio-pied. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7112,17 +7184,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cuboïde",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Interposé entre le calcanéus et les métatarsiens latéraux, il contribue au soutien du bord externe du pied. Une gouttière plantaire guide le tendon du long fibulaire.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_gauche_4",
     "name": "Cunéiforme médial gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Médio-pied, du côté du premier rayon. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7141,17 +7214,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cunéiforme médial",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il relie le naviculaire à la région de la base du premier métatarsien. Sa géométrie participe à la stabilité de la voûte médiale.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_gauche_5",
     "name": "Cunéiforme intermédiaire gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Entre les deux autres cunéiformes. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7170,17 +7244,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cunéiforme intermédiaire",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Sa face distale se rapporte principalement au deuxième métatarsien. Il contribue à l'organisation du centre de la voûte transversale.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "tars_gauche_6",
     "name": "Cunéiforme latéral gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Arrière ou milieu du pied, côté gauche",
+    "location": "Médio-pied, près du cuboïde. Côté gauche.",
     "function": "Participe au transfert de charge et à la mobilité du pied.",
     "structure": "Os du tarse ; sa forme et ses articulations dépendent de sa position.",
     "clinical": "",
@@ -7199,17 +7274,18 @@
         ]
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "Cunéiforme latéral",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Morphologie et rapports : Il est notamment en rapport avec le troisième métatarsien. Il relie la région centrale du tarse à l'avant-pied.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
   {
     "id": "meta_hand_gauche_1",
     "name": "Métacarpien 1 gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 1 du côté gauche",
+    "location": "Paume, rayon 1 (pouce), côté gauche.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7229,17 +7305,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "pouce",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts."
   },
   {
     "id": "meta_foot_gauche_1",
     "name": "Métatarsien 1 gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 1 du côté gauche",
+    "location": "Avant-pied, rayon 1 (hallux (gros orteil)), côté gauche.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7259,17 +7336,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "hallux (gros orteil)",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le premier rayon contribue fortement à l'appui antérieur et à la propulsion."
   },
   {
     "id": "ph_hand_gauche_1_0",
-    "name": "Phalange proximale du doigt 1 gauche",
+    "name": "Phalange proximale · pouce · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 1, côté gauche",
+    "location": "Doigt : pouce, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7289,17 +7367,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "pouce proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts."
   },
   {
     "id": "ph_hand_gauche_1_1",
-    "name": "Phalange distale du doigt 1 gauche",
+    "name": "Phalange distale · pouce · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 1, côté gauche",
+    "location": "Doigt : pouce, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7319,17 +7398,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "pouce distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon, court et mobile, permet l'opposition du pouce aux autres doigts."
   },
   {
     "id": "ph_foot_gauche_1_0",
-    "name": "Phalange proximale du doigt de pied 1 gauche",
+    "name": "Phalange proximale · hallux (gros orteil) · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 1, côté gauche",
+    "location": "Orteil : hallux (gros orteil), côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7349,17 +7429,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "hallux (gros orteil) proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon contribue fortement à l'appui antérieur et à la propulsion."
   },
   {
     "id": "ph_foot_gauche_1_1",
-    "name": "Phalange distale du doigt de pied 1 gauche",
+    "name": "Phalange distale · hallux (gros orteil) · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 1, côté gauche",
+    "location": "Orteil : hallux (gros orteil), côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7379,17 +7460,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "hallux (gros orteil) distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Il n'existe normalement que deux phalanges dans ce rayon. Le premier rayon contribue fortement à l'appui antérieur et à la propulsion."
   },
   {
     "id": "meta_hand_gauche_2",
     "name": "Métacarpien 2 gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 2 du côté gauche",
+    "location": "Paume, rayon 2 (index), côté gauche.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7409,17 +7491,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "meta_foot_gauche_2",
     "name": "Métatarsien 2 gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 2 du côté gauche",
+    "location": "Avant-pied, rayon 2 (deuxième orteil), côté gauche.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7439,17 +7522,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "ph_hand_gauche_2_0",
-    "name": "Phalange proximale du doigt 2 gauche",
+    "name": "Phalange proximale · index · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 2, côté gauche",
+    "location": "Doigt : index, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7469,17 +7553,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "ph_hand_gauche_2_1",
-    "name": "Phalange moyenne du doigt 2 gauche",
+    "name": "Phalange moyenne · index · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 2, côté gauche",
+    "location": "Doigt : index, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7499,17 +7584,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "ph_hand_gauche_2_2",
-    "name": "Phalange distale du doigt 2 gauche",
+    "name": "Phalange distale · index · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 2, côté gauche",
+    "location": "Doigt : index, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7529,17 +7615,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "index distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est relativement stable à sa base et participe à la pince de précision."
   },
   {
     "id": "ph_foot_gauche_2_0",
-    "name": "Phalange proximale du doigt de pied 2 gauche",
+    "name": "Phalange proximale · deuxième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 2, côté gauche",
+    "location": "Orteil : deuxième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7559,17 +7646,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "ph_foot_gauche_2_1",
-    "name": "Phalange moyenne du doigt de pied 2 gauche",
+    "name": "Phalange moyenne · deuxième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 2, côté gauche",
+    "location": "Orteil : deuxième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7589,17 +7677,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "ph_foot_gauche_2_2",
-    "name": "Phalange distale du doigt de pied 2 gauche",
+    "name": "Phalange distale · deuxième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 2, côté gauche",
+    "location": "Orteil : deuxième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7619,17 +7708,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "deuxième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le deuxième rayon est ancré dans la région des cunéiformes ; il participe au soutien central de l'avant-pied."
   },
   {
     "id": "meta_hand_gauche_3",
     "name": "Métacarpien 3 gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 3 du côté gauche",
+    "location": "Paume, rayon 3 (majeur), côté gauche.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7649,17 +7739,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "meta_foot_gauche_3",
     "name": "Métatarsien 3 gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 3 du côté gauche",
+    "location": "Avant-pied, rayon 3 (troisième orteil), côté gauche.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7679,17 +7770,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "ph_hand_gauche_3_0",
-    "name": "Phalange proximale du doigt 3 gauche",
+    "name": "Phalange proximale · majeur · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 3, côté gauche",
+    "location": "Doigt : majeur, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7709,17 +7801,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "ph_hand_gauche_3_1",
-    "name": "Phalange moyenne du doigt 3 gauche",
+    "name": "Phalange moyenne · majeur · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 3, côté gauche",
+    "location": "Doigt : majeur, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7739,17 +7832,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "ph_hand_gauche_3_2",
-    "name": "Phalange distale du doigt 3 gauche",
+    "name": "Phalange distale · majeur · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 3, côté gauche",
+    "location": "Doigt : majeur, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7769,17 +7863,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "majeur distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon forme un axe central de la main pendant la préhension."
   },
   {
     "id": "ph_foot_gauche_3_0",
-    "name": "Phalange proximale du doigt de pied 3 gauche",
+    "name": "Phalange proximale · troisième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 3, côté gauche",
+    "location": "Orteil : troisième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7799,17 +7894,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "ph_foot_gauche_3_1",
-    "name": "Phalange moyenne du doigt de pied 3 gauche",
+    "name": "Phalange moyenne · troisième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 3, côté gauche",
+    "location": "Orteil : troisième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7829,17 +7925,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "ph_foot_gauche_3_2",
-    "name": "Phalange distale du doigt de pied 3 gauche",
+    "name": "Phalange distale · troisième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 3, côté gauche",
+    "location": "Orteil : troisième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7859,17 +7956,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "troisième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le troisième rayon contribue à distribuer les pressions sous l'avant-pied."
   },
   {
     "id": "meta_hand_gauche_4",
     "name": "Métacarpien 4 gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 4 du côté gauche",
+    "location": "Paume, rayon 4 (annulaire), côté gauche.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7889,17 +7987,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "meta_foot_gauche_4",
     "name": "Métatarsien 4 gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 4 du côté gauche",
+    "location": "Avant-pied, rayon 4 (quatrième orteil), côté gauche.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -7919,17 +8018,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "ph_hand_gauche_4_0",
-    "name": "Phalange proximale du doigt 4 gauche",
+    "name": "Phalange proximale · annulaire · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 4, côté gauche",
+    "location": "Doigt : annulaire, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7949,17 +8049,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "ph_hand_gauche_4_1",
-    "name": "Phalange moyenne du doigt 4 gauche",
+    "name": "Phalange moyenne · annulaire · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 4, côté gauche",
+    "location": "Doigt : annulaire, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -7979,17 +8080,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "ph_hand_gauche_4_2",
-    "name": "Phalange distale du doigt 4 gauche",
+    "name": "Phalange distale · annulaire · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 4, côté gauche",
+    "location": "Doigt : annulaire, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8009,17 +8111,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "annulaire distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'enroulement de la paume lors de la prise."
   },
   {
     "id": "ph_foot_gauche_4_0",
-    "name": "Phalange proximale du doigt de pied 4 gauche",
+    "name": "Phalange proximale · quatrième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 4, côté gauche",
+    "location": "Orteil : quatrième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8039,17 +8142,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "ph_foot_gauche_4_1",
-    "name": "Phalange moyenne du doigt de pied 4 gauche",
+    "name": "Phalange moyenne · quatrième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 4, côté gauche",
+    "location": "Orteil : quatrième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8069,17 +8173,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "ph_foot_gauche_4_2",
-    "name": "Phalange distale du doigt de pied 4 gauche",
+    "name": "Phalange distale · quatrième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 4, côté gauche",
+    "location": "Orteil : quatrième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8099,17 +8204,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "quatrième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le quatrième rayon participe à l'adaptation du bord latéral de l'avant-pied au sol."
   },
   {
     "id": "meta_hand_gauche_5",
     "name": "Métacarpien 5 gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Paume, rayon 5 du côté gauche",
+    "location": "Paume, rayon 5 (auriculaire), côté gauche.",
     "function": "Soutient la paume et transmet les forces entre poignet et doigts.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -8129,17 +8235,18 @@
         "radius": 0.006
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale s'articule avec le carpe ; la tête distale reçoit la première phalange du doigt. La diaphyse relie ces deux extrémités.\nRôle : Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "meta_foot_gauche_5",
     "name": "Métatarsien 5 gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Avant-pied, rayon 5 du côté gauche",
+    "location": "Avant-pied, rayon 5 (cinquième orteil), côté gauche.",
     "function": "Transmet les charges et contribue aux arches du pied.",
     "structure": "Os long avec base, corps et tête.",
     "clinical": "",
@@ -8159,17 +8266,18 @@
         "radius": 0.008
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Architecture : La base proximale est en rapport avec le tarse ; la tête distale s'articule avec la première phalange de l'orteil. La diaphyse relie ces deux extrémités.\nRôle : La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "ph_hand_gauche_5_0",
-    "name": "Phalange proximale du doigt 5 gauche",
+    "name": "Phalange proximale · auriculaire · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 5, côté gauche",
+    "location": "Doigt : auriculaire, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8189,17 +8297,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métacarpien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "ph_hand_gauche_5_1",
-    "name": "Phalange moyenne du doigt 5 gauche",
+    "name": "Phalange moyenne · auriculaire · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 5, côté gauche",
+    "location": "Doigt : auriculaire, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8219,17 +8328,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "ph_hand_gauche_5_2",
-    "name": "Phalange distale du doigt 5 gauche",
+    "name": "Phalange distale · auriculaire · gauche",
     "system": "skeleton",
     "region": "Main",
-    "location": "Rayon 5, côté gauche",
+    "location": "Doigt : auriculaire, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8249,17 +8359,18 @@
         "radius": 0.005
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "aliases": "auriculaire distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). Le cinquième rayon contribue à l'adaptation de la main autour d'un objet."
   },
   {
     "id": "ph_foot_gauche_5_0",
-    "name": "Phalange proximale du doigt de pied 5 gauche",
+    "name": "Phalange proximale · cinquième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 5, côté gauche",
+    "location": "Orteil : cinquième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8279,17 +8390,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil proximale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Sa base s'articule avec la tête du métatarsien correspondant. Sa tête rencontre la phalange suivante.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "ph_foot_gauche_5_1",
-    "name": "Phalange moyenne du doigt de pied 5 gauche",
+    "name": "Phalange moyenne · cinquième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 5, côté gauche",
+    "location": "Orteil : cinquième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8309,17 +8421,18 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil moyenne",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle s'interpose entre les phalanges proximale et distale. Ses deux extrémités participent aux articulations interphalangiennes.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "ph_foot_gauche_5_2",
-    "name": "Phalange distale du doigt de pied 5 gauche",
+    "name": "Phalange distale · cinquième orteil · gauche",
     "system": "skeleton",
     "region": "Pied",
-    "location": "Rayon 5, côté gauche",
+    "location": "Orteil : cinquième orteil, côté gauche.",
     "function": "Permet le mouvement segmentaire du doigt ou de l'orteil.",
     "structure": "Petit os long articulé avec les segments voisins.",
     "clinical": "",
@@ -8339,10 +8452,11 @@
         "radius": 0.007
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "aliases": "cinquième orteil distale",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Rapports : Elle termine le rayon. Sa base s'articule avec le segment précédent ; son extrémité soutient les tissus de la pointe et du lit unguéal.\nOrganisation : Ce rayon comporte habituellement trois phalanges (des variations sont possibles). La base du cinquième métatarsien porte un relief latéral d'insertion tendineuse ; le rayon contribue au soutien latéral."
   },
   {
     "id": "skin",

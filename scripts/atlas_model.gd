@@ -2,6 +2,8 @@ extends Node3D
 const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "cardio":"Cardiovasculaire", "respiratory":"Respiratoire", "digestive":"Digestif", "urinary":"Urinaire", "nervous":"Nerveux", "lymphatic":"Lymphatique", "endocrine":"Endocrinien", "reproductive":"Reproducteur"}
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche"}
+var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
 var groups: Dictionary = {}
@@ -171,11 +173,43 @@ func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
 			body.quaternion = Quaternion(Vector3.UP,d.normalized())
 	mesh_instance.material_override = materials[p.system]
 
+func matches_region(id: String, key: String) -> bool:
+	if key=="": return true
+	if not index.has(id) or index[id].system!="skeleton": return false
+	var p: Dictionary = index[id]
+	if key=="head": return p.region=="Tête"
+	if key=="torso": return p.region in ["Thorax","Cou","Abdomen"]
+	var side: String = "droit" if key.ends_with("droit") else "gauche"
+	if key.begins_with("hand_"):
+		return p.region=="Main" and id.contains("_"+side+"_")
+	if key.begins_with("foot_"):
+		return p.region=="Pied" and id.contains("_"+side+"_")
+	return false
+
+func set_region(key: String):
+	if not REGIONS.has(key): return
+	region_filter=key
+	isolated=""
+	hidden.clear()
+	selected=""
+	for k in LAYERS: enabled[k]=k=="skeleton"
+	refresh()
+
+func region_bounds() -> AABB:
+	var box := AABB()
+	var first := true
+	for id in groups:
+		if not matches_region(id,region_filter) or (source_only and not is_source(id)): continue
+		var b: AABB = bounds_of(id)
+		box=b if first else box.merge(b)
+		first=false
+	return box
+
 func refresh():
 	for id in groups:
 		var g: Node3D = groups[id]
 		var p = index[id]
-		var show_it = not hidden.has(id) and (not source_only or is_source(id)) and (id == isolated if isolated != "" else enabled.get(p.system,false))
+		var show_it = matches_region(id,region_filter) and not hidden.has(id) and (not source_only or is_source(id)) and (id == isolated if isolated != "" else enabled.get(p.system,false))
 		g.visible = show_it
 		var part_mat = materials[p.system] if is_source(id) else schematic_materials[p.system]
 		update_child(g, show_it, selected_mat if selected == id else part_mat)
@@ -189,6 +223,7 @@ func update_child(node: Node, active: bool, mat: Material):
 		update_child(child,active,mat)
 
 func set_sex(value: String):
+	region_filter=""
 	sex = value
 	source_only=false
 	selected = ""
@@ -197,6 +232,7 @@ func set_sex(value: String):
 	rebuild()
 
 func set_layer(layer: String, on: bool):
+	region_filter=""
 	isolated = ""
 	enabled[layer] = on
 	if on and layer != "skin":
@@ -204,6 +240,7 @@ func set_layer(layer: String, on: bool):
 	refresh()
 
 func show_preset(layers: Array):
+	region_filter=""
 	isolated = ""
 	hidden.clear()
 	for k in LAYERS:
@@ -215,6 +252,7 @@ func choose(id: String, reveal: bool = true):
 		return
 	selected = id
 	if reveal:
+		if not matches_region(id,region_filter): region_filter=""
 		var layer: String = index[id].system
 		isolated = ""
 		hidden.erase(id)
