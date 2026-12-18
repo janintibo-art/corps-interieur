@@ -9341,7 +9341,17 @@
       "brain_ventricle_right",
       "brain_ventricle_left",
       "brain_ventricle_third",
-      "brain_ventricle_fourth"
+      "brain_ventricle_fourth",
+      "thalamus_droit",
+      "hippocampus_droit",
+      "amygdala_droit",
+      "occipital_lobe_droit",
+      "thalamus_gauche",
+      "hippocampus_gauche",
+      "amygdala_gauche",
+      "occipital_lobe_gauche",
+      "hypothalamus",
+      "cerebral_aqueduct"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Ensemble : l'encéphale comprend notamment les hémisphères cérébraux, le diencéphale, le tronc cérébral et le cervelet.\nOrganisation : la substance grise contient notamment des corps cellulaires ; la substance blanche comporte surtout des faisceaux d'axones.\nLes cavités ventriculaires contiennent du liquide cérébrospinal. Le modèle d'ensemble reste schématique."
@@ -9412,7 +9422,21 @@
       "vena_cava_superior",
       "pulmonary_arteries",
       "pulmonary_veins",
-      "thymus"
+      "thymus",
+      "coronary_right",
+      "coronary_left",
+      "coronary_sinus",
+      "cardiac_vein_great",
+      "valve_mitral",
+      "valve_tricuspid",
+      "valve_pulmonary",
+      "valve_aortic",
+      "papillary_droit",
+      "papillary_gauche",
+      "atrium_right",
+      "atrium_left",
+      "ventricle_right",
+      "ventricle_left"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les atriums reçoivent le sang et les ventricules l'éjectent. Les valves tricuspide et mitrale séparent atriums et ventricules ; les valves pulmonaire et aortique se situent à la sortie des ventricules. La paroi comprend l'endocarde, le myocarde et l'épicarde. Le péricarde entoure le cœur.\nCirculation : le côté droit reçoit le sang veineux systémique et l'envoie vers les poumons ; le côté gauche reçoit le sang oxygéné et le distribue à l'organisme. Les artères coronaires alimentent le myocarde.\nRelations : le cœur repose au-dessus du diaphragme, derrière le sternum, dans le médiastin."
@@ -9486,8 +9510,12 @@
       "renal_artery_gauche",
       "iliac_artery_gauche",
       "carotid_gauche",
-      "subclavian_artery_gauche"
+      "subclavian_artery_gauche",
+      "valve_aortic",
+      "coronary_right",
+      "coronary_left"
     ],
+    "study_group": "cardiac",
     "review_status": "introduction_non_validee",
     "detail": "Trajet : débute à la sortie du ventricule gauche. L'aorte ascendante se prolonge par l'arc, puis l'aorte descendante thoracique et abdominale.\nBranches : les artères coronaires alimentent le cœur ; les branches de l'arc desservent notamment tête et membres supérieurs. Les branches abdominales alimentent viscères et membres inférieurs."
   },
@@ -9524,8 +9552,10 @@
       "heart",
       "liver",
       "renal_vein_droit",
-      "renal_vein_gauche"
+      "renal_vein_gauche",
+      "atrium_right"
     ],
+    "study_group": "cardiac",
     "review_status": "introduction_non_validee",
     "detail": "Trajet : remonte à droite de l'aorte, reçoit notamment les veines rénales et hépatiques et franchit le diaphragme pour atteindre l'atrium droit.\nFonction : assure le retour veineux systémique des territoires inférieurs. La pression et le calibre varient avec la respiration."
   },
@@ -10607,8 +10637,10 @@
     "mesh_notes": "Portion de vaisseau disponible dans la base ; le réseau complet et les petites branches ne sont pas représentés.",
     "color_role": "vein",
     "related": [
-      "heart"
+      "heart",
+      "atrium_right"
     ],
+    "study_group": "cardiac",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : débouche dans l'atrium droit. La veine azygos y rejoint le circuit veineux systémique.\nPhysiologie : son débit fluctue avec la respiration et les variations de pression thoracique."
   },
@@ -10743,8 +10775,10 @@
     "related": [
       "heart",
       "lung_droit",
-      "lung_gauche"
+      "lung_gauche",
+      "valve_pulmonary"
     ],
+    "study_group": "cardiac",
     "review_status": "introduction_non_validee",
     "detail": "Circuit : le ventricule droit éjecte le sang dans le tronc pulmonaire, qui se divise vers les deux poumons.\nParticularité : ces artères transportent habituellement un sang relativement pauvre en oxygène ; le nom artère dépend du sens par rapport au cœur."
   },
@@ -10795,8 +10829,10 @@
     "related": [
       "heart",
       "lung_droit",
-      "lung_gauche"
+      "lung_gauche",
+      "atrium_left"
     ],
+    "study_group": "cardiac",
     "review_status": "introduction_non_validee",
     "detail": "Circuit : après les échanges gazeux, le sang quitte les capillaires alvéolaires et rejoint l'atrium gauche. Il passe ensuite dans le ventricule gauche.\nVariations : le nombre et la disposition des entrées veineuses peuvent varier."
   },
@@ -10835,8 +10871,10 @@
       "testis_droit",
       "testis_gauche",
       "ovary_droit",
-      "ovary_gauche"
+      "ovary_gauche",
+      "hypothalamus"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Régulation : l'adénohypophyse produit notamment des hormones agissant sur la croissance, la reproduction, la thyroïde et les surrénales.\nLa neurohypophyse libère l'ocytocine et la vasopressine, produites par des neurones hypothalamiques. La tige hypophysaire relie le système à l'hypothalamus."
   },
@@ -10907,8 +10945,10 @@
       "brain",
       "pons",
       "brain_ventricle_third",
-      "brain_ventricle_fourth"
+      "brain_ventricle_fourth",
+      "cerebral_aqueduct"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Anatomie et rapports : Il relie le pont aux structures cérébrales supérieures. Les voies ascendantes et descendantes y côtoient des noyaux impliqués dans la motricité et les mouvements oculaires."
   },
@@ -10944,6 +10984,7 @@
       "midbrain",
       "medulla"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Anatomie et rapports : Ses fibres transversales contribuent aux connexions avec le cervelet. Des noyaux associés aux nerfs crâniens participent à des fonctions motrices et sensitives."
   },
@@ -10979,6 +11020,7 @@
       "pons",
       "spinal"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Anatomie et rapports : Elle participe aux circuits qui contrôlent notamment la ventilation et l'activité cardiovasculaire. La décussation de nombreuses fibres motrices se situe dans cette région."
   },
@@ -11014,6 +11056,7 @@
       "brain",
       "brain_ventricle_third"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Communique avec le troisième ventricule par le foramen interventriculaire. Son volume représenté est celui d'une cavité, pas d'un organe solide."
   },
@@ -11049,6 +11092,7 @@
       "brain",
       "brain_ventricle_third"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Communique avec le troisième ventricule par le foramen interventriculaire. Son volume représenté est celui d'une cavité, pas d'un organe solide."
   },
@@ -11085,8 +11129,13 @@
       "midbrain",
       "brain_ventricle_right",
       "brain_ventricle_left",
-      "brain_ventricle_fourth"
+      "brain_ventricle_fourth",
+      "cerebral_aqueduct",
+      "hypothalamus",
+      "thalamus_droit",
+      "thalamus_gauche"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Reçoit le liquide des ventricules latéraux, qui gagne le quatrième ventricule par l'aqueduc cérébral."
   },
@@ -11121,8 +11170,10 @@
     "related": [
       "brain",
       "midbrain",
-      "brain_ventricle_third"
+      "brain_ventricle_third",
+      "cerebral_aqueduct"
     ],
+    "study_group": "brain",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Communique avec les espaces sous-arachnoïdiens par des ouvertures et se prolonge vers le canal central de la moelle."
   },
@@ -11602,5 +11653,911 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Ses branches comprennent notamment l'artère colique gauche, les artères sigmoïdiennes et l'artère rectale supérieure."
+  },
+  {
+    "id": "coronary_right",
+    "name": "Artère coronaire droite",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Surface du cœur, sillon atrioventriculaire droit.",
+    "function": "Distribue le sang au myocarde.",
+    "structure": "Artère issue de la racine aortique, avec ramifications.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.018,
+          1.32,
+          0.075
+        ],
+        "size": [
+          0.028,
+          0.07,
+          0.025
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "coronaire droite",
+    "mesh_notes": "Ensemble des segments disponibles dans cette base ; les ramifications fines peuvent manquer.",
+    "color_role": "artery",
+    "related": [
+      "heart",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Le territoire perfusé varie selon la dominance coronaire."
+  },
+  {
+    "id": "coronary_left",
+    "name": "Artère coronaire gauche",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "À partir de la racine aortique, près de l'atrium gauche.",
+    "function": "Distribue le sang à des régions du muscle cardiaque.",
+    "structure": "Tronc et branches interventriculaire antérieure et circonflexe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.026,
+          1.32,
+          0.065
+        ],
+        "size": [
+          0.05,
+          0.08,
+          0.025
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "coronaire gauche IVA circonflexe",
+    "mesh_notes": "Ensemble des segments disponibles dans cette base ; les ramifications fines peuvent manquer.",
+    "color_role": "artery",
+    "related": [
+      "heart",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "La disposition des branches et leur territoire présentent des variantes."
+  },
+  {
+    "id": "coronary_sinus",
+    "name": "Sinus coronaire",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Face postérieure du cœur, dans le sillon atrioventriculaire.",
+    "function": "Draine une grande partie du sang veineux myocardique vers l'atrium droit.",
+    "structure": "Conduit veineux recevant plusieurs veines cardiaques.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.01,
+          1.33,
+          -0.045
+        ],
+        "size": [
+          0.075,
+          0.013,
+          0.018
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "sinus veineux coronaire",
+    "mesh_notes": "Ensemble des segments disponibles dans cette base ; les ramifications fines peuvent manquer.",
+    "color_role": "vein",
+    "related": [
+      "heart",
+      "atrium_right",
+      "cardiac_vein_great"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il appartient à la circulation propre du cœur, distincte du retour provenant des organes."
+  },
+  {
+    "id": "cardiac_vein_great",
+    "name": "Grande veine cardiaque",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Sillon interventriculaire antérieur puis sillon atrioventriculaire.",
+    "function": "Collecte du sang veineux du myocarde.",
+    "structure": "Veine accompagnant une partie des artères coronaires.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.018,
+          1.3,
+          0.065
+        ],
+        "size": [
+          0.014,
+          0.09,
+          0.014
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "veine coronaire grande veine du coeur",
+    "mesh_notes": "Ensemble des segments disponibles dans cette base ; les ramifications fines peuvent manquer.",
+    "color_role": "vein",
+    "related": [
+      "heart",
+      "coronary_sinus"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle rejoint le sinus coronaire en arrière du cœur."
+  },
+  {
+    "id": "valve_mitral",
+    "name": "Valve mitrale",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Orifice entre atrium gauche et ventricule gauche.",
+    "function": "Limite le retour sanguin vers l'atrium lors de la contraction ventriculaire.",
+    "structure": "Valve atrioventriculaire à deux feuillets et appareil sous-valvulaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.038,
+          1.32,
+          0.025
+        ],
+        "size": [
+          0.026,
+          0.018,
+          0.028
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "bicuspidie valve bicuspide",
+    "mesh_notes": "Géométrie de référence, non animée ; ne représente pas une phase du cycle mesurée.",
+    "related": [
+      "heart",
+      "atrium_left",
+      "ventricle_left",
+      "papillary_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les cordages et muscles papillaires participent au maintien des feuillets."
+  },
+  {
+    "id": "valve_tricuspid",
+    "name": "Valve tricuspide",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Orifice entre atrium droit et ventricule droit.",
+    "function": "Permet la circulation vers le ventricule droit et limite le reflux.",
+    "structure": "Valve atrioventriculaire comportant généralement trois feuillets.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.026,
+          1.32,
+          0.035
+        ],
+        "size": [
+          0.032,
+          0.018,
+          0.031
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "valve atrioventriculaire droite",
+    "mesh_notes": "Géométrie de référence, non animée.",
+    "related": [
+      "heart",
+      "atrium_right",
+      "ventricle_right",
+      "papillary_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'ouverture et la fermeture suivent les différences de pression entre les cavités."
+  },
+  {
+    "id": "valve_pulmonary",
+    "name": "Valve pulmonaire",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Sortie du ventricule droit, avant le tronc pulmonaire.",
+    "function": "Empêche normalement le retour du sang depuis le tronc pulmonaire.",
+    "structure": "Valve semi-lunaire, sans cordages tendineux.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.012,
+          1.36,
+          0.055
+        ],
+        "size": [
+          0.022,
+          0.013,
+          0.022
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "valvule pulmonaire",
+    "mesh_notes": "Géométrie de référence, non animée.",
+    "related": [
+      "heart",
+      "ventricle_right",
+      "pulmonary_arteries"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle s'ouvre durant l'éjection ventriculaire et se ferme pendant la relaxation."
+  },
+  {
+    "id": "valve_aortic",
+    "name": "Valve aortique",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Orifice entre ventricule gauche et aorte ascendante.",
+    "function": "Contrôle le passage vers l'aorte et limite le reflux.",
+    "structure": "Valve semi-lunaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.018,
+          1.355,
+          0.018
+        ],
+        "size": [
+          0.022,
+          0.013,
+          0.022
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "valvule aortique",
+    "mesh_notes": "",
+    "related": [
+      "heart",
+      "ventricle_left",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ses cuspides répondent aux différences de pression du cycle cardiaque."
+  },
+  {
+    "id": "papillary_droit",
+    "name": "Muscles papillaires du ventricule droit",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Face interne du ventricule droit.",
+    "function": "Stabilisent l'appareil valvulaire atrioventriculaire.",
+    "structure": "Reliefs musculaires reliés aux feuillets par des cordages.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.027,
+          1.285,
+          0.03
+        ],
+        "size": [
+          0.022,
+          0.045,
+          0.02
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "muscles papillaires droit",
+    "mesh_notes": "Groupe des muscles disponibles dans BodyParts3D, pas une reconstruction complète de la cavité.",
+    "related": [
+      "heart",
+      "valve_tricuspid"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ils contribuent à éviter le déplacement excessif des feuillets pendant la contraction."
+  },
+  {
+    "id": "papillary_gauche",
+    "name": "Muscles papillaires du ventricule gauche",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Face interne du ventricule gauche.",
+    "function": "Stabilisent l'appareil valvulaire atrioventriculaire.",
+    "structure": "Reliefs musculaires reliés aux feuillets par des cordages.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.027,
+          1.285,
+          0.03
+        ],
+        "size": [
+          0.022,
+          0.045,
+          0.02
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "muscles papillaires gauche",
+    "mesh_notes": "Groupe des muscles disponibles dans BodyParts3D, pas une reconstruction complète de la cavité.",
+    "related": [
+      "heart",
+      "valve_mitral"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ils contribuent à éviter le déplacement excessif des feuillets pendant la contraction."
+  },
+  {
+    "id": "atrium_right",
+    "name": "Atrium droit",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Partie supérieure droite du cœur.",
+    "function": "Reçoit le retour veineux systémique.",
+    "structure": "Cavité supérieure droite, séparée de l'atrium gauche par un septum.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.036,
+          1.35,
+          0.025
+        ],
+        "size": [
+          0.047,
+          0.048,
+          0.045
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "oreillette droite",
+    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "related": [
+      "heart",
+      "vena_cava",
+      "vena_cava_superior",
+      "coronary_sinus",
+      "valve_tricuspid"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les veines caves et le sinus coronaire rejoignent cette cavité."
+  },
+  {
+    "id": "atrium_left",
+    "name": "Atrium gauche",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Partie supérieure gauche et postérieure du cœur.",
+    "function": "Reçoit le sang des veines pulmonaires.",
+    "structure": "Cavité supérieure gauche.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.037,
+          1.35,
+          -0.014
+        ],
+        "size": [
+          0.042,
+          0.044,
+          0.04
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "oreillette gauche",
+    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "related": [
+      "heart",
+      "pulmonary_veins",
+      "valve_mitral"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Communique avec le ventricule gauche par la valve mitrale."
+  },
+  {
+    "id": "ventricle_right",
+    "name": "Ventricule droit",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Partie antérieure et inférieure du cœur droit.",
+    "function": "Éjecte le sang vers le circuit pulmonaire.",
+    "structure": "Cavité musculaire située entre les valves tricuspide et pulmonaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.018,
+          1.29,
+          0.041
+        ],
+        "size": [
+          0.058,
+          0.067,
+          0.048
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "ventricule droit VD",
+    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "related": [
+      "heart",
+      "valve_tricuspid",
+      "valve_pulmonary"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Son trajet d'éjection conduit au tronc pulmonaire."
+  },
+  {
+    "id": "ventricle_left",
+    "name": "Ventricule gauche",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Partie gauche et inférieure, vers la pointe cardiaque.",
+    "function": "Éjecte le sang vers le circuit systémique.",
+    "structure": "Cavité à paroi musculaire épaisse.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.038,
+          1.285,
+          0.009
+        ],
+        "size": [
+          0.055,
+          0.083,
+          0.05
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "study_group": "cardiac",
+    "detail_only": true,
+    "aliases": "ventricule gauche VG",
+    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "related": [
+      "heart",
+      "valve_mitral",
+      "valve_aortic"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Le sang sort par la valve aortique. La paroi participe à la pression d'éjection systémique."
+  },
+  {
+    "id": "thalamus_droit",
+    "name": "Thalamus droit",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Région profonde du diencéphale, à côté du troisième ventricule.",
+    "function": "Participe à la transmission et à l'intégration de nombreuses informations nerveuses.",
+    "structure": "Ensemble de noyaux de substance grise.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.015,
+          1.645,
+          -0.012
+        ],
+        "size": [
+          0.023,
+          0.024,
+          0.035
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "diencéphale",
+    "mesh_notes": "",
+    "related": [
+      "brain",
+      "brain_ventricle_third"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il communique avec de multiples régions corticales et contribue à la modulation de leurs activités."
+  },
+  {
+    "id": "hippocampus_droit",
+    "name": "Hippocampe droit",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Région médiale du lobe temporal.",
+    "function": "Participe à la formation de certains souvenirs et à la navigation spatiale.",
+    "structure": "Structure courbe de la formation hippocampique.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.037,
+          1.623,
+          -0.012
+        ],
+        "size": [
+          0.023,
+          0.018,
+          0.044
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "formation hippocampique mémoire",
+    "mesh_notes": "",
+    "related": [
+      "brain",
+      "amygdala_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il fonctionne au sein de réseaux cérébraux étendus ; la mémoire ne dépend pas d'une seule structure."
+  },
+  {
+    "id": "amygdala_droit",
+    "name": "Amygdale droite",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Région antérieure du lobe temporal médial.",
+    "function": "Participe notamment au traitement de la signification émotionnelle des informations.",
+    "structure": "Ensemble de noyaux proches de l'hippocampe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.037,
+          1.622,
+          0.014
+        ],
+        "size": [
+          0.018,
+          0.02,
+          0.018
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "complexe amygdalien",
+    "mesh_notes": "",
+    "related": [
+      "brain",
+      "hippocampus_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ses connexions contribuent à l'apprentissage émotionnel et aux réponses comportementales."
+  },
+  {
+    "id": "occipital_lobe_droit",
+    "name": "Lobe occipital droit",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Partie postérieure de l'hémisphère cérébral.",
+    "function": "Participe au traitement des informations visuelles.",
+    "structure": "Région corticale postérieure.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          -0.035,
+          1.665,
+          -0.07
+        ],
+        "size": [
+          0.055,
+          0.065,
+          0.05
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "cortex visuel lobe occipital",
+    "mesh_notes": "",
+    "related": [
+      "brain"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Le traitement visuel implique aussi de nombreuses autres structures cérébrales."
+  },
+  {
+    "id": "thalamus_gauche",
+    "name": "Thalamus gauche",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Région profonde du diencéphale, à côté du troisième ventricule.",
+    "function": "Participe à la transmission et à l'intégration de nombreuses informations nerveuses.",
+    "structure": "Ensemble de noyaux de substance grise.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.015,
+          1.645,
+          -0.012
+        ],
+        "size": [
+          0.023,
+          0.024,
+          0.035
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "diencéphale",
+    "mesh_notes": "",
+    "related": [
+      "brain",
+      "brain_ventricle_third"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il communique avec de multiples régions corticales et contribue à la modulation de leurs activités."
+  },
+  {
+    "id": "hippocampus_gauche",
+    "name": "Hippocampe gauche",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Région médiale du lobe temporal.",
+    "function": "Participe à la formation de certains souvenirs et à la navigation spatiale.",
+    "structure": "Structure courbe de la formation hippocampique.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.037,
+          1.623,
+          -0.012
+        ],
+        "size": [
+          0.023,
+          0.018,
+          0.044
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "formation hippocampique mémoire",
+    "mesh_notes": "",
+    "related": [
+      "brain",
+      "amygdala_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il fonctionne au sein de réseaux cérébraux étendus ; la mémoire ne dépend pas d'une seule structure."
+  },
+  {
+    "id": "amygdala_gauche",
+    "name": "Amygdale gauche",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Région antérieure du lobe temporal médial.",
+    "function": "Participe notamment au traitement de la signification émotionnelle des informations.",
+    "structure": "Ensemble de noyaux proches de l'hippocampe.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.037,
+          1.622,
+          0.014
+        ],
+        "size": [
+          0.018,
+          0.02,
+          0.018
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "complexe amygdalien",
+    "mesh_notes": "",
+    "related": [
+      "brain",
+      "hippocampus_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ses connexions contribuent à l'apprentissage émotionnel et aux réponses comportementales."
+  },
+  {
+    "id": "occipital_lobe_gauche",
+    "name": "Lobe occipital gauche",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Partie postérieure de l'hémisphère cérébral.",
+    "function": "Participe au traitement des informations visuelles.",
+    "structure": "Région corticale postérieure.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0.035,
+          1.665,
+          -0.07
+        ],
+        "size": [
+          0.055,
+          0.065,
+          0.05
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "cortex visuel lobe occipital",
+    "mesh_notes": "",
+    "related": [
+      "brain"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Le traitement visuel implique aussi de nombreuses autres structures cérébrales."
+  },
+  {
+    "id": "hypothalamus",
+    "name": "Hypothalamus",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Sous le thalamus, près du troisième ventricule.",
+    "function": "Contribue à la régulation des fonctions internes et hormonales.",
+    "structure": "Région composée de plusieurs noyaux et connexions.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.62,
+          0.02
+        ],
+        "size": [
+          0.025,
+          0.022,
+          0.025
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "diencéphale homéostasie",
+    "mesh_notes": "Assemblage des primitives hypothalamiques disponibles.",
+    "related": [
+      "brain",
+      "brain_ventricle_third",
+      "pituitary"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il interagit avec l'hypophyse et différents circuits nerveux."
+  },
+  {
+    "id": "cerebral_aqueduct",
+    "name": "Aqueduc cérébral",
+    "system": "nervous",
+    "region": "Tête",
+    "location": "Canal étroit traversant le mésencéphale.",
+    "function": "Permet le passage du liquide cérébrospinal entre les troisième et quatrième ventricules.",
+    "structure": "Conduit liquidien au sein du système ventriculaire.",
+    "clinical": "",
+    "shapes": [
+      {
+        "type": "ellipsoid",
+        "center": [
+          0,
+          1.62,
+          -0.02
+        ],
+        "size": [
+          0.005,
+          0.028,
+          0.007
+        ]
+      }
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+    "sex": "both",
+    "study_group": "brain",
+    "detail_only": true,
+    "aliases": "aqueduc de Sylvius",
+    "mesh_notes": "Volume de la cavité, non tissu nerveux.",
+    "related": [
+      "brain",
+      "brain_ventricle_third",
+      "brain_ventricle_fourth",
+      "midbrain"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Le modèle source matérialise la cavité, non sa paroi."
   }
 ]

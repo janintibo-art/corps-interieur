@@ -250,6 +250,8 @@ for side in ("droit","gauche"):
 # V6: internal organs, named vessels, nervous structures and linked fiches.
 from organ_catalog_v6 import enrich
 enrich(parts, expansions, part, organ, ell, seg)
+from organ_catalog_v7 import enrich_v7
+enrich_v7(parts, expansions, part, ell, seg)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

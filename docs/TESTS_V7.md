@@ -1,0 +1,6 @@
+# V7 — Vérifications locales
+- Mise à jour incrémentale : 19 GLB nouveaux et 24 fiches nouvelles. 310 fiches au total, 222 enrichies, 84 avec liens, 206 os au catalogue.
+- 269 GLB source : 198 os, 71 autres structures ; 551 503 triangles. Les 250 GLB antérieurs sont conservés sans modification. Les 30 STL nouveaux sont contrôlés par leur taille et SHA Git contre l'arbre du miroir épinglé ; SHA-256 dans le manifeste.
+- Godot 4.8 : import headless réussi, test `res://tests/smoke.gd` : TESTS_OK (644 vérifications). Test des limites de tous les modèles, du filtre, des régions d'étude cardiaque/cérébrale, de leur navigation, de leur sélection, des liens, des collisions, de l'isolement et de la scène VR créée sans casque.
+- Les enveloppes du cœur et de l'encéphale, la valve aortique et les quatre cavités cardiaques restent schématiques. Les maillages coronaires et autres regroupements ne sont pas exhaustifs. Les volumes ventriculaires et l'aqueduc représentent des cavités. Les données féminines et la relecture anatomique professionnelle restent à fournir.
+- La CI existante Godot 4.4.1 conserve ses quatre exports ; leur compilation V7 ainsi que le fonctionnement en situation réelle sur Windows, Android et Quest 3 ne sont pas encore confirmés.

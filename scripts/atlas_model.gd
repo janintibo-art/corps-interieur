@@ -3,7 +3,7 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -138,7 +138,8 @@ func source_description(id: String) -> String:
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
 		var note: String = index[id].get("mesh_notes","")
 		return "BodyParts3D 3.0 • "+fma+" • maillage adapté et réduit"+("\n"+note if note!="" else "")+suffix
-	return "Représentation schématique : maillage anatomique à intégrer."+suffix
+	var note: String = index[id].get("mesh_notes","") if index.has(id) else ""
+	return "Représentation schématique : maillage anatomique à intégrer."+("\n"+note if note!="" else "")+suffix
 
 func available_related(id: String) -> Array[String]:
 	var result: Array[String] = []
@@ -206,6 +207,8 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="": return true
 	if not index.has(id): return false
 	var p: Dictionary = index[id]
+	if key=="viscera_cardiac_detail": return p.get("study_group","")=="cardiac"
+	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
 	if key.begins_with("viscera_"):
 		if not ORGAN_LAYERS.has(p.system): return false
 		var place: String = p.region.to_lower()
@@ -250,6 +253,8 @@ func refresh():
 		var g: Node3D = groups[id]
 		var p = index[id]
 		var show_it = matches_region(id,region_filter) and not hidden.has(id) and (not source_only or is_source(id)) and (id == isolated if isolated != "" else enabled.get(p.system,false))
+		if p.get("detail_only",false) and not region_filter.ends_with("_detail") and selected!=id and isolated!=id:
+			show_it=false
 		g.visible = show_it
 		var part_mat = materials[material_key(p)] if is_source(id) else schematic_materials[material_key(p)]
 		update_child(g, show_it, selected_mat if selected == id else part_mat)

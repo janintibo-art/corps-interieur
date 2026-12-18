@@ -758,5 +758,73 @@
   ],
   "mesenteric_inferior": [
     "FMA14750"
+  ],
+  "coronary_right": [
+    "FMA3802",
+    "FMA3818",
+    "FMA3840nsn",
+    "FMA76994",
+    "FMA71669"
+  ],
+  "coronary_left": [
+    "FMA4685",
+    "FMA3862nsn",
+    "FMA71670",
+    "FMA3895"
+  ],
+  "coronary_sinus": [
+    "FMA4706"
+  ],
+  "cardiac_vein_great": [
+    "FMA4707"
+  ],
+  "valve_mitral": [
+    "FMA7235"
+  ],
+  "valve_tricuspid": [
+    "FMA7234"
+  ],
+  "valve_pulmonary": [
+    "FMA7246"
+  ],
+  "papillary_droit": [
+    "FMA7260",
+    "FMA7261",
+    "FMA7262"
+  ],
+  "papillary_gauche": [
+    "FMA7266",
+    "FMA9352nsn"
+  ],
+  "thalamus_droit": [
+    "FMA258714"
+  ],
+  "thalamus_gauche": [
+    "FMA258716"
+  ],
+  "hippocampus_droit": [
+    "FMA72713"
+  ],
+  "hippocampus_gauche": [
+    "FMA72714"
+  ],
+  "amygdala_droit": [
+    "FMA72832"
+  ],
+  "amygdala_gauche": [
+    "FMA72833"
+  ],
+  "occipital_lobe_droit": [
+    "FMA72975"
+  ],
+  "occipital_lobe_gauche": [
+    "FMA72976"
+  ],
+  "hypothalamus": [
+    "FMA62008nsn",
+    "FMA62327"
+  ],
+  "cerebral_aqueduct": [
+    "FMA78467"
   ]
 }

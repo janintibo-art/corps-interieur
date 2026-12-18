@@ -5278,6 +5278,427 @@
         0.06742723286151886
       ],
       "asset": "models/male/mesenteric_inferior.glb"
+    },
+    "coronary_right": {
+      "fma": [
+        "FMA3802",
+        "FMA3818",
+        "FMA3840nsn",
+        "FMA76994",
+        "FMA71669"
+      ],
+      "source_triangles": 16148,
+      "triangles": 10800,
+      "sha256_stl": {
+        "FMA3802": "a0327d37afecd97067bd8b95396622175e028a863debd418c6ab47e42dd89d03",
+        "FMA3818": "8051eabb657122c11672c033e97e27a42c9e05213654dcdba5fada5c36fe9591",
+        "FMA3840nsn": "4ed012404d7796f4245991dbeafcef7704c051b969e8cee8c6f32d352063eb0b",
+        "FMA76994": "aaa23cf3637eda7d08bd5102cf1324050806c658a7c1862de299294f533403d4",
+        "FMA71669": "19e35b9fb9a3ead9f7cd895a17bb09a21a558f921c0cd60361971aad12eae617"
+      },
+      "bounds_min": [
+        -0.023399310186505318,
+        1.2737674713134766,
+        0.0038810705300420523
+      ],
+      "bounds_max": [
+        0.07913225144147873,
+        1.3664250373840332,
+        0.09838077425956726
+      ],
+      "asset": "models/male/coronary_right.glb"
+    },
+    "coronary_left": {
+      "fma": [
+        "FMA4685",
+        "FMA3862nsn",
+        "FMA71670",
+        "FMA3895"
+      ],
+      "source_triangles": 14228,
+      "triangles": 6666,
+      "sha256_stl": {
+        "FMA4685": "1f255ab043b03785f60b080af66ec385c660797ff8796491880d4eed4ca54aad",
+        "FMA3862nsn": "831c5417e07392b91a6eba2f9584ae96912cfb21b75db192dd543500a8cfbc6a",
+        "FMA71670": "6122beeab521d053887797e909caa3d3b062b3fd6b5cb36992df6f15877e9544",
+        "FMA3895": "bdccf8e75e76ef53555f2a667e135b7670f9f97d87dd10972b651b793a536763"
+      },
+      "bounds_min": [
+        0.02511414885520935,
+        1.278683066368103,
+        0.0021375336218625307
+      ],
+      "bounds_max": [
+        0.08538363873958588,
+        1.3661744594573975,
+        0.09436570852994919
+      ],
+      "asset": "models/male/coronary_left.glb"
+    },
+    "coronary_sinus": {
+      "fma": [
+        "FMA4706"
+      ],
+      "source_triangles": 1922,
+      "triangles": 1922,
+      "sha256_stl": {
+        "FMA4706": "03542a2590c4fa570efccc5e81c9b7936b0968cbad5b4c6d435e1e788481acf3"
+      },
+      "bounds_min": [
+        -0.005987470503896475,
+        1.29795503616333,
+        -0.004303223453462124
+      ],
+      "bounds_max": [
+        0.046514496207237244,
+        1.3187669515609741,
+        0.032962728291749954
+      ],
+      "asset": "models/male/coronary_sinus.glb"
+    },
+    "cardiac_vein_great": {
+      "fma": [
+        "FMA4707"
+      ],
+      "source_triangles": 7476,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA4707": "52b0738f4c0f57ea75314c2b548af1853dc7cd818e7c5e8972a0d8516202ea2b"
+      },
+      "bounds_min": [
+        0.04110036790370941,
+        1.2789978981018066,
+        -0.003372588660567999
+      ],
+      "bounds_max": [
+        0.08021153509616852,
+        1.3582240343093872,
+        0.094398632645607
+      ],
+      "asset": "models/male/cardiac_vein_great.glb"
+    },
+    "valve_mitral": {
+      "fma": [
+        "FMA7235"
+      ],
+      "source_triangles": 19102,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7235": "e434d63f98d789acff6943ae244713d524d2abf6aa6020445a46bd24bc03d70c"
+      },
+      "bounds_min": [
+        0.01449622493237257,
+        1.3004499673843384,
+        0.0004556084459181875
+      ],
+      "bounds_max": [
+        0.06763748079538345,
+        1.3349769115447998,
+        0.04114383086562157
+      ],
+      "asset": "models/male/valve_mitral.glb"
+    },
+    "valve_tricuspid": {
+      "fma": [
+        "FMA7234"
+      ],
+      "source_triangles": 47268,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7234": "96e2470c9ddd5fa0970014235abe2686d4c6084b1ed514edfec37677a7ae377e"
+      },
+      "bounds_min": [
+        -0.020386952906847,
+        1.2887563705444336,
+        0.03069314733147621
+      ],
+      "bounds_max": [
+        0.03176140785217285,
+        1.3401427268981934,
+        0.06479322910308838
+      ],
+      "asset": "models/male/valve_tricuspid.glb"
+    },
+    "valve_pulmonary": {
+      "fma": [
+        "FMA7246"
+      ],
+      "source_triangles": 18202,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA7246": "b1436a72cf5727be01c02fe08bda7eaefd667af6cfbbcd6261f915a61e7f48dc"
+      },
+      "bounds_min": [
+        0.009413415566086769,
+        1.3490937948226929,
+        0.04574694111943245
+      ],
+      "bounds_max": [
+        0.0440935380756855,
+        1.371119737625122,
+        0.08025740087032318
+      ],
+      "asset": "models/male/valve_pulmonary.glb"
+    },
+    "papillary_droit": {
+      "fma": [
+        "FMA7260",
+        "FMA7261",
+        "FMA7262"
+      ],
+      "source_triangles": 8488,
+      "triangles": 7098,
+      "sha256_stl": {
+        "FMA7260": "e6fe30295f9d229c227411f001c1616bb763520ca28d0006e51db89137561fa4",
+        "FMA7261": "4ebf10dbcb09df59008bc24ea456c1cdc29e1a41bf567e12f03eca0440450853",
+        "FMA7262": "1026d3e20fc4b58313f8dffb8f874e871916446091b0adcf4649e32409d0ae0a"
+      },
+      "bounds_min": [
+        0.007661610841751099,
+        1.2776482105255127,
+        0.04643463343381882
+      ],
+      "bounds_max": [
+        0.050839655101299286,
+        1.344276785850525,
+        0.09428825974464417
+      ],
+      "asset": "models/male/papillary_droit.glb"
+    },
+    "papillary_gauche": {
+      "fma": [
+        "FMA7266",
+        "FMA9352nsn"
+      ],
+      "source_triangles": 7986,
+      "triangles": 5200,
+      "sha256_stl": {
+        "FMA7266": "def197ade00b5fca69d916f1329377e51cc589856f96fc6358ede93bbfbe60aa",
+        "FMA9352nsn": "9c881e0cc650b690288d7d5814c324bd1f888c61d0c48ebb7ac767e08d665618"
+      },
+      "bounds_min": [
+        0.03383127972483635,
+        1.2883086204528809,
+        0.021126974374055862
+      ],
+      "bounds_max": [
+        0.08059242367744446,
+        1.327562928199768,
+        0.08069457858800888
+      ],
+      "asset": "models/male/papillary_gauche.glb"
+    },
+    "thalamus_droit": {
+      "fma": [
+        "FMA258714"
+      ],
+      "source_triangles": 3298,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA258714": "3cc9822dcd85957d59e1f7693261e5439a82cb18fe1eb73d212149d6f20b5125"
+      },
+      "bounds_min": [
+        -0.025092972442507744,
+        1.6657447814941406,
+        -0.013126489706337452
+      ],
+      "bounds_max": [
+        -0.0012551592662930489,
+        1.6898000240325928,
+        0.02400582656264305
+      ],
+      "asset": "models/male/thalamus_droit.glb"
+    },
+    "thalamus_gauche": {
+      "fma": [
+        "FMA258716"
+      ],
+      "source_triangles": 7396,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA258716": "0d8e8d8ee7ead40b24827006db87c84fa5f63797339f551db9ebebd3c41dfee0"
+      },
+      "bounds_min": [
+        -0.00014864432159811258,
+        1.665732741355896,
+        -0.013122637756168842
+      ],
+      "bounds_max": [
+        0.023706382140517235,
+        1.6897902488708496,
+        0.023999372497200966
+      ],
+      "asset": "models/male/thalamus_gauche.glb"
+    },
+    "hippocampus_droit": {
+      "fma": [
+        "FMA72713"
+      ],
+      "source_triangles": 4452,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA72713": "bd5eac2f2fe55edc2b0f68524171ee38a775fd770dfeb7257c71fedc8b45e259"
+      },
+      "bounds_min": [
+        -0.038531456142663956,
+        1.6527221202850342,
+        -0.015490611083805561
+      ],
+      "bounds_max": [
+        -0.018189646303653717,
+        1.675060510635376,
+        0.02803373895585537
+      ],
+      "asset": "models/male/hippocampus_droit.glb"
+    },
+    "hippocampus_gauche": {
+      "fma": [
+        "FMA72714"
+      ],
+      "source_triangles": 4280,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA72714": "8cdbbe55c32006656574f414c8a56265d5f5c73bf206699c67a4feea94a17a21"
+      },
+      "bounds_min": [
+        0.016784992069005966,
+        1.6527199745178223,
+        -0.015560836531221867
+      ],
+      "bounds_max": [
+        0.03710676729679108,
+        1.6750649213790894,
+        0.028028098866343498
+      ],
+      "asset": "models/male/hippocampus_gauche.glb"
+    },
+    "amygdala_droit": {
+      "fma": [
+        "FMA72832"
+      ],
+      "source_triangles": 1744,
+      "triangles": 1744,
+      "sha256_stl": {
+        "FMA72832": "f3ca51d983d4b02ebe81c9ea4efcf808e602466d1544cbd15d2007cff04802e4"
+      },
+      "bounds_min": [
+        -0.03529547527432442,
+        1.6553817987442017,
+        0.014552171342074871
+      ],
+      "bounds_max": [
+        -0.017722666263580322,
+        1.6685935258865356,
+        0.03340885415673256
+      ],
+      "asset": "models/male/amygdala_droit.glb"
+    },
+    "amygdala_gauche": {
+      "fma": [
+        "FMA72833"
+      ],
+      "source_triangles": 1736,
+      "triangles": 1736,
+      "sha256_stl": {
+        "FMA72833": "afc68bd353755bafcf95aa4cf19094df08c30de2e89bfec127314e9b0bf64835"
+      },
+      "bounds_min": [
+        0.016315167769789696,
+        1.6553925275802612,
+        0.01460527628660202
+      ],
+      "bounds_max": [
+        0.03388819098472595,
+        1.6685935258865356,
+        0.03340669721364975
+      ],
+      "asset": "models/male/amygdala_gauche.glb"
+    },
+    "occipital_lobe_droit": {
+      "fma": [
+        "FMA72975"
+      ],
+      "source_triangles": 18762,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA72975": "1ce0984b5f92adef2278d7adb2d6eada578f20da6d00ce642eb085af60711138"
+      },
+      "bounds_min": [
+        -0.045796964317560196,
+        1.64070725440979,
+        -0.08659771084785461
+      ],
+      "bounds_max": [
+        -0.0012170640984550118,
+        1.695904016494751,
+        -0.02201841212809086
+      ],
+      "asset": "models/male/occipital_lobe_droit.glb"
+    },
+    "occipital_lobe_gauche": {
+      "fma": [
+        "FMA72976"
+      ],
+      "source_triangles": 18746,
+      "triangles": 2600,
+      "sha256_stl": {
+        "FMA72976": "8f718a0c60a316c7e6b60fa440909865927de819d2229c2c513f9dee97644a0a"
+      },
+      "bounds_min": [
+        -0.00017739740724209696,
+        1.6407721042633057,
+        -0.0866132453083992
+      ],
+      "bounds_max": [
+        0.0444229319691658,
+        1.6959431171417236,
+        -0.022091148421168327
+      ],
+      "asset": "models/male/occipital_lobe_gauche.glb"
+    },
+    "hypothalamus": {
+      "fma": [
+        "FMA62008nsn",
+        "FMA62327"
+      ],
+      "source_triangles": 24664,
+      "triangles": 5199,
+      "sha256_stl": {
+        "FMA62008nsn": "5598ae52eb0580509835f0ff3c9882aa8308b396209d6b4a51498297955c5788",
+        "FMA62327": "ddd934e94001468c70b96b8b32ab771110ebe44d2705f8e6febf621dea598fdc"
+      },
+      "bounds_min": [
+        -0.009420232847332954,
+        1.6556475162506104,
+        0.017720796167850494
+      ],
+      "bounds_max": [
+        0.00801159255206585,
+        1.6759220361709595,
+        0.03594455122947693
+      ],
+      "asset": "models/male/hypothalamus.glb"
+    },
+    "cerebral_aqueduct": {
+      "fma": [
+        "FMA78467"
+      ],
+      "source_triangles": 2252,
+      "triangles": 2252,
+      "sha256_stl": {
+        "FMA78467": "b650c942910747d2720ad70fe3865442b52913e6db98f4f58a20dd885e52a762"
+      },
+      "bounds_min": [
+        -0.0022647669538855553,
+        1.6522212028503418,
+        -0.0024528277572244406
+      ],
+      "bounds_max": [
+        0.000997701077722013,
+        1.670130729675293,
+        0.004175836220383644
+      ],
+      "asset": "models/male/cerebral_aqueduct.glb"
     }
   }
 }

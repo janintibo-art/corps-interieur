@@ -17,7 +17,7 @@ func run_test():
 	await process_frame
 	await physics_frame
 	var atlas = flat.atlas
-	check(atlas.catalog.size()==286,"286 entrées")
+	check(atlas.catalog.size()==310,"310 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -28,7 +28,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==250 and atlas.source_parts.size()==250,"250 structures importées")
+	check(atlas.source_manifest.size()==269 and atlas.source_parts.size()==269,"269 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -89,6 +89,28 @@ func run_test():
 	check(atlas.groups.prostate.visible and not atlas.groups.pancreas.visible,"région pelvienne")
 	flat.choose_region("viscera_head")
 	check(atlas.groups.pituitary.visible and atlas.groups.pons.visible and not atlas.groups.prostate.visible,"région tête et cou")
+	# V7: dedicated non-overlapping study groups, provenanced subsets.
+	flat.toggle_mesh_only(false)
+	flat.choose_region("viscera_cardiac_detail")
+	check(atlas.groups.valve_mitral.visible and atlas.groups.ventricle_right.visible and not atlas.groups.heart.visible,"détails cardiaques sans enveloppe")
+	check(atlas.is_source("valve_mitral") and atlas.is_source("valve_tricuspid") and atlas.is_source("coronary_left") and not atlas.is_source("ventricle_right"),"sources cardiaques et cavités schématiques")
+	flat.toggle_mesh_only(true)
+	check(not atlas.groups.ventricle_right.visible and atlas.groups.valve_pulmonary.visible,"filtre source dans étude cardiaque")
+	flat.select_part("valve_mitral",true)
+	check(flat.details.text.contains("atlas:papillary_gauche"),"liens cardiaques adaptés au filtre")
+	flat.on_detail_link("atlas:papillary_gauche")
+	check(atlas.selected=="papillary_gauche" and atlas.isolated=="papillary_gauche","navigation cardiaque")
+	flat.choose_region("viscera_brain_detail")
+	check(atlas.groups.hippocampus_droit.visible and atlas.groups.occipital_lobe_gauche.visible and not atlas.groups.brain.visible and not atlas.groups.valve_mitral.visible,"détails cérébraux")
+	flat.select_part("cerebral_aqueduct",true)
+	check(flat.details.text.contains("atlas:brain_ventricle_fourth"),"liaison système ventriculaire")
+	flat.on_detail_link("atlas:brain_ventricle_fourth")
+	check(atlas.isolated=="brain_ventricle_fourth","navigation cérébrale")
+	flat.toggle_mesh_only(false)
+	flat.preset(["cardio","nervous"])
+	check(not atlas.groups.hippocampus_droit.visible and not atlas.groups.valve_mitral.visible,"détails cachés dans vue générale")
+	flat.select_part("hippocampus_droit",true)
+	check(atlas.groups.hippocampus_droit.visible,"sélection d’un détail depuis catalogue")
 	flat.choose_region("")
 	flat.preset(["skeleton"])
 	flat.toggle_mesh_only(false)
@@ -134,7 +156,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==286 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==310 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -163,6 +185,13 @@ func run_test():
 	var linked_id: String = vr.related_pages[vr.page_index]
 	vr.command("related")
 	check(vr.atlas.selected==linked_id and vr.zoomed_part and vr.atlas.isolated==linked_id,"VR lien vers structure isolée")
+	vr.command("reset")
+	vr.atlas.set_region("viscera_cardiac_detail")
+	vr.frame_region()
+	check(vr.atlas.groups.valve_mitral.visible and not vr.atlas.groups.heart.visible,"étude cardiaque VR")
+	vr.atlas.choose("valve_mitral",true)
+	vr.show_info("valve_mitral")
+	check(not vr.related_pages.is_empty(),"fiches et liens cardiaques VR")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

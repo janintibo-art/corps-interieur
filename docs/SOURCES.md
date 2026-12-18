@@ -10,10 +10,16 @@ Principales sources de faits et pistes de lecture :
 - Cœur, poumons, reins, foie : chapitres 19, 22, 25, 23 du même ouvrage.
 - Licence OpenStax A&P 2e : CC BY-NC-SA 4.0 ; pas de reproduction des figures ou du manuel dans ce projet. Toute adaptation substantielle ou import futur doit respecter la licence et les crédits, et la contrainte non commerciale doit être examinée avant redistribution.
 
-## Maillages V6
+## Maillages V7
 - BodyParts3D 3.0 (20110915), adulte masculin : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html
 - Licence officielle actuelle : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
 - Miroir utilisé et épinglé : https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8
 - Les STL dérivés du miroir sont sous CC BY-SA 2.1 Japan, licence conservée pour leurs GLB. Crédits complets dans `models/LICENSE_BODY_PARTS_3D.txt`.
 - Traçabilité par FMA, empreinte SHA-256, limites et nombre de triangles dans `data/bodyparts3d_manifest.json`.
 - Les formes primitives restantes ne sont pas des maillages anatomiques sourcés. La morphologie féminine reste schématique.
+
+## Approfondissement V7
+- Cœur, valves, cavités et coronaires : https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+- Encéphale, régions corticales et sous-corticales : https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system
+- Les correspondances des primitives V7 ont été vérifiées dans les métadonnées `parts_list_e.txt` et `composite_parts.txt` du miroir BodyParts3D 3.0, au commit épinglé ci-dessus. Les 30 STL utilisés pour les 19 nouveaux GLB ont été contrôlés par leur taille et SHA Git avant conversion. Le manifeste conserve les SHA-256 des STL et les limites des exports.
+- Les termes et descriptions françaises sont des introductions originales et les liens constituent des pistes de vérification. Pas de reproduction des figures ou du manuel.
