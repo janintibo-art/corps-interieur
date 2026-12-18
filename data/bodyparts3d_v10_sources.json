@@ -1,0 +1,461 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "scapula_gauche": [
+      "FMA13396"
+    ],
+    "deltoid_droit": [
+      "FMA34680",
+      "FMA34682",
+      "FMA34684"
+    ],
+    "deltoid_gauche": [
+      "FMA34681",
+      "FMA34683",
+      "FMA34685"
+    ],
+    "biceps_droit": [
+      "FMA37684",
+      "FMA37686"
+    ],
+    "biceps_gauche": [
+      "FMA37685",
+      "FMA37687"
+    ],
+    "triceps_droit": [
+      "FMA37695",
+      "FMA37697",
+      "FMA37699"
+    ],
+    "triceps_gauche": [
+      "FMA37696",
+      "FMA37698",
+      "FMA37700"
+    ],
+    "pectoralis_droit": [
+      "FMA34690",
+      "FMA79979",
+      "FMA45874"
+    ],
+    "pectoralis_gauche": [
+      "FMA34691",
+      "FMA79980",
+      "FMA45875"
+    ],
+    "rectus_droit": [
+      "FMA13377"
+    ],
+    "rectus_gauche": [
+      "FMA13378"
+    ],
+    "quadriceps_droit": [
+      "FMA38928",
+      "FMA38930",
+      "FMA38932",
+      "FMA38934"
+    ],
+    "quadriceps_gauche": [
+      "FMA38929",
+      "FMA38931",
+      "FMA38933",
+      "FMA38935"
+    ],
+    "hamstrings_droit": [
+      "FMA45888",
+      "FMA45891",
+      "FMA22358",
+      "FMA22448"
+    ],
+    "hamstrings_gauche": [
+      "FMA45889",
+      "FMA45892",
+      "FMA22359",
+      "FMA22449"
+    ],
+    "gastrocnemius_droit": [
+      "FMA45957",
+      "FMA45960"
+    ],
+    "gastrocnemius_gauche": [
+      "FMA45958",
+      "FMA45961"
+    ],
+    "latissimus_droit": [
+      "FMA13358"
+    ],
+    "latissimus_gauche": [
+      "FMA13359"
+    ],
+    "gluteus_droit": [
+      "FMA22328"
+    ],
+    "gluteus_gauche": [
+      "FMA22329"
+    ],
+    "heart": [
+      "FMA7274"
+    ],
+    "skin": [
+      "FMA7163"
+    ]
+  },
+  "files": {
+    "FMA13396": {
+      "name": "left scapula",
+      "path": "assets/BodyParts3D_data/stl/FMA13396.stl",
+      "size_bytes": 6090884,
+      "git_blob_sha1": "af4ae4dda8da973c5c98ca98ac250b81c8de804e",
+      "sha256": "104b7749a10794987535c539d6c412b9b9afb3fd1819bdf5911ab1852f07a425"
+    },
+    "FMA34680": {
+      "name": "clavicular part of right deltoid",
+      "path": "assets/BodyParts3D_data/stl/FMA34680.stl",
+      "size_bytes": 1454184,
+      "git_blob_sha1": "f8890ed7b89ca7efba8f1d724b87cab51ca3da7a",
+      "sha256": "89f2568231a3f44d4de8119e8d3a5de8303ce18b607338be448e4de9169fcb9e"
+    },
+    "FMA34682": {
+      "name": "acromial part of right deltoid",
+      "path": "assets/BodyParts3D_data/stl/FMA34682.stl",
+      "size_bytes": 1484184,
+      "git_blob_sha1": "3669417a9537db905fb61a79f4d18f54f969a0f4",
+      "sha256": "1d261c2d378ca98a352dca1511bb1c2aa005a0a4309b9f9998d23d8397d80d0b"
+    },
+    "FMA34684": {
+      "name": "spinal part of right deltoid",
+      "path": "assets/BodyParts3D_data/stl/FMA34684.stl",
+      "size_bytes": 2200584,
+      "git_blob_sha1": "c83b8831ee7355be09be6b7f4be8a12ac3c54090",
+      "sha256": "685c2c3b8e24b7a31e2274749b5306d96880420feb035ea4ecce5fb2d0993ac0"
+    },
+    "FMA34681": {
+      "name": "clavicular part of left deltoid",
+      "path": "assets/BodyParts3D_data/stl/FMA34681.stl",
+      "size_bytes": 1424384,
+      "git_blob_sha1": "1d8cdff634942de469998f85eadc5840227820f5",
+      "sha256": "74a6b52b59635579a69047bd98c544a6f4427f270ecc5abe78b70109304342d4"
+    },
+    "FMA34683": {
+      "name": "acromial part of left deltoid",
+      "path": "assets/BodyParts3D_data/stl/FMA34683.stl",
+      "size_bytes": 1453884,
+      "git_blob_sha1": "fb0b37b9aed17ff8ecaf9d457e3f1f74eb4ffac5",
+      "sha256": "82c39b100f36dd92ea51bf00cd233486d5b2e1c7dfdd265a85b8185faa0e07ae"
+    },
+    "FMA34685": {
+      "name": "spinal part of left deltoid",
+      "path": "assets/BodyParts3D_data/stl/FMA34685.stl",
+      "size_bytes": 2231484,
+      "git_blob_sha1": "00f58e02bc7d28ee7260b841686dc55f48704780",
+      "sha256": "d87ce42e4e42b8332e1677d35d59201fbc825de745ca77f9740741ef8bd42b3a"
+    },
+    "FMA37684": {
+      "name": "short head of right biceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37684.stl",
+      "size_bytes": 1392084,
+      "git_blob_sha1": "0cbc3f8f77dc5150e1374a4b218d71d9135a8b43",
+      "sha256": "254c2b9528925155b360d919be825040fd6fb46f9fcf006a9969f25d738a50b0"
+    },
+    "FMA37686": {
+      "name": "long head of right biceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37686.stl",
+      "size_bytes": 1613384,
+      "git_blob_sha1": "897d98ed9576eb45b13eac9498780e5139a6ba03",
+      "sha256": "1ceb9b9892b4cfe905d108cd096a24c9ea0c20bbe182364d748852e1eaeab344"
+    },
+    "FMA37685": {
+      "name": "short head of left biceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37685.stl",
+      "size_bytes": 1435484,
+      "git_blob_sha1": "882064c2d7839e398e3a280f82e0c83366ac158f",
+      "sha256": "dcffdccfcbde15923e92aca1a56a006f911921f8fe4d66b7dd57408fdb792406"
+    },
+    "FMA37687": {
+      "name": "long head of left biceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37687.stl",
+      "size_bytes": 1645384,
+      "git_blob_sha1": "e187e862124459dfc9e76174d00c26f5b2f06ed4",
+      "sha256": "8a0d8998ec26224e8f3ef63c36190bcf6b187007bd2d4b62c60c898f0ba12c2c"
+    },
+    "FMA37695": {
+      "name": "medial head of right triceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37695.stl",
+      "size_bytes": 1344084,
+      "git_blob_sha1": "e2e6275e60bc89112fc77b4193dec52baa0e9be8",
+      "sha256": "1a92c34f2891072488e55f65b9bed1560b473f36b6a4b996a2ccab6681b4c3ea"
+    },
+    "FMA37697": {
+      "name": "lateral head of right triceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37697.stl",
+      "size_bytes": 1815684,
+      "git_blob_sha1": "a58f3fc063ae76dbe0a91dbf76a4cf77098b77d9",
+      "sha256": "c875ced0ecedde0637edf88b27e9a2086fd80088d9f89252664f49e981a8f855"
+    },
+    "FMA37699": {
+      "name": "long head of right triceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37699.stl",
+      "size_bytes": 1975784,
+      "git_blob_sha1": "b69092d84410a39de7194629c2d65c6228b6e7e1",
+      "sha256": "1ed7dd3d76fe3b6c89a6998e4cbd908ae22a545c4779a54e4cb720dc0e571a9f"
+    },
+    "FMA37696": {
+      "name": "medial head of left triceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37696.stl",
+      "size_bytes": 1311384,
+      "git_blob_sha1": "f98c0f155a7afde8a0734838c010e807ace5d583",
+      "sha256": "fc0ec8d87af90596edec36ddc35ddccb06787c9db53c439e10c6bd7811a7c4e2"
+    },
+    "FMA37698": {
+      "name": "lateral head of left triceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37698.stl",
+      "size_bytes": 1798784,
+      "git_blob_sha1": "795b5ad2790b9b8e53cabc2a09eaec85bfab0a47",
+      "sha256": "8bda791fe4d142e9a9a0060027328bd88734e95d6be4651fe82b111446e6b43a"
+    },
+    "FMA37700": {
+      "name": "long head of left triceps brachii",
+      "path": "assets/BodyParts3D_data/stl/FMA37700.stl",
+      "size_bytes": 1906484,
+      "git_blob_sha1": "3be4fa6944dbcccf7e97295a0ce8bcb79374c247",
+      "sha256": "8f289dc2825e02602c3b7e42b2831c582e6958b74788c28acaa7c765c8c4acd9"
+    },
+    "FMA34690": {
+      "name": "clavicular part of right pectoralis major",
+      "path": "assets/BodyParts3D_data/stl/FMA34690.stl",
+      "size_bytes": 466584,
+      "git_blob_sha1": "54bf7aa81dd14a0fce99c39ec2433f6b8928b503",
+      "sha256": "1725833b2da2e72bd64322c256e81910eae9fb9490ee721fd82910ae2eaed921"
+    },
+    "FMA79979": {
+      "name": "sternocostal part of right pectoralis major",
+      "path": "assets/BodyParts3D_data/stl/FMA79979.stl",
+      "size_bytes": 1800784,
+      "git_blob_sha1": "210ca6488a2f34530d0f5fbb81391c5ef2334d26",
+      "sha256": "50cec276c3919d5c8857e789852a0e7cfe2c3d789bfd52334e4dc37849079915"
+    },
+    "FMA45874": {
+      "name": "abdominal part of right pectoralis major",
+      "path": "assets/BodyParts3D_data/stl/FMA45874.stl",
+      "size_bytes": 377384,
+      "git_blob_sha1": "9bf3f1edbf83f87b3a2493296bae308c0ad2450d",
+      "sha256": "130109f109bac097eb5c710b7e34cb9e7ffa1ac0f88a76182fe8795ba19b2056"
+    },
+    "FMA34691": {
+      "name": "clavicular part of left pectoralis major",
+      "path": "assets/BodyParts3D_data/stl/FMA34691.stl",
+      "size_bytes": 460684,
+      "git_blob_sha1": "902ddf986f213c70b01b48079ff7a32449b3f6d1",
+      "sha256": "29d0cc082b0ee0b753eafa1f259fd0e3da8de4a3a480a863abef76664a432f6a"
+    },
+    "FMA79980": {
+      "name": "sternocostal part of left pectoralis major",
+      "path": "assets/BodyParts3D_data/stl/FMA79980.stl",
+      "size_bytes": 1789984,
+      "git_blob_sha1": "e60cf1a78031c7f74530471cbd22eb54e6d73653",
+      "sha256": "6a7dcc338b91d2f7201a3c19c120d0c9067874f470f3c626f2a965e11893940f"
+    },
+    "FMA45875": {
+      "name": "abdominal part of left pectoralis major",
+      "path": "assets/BodyParts3D_data/stl/FMA45875.stl",
+      "size_bytes": 373484,
+      "git_blob_sha1": "962d265d4827918203f07c65efad606d8aeb0ea9",
+      "sha256": "57ff119e61e7af839088d9d6581c2898384ad66a00c0c457361d316f8ff90099"
+    },
+    "FMA13377": {
+      "name": "right rectus abdominis",
+      "path": "assets/BodyParts3D_data/stl/FMA13377.stl",
+      "size_bytes": 9560384,
+      "git_blob_sha1": "f491e1773df76b396d9c80cb93c451435b133b3a",
+      "sha256": "4349d30019c36fc1823c1473b9c5ea5e06275f1d1f50b62ded4c2989ad6233a9"
+    },
+    "FMA13378": {
+      "name": "left rectus abdominis",
+      "path": "assets/BodyParts3D_data/stl/FMA13378.stl",
+      "size_bytes": 9443184,
+      "git_blob_sha1": "b5ec20112a3485114aacd5ca19f852faa5a8feff",
+      "sha256": "ae21dee8f0c8be12b817a8c6eb06c4ebd009e297e584844a71d4751d60452437"
+    },
+    "FMA38928": {
+      "name": "right rectus femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA38928.stl",
+      "size_bytes": 4149584,
+      "git_blob_sha1": "97257add49c931554c637f4b0c2f7d8c21acc310",
+      "sha256": "dab3b087a283dc43e3a86197ffb1cc659db2f988200823cf59c00717b41cc92a"
+    },
+    "FMA38930": {
+      "name": "right vastus lateralis",
+      "path": "assets/BodyParts3D_data/stl/FMA38930.stl",
+      "size_bytes": 4778284,
+      "git_blob_sha1": "dc6cb33ce6cd87f5646c7e0faf6c30868f9b0355",
+      "sha256": "467dde9b811db7efe83c2fb1574375fac31db65eeee88e5dd82ad889d50e95f2"
+    },
+    "FMA38932": {
+      "name": "right vastus medialis",
+      "path": "assets/BodyParts3D_data/stl/FMA38932.stl",
+      "size_bytes": 3290784,
+      "git_blob_sha1": "c9c47f15dca1b3bfb200769e8d0665fb57b81984",
+      "sha256": "8268d45660fc3b77fe5c0e1905f8063eb5cd805b54eafc38b7e019d265d65864"
+    },
+    "FMA38934": {
+      "name": "right vastus intermedius",
+      "path": "assets/BodyParts3D_data/stl/FMA38934.stl",
+      "size_bytes": 3093384,
+      "git_blob_sha1": "988f33fc83116264f35f44ae2425cb9942e8ec8a",
+      "sha256": "830283fc458a70c27b286355fba1782e5d06e6d4cebf8aaa98584122cd689e15"
+    },
+    "FMA38929": {
+      "name": "left rectus femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA38929.stl",
+      "size_bytes": 4102584,
+      "git_blob_sha1": "76883fad310c39d4381d1421cb976056ef77aa4c",
+      "sha256": "e62a73519e1dc961b1c8445214b040d09f0f0743afa60e73e0f9f9a7aab30bbb"
+    },
+    "FMA38931": {
+      "name": "left vastus lateralis",
+      "path": "assets/BodyParts3D_data/stl/FMA38931.stl",
+      "size_bytes": 4723784,
+      "git_blob_sha1": "08dd676ca53a26aded820218c323860e8f562897",
+      "sha256": "4110ab5278beac2d4b2ccf7b41ed86093ad139a7a5c404676c8f33bb8abd7d1c"
+    },
+    "FMA38933": {
+      "name": "left vastus medialis",
+      "path": "assets/BodyParts3D_data/stl/FMA38933.stl",
+      "size_bytes": 3249084,
+      "git_blob_sha1": "9594b7e11ce50bb464e5af381790e537b92f8d65",
+      "sha256": "ac5380c7d0b0852a7dc50085c3bc7cafe48b25cb716eded4a515c3fb1af4136a"
+    },
+    "FMA38935": {
+      "name": "left vastus intermedius",
+      "path": "assets/BodyParts3D_data/stl/FMA38935.stl",
+      "size_bytes": 3068784,
+      "git_blob_sha1": "dcc982c751bad420ab351b27b5ca905cbd3c6849",
+      "sha256": "97a5db5d80ab75c1ed1e88f8cfabc043aa20bef63346a20e525ac1f91a852b80"
+    },
+    "FMA45888": {
+      "name": "long head of right biceps femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA45888.stl",
+      "size_bytes": 3654984,
+      "git_blob_sha1": "d97e205d352dc0ed001e36bb2417c8f4e806481a",
+      "sha256": "d734d977a353f3df56178ba8dafe82c305150f88efb0ad8bee21c02e6617d651"
+    },
+    "FMA45891": {
+      "name": "short head of right biceps femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA45891.stl",
+      "size_bytes": 1273984,
+      "git_blob_sha1": "1942f008fc63597350e7cf8f54a345b74e02757c",
+      "sha256": "e6cfe0c9e9d5a06b2f740f9a52e2c75ab10947de4990b992605503074816fff4"
+    },
+    "FMA22358": {
+      "name": "right semitendinosus",
+      "path": "assets/BodyParts3D_data/stl/FMA22358.stl",
+      "size_bytes": 2177584,
+      "git_blob_sha1": "cf7a5026333727e1374c08d92d7fd689f94f44a3",
+      "sha256": "45cb0e13457ff55778d0f87d5b25295cdcb02cbbe7f3418bf28ef432f48535c2"
+    },
+    "FMA22448": {
+      "name": "right semimembranosus",
+      "path": "assets/BodyParts3D_data/stl/FMA22448.stl",
+      "size_bytes": 3728284,
+      "git_blob_sha1": "2c5c7538a8a73290ab1421a81ccae6522c4be7de",
+      "sha256": "8e28d070c137c8f270072ec0b036c74d09dac92a8e024f0752654806a8b75ce5"
+    },
+    "FMA45889": {
+      "name": "long head of left biceps femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA45889.stl",
+      "size_bytes": 3709084,
+      "git_blob_sha1": "a67d7a1293a3a65fb69c4ee8a3af677ec603a97e",
+      "sha256": "86ba0cadc8abf3dfe090d8fa20e9585a849ff6357a10a13cc735b9239a20a4b5"
+    },
+    "FMA45892": {
+      "name": "short head of left biceps femoris",
+      "path": "assets/BodyParts3D_data/stl/FMA45892.stl",
+      "size_bytes": 1234984,
+      "git_blob_sha1": "73079b4aee090c43bbe2aa9f7746daabcbf90b85",
+      "sha256": "4db28fce1e0a0a30ce410d88b9c72cf5712b6051a6dba74677929613a2b512d2"
+    },
+    "FMA22359": {
+      "name": "left semitendinosus",
+      "path": "assets/BodyParts3D_data/stl/FMA22359.stl",
+      "size_bytes": 2126984,
+      "git_blob_sha1": "0e63beccfe52b0aaaaa196040724d9d59cddfbe4",
+      "sha256": "40ef8fd12d52b3ff3f9f7817cbb2d86ad3099666767fb497d03f945dee66e2df"
+    },
+    "FMA22449": {
+      "name": "left semimembranosus",
+      "path": "assets/BodyParts3D_data/stl/FMA22449.stl",
+      "size_bytes": 3606384,
+      "git_blob_sha1": "6fc0afa5605582a9135f2a58b30a5522342b1d93",
+      "sha256": "8405a594cd01b629c14d6490e5378dc731bdb8855934a9b8f5785fbd0938dd79"
+    },
+    "FMA45957": {
+      "name": "medial head of right gastrocnemius",
+      "path": "assets/BodyParts3D_data/stl/FMA45957.stl",
+      "size_bytes": 3238684,
+      "git_blob_sha1": "084d17b96bfe37115c0733425822e8e81a82f51b",
+      "sha256": "f524954ad97e9853963acea18ef917797ed34d65ead3a266079bf159b66ed1fb"
+    },
+    "FMA45960": {
+      "name": "lateral head of right gastrocnemius",
+      "path": "assets/BodyParts3D_data/stl/FMA45960.stl",
+      "size_bytes": 2455284,
+      "git_blob_sha1": "6113a0e1eaf6d7f1883f69c598dd212e58e02e79",
+      "sha256": "8545066bd6c7168b17cd63a7545be52175cdbc1d248012a45719c4e3da464d08"
+    },
+    "FMA45958": {
+      "name": "medial head of left gastrocnemius",
+      "path": "assets/BodyParts3D_data/stl/FMA45958.stl",
+      "size_bytes": 3256984,
+      "git_blob_sha1": "5e224937839634e1086b36b659d09d4b21c0fe74",
+      "sha256": "278fc8bdc4aa5da6388f670375f524e3e48b540eeed19cbff2f569d815a540c5"
+    },
+    "FMA45961": {
+      "name": "lateral head of left gastrocnemius",
+      "path": "assets/BodyParts3D_data/stl/FMA45961.stl",
+      "size_bytes": 2435584,
+      "git_blob_sha1": "a0bfe471bcb8a7cbc19aa77a1eb083075b0d3908",
+      "sha256": "772a1eb100f4eeb4ddba49fb7018520a64347874d1a8693612c43f246f6e3203"
+    },
+    "FMA13358": {
+      "name": "right latissimus dorsi",
+      "path": "assets/BodyParts3D_data/stl/FMA13358.stl",
+      "size_bytes": 11398984,
+      "git_blob_sha1": "4cce6b7544a518669e80bd6f03ac29cfdb7f5d1d",
+      "sha256": "46fbeb728109587f3bd0b99a3140c3e572e1ab28a2324f911d2ee4e4a07197d5"
+    },
+    "FMA13359": {
+      "name": "left latissimus dorsi",
+      "path": "assets/BodyParts3D_data/stl/FMA13359.stl",
+      "size_bytes": 11369584,
+      "git_blob_sha1": "5965ad73a5151688b8ea4f79c5dc95d595092821",
+      "sha256": "2759c014517102c690b36e2962f808f39b3dd9a9e01f1ae2c0d38b10cabd7341"
+    },
+    "FMA22328": {
+      "name": "right gluteus maximus",
+      "path": "assets/BodyParts3D_data/stl/FMA22328.stl",
+      "size_bytes": 1711384,
+      "git_blob_sha1": "b86c68fc098d4548bb6f0b888e1cd0477c5801a7",
+      "sha256": "6aae24927db64cf7a8b8088b7b4528d54adf5b4da933d21017a2478b9f5c5de7"
+    },
+    "FMA22329": {
+      "name": "left gluteus maximus",
+      "path": "assets/BodyParts3D_data/stl/FMA22329.stl",
+      "size_bytes": 1650484,
+      "git_blob_sha1": "c95e0d5fbf1598a6358a374bc70844a415efe7d9",
+      "sha256": "9309ac20cadd8fc4aeaf0418aeacc06f3117b08eee3aa8233915711ccde6259b"
+    },
+    "FMA7274": {
+      "name": "wall of heart",
+      "path": "assets/BodyParts3D_data/stl/FMA7274.stl",
+      "size_bytes": 16579684,
+      "git_blob_sha1": "7a7193e311fbe189ede08fd3bf0c5df1311de537",
+      "sha256": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+    },
+    "FMA7163": {
+      "name": "skin",
+      "path": "assets/BodyParts3D_data/stl/FMA7163.stl",
+      "size_bytes": 79324984,
+      "git_blob_sha1": "9dd138ad6576d54cd5c3afc63bbbf2a6856afc8c",
+      "sha256": "c7762a9b5044a7329ac99403b42551571a28325472103cf1900c379cd8dfcfb7"
+    }
+  }
+}

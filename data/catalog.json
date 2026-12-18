@@ -1437,6 +1437,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "latissimus_droit",
+      "latissimus_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1466,6 +1470,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "latissimus_droit",
+      "latissimus_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1670,7 +1678,11 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
     "related": [
-      "thymus"
+      "thymus",
+      "pectoralis_droit",
+      "pectoralis_gauche",
+      "rectus_droit",
+      "rectus_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sternum est formé d'un manubrium supérieur, d'un corps et d'un processus xiphoïde inférieur. Il reçoit en haut les clavicules. Les cartilages costaux antérieurs s'y attachent directement ou indirectement selon le niveau. Il constitue la partie antérieure de la cage thoracique."
@@ -4606,6 +4618,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "sex": "both",
+    "related": [
+      "deltoid_droit",
+      "pectoralis_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La clavicule relie le manubrium du sternum à l'acromion de la scapula. Elle possède une forme courbe et soutient la ceinture scapulaire, maintenant l'épaule à distance du thorax.\nSes deux extrémités constituent des articulations qui accompagnent les mouvements du membre supérieur."
   },
@@ -4636,6 +4652,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "sex": "both",
+    "related": [
+      "deltoid_gauche",
+      "pectoralis_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La clavicule relie le manubrium du sternum à l'acromion de la scapula. Elle possède une forme courbe et soutient la ceinture scapulaire, maintenant l'épaule à distance du thorax.\nSes deux extrémités constituent des articulations qui accompagnent les mouvements du membre supérieur."
   },
@@ -4667,6 +4687,12 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "sex": "both",
     "aliases": "Omoplate",
+    "related": [
+      "deltoid_droit",
+      "biceps_droit",
+      "triceps_droit",
+      "latissimus_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."
   },
@@ -4698,6 +4724,12 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
     "sex": "both",
     "aliases": "Omoplate",
+    "related": [
+      "deltoid_gauche",
+      "biceps_gauche",
+      "triceps_gauche",
+      "latissimus_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La glène reçoit la tête humérale. L'épine se prolonge par l'acromion ; le processus coracoïde forme un site d'attache pour des muscles et ligaments."
   },
@@ -4728,6 +4760,13 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "related": [
+      "deltoid_droit",
+      "biceps_droit",
+      "triceps_droit",
+      "pectoralis_droit",
+      "latissimus_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Extrémité supérieure : la tête arrondie s'articule avec la glène de la scapula. Les tubercules servent d'insertions aux muscles de l'épaule.\nCorps : comprend notamment un relief d'insertion deltoïdienne.\nExtrémité inférieure : la trochlée s'articule avec l'ulna et le capitulum avec la tête du radius."
   },
@@ -4758,6 +4797,13 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "related": [
+      "deltoid_gauche",
+      "biceps_gauche",
+      "triceps_gauche",
+      "pectoralis_gauche",
+      "latissimus_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Extrémité supérieure : la tête arrondie s'articule avec la glène de la scapula. Les tubercules servent d'insertions aux muscles de l'épaule.\nCorps : comprend notamment un relief d'insertion deltoïdienne.\nExtrémité inférieure : la trochlée s'articule avec l'ulna et le capitulum avec la tête du radius."
   },
@@ -4788,6 +4834,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "related": [
+      "biceps_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La tête proximale du radius s'articule avec l'humérus et l'ulna. Sa tubérosité reçoit le tendon du biceps.\nLe radius est situé du côté du pouce en position anatomique ; il tourne autour de l'ulna lors de la pronation et de la supination.\nSon extrémité distale contribue à l'articulation du poignet."
   },
@@ -4818,6 +4867,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "related": [
+      "biceps_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La tête proximale du radius s'articule avec l'humérus et l'ulna. Sa tubérosité reçoit le tendon du biceps.\nLe radius est situé du côté du pouce en position anatomique ; il tourne autour de l'ulna lors de la pronation et de la supination.\nSon extrémité distale contribue à l'articulation du poignet."
   },
@@ -4848,6 +4900,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "related": [
+      "triceps_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'olécrâne forme la pointe du coude. L'incisure trochléaire accueille la trochlée de l'humérus ; l'incisure radiale participe à l'articulation radio-ulnaire proximale.\nDans la région distale, l'ulna s'articule avec le radius et participe à la stabilité de l'avant-bras."
   },
@@ -4878,6 +4933,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
     "sex": "both",
+    "related": [
+      "triceps_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'olécrâne forme la pointe du coude. L'incisure trochléaire accueille la trochlée de l'humérus ; l'incisure radiale participe à l'articulation radio-ulnaire proximale.\nDans la région distale, l'ulna s'articule avec le radius et participe à la stabilité de l'avant-bras."
   },
@@ -4908,6 +4966,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "quadriceps_droit",
+      "hamstrings_droit",
+      "gastrocnemius_droit",
+      "gluteus_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Extrémité proximale : la tête s'articule avec l'acétabulum de l'os coxal et se prolonge par le col. Les trochanters servent d'insertions musculaires.\nDiaphyse : le corps du fémur est l'axe porteur principal de la cuisse.\nExtrémité distale : les condyles participent à l'articulation du genou avec le tibia ; la surface patellaire reçoit la patella."
   },
@@ -4938,6 +5002,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "quadriceps_gauche",
+      "hamstrings_gauche",
+      "gastrocnemius_gauche",
+      "gluteus_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Extrémité proximale : la tête s'articule avec l'acétabulum de l'os coxal et se prolonge par le col. Les trochanters servent d'insertions musculaires.\nDiaphyse : le corps du fémur est l'axe porteur principal de la cuisse.\nExtrémité distale : les condyles participent à l'articulation du genou avec le tibia ; la surface patellaire reçoit la patella."
   },
@@ -4968,6 +5038,11 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "quadriceps_droit",
+      "hamstrings_droit",
+      "gastrocnemius_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le plateau tibial s'articule avec les condyles fémoraux. La tubérosité tibiale reçoit le ligament patellaire.\nLe corps du tibia est une composante majeure de l'appui pendant la marche. Son extrémité distale forme la malléole médiale et contribue à l'articulation de la cheville."
   },
@@ -4998,6 +5073,11 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "quadriceps_gauche",
+      "hamstrings_gauche",
+      "gastrocnemius_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Le plateau tibial s'articule avec les condyles fémoraux. La tubérosité tibiale reçoit le ligament patellaire.\nLe corps du tibia est une composante majeure de l'appui pendant la marche. Son extrémité distale forme la malléole médiale et contribue à l'articulation de la cheville."
   },
@@ -5028,6 +5108,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "hamstrings_droit",
+      "gastrocnemius_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La tête de la fibula s'articule avec le tibia au voisinage du genou. Le corps offre des surfaces d'insertions musculaires.\nL'extrémité inférieure forme la malléole latérale et aide à stabiliser la cheville. La fibula n'est pas l'os principal de transmission du poids de la jambe."
   },
@@ -5058,6 +5142,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "hamstrings_gauche",
+      "gastrocnemius_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "La tête de la fibula s'articule avec le tibia au voisinage du genou. Le corps offre des surfaces d'insertions musculaires.\nL'extrémité inférieure forme la malléole latérale et aide à stabiliser la cheville. La fibula n'est pas l'os principal de transmission du poids de la jambe."
   },
@@ -5101,6 +5189,13 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
     "sex": "both",
+    "related": [
+      "rectus_droit",
+      "latissimus_droit",
+      "quadriceps_droit",
+      "hamstrings_droit",
+      "gluteus_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'os coxal comprend l'ilion, l'ischion et le pubis ; ils fusionnent autour de l'acétabulum, qui reçoit la tête fémorale.\nIl s'articule en arrière avec le sacrum et en avant avec son homologue au niveau de la symphyse pubienne. Le bassin protège et soutient les viscères pelviens."
   },
@@ -5144,6 +5239,13 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
     "sex": "both",
+    "related": [
+      "rectus_gauche",
+      "latissimus_gauche",
+      "quadriceps_gauche",
+      "hamstrings_gauche",
+      "gluteus_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "L'os coxal comprend l'ilion, l'ischion et le pubis ; ils fusionnent autour de l'acétabulum, qui reçoit la tête fémorale.\nIl s'articule en arrière avec le sacrum et en avant avec son homologue au niveau de la symphyse pubienne. Le bassin protège et soutient les viscères pelviens."
   },
@@ -5173,6 +5275,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "quadriceps_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Os sésamoïde situé dans le tendon du quadriceps, la patella glisse sur la surface antérieure du fémur. La face postérieure est articulaire.\nSa position améliore l'efficacité mécanique de l'extension du genou."
   },
@@ -5202,6 +5307,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
+    "related": [
+      "quadriceps_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Os sésamoïde situé dans le tendon du quadriceps, la patella glisse sur la surface antérieure du fémur. La face postérieure est articulaire.\nSa position améliore l'efficacité mécanique de l'extension du genou."
   },
@@ -5502,6 +5610,9 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
     "aliases": "Calcanéus (calcaneum)",
+    "related": [
+      "gastrocnemius_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Morphologie et rapports : Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
@@ -7130,6 +7241,9 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
     "aliases": "Calcanéus (calcaneum)",
+    "related": [
+      "gastrocnemius_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Morphologie et rapports : Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde.\nRôle : cet os participe aux appuis et aux articulations du pied."
   },
@@ -8703,8 +8817,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-chapter-review",
     "sex": "both",
+    "mesh_notes": "Surface cutanée BodyParts3D adulte masculin, réduite. La source contient aussi des surfaces internes ; il ne s'agit pas d'une enveloppe étanche ni d'une représentation histologique.",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "La surface 3D permet de repérer les contours du corps. Les couches de la peau, ses annexes et les tissus sous-cutanés ne sont pas représentés séparément dans ce maillage."
   },
   {
     "id": "deltoid_droit",
@@ -8713,7 +8828,7 @@
     "region": "Épaule",
     "location": "Épaule du côté droit",
     "function": "Élévation et stabilisation du bras.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -8731,10 +8846,19 @@
         "radius": 0.05
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "upper",
+    "aliases": "Deltoïde",
+    "mesh_notes": "Les trois portions sources sont assemblées dans ce maillage.",
+    "related": [
+      "clavicle_droit",
+      "scapula_droit",
+      "humerus_droit",
+      "pectoralis_droit"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trois portions : claviculaire, acromiale et spinale. Elles convergent vers la face latérale de l'humérus. Les portions antérieure, moyenne et postérieure contribuent différemment aux mouvements de l'épaule."
   },
   {
     "id": "deltoid_gauche",
@@ -8743,7 +8867,7 @@
     "region": "Épaule",
     "location": "Épaule du côté gauche",
     "function": "Élévation et stabilisation du bras.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -8761,10 +8885,19 @@
         "radius": 0.05
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "upper",
+    "aliases": "Deltoïde",
+    "mesh_notes": "Les trois portions sources sont assemblées dans ce maillage.",
+    "related": [
+      "clavicle_gauche",
+      "scapula_gauche",
+      "humerus_gauche",
+      "pectoralis_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trois portions : claviculaire, acromiale et spinale. Elles convergent vers la face latérale de l'humérus. Les portions antérieure, moyenne et postérieure contribuent différemment aux mouvements de l'épaule."
   },
   {
     "id": "biceps_droit",
@@ -8773,7 +8906,7 @@
     "region": "Avant du bras",
     "location": "Avant du bras du côté droit",
     "function": "Flexion du coude et supination.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -8791,10 +8924,19 @@
         "radius": 0.033
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "upper",
+    "aliases": "Biceps brachial",
+    "mesh_notes": "Les deux chefs sources sont assemblés.",
+    "related": [
+      "scapula_droit",
+      "radius_droit",
+      "humerus_droit",
+      "triceps_droit"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Deux chefs partent de la scapula et se rejoignent dans le bras. Le tendon distal s'insère sur le radius. Le muscle participe notamment à la flexion du coude et à la supination de l'avant-bras."
   },
   {
     "id": "biceps_gauche",
@@ -8803,7 +8945,7 @@
     "region": "Avant du bras",
     "location": "Avant du bras du côté gauche",
     "function": "Flexion du coude et supination.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -8821,10 +8963,19 @@
         "radius": 0.033
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "upper",
+    "aliases": "Biceps brachial",
+    "mesh_notes": "Les deux chefs sources sont assemblés.",
+    "related": [
+      "scapula_gauche",
+      "radius_gauche",
+      "humerus_gauche",
+      "triceps_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Deux chefs partent de la scapula et se rejoignent dans le bras. Le tendon distal s'insère sur le radius. Le muscle participe notamment à la flexion du coude et à la supination de l'avant-bras."
   },
   {
     "id": "triceps_droit",
@@ -8833,7 +8984,7 @@
     "region": "Arrière du bras",
     "location": "Arrière du bras du côté droit",
     "function": "Extension du coude.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -8851,10 +9002,19 @@
         "radius": 0.032
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "related": [
+      "biceps_droit",
+      "scapula_droit",
+      "humerus_droit",
+      "ulna_droit"
+    ],
+    "muscle_region": "upper",
+    "aliases": "Triceps brachial",
+    "mesh_notes": "Les trois chefs sources sont assemblés.",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trois chefs (long, latéral et médial) convergent vers le tendon attaché à l'olécrâne de l'ulna. Le chef long prend origine sur la scapula ; les autres sur l'humérus."
   },
   {
     "id": "triceps_gauche",
@@ -8863,7 +9023,7 @@
     "region": "Arrière du bras",
     "location": "Arrière du bras du côté gauche",
     "function": "Extension du coude.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -8881,10 +9041,19 @@
         "radius": 0.032
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "related": [
+      "biceps_gauche",
+      "scapula_gauche",
+      "humerus_gauche",
+      "ulna_gauche"
+    ],
+    "muscle_region": "upper",
+    "aliases": "Triceps brachial",
+    "mesh_notes": "Les trois chefs sources sont assemblés.",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Trois chefs (long, latéral et médial) convergent vers le tendon attaché à l'olécrâne de l'ulna. Le chef long prend origine sur la scapula ; les autres sur l'humérus."
   },
   {
     "id": "pectoralis_droit",
@@ -8893,7 +9062,7 @@
     "region": "Avant du thorax",
     "location": "Avant du thorax du côté droit",
     "function": "Rapproche le bras du tronc et participe à sa rotation.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -8911,10 +9080,19 @@
         "radius": 0.06
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "trunk",
+    "aliases": "Grand pectoral",
+    "mesh_notes": "Les portions claviculaire, sternocostale et abdominale disponibles sont assemblées.",
+    "related": [
+      "clavicle_droit",
+      "humerus_droit",
+      "sternum",
+      "deltoid_droit"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Ce muscle superficiel couvre la partie antérieure du thorax. Ses fibres convergent vers l'humérus et contribuent à l'adduction et à la rotation médiale du bras."
   },
   {
     "id": "pectoralis_gauche",
@@ -8923,7 +9101,7 @@
     "region": "Avant du thorax",
     "location": "Avant du thorax du côté gauche",
     "function": "Rapproche le bras du tronc et participe à sa rotation.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -8941,10 +9119,19 @@
         "radius": 0.06
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "trunk",
+    "aliases": "Grand pectoral",
+    "mesh_notes": "Les portions claviculaire, sternocostale et abdominale disponibles sont assemblées.",
+    "related": [
+      "clavicle_gauche",
+      "humerus_gauche",
+      "sternum",
+      "deltoid_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Ce muscle superficiel couvre la partie antérieure du thorax. Ses fibres convergent vers l'humérus et contribuent à l'adduction et à la rotation médiale du bras."
   },
   {
     "id": "rectus_droit",
@@ -8953,7 +9140,7 @@
     "region": "Avant de l'abdomen",
     "location": "Avant de l'abdomen du côté droit",
     "function": "Flexion du tronc et stabilisation du bassin.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -8971,10 +9158,17 @@
         "radius": 0.033
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
     "sex": "both",
+    "muscle_region": "trunk",
+    "aliases": "Grand droit de l’abdomen rectus abdominis",
+    "mesh_notes": "Maillage de la portion du muscle représentée dans la source ; tendons et fascias ne sont pas séparés.",
+    "related": [
+      "pelvis_droit",
+      "sternum"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Long muscle pair de la paroi abdominale antérieure, entre le pubis et la région du sternum et des cartilages costaux. Les intersections tendineuses segmentent son aspect. Il participe à la flexion du tronc et à la tension de la paroi."
   },
   {
     "id": "rectus_gauche",
@@ -8983,7 +9177,7 @@
     "region": "Avant de l'abdomen",
     "location": "Avant de l'abdomen du côté gauche",
     "function": "Flexion du tronc et stabilisation du bassin.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -9001,10 +9195,17 @@
         "radius": 0.033
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
     "sex": "both",
+    "muscle_region": "trunk",
+    "aliases": "Grand droit de l’abdomen rectus abdominis",
+    "mesh_notes": "Maillage de la portion du muscle représentée dans la source ; tendons et fascias ne sont pas séparés.",
+    "related": [
+      "pelvis_gauche",
+      "sternum"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Long muscle pair de la paroi abdominale antérieure, entre le pubis et la région du sternum et des cartilages costaux. Les intersections tendineuses segmentent son aspect. Il participe à la flexion du tronc et à la tension de la paroi."
   },
   {
     "id": "quadriceps_droit",
@@ -9013,7 +9214,7 @@
     "region": "Avant de la cuisse",
     "location": "Avant de la cuisse du côté droit",
     "function": "Extension du genou.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -9031,10 +9232,20 @@
         "radius": 0.053
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "muscle_region": "lower",
+    "aliases": "Quadriceps droit fémoral vastes",
+    "mesh_notes": "Les quatre muscles sources sont réunis dans ce groupe.",
+    "related": [
+      "femur_droit",
+      "patella_droit",
+      "tibia_droit",
+      "pelvis_droit",
+      "hamstrings_droit"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Le groupe comprend le droit fémoral et les trois vastes (latéral, médial et intermédiaire). Il forme l'essentiel de la loge antérieure de la cuisse et s'inscrit dans l'appareil extenseur du genou. Le droit fémoral agit aussi sur la hanche."
   },
   {
     "id": "quadriceps_gauche",
@@ -9043,7 +9254,7 @@
     "region": "Avant de la cuisse",
     "location": "Avant de la cuisse du côté gauche",
     "function": "Extension du genou.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -9061,10 +9272,20 @@
         "radius": 0.053
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "muscle_region": "lower",
+    "aliases": "Quadriceps droit fémoral vastes",
+    "mesh_notes": "Les quatre muscles sources sont réunis dans ce groupe.",
+    "related": [
+      "femur_gauche",
+      "patella_gauche",
+      "tibia_gauche",
+      "pelvis_gauche",
+      "hamstrings_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Le groupe comprend le droit fémoral et les trois vastes (latéral, médial et intermédiaire). Il forme l'essentiel de la loge antérieure de la cuisse et s'inscrit dans l'appareil extenseur du genou. Le droit fémoral agit aussi sur la hanche."
   },
   {
     "id": "hamstrings_droit",
@@ -9073,7 +9294,7 @@
     "region": "Arrière de la cuisse",
     "location": "Arrière de la cuisse du côté droit",
     "function": "Flexion du genou et participation à l'extension de hanche.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -9091,10 +9312,21 @@
         "radius": 0.045
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "related": [
+      "quadriceps_droit",
+      "pelvis_droit",
+      "femur_droit",
+      "tibia_droit",
+      "fibula_droit",
+      "gluteus_droit"
+    ],
+    "muscle_region": "lower",
+    "aliases": "Ischio-jambiers biceps fémoral semi-tendineux semi-membraneux",
+    "mesh_notes": "Regroupement des deux chefs disponibles du biceps fémoral, du semi-tendineux et du semi-membraneux ; ces pièces ne sont pas sélectionnables séparément.",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "La loge postérieure de la cuisse comprend notamment le biceps fémoral, le semi-tendineux et le semi-membraneux. Ensemble, ils participent surtout à la flexion du genou ; les portions qui franchissent la hanche contribuent aussi à son extension."
   },
   {
     "id": "hamstrings_gauche",
@@ -9103,7 +9335,7 @@
     "region": "Arrière de la cuisse",
     "location": "Arrière de la cuisse du côté gauche",
     "function": "Flexion du genou et participation à l'extension de hanche.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -9121,10 +9353,21 @@
         "radius": 0.045
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "related": [
+      "quadriceps_gauche",
+      "pelvis_gauche",
+      "femur_gauche",
+      "tibia_gauche",
+      "fibula_gauche",
+      "gluteus_gauche"
+    ],
+    "muscle_region": "lower",
+    "aliases": "Ischio-jambiers biceps fémoral semi-tendineux semi-membraneux",
+    "mesh_notes": "Regroupement des deux chefs disponibles du biceps fémoral, du semi-tendineux et du semi-membraneux ; ces pièces ne sont pas sélectionnables séparément.",
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "La loge postérieure de la cuisse comprend notamment le biceps fémoral, le semi-tendineux et le semi-membraneux. Ensemble, ils participent surtout à la flexion du genou ; les portions qui franchissent la hanche contribuent aussi à son extension."
   },
   {
     "id": "gastrocnemius_droit",
@@ -9133,7 +9376,7 @@
     "region": "Mollet",
     "location": "Mollet du côté droit",
     "function": "Participe à la flexion plantaire et à la flexion du genou.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -9151,10 +9394,19 @@
         "radius": 0.043
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "muscle_region": "lower",
+    "aliases": "Gastrocnémien jumeaux du mollet",
+    "mesh_notes": "Les chefs médial et latéral sources sont assemblés. Le soléaire n'est pas inclus.",
+    "related": [
+      "femur_droit",
+      "tibia_droit",
+      "fibula_droit",
+      "tars_droit_1"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Deux chefs prennent naissance près des condyles fémoraux, puis se prolongent vers le tendon calcanéen. Le gastrocnémien franchit genou et cheville ; il intervient dans la flexion plantaire et la flexion du genou."
   },
   {
     "id": "gastrocnemius_gauche",
@@ -9163,7 +9415,7 @@
     "region": "Mollet",
     "location": "Mollet du côté gauche",
     "function": "Participe à la flexion plantaire et à la flexion du genou.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -9181,10 +9433,19 @@
         "radius": 0.043
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "muscle_region": "lower",
+    "aliases": "Gastrocnémien jumeaux du mollet",
+    "mesh_notes": "Les chefs médial et latéral sources sont assemblés. Le soléaire n'est pas inclus.",
+    "related": [
+      "femur_gauche",
+      "tibia_gauche",
+      "fibula_gauche",
+      "tars_gauche_1"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Deux chefs prennent naissance près des condyles fémoraux, puis se prolongent vers le tendon calcanéen. Le gastrocnémien franchit genou et cheville ; il intervient dans la flexion plantaire et la flexion du genou."
   },
   {
     "id": "latissimus_droit",
@@ -9193,7 +9454,7 @@
     "region": "Dos",
     "location": "Dos du côté droit",
     "function": "Extension et adduction du bras.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -9211,10 +9472,20 @@
         "radius": 0.05
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "trunk",
+    "aliases": "Grand dorsal latissimus dorsi",
+    "mesh_notes": "Maillage du muscle représenté dans la source ; les fascias ne sont pas distingués.",
+    "related": [
+      "humerus_droit",
+      "scapula_droit",
+      "pelvis_droit",
+      "t12",
+      "l1"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Large muscle du dos dont les fibres convergent vers l'humérus. L'extension, l'adduction et la rotation médiale du bras font partie de ses actions."
   },
   {
     "id": "latissimus_gauche",
@@ -9223,7 +9494,7 @@
     "region": "Dos",
     "location": "Dos du côté gauche",
     "function": "Extension et adduction du bras.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -9241,10 +9512,20 @@
         "radius": 0.05
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
     "sex": "both",
+    "muscle_region": "trunk",
+    "aliases": "Grand dorsal latissimus dorsi",
+    "mesh_notes": "Maillage du muscle représenté dans la source ; les fascias ne sont pas distingués.",
+    "related": [
+      "humerus_gauche",
+      "scapula_gauche",
+      "pelvis_gauche",
+      "t12",
+      "l1"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Large muscle du dos dont les fibres convergent vers l'humérus. L'extension, l'adduction et la rotation médiale du bras font partie de ses actions."
   },
   {
     "id": "gluteus_droit",
@@ -9253,7 +9534,7 @@
     "region": "Fesse",
     "location": "Fesse du côté droit",
     "function": "Extension de la hanche.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté droit.",
     "clinical": "",
     "shapes": [
       {
@@ -9271,10 +9552,18 @@
         "radius": 0.058
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "muscle_region": "lower",
+    "aliases": "Grand glutéal grand fessier gluteus maximus",
+    "mesh_notes": "Maillage du grand glutéal seul ; les moyens et petits glutéaux ne sont pas présents.",
+    "related": [
+      "pelvis_droit",
+      "femur_droit",
+      "hamstrings_droit"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Muscle superficiel volumineux de la région fessière. Il intervient notamment dans l'extension de la hanche et contribue à la stabilité lors des mouvements des membres inférieurs."
   },
   {
     "id": "gluteus_gauche",
@@ -9283,7 +9572,7 @@
     "region": "Fesse",
     "location": "Fesse du côté gauche",
     "function": "Extension de la hanche.",
-    "structure": "Muscle squelettique strié, commandé par les nerfs moteurs et relié aux os par ses insertions.",
+    "structure": "Muscle strié squelettique ou groupe de muscles du côté gauche.",
     "clinical": "",
     "shapes": [
       {
@@ -9301,10 +9590,18 @@
         "radius": 0.058
       }
     ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review",
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
     "sex": "both",
+    "muscle_region": "lower",
+    "aliases": "Grand glutéal grand fessier gluteus maximus",
+    "mesh_notes": "Maillage du grand glutéal seul ; les moyens et petits glutéaux ne sont pas présents.",
+    "related": [
+      "pelvis_gauche",
+      "femur_gauche",
+      "hamstrings_gauche"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Muscle superficiel volumineux de la région fessière. Il intervient notamment dans l'extension de la hanche et contribue à la stabilité lors des mouvements des membres inférieurs."
   },
   {
     "id": "brain",
@@ -9436,8 +9733,11 @@
       "atrium_right",
       "atrium_left",
       "ventricle_right",
-      "ventricle_left"
+      "ventricle_left",
+      "lung_droit",
+      "lung_gauche"
     ],
+    "mesh_notes": "FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités et la valve aortique restent schématiques ; les détails des valves et des vaisseaux disponibles sont accessibles par la région Cœur · détails.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les atriums reçoivent le sang et les ventricules l'éjectent. Les valves tricuspide et mitrale séparent atriums et ventricules ; les valves pulmonaire et aortique se situent à la sortie des ventricules. La paroi comprend l'endocarde, le myocarde et l'épicarde. Le péricarde entoure le cœur.\nCirculation : le côté droit reçoit le sang veineux systémique et l'envoie vers les poumons ; le côté gauche reçoit le sang oxygéné et le distribue à l'organisme. Les artères coronaires alimentent le myocarde.\nRelations : le cœur repose au-dessus du diaphragme, derrière le sternum, dans le médiastin."
   },
@@ -9590,7 +9890,8 @@
       "trachea",
       "bronchi",
       "pulmonary_arteries",
-      "pulmonary_veins"
+      "pulmonary_veins",
+      "heart"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le poumon comporte un sommet, une base reposant sur le diaphragme et des faces costale et médiastinale. Les bronches entrent avec les vaisseaux par le hile.\nSes trois lobes sont séparés par des fissures. Les voies aériennes se ramifient jusqu'aux zones alvéolaires, où les gaz diffusent entre l'air et les capillaires.\nLa plèvre viscérale recouvre le poumon ; la plèvre pariétale tapisse la paroi thoracique."
@@ -9626,7 +9927,8 @@
       "trachea",
       "bronchi",
       "pulmonary_arteries",
-      "pulmonary_veins"
+      "pulmonary_veins",
+      "heart"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le poumon gauche est divisé en deux lobes et présente une incisure qui laisse de la place au cœur. Les bronches entrent avec les vaisseaux par le hile.\nLes ramifications bronchiques conduisent l'air vers les alvéoles ; leur proximité avec les capillaires permet les échanges gazeux. Les deux feuillets pleuraux facilitent les mouvements respiratoires."

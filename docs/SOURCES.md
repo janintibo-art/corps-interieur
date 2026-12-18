@@ -23,3 +23,13 @@ Principales sources de faits et pistes de lecture :
 - Encéphale, régions corticales et sous-corticales : https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system
 - Les correspondances des primitives V7 ont été vérifiées dans les métadonnées `parts_list_e.txt` et `composite_parts.txt` du miroir BodyParts3D 3.0, au commit épinglé ci-dessus. Les 30 STL utilisés pour les 19 nouveaux GLB ont été contrôlés par leur taille et SHA Git avant conversion. Le manifeste conserve les SHA-256 des STL et les limites des exports.
 - Les termes et descriptions françaises sont des introductions originales et les liens constituent des pistes de vérification. Pas de reproduction des figures ou du manuel.
+
+
+## Enrichissement V10
+- Données : même version BodyParts3D 3.0 et même miroir épinglé que les versions précédentes. Les FMA et les noms anglais des 51 STL sont repris des métadonnées du miroir ; la taille et l'empreinte Git ont été vérifiées par rapport à son arbre Git. Voir `data/bodyparts3d_v10_sources.json`.
+- Licence du miroir : https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/2c83c698788cff57f6317bddcf712e7acfbea7d8/LICENSE_content
+- Notice officielle de 2026 sur la licence CC BY 4.0 des données directes : https://dbarchive.biosciencedbc.jp/update_histories/180. Pour les STL dérivés de ce miroir, la redistribution de la présente version conserve la licence annoncée par le miroir CC BY-SA 2.1 Japan.
+- Muscles axiaux : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-chapter-review
+- Ceinture scapulaire et membres supérieurs : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+- Ceinture pelvienne et membres inférieurs : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs
+- Les descriptions françaises sont des introductions originales à vérifier ; les illustrations de ces ouvrages n'ont pas été réutilisées.

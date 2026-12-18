@@ -826,5 +826,102 @@
   ],
   "cerebral_aqueduct": [
     "FMA78467"
+  ],
+  "scapula_gauche": [
+    "FMA13396"
+  ],
+  "deltoid_droit": [
+    "FMA34680",
+    "FMA34682",
+    "FMA34684"
+  ],
+  "deltoid_gauche": [
+    "FMA34681",
+    "FMA34683",
+    "FMA34685"
+  ],
+  "biceps_droit": [
+    "FMA37684",
+    "FMA37686"
+  ],
+  "biceps_gauche": [
+    "FMA37685",
+    "FMA37687"
+  ],
+  "triceps_droit": [
+    "FMA37695",
+    "FMA37697",
+    "FMA37699"
+  ],
+  "triceps_gauche": [
+    "FMA37696",
+    "FMA37698",
+    "FMA37700"
+  ],
+  "pectoralis_droit": [
+    "FMA34690",
+    "FMA79979",
+    "FMA45874"
+  ],
+  "pectoralis_gauche": [
+    "FMA34691",
+    "FMA79980",
+    "FMA45875"
+  ],
+  "rectus_droit": [
+    "FMA13377"
+  ],
+  "rectus_gauche": [
+    "FMA13378"
+  ],
+  "quadriceps_droit": [
+    "FMA38928",
+    "FMA38930",
+    "FMA38932",
+    "FMA38934"
+  ],
+  "quadriceps_gauche": [
+    "FMA38929",
+    "FMA38931",
+    "FMA38933",
+    "FMA38935"
+  ],
+  "hamstrings_droit": [
+    "FMA45888",
+    "FMA45891",
+    "FMA22358",
+    "FMA22448"
+  ],
+  "hamstrings_gauche": [
+    "FMA45889",
+    "FMA45892",
+    "FMA22359",
+    "FMA22449"
+  ],
+  "gastrocnemius_droit": [
+    "FMA45957",
+    "FMA45960"
+  ],
+  "gastrocnemius_gauche": [
+    "FMA45958",
+    "FMA45961"
+  ],
+  "latissimus_droit": [
+    "FMA13358"
+  ],
+  "latissimus_gauche": [
+    "FMA13359"
+  ],
+  "gluteus_droit": [
+    "FMA22328"
+  ],
+  "gluteus_gauche": [
+    "FMA22329"
+  ],
+  "heart": [
+    "FMA7274"
+  ],
+  "skin": [
+    "FMA7163"
   ]
 }

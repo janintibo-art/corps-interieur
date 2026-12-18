@@ -48,7 +48,7 @@ func _ready():
 	right=make_controller("right_hand")
 	model_title=make_label(Vector3(0,2.02,-1.8),"CORPS INTÉRIEUR",30,Color("#8de9d9"))
 	model_title.pixel_size=.004
-	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nMaillages source sur le modèle masculin.\nRégions : Cœur / Encéphale détaillés.",24,Color("#f5ede1"))
+	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nMaillages source sur le modèle masculin.\nRégions : cœur, encéphale et muscles.",24,Color("#f5ede1"))
 	info.width=380
 	info.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
 	info.pixel_size=.0027

@@ -6,7 +6,7 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -223,6 +223,7 @@ func matches_region(id: String, key: String) -> bool:
 	var p: Dictionary = index[id]
 	if key=="viscera_cardiac_detail": return p.get("study_group","")=="cardiac"
 	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
+	if key.begins_with("muscles_"): return p.system=="muscles" and p.get("muscle_region","")==key.substr(8)
 	if key.begins_with("viscera_"):
 		if not ORGAN_LAYERS.has(p.system): return false
 		var place: String = p.region.to_lower()
@@ -245,11 +246,12 @@ func matches_region(id: String, key: String) -> bool:
 func set_region(key: String):
 	if not REGIONS.has(key): return
 	var organs: bool = key.begins_with("viscera_") or (key=="" and region_filter.begins_with("viscera_"))
+	var muscles: bool = key.begins_with("muscles_") or (key=="" and region_filter.begins_with("muscles_"))
 	region_filter=key
 	isolated=""
 	hidden.clear()
 	selected=""
-	for k in LAYERS: enabled[k]=ORGAN_LAYERS.has(k) if organs else k=="skeleton"
+	for k in LAYERS: enabled[k]=(k=="muscles") if muscles else ORGAN_LAYERS.has(k) if organs else k=="skeleton"
 	refresh()
 
 func region_bounds() -> AABB:

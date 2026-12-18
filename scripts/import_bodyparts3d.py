@@ -11,6 +11,8 @@ args=sys.argv[sys.argv.index("--")+1:]
 source=Path(args[0]); root=Path(args[1]).resolve(); mapping=json.loads((root/"data/bodyparts3d_mapping.json").read_text())
 destination=root/"models/male";destination.mkdir(parents=True,exist_ok=True)
 manifest={}
+v10_sources_path=root/"data/bodyparts3d_v10_sources.json"
+v10_sources=json.loads(v10_sources_path.read_text())["files"] if v10_sources_path.exists() else {}
 if "--only-new" in args[2:]:
  previous=json.loads((root/"data/bodyparts3d_manifest.json").read_text())
  # Preserve validated exports byte-for-byte; never skip a changed mapping.
@@ -24,6 +26,11 @@ SCALE=0.001075
 Y_OFFSET=85.0
 def read_stl(path):
  b=path.read_bytes()
+ if path.stem in v10_sources:
+  expected=v10_sources[path.stem]
+  actual_git=hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()
+  if len(b)!=expected["size_bytes"] or actual_git!=expected["git_blob_sha1"] or hashlib.sha256(b).hexdigest()!=expected["sha256"]:
+   raise ValueError(f"V10 source mismatch: {path}")
  if len(b)<84: raise ValueError(f"Bad STL {path}")
  n=struct.unpack_from("<I",b,80)[0]
  if len(b)!=84+n*50: raise ValueError(f"STL length mismatch {path}")
@@ -43,6 +50,22 @@ def read_stl(path):
   if len(set(ids))==3:faces.append(tuple(ids))
  return verts,faces,n,hashlib.sha256(b).hexdigest()
 
+
+def glb_summary(path):
+ raw=path.read_bytes()
+ magic,version,length=struct.unpack_from("<4sII",raw,0)
+ if magic!=b"glTF" or version!=2 or length!=len(raw): raise ValueError(f"Bad GLB: {path}")
+ n,kind=struct.unpack_from("<I4s",raw,12)
+ if kind!=b"JSON": raise ValueError(f"Bad GLB JSON: {path}")
+ doc=json.loads(raw[20:20+n])
+ count=0; positions=[]
+ for mesh in doc["meshes"]:
+  for primitive in mesh["primitives"]:
+   if primitive.get("mode",4)!=4: raise ValueError(f"Nontriangle primitive: {path}")
+   count+=doc["accessors"][primitive["indices"]]["count"]//3
+   positions.append(doc["accessors"][primitive["attributes"]["POSITION"]])
+ return count,[min(a["min"][k] for a in positions) for k in range(3)],[max(a["max"][k] for a in positions) for k in range(3)],hashlib.sha256(raw).hexdigest()
+
 for part,ids in mapping.items():
  if part in manifest: continue
  bpy.ops.object.select_all(action="SELECT");bpy.ops.object.delete(use_global=False)
@@ -53,7 +76,10 @@ for part,ids in mapping.items():
   mesh=bpy.data.meshes.new(fma);mesh.from_pydata(verts,[],faces);mesh.validate();mesh.update()
   obj=bpy.data.objects.new(fma,mesh);bpy.context.collection.objects.link(obj)
   # preserve fine shapes, target a practical mesh budget for mobile.
-  if part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
+  if part=="skin": goal=32000
+  elif part=="heart": goal=10000
+  elif part.startswith(("deltoid_","biceps_","triceps_","pectoralis_","rectus_","quadriceps_","hamstrings_","gastrocnemius_","latissimus_","gluteus_")): goal=3200 if len(ids)>1 else 4200
+  elif part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
   elif part in ("lung_droit","lung_gauche","small_intestine","colon"): goal=4800
   elif part in ("bronchi","pulmonary_arteries","pulmonary_veins"): goal=11000
   elif part in ("midbrain","pons","medulla","pancreas","thymus"): goal=5000
@@ -68,6 +94,7 @@ for part,ids in mapping.items():
    bpy.ops.object.modifier_apply(modifier=dec.name)
   for poly in obj.data.polygons:poly.use_smooth=True
   obj.select_set(False);all_objects.append(obj)
+  del verts,faces
  for obj in all_objects:obj.select_set(True)
  bpy.context.view_layer.objects.active=all_objects[0]
  if len(all_objects)>1:bpy.ops.object.join()
@@ -79,7 +106,9 @@ for part,ids in mapping.items():
  bmax=[max(v.x for v in coords),max(v.z for v in coords),-min(v.y for v in coords)]
  out=destination/(part+".glb")
  bpy.ops.export_scene.gltf(filepath=str(out), export_format="GLB", use_selection=True, export_yup=True, export_materials="NONE", export_normals=True)
- manifest[part]={"fma":ids,"source_triangles":total_input,"triangles":triangles,"sha256_stl":hashes,"bounds_min":bmin,"bounds_max":bmax,"asset":f"models/male/{part}.glb"}
+ actual_triangles,bmin,bmax,glb_sha=glb_summary(out)
+ manifest[part]={"fma":ids,"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":f"models/male/{part}.glb"}
+ triangles=actual_triangles
  print("ATLAS_ASSET",part,triangles,flush=True)
  for mesh in list(bpy.data.meshes):
   if mesh.users==0:bpy.data.meshes.remove(mesh)

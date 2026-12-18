@@ -135,7 +135,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V9",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V10",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -183,7 +183,7 @@ func _ready():
 	region_menu.item_selected.connect(func(i): choose_region(Model.REGIONS.keys()[i]))
 	left.add_child(region_menu)
 	left.add_child(button("Restaurer tout",func(): atlas.hidden.clear(); atlas.isolated=""; atlas.refresh()))
-	var hint = label("Régions Cœur et Encéphale : détails isolables. Filtre 3D : uniquement les maillages source.",13,Color("#91b0b7"))
+	var hint = label("Régions du corps : détails des organes et des muscles. Filtre 3D : uniquement les maillages source.",13,Color("#91b0b7"))
 	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	left.add_child(hint)
 	# Center view
@@ -430,7 +430,7 @@ func on_detail_link(meta: Variant):
 	focus_selected()
 
 func clear_detail():
-	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte "+str(atlas.catalog.size())+" entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Choisissez une région anatomique pour étudier les os ou les organes. Les liens dans les fiches ouvrent les structures associées. Les régions Cœur · détails et Encéphale · détails masquent les enveloppes générales pour faciliter l’étude. Le reste demeure schématique."
+	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte "+str(atlas.catalog.size())+" entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Choisissez une région anatomique pour étudier les os ou les organes. Les liens dans les fiches ouvrent les structures associées. Les régions détaillées du cœur, de l’encéphale et des muscles facilitent l’étude. Les structures non importées et le mannequin féminin demeurent schématiques."
 	for b in action_buttons: b.disabled=true
 	source_button.disabled=true
 	mesh_source_button.disabled=true

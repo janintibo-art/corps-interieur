@@ -29,15 +29,21 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==269 and atlas.source_parts.size()==269,"269 structures importées")
+	check(atlas.source_manifest.size()==292 and atlas.source_parts.size()==292,"292 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
 		var lower: Vector3=atlas.vec(record.bounds_min)
 		var upper: Vector3=atlas.vec(record.bounds_max)
 		check(b.position.distance_to(lower)<.002 and b.end.distance_to(upper)<.002,"limites réelles "+id)
-	check(atlas.is_source("femur_gauche") and not atlas.is_source("heart"),"statut source / schéma")
+	check(atlas.is_source("femur_gauche") and not atlas.is_source("brain"),"statut source / schéma")
 	flat.toggle_mesh_only(true)
+	check(atlas.groups.skin.visible and atlas.is_source("skin"),"peau source conservée par le filtre")
+	check(atlas.bounds_of("skin").size.y>1.7 and atlas.source_description("skin").contains("surfaces internes"),"surface cutanée et limites documentées")
+	await physics_frame
+	await physics_frame
+	check(atlas.pick(Vector3(0,1.2,1),Vector3(0,1.2,-1))=="skin","sélection du nouveau mannequin masculin")
+	flat.preset(["skeleton"])
 	check(atlas.source_only and atlas.groups.femur_droit.visible and not atlas.groups.coccyx.visible,"filtre maillages seuls")
 	flat.query="FMA24474"
 	flat.populate()
@@ -46,7 +52,7 @@ func run_test():
 	var sourced_bones=0
 	for id in atlas.source_parts:
 		if atlas.index[id].system=="skeleton": sourced_bones+=1
-	check(sourced_bones==198,"198 os sourcés sur 206")
+	check(sourced_bones==199,"199 os sourcés sur 206")
 	flat.choose_region("hand_droit")
 	check(flat.rows.size()==27 and atlas.groups.carp_droit_0.visible and not atlas.groups.carp_gauche_0.visible and not atlas.groups.femur_droit.visible,"27 os de la main droite isolés")
 	check(flat.distance<.65 and atlas.region_bounds().size.y<.3,"cadrage anatomique main")
@@ -74,11 +80,11 @@ func run_test():
 	check(atlas.material_key(atlas.index.pulmonary_veins)=="vein" and atlas.material_key(atlas.index.pulmonary_arteries)=="cardio","couleur pédagogique artères / veines")
 	check(atlas.source_description("pulmonary_veins").contains("indépendamment de l'oxygénation"),"légende couleur")
 	flat.choose_region("viscera_thorax")
-	check(atlas.groups.lung_droit.visible and atlas.groups.bronchi.visible and not atlas.groups.femur_droit.visible and not atlas.groups.heart.visible,"thorax source uniquement")
+	check(atlas.groups.lung_droit.visible and atlas.groups.bronchi.visible and not atlas.groups.femur_droit.visible and atlas.groups.heart.visible,"thorax source uniquement avec paroi cardiaque")
 	check(atlas.is_source("lung_droit") and atlas.is_source("lung_gauche") and atlas.is_source("pancreas") and atlas.is_source("colon"),"organes sources V6")
 	check(atlas.source_manifest.lung_droit.fma.size()==3 and atlas.source_manifest.lung_gauche.fma.size()==2,"lobes des poumons assemblés")
 	flat.select_part("lung_droit",true)
-	check(flat.details.text.contains("atlas:bronchi") and not flat.details.text.contains("atlas:heart"),"lien anatomique dans la fiche")
+	check(flat.details.text.contains("atlas:bronchi") and flat.details.text.contains("atlas:heart"),"lien anatomique dans la fiche")
 	flat.on_detail_link("atlas:bronchi")
 	check(atlas.selected=="bronchi" and atlas.isolated=="bronchi" and not atlas.groups.lung_droit.visible and atlas.groups.bronchi.visible,"lien vers bronches isolées")
 	flat.choose_region("viscera_abdomen")
@@ -134,12 +140,44 @@ func run_test():
 	atlas.isolate()
 	await physics_frame
 	await physics_frame
-	check(atlas.pick(Vector3(.023,1.31,1),Vector3(.023,1.31,-1))=="heart","sélection par rayon 3D")
+	var heart_bounds: AABB=atlas.bounds_of("heart")
+	var heart_picked=false
+	for i in range(1,8):
+		for j in range(1,8):
+			var point=Vector3(heart_bounds.position.x+heart_bounds.size.x*i/8.0,heart_bounds.position.y+heart_bounds.size.y*j/8.0,1.0)
+			if atlas.pick(point,point-Vector3(0,0,2))=="heart": heart_picked=true
+	check(heart_picked,"sélection par rayon 3D de la paroi cardiaque")
+	check(atlas.source_description("heart").contains("paroi cardiaque"),"paroi cardiaque explicitement partielle")
 	check(atlas.isolated=="heart" and not atlas.groups.aorta.visible,"isoler")
 	atlas.hide_selected()
 	check(not atlas.groups.heart.visible,"masquer")
 	atlas.show_preset(["skeleton"])
 	check(atlas.hidden.is_empty() and atlas.groups.femur_droit.visible,"restaurer / squelette")
+	# V10: skin, muscular source models and three muscle study regions.
+	var muscle_count=0
+	for p in atlas.catalog:
+		if p.system=="muscles" and atlas.is_source(p.id): muscle_count+=1
+	check(muscle_count==20,"20 groupes musculaires sourcés")
+	for muscle in ["deltoid","biceps","triceps","pectoralis","rectus","quadriceps","hamstrings","gastrocnemius","latissimus","gluteus"]:
+		check(atlas.center_of(muscle+"_droit").x<0.0 and atlas.center_of(muscle+"_gauche").x>0.0,"latéralité musculaire "+muscle)
+	check(atlas.is_source("scapula_gauche") and atlas.is_source("skin") and atlas.is_source("heart"),"peau, scapula gauche et paroi cardiaque")
+	check(atlas.source_manifest.deltoid_droit.fma.size()==3 and atlas.source_manifest.quadriceps_gauche.fma.size()==4 and atlas.source_manifest.hamstrings_droit.fma.size()==4,"composants musculaires assemblés")
+	flat.choose_region("muscles_upper")
+	check(flat.rows.size()==6 and atlas.groups.biceps_droit.visible and not atlas.groups.quadriceps_droit.visible and not atlas.groups.femur_droit.visible,"étude musculaire membres supérieurs")
+	flat.toggle_mesh_only(true)
+	flat.select_part("biceps_droit",true)
+	check(flat.details.text.contains("Deux chefs") and flat.details.text.contains("atlas:radius_droit"),"fiche musculaire enrichie et lien osseux")
+	flat.on_detail_link("atlas:radius_droit")
+	check(atlas.isolated=="radius_droit" and atlas.groups.radius_droit.visible,"lien muscle-os")
+	flat.choose_region("muscles_trunk")
+	check(flat.rows.size()==6 and atlas.groups.pectoralis_gauche.visible and atlas.groups.rectus_droit.visible and not atlas.groups.biceps_droit.visible,"étude musculaire tronc")
+	flat.choose_region("muscles_lower")
+	check(flat.rows.size()==8 and atlas.groups.gluteus_gauche.visible and atlas.groups.gastrocnemius_droit.visible and not atlas.groups.pectoralis_droit.visible,"étude musculaire membres inférieurs")
+	var muscle_bank: Array=flat.study.question_bank(atlas,"",atlas.region_filter)
+	check(muscle_bank.size()==8,"quiz des muscles sourcés")
+	flat.choose_region("")
+	check(atlas.groups.biceps_droit.visible and atlas.groups.quadriceps_droit.visible and not atlas.groups.femur_droit.visible,"retour ensemble musculaire")
+	flat.toggle_mesh_only(false)
 	# V9: clipping plane in anatomical coordinates, selection and reversible materials.
 	flat.preset(["skeleton"])
 	flat.select_part("femur_droit",true)
@@ -302,6 +340,13 @@ func run_test():
 	check(vr.atlas.slice_mode==3,"commande VR plan transversal")
 	vr.command("slice_clear")
 	check(vr.atlas.slice_mode==0 and vr.slice_info.text=="Sans coupe","commande VR annuler la coupe")
+	vr.atlas.set_region("viscera_brain_detail")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_trunk" and vr.atlas.groups.pectoralis_droit.visible,"VR région musculaire tronc")
+	vr.command("region")
+	check(vr.atlas.region_filter=="muscles_lower" and vr.atlas.groups.quadriceps_droit.visible,"VR région musculaire membres inférieurs")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

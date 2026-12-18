@@ -91,6 +91,7 @@ jobs:
           SETTINGS
       - name: Importer et lancer les tests
         run: |
+          python3 scripts/validate_v10_assets.py
           godot --headless --editor --import --quit 2>&1 | tee /tmp/import.log
           if grep -E 'SCRIPT ERROR|Parse Error' /tmp/import.log; then exit 1; fi
           godot --headless --script res://tests/smoke.gd 2>&1 | tee /tmp/test.log
@@ -112,6 +113,6 @@ jobs:
           cp models/LICENSE_BODY_PARTS_3D.txt "build/$TARGET/CREDITS_3D.txt"
       - uses: actions/upload-artifact@v4
         with:
-          name: corps_interieur_v9_${{ matrix.id }}
+          name: corps_interieur_v10_${{ matrix.id }}
           path: build/${{ matrix.id }}/
           if-no-files-found: error
