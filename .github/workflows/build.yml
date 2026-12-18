@@ -111,6 +111,6 @@ jobs:
           test -s "build/$TARGET/$OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
-          name: corps_interieur_v2_${{ matrix.id }}
+          name: corps_interieur_v3_${{ matrix.id }}
           path: build/${{ matrix.id }}/
           if-no-files-found: error
