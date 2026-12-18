@@ -1,8 +1,10 @@
-# Maillages anatomiques — V13
+# Maillages anatomiques — V14
 
 Le moteur propose un point d'intégration : un fichier `models/<identifiant>.glb` (par exemple `models/heart.glb`) remplace les primitives de la fiche associée. Un fichier `models/male/<identifiant>.glb` ou `models/female/<identifiant>.glb` a priorité pour cette morphologie.
 
 Contrat : glTF 2.0 binaire, géométrie dans le repère du corps (mètres, Y vers le haut, Z antérieur, X positif vers la gauche du sujet vu de face), origine du modèle à la plante des pieds, corps de référence d'environ 1,8 m. Un maillage distinct par structure, avec un identifiant persistant. Les sous-maillages récupèrent la couleur de leur système et une collision de sélection triangulée. Le cadrage V7 utilise les limites 3D des maillages importés.
+
+La V14 contient 559 GLB standard dont les 498 précédents inchangés et 61 nouveaux maillages du visage, de la mastication et du cou. Les 69 STL contrôlés sont documentés dans `data/bodyparts3d_v14_sources.json`. Le modèle masculin uniquement reste représenté. Les 22 GLB dans `models/hd/` sont des variantes plus détaillées provenant des STL identiques, avec réduction moindre ; ils ne sont pas de nouvelles structures. La géométrie active sert au rendu, aux collisions et aux limites des objets. Les deux ensembles sont sous CC BY-SA 2.1 Japan.
 
 La V13 fournit 498 GLB, dont les 458 précédents conservés et 40 maillages supplémentaires du tronc et du cou. Les 48 STL sources sont documentés dans `data/bodyparts3d_v13_sources.json`. Les maillages V13 du dos et de l'abdomen visent jusqu'à 6000 triangles par structure, ceux du thorax et du cou jusqu'à 4000, avant contrôle des exports réels ; les réglages graphiques ne changent pas leur géométrie. Les trapèzes et longs du cou sont des assemblages des trois portions de chaque côté. Le modèle féminin reste schématique.
 

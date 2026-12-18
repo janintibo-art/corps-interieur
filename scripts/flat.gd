@@ -154,7 +154,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V13",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V14",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -273,7 +273,7 @@ func _ready():
 	graphics_row.add_child(label("Qualité 3D",13))
 	graphics_menu=OptionButton.new()
 	graphics_menu.add_theme_font_size_override("font_size",13)
-	graphics_menu.tooltip_text="Éco : résolution 3D réduite ; Équilibrée : MSAA 2× ; Haute : MSAA 4× et ombres PC ; Ultra : MSAA 8× et ombres PC."
+	graphics_menu.tooltip_text="Éco : résolution 3D réduite ; Équilibrée : MSAA 2× ; Haute : MSAA 4× et ombres PC ; Ultra : MSAA 8×, ombres PC et variantes HD disponibles."
 	quality_device=Quality.platform(false)
 	quality_level=Quality.default_level(quality_device) if quality_device=="phone" else Quality.load_level(quality_device)
 	if quality_device=="phone":
@@ -503,7 +503,7 @@ func update_source_status():
 	if atlas.sex=="male":
 		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
 	else:
-		source_status.text="Modèle féminin schématique. Muscles détaillés V11 à V13 disponibles sur le modèle masculin uniquement."
+		source_status.text="Modèle féminin schématique. Muscles détaillés V11 à V14 disponibles sur le modèle masculin uniquement."
 	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
@@ -627,9 +627,17 @@ func camera_update():
 func set_quality(level: int, persist: bool=false):
 	quality_level=clampi(level,0,1 if quality_device=="phone" else 3)
 	Quality.apply(quality_level,quality_device,viewport,graphics_key,graphics_fill,graphics_env,view)
+	atlas.set_hd_enabled(quality_level==3 and quality_device=="pc")
+	if is_instance_valid(details) and atlas.selected!="":
+		select_part(atlas.selected,false)
 	if persist and Quality.save_level(quality_device,quality_level)!=OK:
 		status.text="Impossible d’enregistrer la qualité."
-	graphics_label.text=Quality.NAMES[quality_level]+" · "+str(Engine.get_frames_per_second())+" FPS"
+	update_graphics_label(float(Engine.get_frames_per_second()))
+
+func update_graphics_label(fps: float):
+	graphics_label.text=Quality.NAMES[quality_level]+" · "+str(roundi(fps))+" FPS"
+	if atlas.hd_enabled:
+		graphics_label.text+=" · "+str(atlas.active_hd_count())+" HD"
 
 func _process(delta: float):
 	if not is_instance_valid(graphics_label): return
@@ -640,7 +648,7 @@ func _process(delta: float):
 	if quality_device=="phone" and DisplayServer.get_name()!="headless":
 		var next=quality_controller.next_phone_level(quality_level,fps)
 		if next!=quality_level: set_quality(next)
-	graphics_label.text=Quality.NAMES[quality_level]+" · "+str(roundi(fps))+" FPS"
+	update_graphics_label(fps)
 
 func change_zoom(factor: float):
 	distance=clampf(distance/maxf(factor,.01),MIN_DISTANCE,MAX_DISTANCE)

@@ -101,6 +101,8 @@ func _ready():
 func set_quality(level: int, persist: bool=false):
 	quality_level=clampi(level,0,2 if quality_device=="quest" else 3)
 	Quality.apply(quality_level,quality_device,get_viewport(),graphics_key,graphics_fill,graphics_env)
+	atlas.set_hd_enabled(quality_level==3 and quality_device=="pcvr")
+	if atlas.selected!="" and not info_pages.is_empty(): show_info(atlas.selected)
 	if persist and Quality.save_level(quality_device,quality_level)!=OK:
 		info.text="Impossible d’enregistrer la qualité."
 	refresh_quality_label()
@@ -108,6 +110,7 @@ func set_quality(level: int, persist: bool=false):
 func refresh_quality_label():
 	if is_instance_valid(quality_label):
 		quality_label.text=Quality.NAMES[quality_level]+"\n"+str(Engine.get_frames_per_second())+" FPS"
+		if atlas.hd_enabled: quality_label.text+=" · "+str(atlas.active_hd_count())+" HD"
 
 func _process(delta: float):
 	report_elapsed+=delta
@@ -360,7 +363,7 @@ func rotate_model(angle: float):
 
 func update_provenance():
 	if atlas.sex=="female":
-		provenance.text="Modèle féminin schématique · muscles V11 à V13 sur homme"
+		provenance.text="Modèle féminin schématique · muscles V11 à V14 sur homme"
 	else:
 		provenance.text=("Sources seules · " if atlas.source_only else "Mode mixte · ")+"BodyParts3D / DBCLS CC BY-SA 2.1 JP"
 

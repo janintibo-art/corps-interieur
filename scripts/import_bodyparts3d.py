@@ -4,12 +4,17 @@ Usage:
 Reads data/bodyparts3d_mapping.json; each input file FMA*.stl is individually
 identified in the pinned BodyParts3D mirror. See models/LICENSE_BODY_PARTS_3D.txt.
 """
-import bpy, sys, json, struct, hashlib, math
+import bpy, bmesh, sys, json, struct, hashlib, math
 from pathlib import Path
 from array import array
 args=sys.argv[sys.argv.index("--")+1:]
-source=Path(args[0]); root=Path(args[1]).resolve(); mapping=json.loads((root/"data/bodyparts3d_mapping.json").read_text())
-destination=root/"models/male";destination.mkdir(parents=True,exist_ok=True)
+source=Path(args[0]); root=Path(args[1]).resolve()
+hd="--hd" in args[2:]
+base_manifest=json.loads((root/"data/bodyparts3d_manifest.json").read_text()) if hd else {}
+hd_plan=json.loads((root/"data/bodyparts3d_hd_plan.json").read_text()) if hd else {}
+mapping={part:base_manifest["parts"][part]["fma"] for part in hd_plan} if hd else json.loads((root/"data/bodyparts3d_mapping.json").read_text())
+destination=root/("models/hd" if hd else "models/male");destination.mkdir(parents=True,exist_ok=True)
+manifest_file=root/("data/bodyparts3d_hd_manifest.json" if hd else "data/bodyparts3d_manifest.json")
 manifest={}
 verified_sources={}
 verified_zones={}
@@ -17,9 +22,8 @@ for receipt in sorted((root/"data").glob("bodyparts3d_v*_sources.json")):
  data=json.loads(receipt.read_text())
  verified_sources.update(data["files"])
  verified_zones.update(data.get("zones",{}))
-if "--only-new" in args[2:]:
- previous=json.loads((root/"data/bodyparts3d_manifest.json").read_text())
- # Preserve validated exports byte-for-byte; never skip a changed mapping.
+if "--only-new" in args[2:] and manifest_file.exists():
+ previous=json.loads(manifest_file.read_text())
  for part,record in previous["parts"].items():
   if mapping.get(part)==record["fma"] and (root/record["asset"]).exists():
    manifest[part]=record
@@ -77,12 +81,15 @@ for part,ids in mapping.items():
  for fma in ids:
   raw=source/(fma+".stl")
   verts,faces,n,sha=read_stl(raw);total_input+=n;hashes[fma]=sha
+  if hd and sha!=base_manifest["parts"][part]["sha256_stl"][fma]: raise ValueError(f"HD source mismatch {part}: {fma}")
   mesh=bpy.data.meshes.new(fma);mesh.from_pydata(verts,[],faces);mesh.validate();mesh.update()
   obj=bpy.data.objects.new(fma,mesh);bpy.context.collection.objects.link(obj)
   # preserve fine shapes, target a practical mesh budget for mobile.
-  if part=="skin": goal=32000
+  if hd: goal=int(hd_plan[part])
+  elif part=="skin": goal=32000
   elif part=="heart": goal=10000
   elif part.startswith(("deltoid_","biceps_","triceps_","pectoralis_","rectus_","quadriceps_","hamstrings_","gastrocnemius_","latissimus_","gluteus_")): goal=3200 if len(ids)>1 else 4200
+  elif verified_zones.get(part) in ("face","jaw"): goal=3000 if verified_zones[part]=="face" else 4000
   elif verified_zones.get(part) in ("back","abdomen","chest","neck"): goal=6000 if verified_zones.get(part) in ("back","abdomen") else 4000
   elif part.startswith("muscle_"): goal=2000 if verified_zones.get(part) in ("hand","foot") else 3000 if len(ids)==1 else 2600
   elif part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
@@ -107,6 +114,13 @@ for part,ids in mapping.items():
  obj=bpy.context.view_layer.objects.active
  obj.name=part
  obj.data.validate(verbose=False, clean_customdata=True)
+ # Remove numerically collapsed triangles after reduction (negligible area in metres).
+ bm=bmesh.new();bm.from_mesh(obj.data)
+ collapsed=[f for f in bm.faces if f.calc_area()<=1e-14]
+ if collapsed:
+  bmesh.ops.delete(bm,geom=collapsed,context="FACES")
+  bm.to_mesh(obj.data)
+ bm.free()
  obj.data.update()
  triangles=sum(len(p.vertices)-2 for p in obj.data.polygons)
  coords=[v.co for v in obj.data.vertices]
@@ -115,10 +129,10 @@ for part,ids in mapping.items():
  out=destination/(part+".glb")
  bpy.ops.export_scene.gltf(filepath=str(out), export_format="GLB", use_selection=True, export_yup=True, export_materials="NONE", export_normals=True)
  actual_triangles,bmin,bmax,glb_sha=glb_summary(out)
- manifest[part]={"fma":ids,"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":f"models/male/{part}.glb"}
+ manifest[part]={"fma":ids,"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":str(out.relative_to(root))}
  triangles=actual_triangles
  print("ATLAS_ASSET",part,triangles,flush=True)
  for mesh in list(bpy.data.meshes):
   if mesh.users==0:bpy.data.meshes.remove(mesh)
-(root/"data/bodyparts3d_manifest.json").write_text(json.dumps({"dataset":"BodyParts3D 3.0 / 20110915 (male adult)","source_repo":"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl","archive_doi":"https://doi.org/10.18908/lsdba.nbdc00837-000","license":"CC BY-SA 2.1 Japan (mirror-derived meshes)","normalization":{"scale_from_mm":SCALE,"y_source_offset_mm":Y_OFFSET,"axes":"X, Z, -Y; uniform scale to schematic body stage"},"parts":manifest},ensure_ascii=False,indent=2)+"\n")
+manifest_file.write_text(json.dumps({"dataset":"BodyParts3D 3.0 / 20110915 (male adult)","source_repo":"https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl","archive_doi":"https://doi.org/10.18908/lsdba.nbdc00837-000","license":"CC BY-SA 2.1 Japan (mirror-derived meshes)","normalization":{"scale_from_mm":SCALE,"y_source_offset_mm":Y_OFFSET,"axes":"X, Z, -Y; uniform scale to schematic body stage"},"parts":manifest,"geometry_tier":"high" if hd else "standard"},ensure_ascii=False,indent=2)+"\n")
 print("ATLAS_EXPORT_OK",len(manifest),sum(x["triangles"] for x in manifest.values()),flush=True)

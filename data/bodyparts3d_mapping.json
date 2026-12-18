@@ -1565,5 +1565,196 @@
   ],
   "muscle_semispinalis_capitis_gauche": [
     "FMA22877"
+  ],
+  "muscle_frontalis_droit": [
+    "FMA46759"
+  ],
+  "muscle_frontalis_gauche": [
+    "FMA46760"
+  ],
+  "muscle_occipitalis_droit": [
+    "FMA46761"
+  ],
+  "muscle_occipitalis_gauche": [
+    "FMA46762"
+  ],
+  "muscle_orbicularis_oculi_droit": [
+    "FMA46782",
+    "FMA46785"
+  ],
+  "muscle_orbicularis_oculi_gauche": [
+    "FMA46783",
+    "FMA46786"
+  ],
+  "muscle_levator_labii_superioris_alaeque_nasi_droit": [
+    "FMA46803"
+  ],
+  "muscle_levator_labii_superioris_alaeque_nasi_gauche": [
+    "FMA46804"
+  ],
+  "muscle_levator_labii_superioris_droit": [
+    "FMA46806"
+  ],
+  "muscle_levator_labii_superioris_gauche": [
+    "FMA46807"
+  ],
+  "muscle_zygomaticus_major_droit": [
+    "FMA46812"
+  ],
+  "muscle_zygomaticus_major_gauche": [
+    "FMA46813"
+  ],
+  "muscle_zygomaticus_minor_droit": [
+    "FMA46814"
+  ],
+  "muscle_zygomaticus_minor_gauche": [
+    "FMA46815"
+  ],
+  "muscle_depressor_labii_inferioris_droit": [
+    "FMA46817"
+  ],
+  "muscle_depressor_labii_inferioris_gauche": [
+    "FMA46818"
+  ],
+  "muscle_levator_anguli_oris_droit": [
+    "FMA46823"
+  ],
+  "muscle_levator_anguli_oris_gauche": [
+    "FMA46824"
+  ],
+  "muscle_mentalis_droit": [
+    "FMA46826"
+  ],
+  "muscle_mentalis_gauche": [
+    "FMA46827"
+  ],
+  "muscle_depressor_anguli_oris_droit": [
+    "FMA46829"
+  ],
+  "muscle_depressor_anguli_oris_gauche": [
+    "FMA46830"
+  ],
+  "muscle_buccinator_droit": [
+    "FMA46835"
+  ],
+  "muscle_buccinator_gauche": [
+    "FMA46836"
+  ],
+  "muscle_risorius_droit": [
+    "FMA46839"
+  ],
+  "muscle_risorius_gauche": [
+    "FMA46840"
+  ],
+  "muscle_nasalis_droit": [
+    "FMA55606"
+  ],
+  "muscle_nasalis_gauche": [
+    "FMA55607"
+  ],
+  "muscle_masseter_droit": [
+    "FMA49001",
+    "FMA49004"
+  ],
+  "muscle_masseter_gauche": [
+    "FMA49002",
+    "FMA49005"
+  ],
+  "muscle_temporalis_droit": [
+    "FMA49007"
+  ],
+  "muscle_temporalis_gauche": [
+    "FMA49008"
+  ],
+  "muscle_medial_pterygoid_droit": [
+    "FMA49012"
+  ],
+  "muscle_medial_pterygoid_gauche": [
+    "FMA49013"
+  ],
+  "muscle_lateral_pterygoid_droit": [
+    "FMA49022",
+    "FMA49024"
+  ],
+  "muscle_lateral_pterygoid_gauche": [
+    "FMA49023",
+    "FMA49025"
+  ],
+  "muscle_scalenus_posterior_droit": [
+    "FMA13388"
+  ],
+  "muscle_scalenus_posterior_gauche": [
+    "FMA13389"
+  ],
+  "muscle_scalenus_medius_droit": [
+    "FMA13390"
+  ],
+  "muscle_scalenus_medius_gauche": [
+    "FMA13391"
+  ],
+  "muscle_scalenus_anterior_droit": [
+    "FMA13392"
+  ],
+  "muscle_scalenus_anterior_gauche": [
+    "FMA13393"
+  ],
+  "muscle_platysma_droit": [
+    "FMA45739"
+  ],
+  "muscle_platysma_gauche": [
+    "FMA45740"
+  ],
+  "muscle_sternohyoid_droit": [
+    "FMA13346"
+  ],
+  "muscle_sternohyoid_gauche": [
+    "FMA13347"
+  ],
+  "muscle_omohyoid_droit": [
+    "FMA13348"
+  ],
+  "muscle_omohyoid_gauche": [
+    "FMA13349"
+  ],
+  "muscle_sternothyroid_droit": [
+    "FMA13350"
+  ],
+  "muscle_sternothyroid_gauche": [
+    "FMA13351"
+  ],
+  "muscle_thyrohyoid_droit": [
+    "FMA13352"
+  ],
+  "muscle_thyrohyoid_gauche": [
+    "FMA13353"
+  ],
+  "muscle_digastric_droit": [
+    "FMA46304",
+    "FMA46306"
+  ],
+  "muscle_digastric_gauche": [
+    "FMA46305",
+    "FMA46307"
+  ],
+  "muscle_mylohyoid_droit": [
+    "FMA46321"
+  ],
+  "muscle_mylohyoid_gauche": [
+    "FMA46322"
+  ],
+  "muscle_geniohyoid_droit": [
+    "FMA46326"
+  ],
+  "muscle_geniohyoid_gauche": [
+    "FMA46327"
+  ],
+  "muscle_stylohyoid_droit": [
+    "FMA45826"
+  ],
+  "muscle_stylohyoid_gauche": [
+    "FMA45827"
+  ],
+  "muscle_orbicularis_oris": [
+    "FMA46841"
   ]
 }

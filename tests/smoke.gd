@@ -18,7 +18,9 @@ func run_test():
 	await process_frame
 	await physics_frame
 	var atlas = flat.atlas
-	check(atlas.catalog.size()==516,"516 entrées")
+	flat.quality_device="pc"
+	flat.set_quality(2)
+	check(atlas.catalog.size()==577,"577 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -30,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==498 and atlas.source_parts.size()==498,"498 structures importées")
+	check(atlas.source_manifest.size()==559 and atlas.source_parts.size()==559,"559 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -158,7 +160,7 @@ func run_test():
 	var muscle_count=0
 	for p in atlas.catalog:
 		if p.system=="muscles" and atlas.is_source(p.id): muscle_count+=1
-	check(muscle_count==226,"226 muscles et groupes musculaires sourcés")
+	check(muscle_count==287,"287 muscles et groupes musculaires sourcés")
 	for muscle in ["deltoid","biceps","triceps","pectoralis","rectus","quadriceps","hamstrings","gastrocnemius","latissimus","gluteus"]:
 		check(atlas.center_of(muscle+"_droit").x<0.0 and atlas.center_of(muscle+"_gauche").x>0.0,"latéralité musculaire "+muscle)
 	check(atlas.is_source("scapula_gauche") and atlas.is_source("skin") and atlas.is_source("heart"),"peau, scapula gauche et paroi cardiaque")
@@ -171,7 +173,7 @@ func run_test():
 	flat.on_detail_link("atlas:radius_droit")
 	check(atlas.isolated=="radius_droit" and atlas.groups.radius_droit.visible,"lien muscle-os")
 	flat.choose_region("muscles_trunk")
-	check(flat.rows.size()==46 and atlas.groups.pectoralis_gauche.visible and atlas.groups.rectus_droit.visible and not atlas.groups.biceps_droit.visible,"étude musculaire tronc")
+	check(flat.rows.size()==70 and atlas.groups.pectoralis_gauche.visible and atlas.groups.rectus_droit.visible and not atlas.groups.biceps_droit.visible,"étude musculaire tronc")
 	flat.choose_region("muscles_lower")
 	check(flat.rows.size()==100 and atlas.groups.gluteus_gauche.visible and atlas.groups.gastrocnemius_droit.visible and not atlas.groups.pectoralis_droit.visible,"étude musculaire membres inférieurs")
 	var muscle_bank: Array=flat.study.question_bank(atlas,"",atlas.region_filter)
@@ -183,7 +185,10 @@ func run_test():
 	for p in atlas.catalog:
 		if p.get("source_required",false):
 			var center: Vector3=atlas.center_of(p.id)
-			check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
+			if p.id.ends_with("_droit") or p.id.ends_with("_gauche"):
+				check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
+			else:
+				check(absf(center.x)<.015,"structure médiane "+p.id)
 	flat.choose_region("muscles_shoulder")
 	check(flat.rows.size()==12 and atlas.groups.muscle_subscapularis_droit.visible and not atlas.groups.muscle_pronator_teres_droit.visible,"région coiffe des rotateurs")
 	flat.select_part("muscle_supraspinatus_droit",true)
@@ -245,7 +250,7 @@ func run_test():
 	check(foot_picked,"sélection précise de l'abducteur de l'hallux")
 	flat.choose_region("")
 	# V13: axial muscle regions and true graphic/zoom controls.
-	for pair in [["muscles_back",14,"muscle_multifidus_droit"],["muscles_chest",8,"muscle_pectoralis_minor_droit"],["muscles_abdomen",10,"muscle_transversus_abdominis_gauche"],["muscles_neck",14,"muscle_longus_colli_gauche"]]:
+	for pair in [["muscles_back",14,"muscle_multifidus_droit"],["muscles_chest",8,"muscle_pectoralis_minor_droit"],["muscles_abdomen",10,"muscle_transversus_abdominis_gauche"],["muscles_neck",38,"muscle_longus_colli_gauche"]]:
 		flat.choose_region(pair[0])
 		check(flat.rows.size()==pair[1] and atlas.groups[pair[2]].visible and not atlas.groups.muscle_soleus_droit.visible,"V13 région "+pair[0])
 	flat.select_part("muscle_longus_colli_gauche",true)
@@ -300,6 +305,50 @@ func run_test():
 	flat.quality_device="pc"
 	flat.set_quality(2)
 	flat.choose_region("")
+	# V14: head/neck regions and true HD asset selection, fallback and collisions.
+	for pair in [["muscles_head",37,"muscle_masseter_droit"],["muscles_face",29,"muscle_orbicularis_oris"],["muscles_jaw",8,"muscle_temporalis_gauche"],["muscles_neck",38,"muscle_scalenus_medius_droit"]]:
+		flat.choose_region(pair[0])
+		var target=pair[2]
+		check(flat.rows.size()==pair[1] and atlas.groups[target].visible and not atlas.groups.muscle_soleus_droit.visible,"V14 région "+pair[0])
+	flat.choose_region("muscles_face")
+	check(atlas.source_manifest.muscle_orbicularis_oculi_droit.fma.size()==2 and atlas.source_manifest.muscle_orbicularis_oris.fma.size()==1,"groupes orbiculaires sourcés")
+	flat.select_part("muscle_zygomaticus_major_droit",true)
+	check(flat.details.text.contains("atlas:zygomatic_droit"),"fiche du sourire et lien osseux")
+	check(atlas.hd_manifest.size()==22 and atlas.hd_nodes.is_empty(),"variantes connues, non chargées en Haute")
+	flat.set_quality(3)
+	check(atlas.hd_enabled and atlas.hd_nodes.size()==2 and atlas.hd_nodes.has("muscle_orbicularis_oculi_droit") and not atlas.hd_nodes.has("skin"),"Ultra charge seulement variantes visibles")
+	check(atlas.groups.muscle_zygomaticus_major_droit.visible and atlas.standard_nodes.muscle_zygomaticus_major_droit.visible and not atlas.hd_nodes.has("muscle_zygomaticus_major_droit"),"Ultra conserve maillage standard si pas de variante")
+	flat.choose_region("muscles_jaw")
+	check(atlas.hd_nodes.size()==4 and not atlas.hd_nodes.has("muscle_orbicularis_oculi_droit"),"changement région décharge HD précédente")
+	flat.select_part("muscle_masseter_droit",true)
+	atlas.isolate()
+	check(atlas.hd_nodes.size()==1 and atlas.hd_nodes.has("muscle_masseter_droit") and not atlas.standard_nodes.muscle_masseter_droit.visible,"isolation HD et standard masqué")
+	check(atlas.source_description("muscle_masseter_droit").contains("HD actif") and atlas.hd_manifest.muscle_masseter_droit.triangles>atlas.source_manifest.muscle_masseter_droit.triangles,"fiche informe du niveau géométrique")
+	var hd_id="muscle_masseter_droit"
+	var standard_colliders=atlas.standard_nodes[hd_id].find_children("*","StaticBody3D",true,false)
+	var hd_colliders=atlas.hd_nodes[hd_id].find_children("*","StaticBody3D",true,false)
+	check(not standard_colliders.is_empty() and not hd_colliders.is_empty() and standard_colliders.all(func(body): return body.collision_layer==0) and hd_colliders.all(func(body): return body.collision_layer==1),"seules les collisions HD sont actives")
+	var hd_bounds: AABB=atlas.bounds_of(hd_id)
+	check(hd_bounds.position.distance_to(atlas.vec(atlas.hd_manifest[hd_id].bounds_min))<.002 and hd_bounds.end.distance_to(atlas.vec(atlas.hd_manifest[hd_id].bounds_max))<.002,"limites exactes HD")
+	await physics_frame
+	await physics_frame
+	var hd_picked=false
+	for i in range(1,9):
+		for j in range(1,9):
+			var point=Vector3(hd_bounds.position.x+hd_bounds.size.x*i/9.0,hd_bounds.position.y+hd_bounds.size.y*j/9.0,1.0)
+			if atlas.pick(point,point-Vector3(0,0,2))==hd_id: hd_picked=true
+	check(hd_picked,"collision et sélection du vrai maillage HD")
+	flat.set_slice_mode(1)
+	check(atlas.hd_nodes.has(hd_id) and atlas.slice_mode==1,"coupe conservée en HD")
+	var hd_meshes=atlas.hd_nodes[hd_id].find_children("*","MeshInstance3D",true,false)
+	check(not hd_meshes.is_empty() and hd_meshes.all(func(mesh): return mesh.material_override is ShaderMaterial),"shader de coupe sur les véritables maillages HD")
+	flat.set_quality(2)
+	check(not atlas.hd_enabled and atlas.hd_nodes.is_empty() and atlas.standard_nodes[hd_id].visible and atlas.selected==hd_id and atlas.isolated==hd_id and atlas.slice_mode==1,"retour standard sans perte sélection/isolation/coupe")
+	check(atlas.bounds_of(hd_id).position.distance_to(atlas.vec(atlas.source_manifest[hd_id].bounds_min))<.002,"limites standard restaurées")
+	check(standard_colliders.all(func(body): return body.collision_layer==1),"collisions standard restaurées")
+	flat.set_slice_mode(0)
+	flat.choose_region("")
+	flat.reset_view()
 	# V9: clipping plane in anatomical coordinates, selection and reversible materials.
 	flat.preset(["skeleton"])
 	flat.select_part("femur_droit",true)
@@ -389,7 +438,9 @@ func run_test():
 	check(atlas.slice_mode==1 and is_equal_approx(atlas.slice_fraction,.35) and atlas.slice_reverse and flat.slice_bar.visible,"coupe restaurée après le quiz")
 	flat.set_slice_mode(0)
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(flat.study_path))
+	flat.set_quality(3)
 	flat.switch_sex("female")
+	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and atlas.source_parts.is_empty() and not atlas.source_only,"modèle féminin sans mélange masculin")
 	check(not atlas.groups.has("muscle_abductor_hallucis_droit") and not atlas.region_available("muscles_foot_droit"),"muscles fins du pied féminin indisponibles")
@@ -410,7 +461,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==516 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==577 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -506,6 +557,13 @@ func run_test():
 	vr.quality_device="pcvr"
 	vr.set_quality(3)
 	check(vr.get_viewport().msaa_3d==Viewport.MSAA_8X and vr.graphics_key.shadow_enabled,"profil Ultra PCVR")
+	for region in ["muscles_head","muscles_face","muscles_jaw"]:
+		vr.command("region")
+		check(vr.atlas.region_filter==region,"VR région "+region)
+	check(vr.atlas.hd_enabled and vr.atlas.hd_nodes.size()==4,"Ultra PCVR utilise modèles HD visibles")
+	vr.quality_device="quest"
+	vr.set_quality(2)
+	check(not vr.atlas.hd_enabled and vr.atlas.hd_nodes.is_empty(),"Quest conserve les modèles standard")
 	vr.command("reset")
 	vr.command("sex")
 	check(vr.atlas.groups.has("uterus"),"commande VR sexe")

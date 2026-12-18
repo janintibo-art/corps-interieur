@@ -1,13 +1,21 @@
-# Corps Intérieur — V13
+# Corps Intérieur — V14
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V13 est une étape vers un atlas pédagogique complet. Le catalogue contient 516 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 449 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V14 est une étape vers un atlas pédagogique complet. Le catalogue contient 577 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 510 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Cette version intègre **498 maillages indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 1 469 849 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 299 maillages non osseux incluent la peau, 226 muscles ou groupes musculaires, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Cette version intègre **559 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 1 702 975 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 360 maillages non osseux incluent la peau, 287 muscles ou groupes musculaires, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
-La mise à jour V13 est incrémentale : appliquer au dépôt V12 (ne pas remplacer le projet entier par cette archive).
+La mise à jour V14 est incrémentale : appliquer au dépôt V13 (ne pas remplacer le projet entier par cette archive).
+
+## Nouveautés V14 — Visage, cou et anatomie haute définition
+- 61 nouveaux maillages standard du modèle masculin (69 STL contrôlés) : expression du visage (29), mastication (8), muscles du cou (24). L'orbiculaire de la bouche est une structure unique ; les muscles droit et gauche sont distincts quand la source les distingue.
+- Trois régions supplémentaires : tête musculaire entière (37 entrées), expression du visage et mastication. La région du cou compte maintenant 38 entrées, la région générale du tronc 70 (incluant le cou).
+- Première bibliothèque de 22 variantes HD, retransformées à partir des mêmes STL originaux et non par subdivision des modèles réduits : peau, paroi cardiaque, scapulas, une sélection de muscles du dos, du cou, des jambes et des pieds, masséters, temporaux et orbiculaires des yeux. Le total de triangles de ces 22 variantes est 529 608, contre 152593 pour leurs équivalents standard.
+- Ultra Windows / PCVR active uniquement les variantes visibles et disponibles. Les variantes masquées sont retirées de la scène, le maillage standard reste disponible. Sélection, collision, plans de coupe et cadrage utilisent la géométrie active. Les structures sans variante HD conservent leur maillage standard.
+- Les APK Android et Quest excluent complètement les 22 géométries HD, et conservent les 559 maillages standard. Les quatre archives de ressources Godot ont été testées localement ; les binaires installables et le matériel restent à tester.
+- Le guide `docs/QUALITE_V14.md` explique comment comparer les profils. HD ne signifie pas précision médicale ni exhaustivité.
 
 ## Nouveautés V13 — Zoom, qualité graphique et muscles axiaux
 - 40 nouveaux maillages du modèle masculin (48 STL contrôlés). Quatre régions : dos (14 entrées), thorax musculaire (8), abdomen (10), cou (14). Les six groupes du tronc V10 sont conservés. Les 458 maillages V12 restent inchangés.
@@ -15,7 +23,7 @@ La mise à jour V13 est incrémentale : appliquer au dépôt V12 (ne pas remplac
 - PC : profils Éco, Équilibrée, Haute, Ultra. Ils modifient la résolution du viewport en Éco, l'anticrénelage MSAA, les ombres, l'éclairage ; les maillages sont identiques. Les préférences sont sauvegardées séparément.
 - Téléphone : sélection automatique entre Éco et Équilibrée selon des échantillons de FPS, cible de 60 images/s ; aucune ombre dynamique. Les seuils restent à calibrer sur appareils.
 - VR : zoom progressif, retour au cadrage, rotation autour du point étudié. Le joueur et sa caméra ne sont pas déplacés. Profil graphique indépendant PCVR / Quest ; Quest limité à 4× MSAA et sans ombres dynamiques. FPS indicatifs à l'écran et en VR. Les affichages réels et la fluidité doivent être contrôlés sur matériel.
-- Consulter `docs/QUALITE_V13.md` pour la procédure de test comparative. Les réglages graphiques améliorent le rendu mais ne recréent pas la précision anatomique perdue lors de la réduction des modèles.
+- Consulter `docs/QUALITE_V13.md` pour la procédure de test comparative. En V13, les réglages graphiques modifiaient seulement le rendu. V14 introduit les premières variantes HD.
 
 ## Nouveautés V12 — Bassin, jambes et pieds
 - 92 nouveaux muscles ou groupes musculaires sur le modèle masculin : 22 pour le bassin et les hanches, 12 pour les cuisses, 24 pour les jambes, 34 pour les pieds. Avec les huit groupes déjà présents, la région générale des membres inférieurs contient 100 entrées musculaires.
@@ -57,7 +65,7 @@ La mise à jour V13 est incrémentale : appliquer au dépôt V12 (ne pas remplac
 - Homme / Femme, rotation libre, vues face/dos/profil, zoom, peau/muscles/organes/squelette.
 - Activation indépendante de 11 systèmes, sélection de structures via clic/toucher ou catalogue. Raccourcis régionaux : tête, thorax et rachis, chaque main et chaque pied, organes de la tête et du cou, thorax, abdomen et bassin. Cadrage sur la région et filtrage du catalogue correspondant.
 - Deux régions détaillées (« Cœur · détails » et « Encéphale · détails ») donnent accès aux sous-structures et aux repères voisins en masquant les enveloppes générales. Les sous-structures V7 restent masquées dans la vue d'ensemble sauf si sélectionnées ; elles restent accessibles depuis le catalogue. Le filtre source retire les formes schématiques.
-- 405 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
+- 477 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
 - Recherche par nom, région ou identifiant FMA (accents facultatifs), filtre par système et filtre « Maillages anatomiques seuls ».
 - Fiche liée au modèle : localisation, fonction, structure, détail le cas échéant, lien bibliographique.
 - Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur les limites du maillage importé.
@@ -91,11 +99,12 @@ Résultat attendu : TESTS_OK. Ce test n'établit pas le fonctionnement sur le ma
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 498 maillages GLB sous licence CC BY-SA 2.1 JP.
-- data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json : identifiants FMA, provenance, empreintes et limites.
-- scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py et scripts/validate_v13_assets.py : contrôle du contenu des GLB V10 à V13 et de leur SHA-256.
+- models/male/ : 559 maillages GLB standard sous licence CC BY-SA 2.1 JP.
+- models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
+- data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
+- scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.
 - scripts/import_bodyparts3d.py : conversion reproductible des STL sources.
-- docs/ : guide, feuille de route, sources et tests V13.
+- docs/ : guide, feuille de route, sources et tests V14.
 
 ## Avertissement de qualité
-Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V13 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.
+Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V14 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.

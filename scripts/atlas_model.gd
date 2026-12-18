@@ -6,7 +6,7 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -20,6 +20,13 @@ var materials: Dictionary = {}
 var schematic_materials: Dictionary = {}
 var source_manifest: Dictionary = {}
 var source_parts: Dictionary = {}
+# HD scenes are instantiated only while their anatomical part is visible.
+# The standard mesh and collision remain available for immediate fallback.
+var hd_manifest: Dictionary = {}
+var hd_enabled := false
+var hd_nodes: Dictionary = {}
+var standard_nodes: Dictionary = {}
+var standard_bounds: Dictionary = {}
 var real_bounds: Dictionary = {}
 var source_only: bool = false
 var selected_mat: StandardMaterial3D
@@ -58,6 +65,9 @@ func _ready():
 	var imported_manifest = JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_manifest.json"))
 	if imported_manifest is Dictionary:
 		source_manifest = imported_manifest.get("parts",{})
+	var hd_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_hd_manifest.json"))
+	if hd_data is Dictionary:
+		hd_manifest=hd_data.get("parts",{})
 	var data = JSON.parse_string(FileAccess.get_file_as_string("res://data/catalog.json"))
 	if data is Array:
 		catalog = data
@@ -75,6 +85,9 @@ func rebuild():
 	groups.clear()
 	source_parts.clear()
 	real_bounds.clear()
+	standard_nodes.clear()
+	standard_bounds.clear()
+	hd_nodes.clear()
 	for p in catalog:
 		if p.sex != "both" and p.sex != sex:
 			continue
@@ -99,6 +112,8 @@ func rebuild():
 				imported = real_bounds.has(p.id)
 				if imported and sex=="male" and source_manifest.has(p.id):
 					source_parts[p.id]=source_manifest[p.id]
+					standard_nodes[p.id]=mesh_scene
+					standard_bounds[p.id]=real_bounds[p.id]
 				if not imported:
 					group.remove_child(mesh_scene)
 					mesh_scene.queue_free()
@@ -158,7 +173,10 @@ func source_description(id: String) -> String:
 	if is_source(id):
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
 		var note: String = index[id].get("mesh_notes","")
-		return "BodyParts3D 3.0 • "+fma+" • maillage adapté et réduit"+("\n"+note if note!="" else "")+suffix
+		var tier="maillage HD actif ("+str(hd_manifest[id].triangles)+" triangles)" if hd_nodes.has(id) else "maillage adapté et réduit"
+		if not hd_nodes.has(id) and hd_manifest.has(id) and not OS.has_feature("mobile"):
+			tier+=" · HD disponible en Ultra"
+		return "BodyParts3D 3.0 • "+fma+" • "+tier+("\n"+note if note!="" else "")+suffix
 	var note: String = index[id].get("mesh_notes","") if index.has(id) else ""
 	return "Représentation schématique : maillage anatomique à intégrer."+("\n"+note if note!="" else "")+suffix
 
@@ -233,8 +251,8 @@ func matches_region(id: String, key: String) -> bool:
 	if key.begins_with("muscles_"):
 		if p.system!="muscles": return false
 		var group_key: String=key.substr(8)
-		if group_key in ["upper","trunk","lower"]: return p.get("muscle_region","")==group_key
-		if group_key in ["shoulder","arm","hip","back","chest","abdomen","neck"]: return p.get("muscle_zone","")==group_key
+		if group_key in ["upper","trunk","lower","head"]: return p.get("muscle_region","")==group_key
+		if group_key in ["shoulder","arm","hip","back","chest","abdomen","neck","face","jaw"]: return p.get("muscle_zone","")==group_key
 		var zone: String=group_key.get_slice("_",0)
 		if zone not in ["forearm","hand","thigh","leg","foot"]: return false
 		var side_key: String="droit" if group_key.ends_with("_droit") else "gauche"
@@ -295,8 +313,59 @@ func refresh():
 		g.visible = show_it
 		var part_mat = materials[material_key(p)] if is_source(id) else schematic_materials[material_key(p)]
 		var final_material: StandardMaterial3D = selected_mat if selected == id else part_mat
-		update_child(g, show_it, cut_material(final_material) if slice_mode!=0 else final_material)
+		var render_mat: Material = cut_material(final_material) if slice_mode!=0 else final_material
+		if standard_nodes.has(id):
+			switch_hd_for_part(id,show_it,render_mat)
+		else:
+			update_child(g,show_it,render_mat)
 	if slice_mode!=0: recalculate_slice()
+
+func set_hd_enabled(value: bool):
+	value=value and not OS.has_feature("mobile")
+	if hd_enabled==value: return
+	hd_enabled=value
+	refresh()
+
+func active_hd_count() -> int:
+	return hd_nodes.size()
+
+func switch_hd_for_part(id: String, active: bool, mat: Material):
+	var standard: Node3D=standard_nodes[id]
+	var group: Node3D=groups[id]
+	var requested: bool=hd_enabled and active and sex=="male" and hd_manifest.has(id)
+	if not requested and hd_nodes.has(id):
+		var old: Node3D=hd_nodes[id]
+		update_child(old,false,mat)
+		group.remove_child(old)
+		old.queue_free()
+		hd_nodes.erase(id)
+		real_bounds[id]=standard_bounds[id]
+	if requested and not hd_nodes.has(id):
+		var path: String="res://"+str(hd_manifest[id].asset)
+		# Missing/invalid variants never remove the normal anatomical structure.
+		if ResourceLoader.exists(path,"PackedScene"):
+			var packed=ResourceLoader.load(path,"PackedScene",ResourceLoader.CACHE_MODE_IGNORE)
+			if packed is PackedScene:
+				var scene=packed.instantiate()
+				if scene is Node3D:
+					group.add_child(scene)
+					real_bounds.erase(id)
+					register_imported(scene,index[id],group)
+					if real_bounds.has(id):
+						hd_nodes[id]=scene
+					else:
+						group.remove_child(scene)
+						scene.queue_free()
+						real_bounds[id]=standard_bounds[id]
+				else:
+					scene.free()
+	var use_hd=hd_nodes.has(id)
+	standard.visible=not use_hd
+	update_child(standard,active and not use_hd,mat)
+	if use_hd:
+		var variant: Node3D=hd_nodes[id]
+		variant.visible=active
+		update_child(variant,active,mat)
 
 func cut_material(base: StandardMaterial3D) -> ShaderMaterial:
 	var key: int=base.get_instance_id()

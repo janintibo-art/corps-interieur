@@ -52,3 +52,9 @@ Principales sources de faits et pistes de lecture :
 - TeachMeAnatomy : https://teachmeanatomy.info/back/muscles/intrinsic/ et https://teachmeanatomy.info/neck/muscles/prevertebral/. Descriptions françaises introductives originales, non validées médicalement.
 - 48 STL du miroir BodyParts3D 3.0 épinglé, vérifiés par taille, SHA Git et SHA-256 ; journal `data/bodyparts3d_v13_sources.json`.
 - API graphiques Godot 4.4 : https://docs.godotengine.org/en/4.4/classes/class_viewport.html et https://docs.godotengine.org/en/4.4/classes/class_openxrinterface.html.
+
+## V14 — tête, cou et variantes HD
+- OpenStax Anatomy and Physiology 2e, chapitre 11.3 : https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back
+- TeachMeAnatomy, muscles d'expression faciale : https://teachmeanatomy.info/head/muscles/facial-expression/ ; cou : https://teachmeanatomy.info/neck/muscles/scalene/ , https://teachmeanatomy.info/neck/muscles/infrahyoid/ et https://teachmeanatomy.info/neck/muscles/suprahyoid-muscles/
+- 69 STL sources du miroir BodyParts3D 3.0 épinglé, vérifiés par taille, SHA Git et SHA-256 ; journal `data/bodyparts3d_v14_sources.json`. Les variantes HD utilisent exactement les mêmes empreintes de STL que les maillages standard : `data/bodyparts3d_hd_manifest.json`; objectifs de réduction par composant dans `data/bodyparts3d_hd_plan.json`.
+- Textes français introductifs originaux, non validés médicalement. Aucune figure des références textuelles n'est reproduite.

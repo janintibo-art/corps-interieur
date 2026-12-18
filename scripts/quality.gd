@@ -1,6 +1,6 @@
 extends RefCounted
 ## Render presets, independent for desktop, phone, PCVR and Quest.
-## Geometry is identical across profiles. No unsupported renderer-specific effects.
+## Atlas loads available HD variants on desktop Ultra; other profiles use standard meshes.
 const NAMES = ["Éco","Équilibrée","Haute","Ultra"]
 const MSAA = [Viewport.MSAA_DISABLED,Viewport.MSAA_2X,Viewport.MSAA_4X,Viewport.MSAA_8X]
 const PATH = "user://graphics_v13.cfg"

@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V14
+559 maillages anatomiques standard (199 os, 360 autres structures), 577 fiches (510 enrichies), 477 fiches liées. 287 muscles ou groupes. +61 structures du visage, de la mastication et du cou ; 3 régions supplémentaires. 22 variantes HD indépendantes pour PC/PCVR Ultra, chargées à la demande, absentes des archives de ressources Android/Quest. Prochaine étape : compléter les muscles sous-occipitaux, les intercostaux et les petites structures, puis élargir les couvertures HD et féminine. Mesures matérielles indispensables.
+
 ## État en V13
 498 maillages (199 os, 299 autres structures), 516 fiches (449 enrichies), 405 fiches avec liens. 226 muscles ou groupes. 40 nouveaux maillages du dos, thorax, abdomen et cou, quatre régions supplémentaires. Zoom continu écran et VR, profils graphiques indépendants, adaptation automatique sur téléphone. Préparer les mesures Quest 3, PCVR et Android réels. Les tissus du visage, plusieurs muscles profonds et intercostaux, les maillages féminins et la validation médicale restent à réaliser.
 
