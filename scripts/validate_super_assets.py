@@ -33,8 +33,33 @@ def check(job):
   agree+=(v[1]*u[2]-v[2]*u[1])*n[0]+(v[2]*u[0]-v[0]*u[2])*n[1]+(v[0]*u[1]-v[1]*u[0])*n[2]>0;total+=1
  assert agree>.9*total,(part,"faces",agree,total)
  return triangles
+def check_female(job):
+ part,rec,male,ref=job
+ raw=(ROOT/rec["asset"]).read_bytes();faces=(ROOT/rec["faces"]).read_bytes()
+ assert raw[:4]==b"CHF1" and hashlib.sha256(raw).hexdigest()==rec["sha256_chf"],part
+ # Vertex order is shared with the male file: rebuild both or neither.
+ assert rec["faces"]==male["asset"] and rec["faces_sha256"]==hashlib.sha256(faces).hexdigest(),(part,"build_super_female.py à relancer")
+ vertices=struct.unpack_from("<I",raw,4)[0]
+ assert vertices==rec["vertices"]==male["vertices"] and rec["triangles"]==male["triangles"],part
+ at=8;blobs=[]
+ for _ in range(2):
+  size,packed=struct.unpack_from("<II",raw,at);at+=8
+  data=zlib.decompress(raw[at:at+packed]);at+=packed
+  assert len(data)==size==8+vertices*12 and struct.unpack_from("<II",data)==(36,vertices),part
+  values=array("f");values.frombytes(data[8:]);blobs.append(values)
+ assert at==len(raw),part
+ co,no=blobs
+ for k in range(3): assert max(abs(min(co[k::3])-ref["bounds_min"][k]),abs(max(co[k::3])-ref["bounds_max"][k]))<.004,(part,"position")
+ # A few vertices belong to no drawn face and have no normal (0.02 % of the male ones).
+ sample=[.9<sum(x*x for x in no[i:i+3])<1.1 for i in range(0,len(no),3*max(1,vertices//400))]
+ assert sum(sample)>=.97*len(sample),(part,"normals")
+ return rec["triangles"]
 if __name__=="__main__":
  H,M=load("bodyparts3d_super_manifest.json"),load("bodyparts3d_manifest.json")
  assert set(H)<=set(M)
  with ProcessPoolExecutor() as pool: counts=list(pool.map(check,[(k,H[k],M[k]) for k in H],chunksize=8))
  print("SUPER_OK",len(counts),sum(counts))
+ F,R=load("female_super_manifest.json"),load("female_manifest.json")
+ assert set(F)=={k for k,r in R.items() if r["origin"]=="adapted"}
+ with ProcessPoolExecutor() as pool: counts=list(pool.map(check_female,[(k,F[k],H[k],R[k]) for k in F],chunksize=8))
+ print("SUPER_FEMALE_OK",len(counts),sum(counts))

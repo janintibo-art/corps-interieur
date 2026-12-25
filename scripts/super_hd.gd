@@ -4,7 +4,7 @@ extends Node
 ## The standard mesh stays in the scene, undrawn: it still answers clicks and bounds.
 const SOLID = preload("res://shaders/super_solid.gdshader")
 const CUT = preload("res://shaders/super_cut.gdshader")
-const MANIFEST = "res://data/bodyparts3d_super_manifest.json"
+const MANIFESTS = {"male":"res://data/bodyparts3d_super_manifest.json","female":"res://data/female_super_manifest.json"}
 const MAX_TASKS = 6
 # rough, specular, moisture, softness (light passing through), grain size, grain depth, mottling
 const TISSUES = {
@@ -15,7 +15,7 @@ const TISSUES = {
 	"nervous":[.45,.5,.35,.22,.0016,.08,.06],
 	"organ":[.38,.5,.45,.20,.0017,.12,.10]}
 var atlas: Node3D
-var manifest: Dictionary = {}
+var manifests: Dictionary = {"male":{},"female":{}}
 var active := false
 var meshes: Dictionary = {}
 var tasks: Dictionary = {}
@@ -29,9 +29,17 @@ static func available() -> bool:
 
 func _ready():
 	set_process(false)
-	if FileAccess.file_exists(MANIFEST):
-		var data=JSON.parse_string(FileAccess.get_file_as_string(MANIFEST))
-		if data is Dictionary: manifest=data.get("parts",{})
+	for sex in MANIFESTS:
+		if not FileAccess.file_exists(MANIFESTS[sex]): continue
+		var data=JSON.parse_string(FileAccess.get_file_as_string(MANIFESTS[sex]))
+		if data is Dictionary: manifests[sex]=data.get("parts",{})
+
+func manifest() -> Dictionary:
+	return manifests[atlas.sex]
+
+# Loaded meshes are kept for both bodies: their keys carry the sex.
+func key_of(id: String) -> String:
+	return atlas.sex+"/"+id
 
 func _exit_tree():
 	for task in tasks.values(): WorkerThreadPool.wait_for_task_completion(task.job)
@@ -60,16 +68,17 @@ func detailed(id: String) -> bool:
 	return active and nodes.has(id)
 
 func sync_part(id: String, visible: bool, material: Material):
-	if not manifest.has(id) or atlas.sex!="male": return
+	if not manifest().has(id): return
+	var key: String=key_of(id)
 	if nodes.has(id): nodes[id].material_override=material
-	elif visible and meshes.has(id): show_part(id,material)
-	elif visible and not tasks.has(id) and not waiting.has(id) and not broken.has(id):
+	elif visible and meshes.has(key): show_part(id,material)
+	elif visible and not tasks.has(key) and not waiting.has(id) and not broken.has(key):
 		waiting.append(id)
 		set_process(true)
 
 func show_part(id: String, material: Material):
 	var node := MeshInstance3D.new()
-	node.mesh=meshes[id]
+	node.mesh=meshes[key_of(id)]
 	node.material_override=material
 	atlas.groups[id].add_child(node)
 	draw_layers(atlas.standard_nodes[id],0)
@@ -80,40 +89,49 @@ func pending() -> int:
 
 func _process(_delta):
 	var changed := false
-	for id in tasks.keys():
-		var task: Dictionary=tasks[id]
+	for key in tasks.keys():
+		var task: Dictionary=tasks[key]
 		if not WorkerThreadPool.is_task_completed(task.job): continue
 		WorkerThreadPool.wait_for_task_completion(task.job)
-		tasks.erase(id)
+		tasks.erase(key)
 		if task.box.is_empty():
-			broken[id]=true
-			push_warning("Maillage Super HD illisible : "+id)
+			broken[key]=true
+			push_warning("Maillage Super HD illisible : "+key)
 		else:
-			meshes[id]=task.box[0]
+			meshes[key]=task.box[0]
 			changed=true
 	while tasks.size()<MAX_TASKS and not waiting.is_empty():
 		var id: String=waiting.pop_front()
-		if meshes.has(id) or not atlas.groups.has(id) or not atlas.groups[id].visible: continue
+		if meshes.has(key_of(id)) or not atlas.groups.has(id) or not atlas.groups[id].visible: continue
 		var box: Array=[]
-		var path: String="res://"+str(manifest[id].asset)
-		tasks[id]={"box":box,"job":WorkerThreadPool.add_task(func():
-			var mesh: ArrayMesh=read_mesh(path)
+		var record: Dictionary=manifest()[id]
+		var shape: String="res://"+str(record.asset)
+		var faces: String="res://"+str(record.get("faces",record.asset))
+		tasks[key_of(id)]={"box":box,"job":WorkerThreadPool.add_task(func():
+			var mesh: ArrayMesh=read_mesh(faces,shape)
 			if mesh: box.append(mesh))}
 	if changed and active: atlas.refresh()
 	if pending()==0: set_process(false)
 
 # CHD1: vertex and triangle counts, then positions, normals and indices, each one a
 # deflated Godot variant (packed array), so no script loop runs over the vertices.
-static func read_mesh(path: String) -> ArrayMesh:
+# CHF1 (female body): a vertex count, then positions and normals only. Its faces are
+# those of the male file.
+static func read_mesh(path: String, shape_path: String="") -> ArrayMesh:
 	var file := FileAccess.open(path,FileAccess.READ)
 	if file==null or file.get_buffer(4).get_string_from_ascii()!="CHD1": return null
 	file.get_32()
 	file.get_32()
 	var parts: Array=[]
-	for i in 3:
-		var raw: int=file.get_32()
-		var packed: PackedByteArray=file.get_buffer(file.get_32())
-		parts.append(bytes_to_var(packed.decompress(raw,FileAccess.COMPRESSION_DEFLATE)))
+	if shape_path!="" and shape_path!=path:
+		var shape := FileAccess.open(shape_path,FileAccess.READ)
+		if shape==null or shape.get_buffer(4).get_string_from_ascii()!="CHF1": return null
+		shape.get_32()
+		for i in 2: parts.append(read_blob(shape))
+		for i in 2: file.seek(file.get_position()+8+peek_size(file))
+		parts.append(read_blob(file))
+	else:
+		for i in 3: parts.append(read_blob(file))
 	if not parts[0] is PackedVector3Array or not parts[1] is PackedVector3Array or not parts[2] is PackedInt32Array: return null
 	if parts[0].is_empty() or parts[0].size()!=parts[1].size(): return null
 	var arrays: Array=[]
@@ -124,6 +142,18 @@ static func read_mesh(path: String) -> ArrayMesh:
 	var mesh := ArrayMesh.new()
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays)
 	return mesh
+
+static func read_blob(file: FileAccess) -> Variant:
+	var raw: int=file.get_32()
+	var packed: PackedByteArray=file.get_buffer(file.get_32())
+	return bytes_to_var(packed.decompress(raw,FileAccess.COMPRESSION_DEFLATE))
+
+static func peek_size(file: FileAccess) -> int:
+	var start: int=file.get_position()
+	file.seek(start+4)
+	var size: int=file.get_32()
+	file.seek(start)
+	return size
 
 static func tissue_of(p: Dictionary) -> String:
 	if p.get("study_group","")=="teeth": return "tooth"

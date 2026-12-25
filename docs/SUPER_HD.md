@@ -5,12 +5,15 @@ Cinquième niveau de « Qualité 3D », réservé à l'export *Windows Desktop*.
 - **Maillages** : 721 pièces, 16,3 millions de triangles (2,2 millions en standard), 145 Mo dans `models/super/*.chd`. Mêmes STL sources vérifiés par SHA-256, réduits seulement au-delà d'environ 70 000 triangles par pièce. Chargement en arrière-plan ; le maillage standard reste affiché en attendant et sert toujours aux clics.
 - **Rendu** : Forward+ (feature `hd`), vue 3D à la résolution réelle de l'écran avec suréchantillonnage, ombres douces, ombrage de contact, lumière de studio qui suit la caméra.
 - **Matières** : une par type de tissu. Le fin grain de surface est un bruit décoratif, pas un détail anatomique ; les stries des muscles viennent de la source.
-- **Limites** : modèle masculin uniquement pour les maillages denses ; le corps féminin profite du rendu, pas encore de la finesse. Aucune validation médicale.
+- **Corps féminin** : 666 pièces adaptées, 14,8 millions de triangles, 75 Mo dans `models/super_female/*.chf`. Chaque sommet dense reprend le déplacement homme → femme de la V17 au point le plus proche ; les faces sont celles des fichiers masculins.
+- **Limites** : les 10 pièces féminines réelles (HuBMAP : peau, seins, utérus…) gardent leur maillage V17. Les pièces adaptées montrent des proportions moyennes, pas l'anatomie d'une vraie femme. Aucune validation médicale.
 
 ## Reconstruire les maillages
 ```
 blender -b --python scripts/build_super_meshes.py -- <dossier des STL> .
 python scripts/build_super_meshes.py --manifest .
+blender -b --python scripts/build_super_female.py -- .
+python scripts/build_super_female.py --manifest .
 python scripts/validate_super_assets.py
 ```
 ## Contrôle sur un vrai GPU

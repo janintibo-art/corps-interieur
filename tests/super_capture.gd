@@ -89,8 +89,19 @@ func interactions(out: String):
 	flat.set_quality(4)
 	flat.switch_sex("female")
 	await settle()
-	check(atlas.super_hd.nodes.is_empty(),"aucun maillage masculin sur la femme")
+	check(atlas.super_hd.detailed(id) and atlas.super_hd.nodes[id].mesh==atlas.super_hd.meshes["female/"+id] and atlas.super_hd.nodes[id].get_aabb().get_center().distance_to(atlas.center_of(id))<.003,"maillage féminin dense, bien placé")
+	check(not atlas.super_hd.detailed("uterus") and atlas.groups.uterus.visible or not atlas.enabled.reproductive,"pièces féminines réelles conservées")
 	await shot(out+"/femme_4.jpg")
+	for v in VIEWS:
+		if v[2]!="": flat.choose_region(v[2])
+		else:
+			flat.choose_region(""); flat.preset(v[1]); flat.reset_camera()
+		flat.yaw=v[3]; flat.pitch=v[4]; flat.camera_update()
+		for level in [2,4]:
+			flat.set_quality(level)
+			await settle()
+			await shot(out+"/f_"+v[0]+"_"+str(level)+".jpg")
+	flat.choose_region(""); flat.preset(["muscles"])
 	flat.switch_sex("male")
 	await settle()
 	check(atlas.super_hd.detailed(id),"retour à l'homme")

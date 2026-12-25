@@ -201,9 +201,9 @@ func source_description(id: String) -> String:
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
 		var note: String = index[id].get("mesh_notes","")
 		if sex=="female":
-			return "Adapté du modèle masculin aux proportions féminines moyennes • BodyParts3D 3.0 • "+fma+("\n"+note if note!="" else "")+suffix
+			return "Adapté du modèle masculin aux proportions féminines moyennes • BodyParts3D 3.0 • "+fma+(" • maillage Super HD actif ("+str(super_hd.manifest()[id].triangles)+" triangles), grain de surface décoratif" if super_hd.detailed(id) else "")+("\n"+note if note!="" else "")+suffix
 		var tier="maillage HD actif ("+str(hd_manifest[id].triangles)+" triangles)" if hd_nodes.has(id) else "maillage adapté et réduit"
-		if super_hd.detailed(id): tier="maillage Super HD actif ("+str(super_hd.manifest[id].triangles)+" triangles), grain de surface décoratif"
+		if super_hd.detailed(id): tier="maillage Super HD actif ("+str(super_hd.manifest()[id].triangles)+" triangles), grain de surface décoratif"
 		elif not hd_nodes.has(id) and hd_manifest.has(id) and not OS.has_feature("mobile"):
 			tier+=" · HD disponible en Ultra"
 		return "BodyParts3D 3.0 • "+fma+" • "+tier+("\n"+note if note!="" else "")+suffix
