@@ -7,6 +7,9 @@ Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. 
 
 Le modèle masculin intègre **671 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 042 076 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 472 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière reste schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 676 maillages, dont 10 issus d'un atlas féminin réel et 666 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
+## Super HD sur PC
+La version Windows (écran) ajoute un niveau de qualité « Super HD » : 671 maillages masculins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
 ## Nouveautés V17 — Corps féminin
 - Le mannequin féminin schématique est remplacé par 676 maillages, avec les mêmes régions détaillées que l'homme.
 - Dix maillages viennent d'un atlas féminin réel (HuBMAP, d'après le Visible Human Female) : peau, glandes mammaires, vessie, utérus, trompes, ovaires et vagin.
