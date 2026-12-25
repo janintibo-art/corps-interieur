@@ -9,7 +9,7 @@ const MAX_TASKS = 6
 # rough, specular, moisture, softness (light passing through), grain size, grain depth, mottling
 const TISSUES = {
 	"skin":[.52,.42,.0,.38,.0011,.16,.05],
-	"muscles":[.46,.5,.30,.16,.0013,.17,.13],
+	"muscles":[.48,.45,.14,.10,.0013,.17,.13],
 	"skeleton":[.60,.40,.0,.10,.0012,.15,.10],
 	"tooth":[.22,.55,.35,.12,.0009,.02,.03],
 	"nervous":[.45,.5,.35,.22,.0016,.08,.06],
@@ -136,7 +136,7 @@ func material_for(base: StandardMaterial3D, p: Dictionary, cut: bool) -> ShaderM
 	var material := ShaderMaterial.new()
 	material.shader=CUT if cut else SOLID
 	var t: Array=TISSUES[tissue]
-	material.set_shader_parameter("base_color",base.albedo_color)
+	material.set_shader_parameter("base_color",base.albedo_color.darkened(.35) if base.emission_enabled else base.albedo_color)
 	material.set_shader_parameter("surface_roughness",t[0])
 	material.set_shader_parameter("surface_specular",t[1])
 	material.set_shader_parameter("moisture",t[2])
@@ -144,7 +144,7 @@ func material_for(base: StandardMaterial3D, p: Dictionary, cut: bool) -> ShaderM
 	material.set_shader_parameter("grain_size",t[4])
 	material.set_shader_parameter("grain_depth",t[5])
 	material.set_shader_parameter("mottling",t[6])
-	var glow: Color=base.emission*base.emission_energy_multiplier if base.emission_enabled else Color.BLACK
+	var glow: Color=base.emission*base.emission_energy_multiplier*.4 if base.emission_enabled else Color.BLACK
 	material.set_shader_parameter("glow_color",Vector3(glow.r,glow.g,glow.b))
 	materials[key]=material
 	return material
@@ -152,9 +152,11 @@ func material_for(base: StandardMaterial3D, p: Dictionary, cut: bool) -> ShaderM
 # --- Stage: light, shadows and camera --------------------------------------
 
 static func dress_stage(on: bool, vp: Viewport, key: DirectionalLight3D, fill: DirectionalLight3D, env: Environment):
-	env.tonemap_mode=Environment.TONE_MAPPER_AGX if on else Environment.TONE_MAPPER_LINEAR
-	env.tonemap_exposure=1.25 if on else 1.0
+	env.tonemap_mode=Environment.TONE_MAPPER_ACES if on else Environment.TONE_MAPPER_LINEAR
+	env.tonemap_exposure=.74 if on else 1.0
 	env.ssao_enabled=on
+	# Tone mapping darkens the backdrop: start from a lighter one.
+	env.background_color=Color("#1d3038") if on else Color("#10242f")
 	env.ambient_light_source=Environment.AMBIENT_SOURCE_SKY if on else Environment.AMBIENT_SOURCE_COLOR
 	env.reflected_light_source=Environment.REFLECTION_SOURCE_SKY if on else Environment.REFLECTION_SOURCE_BG
 	key.light_angular_distance=1.6 if on else 0.0
@@ -173,14 +175,14 @@ static func dress_stage(on: bool, vp: Viewport, key: DirectionalLight3D, fill: D
 		studio.sun_angle_max=0.0
 		env.sky=Sky.new()
 		env.sky.sky_material=studio
-	env.ambient_light_energy=.75
+	env.ambient_light_energy=.6
 	env.ssao_intensity=3.0
 	env.ssao_power=1.5
 	env.ssao_light_affect=.2
 	key.sky_mode=DirectionalLight3D.SKY_MODE_LIGHT_ONLY
 	fill.sky_mode=DirectionalLight3D.SKY_MODE_LIGHT_ONLY
-	key.light_energy=2.1
-	fill.light_energy=1.1
+	key.light_energy=1.65
+	fill.light_energy=.9
 	key.shadow_bias=.03
 	key.shadow_normal_bias=.8
 	vp.msaa_3d=Viewport.MSAA_4X
