@@ -176,7 +176,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V16",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V17",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -366,7 +366,7 @@ func _ready():
 	source_button.text="Source fiche"
 	source_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	source_row.add_child(source_button)
-	mesh_source_button=button("Source 3D",func(): OS.shell_open("https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"))
+	mesh_source_button=button("Source 3D",func(): OS.shell_open(atlas.source_url(atlas.selected)))
 	mesh_source_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	source_row.add_child(mesh_source_button)
 	for child in right.get_children():
@@ -468,7 +468,7 @@ func searchable_text(p: Dictionary) -> String:
 	if not search_index.has(p.id):
 		search_index[p.id]=simplified(p.name+" "+p.region+" "+p.location+" "+p.get("aliases",""))
 	var text: String=search_index[p.id]
-	if atlas.is_source(p.id): text+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].fma)).to_lower()
+	if atlas.is_source(p.id): text+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].get("fma",[]))).to_lower()
 	return text
 
 func matches_query(p: Dictionary, words: PackedStringArray) -> bool:
@@ -547,7 +547,7 @@ func on_detail_link(meta: Variant):
 	focus_selected()
 
 func clear_detail():
-	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte "+str(atlas.catalog.size())+" entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Choisissez une région anatomique pour étudier les os ou les organes. Les liens dans les fiches ouvrent les structures associées. Les régions détaillées du cœur, de l’encéphale et des muscles facilitent l’étude. Les structures non importées et le mannequin féminin demeurent schématiques."
+	details.text = "[color=#80ddd1][font_size=20][b]Explorer le corps[/b][/font_size][/color]\n\nSélectionnez une structure dans la vue 3D ou recherchez-la dans le catalogue.\n\nLe catalogue compte "+str(atlas.catalog.size())+" entrées, dont les 206 os du squelette adulte de référence. Le modèle masculin intègre "+str(atlas.source_manifest.size())+" maillages anatomiques issus de BodyParts3D. Le modèle féminin en compte "+str(atlas.female_manifest.size())+" : les organes propres à la femme et la peau viennent d’un atlas féminin réel, le reste est adapté du modèle masculin. Choisissez une région anatomique pour étudier les os ou les organes. Les liens dans les fiches ouvrent les structures associées. Les régions détaillées du cœur, de l’encéphale et des muscles facilitent l’étude. Les structures non importées demeurent schématiques."
 	for b in action_buttons: b.disabled=true
 	source_button.disabled=true
 	mesh_source_button.disabled=true
@@ -556,10 +556,7 @@ func clear_detail():
 
 func update_source_status():
 	if not is_instance_valid(atlas) or not is_instance_valid(source_status): return
-	if atlas.sex=="male":
-		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
-	else:
-		source_status.text="Modèle féminin schématique. Structures détaillées V11 à V16 disponibles sur le modèle masculin uniquement."
+	source_status.text=str(atlas.source_parts.size())+" maillages "+atlas.source_credit()+" · autres formes schématiques."
 	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
@@ -593,7 +590,7 @@ func switch_sex(s: String):
 	clear_detail()
 	reset_camera()
 	sync_layers()
-	status.text="Modèle féminin · schématique" if s=="female" else "Modèle masculin"
+	status.text="Modèle féminin" if s=="female" else "Modèle masculin"
 
 func set_system(key: String,on: bool):
 	var was_region: bool = atlas.region_filter!=""
@@ -862,7 +859,7 @@ func start_quiz():
 	if bank.is_empty():
 		var pop=AcceptDialog.new()
 		pop.title="Quiz anatomique"
-		pop.dialog_text="Le quiz nécessite au moins quatre maillages anatomiques sources dans la région et le système choisis. Essayez le corps entier ou le modèle masculin."
+		pop.dialog_text="Le quiz nécessite au moins quatre maillages anatomiques sources dans la région et le système choisis. Essayez le corps entier."
 		add_child(pop)
 		pop.confirmed.connect(pop.queue_free)
 		pop.close_requested.connect(pop.queue_free)

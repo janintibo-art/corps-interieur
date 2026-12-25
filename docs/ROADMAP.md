@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V17
+Modèle féminin : 676 maillages (10 réels de l'atlas HuBMAP, 666 adaptés du modèle masculin), 693 fiches (626 enrichies). Aucune source libre trouvée ne fournit le squelette complet et les muscles d'une femme : ces pièces suivent des proportions moyennes publiées. L'atlas HuBMAP contient aussi colonne, bassin, cœur, foie et reins féminins, utilisables plus tard. Prochaine étape conseillée : disques intervertébraux, cartilages costaux, muscles intercostaux et diaphragme.
+
 ## État en V16
 671 maillages standard (199 os, 472 autres structures), 688 fiches (621 enrichies). Encéphale assemblé et ses pièces : 26 gyrus, cervelet, noyaux gris, voie visuelle. Manquent dans la source : lobule pariétal supérieur, face orbitaire du lobe frontal, moelle épinière. Prochaine étape conseillée : disques intervertébraux, cartilages costaux, muscles intercostaux et diaphragme.
 
@@ -38,7 +41,7 @@ Le catalogue actuel est volontairement incomplet : 206 os individuels du modèle
 
 ## Axe — qualité des modèles
 - Examiner les droits de BodyParts3D (base de géométries anatomiques adulte masculin) et Z-Anatomy (dérivé enrichi). Vérifier source, version, licence de chaque asset, droits commerciaux éventuels et crédits ; aucune importation automatique non vérifiée.
-- Trouver une seconde morphologie féminine complète et licenciée, avec alignement anatomique commun ; ne pas supposer que la géométrie masculine peut simplement être déformée pour la créer.
+- Remplacer peu à peu les pièces féminines adaptées par des pièces réelles sous licence libre. Une pièce adaptée du modèle masculin doit toujours être signalée comme telle.
 - Importer un maillage réellement indépendant par os et organe ; table correspondances identifiants internes/FMA/terminologie anatomique française/latin.
 - Contrôler les côtés, les dimensions, axes, origines, recouvrements et variations anatomiques. Ne pas attribuer une précision que la source ne fournit pas.
 - Créer des LOD, matériaux cohérents et compression glTF. Charger les ensembles à la demande. Sur Quest : définir un budget mémoire/triangles/draw calls après mesures sur casque, stabiliser le temps de rendu avant d'ajouter davantage de structures.

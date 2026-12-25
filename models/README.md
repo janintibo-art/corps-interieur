@@ -16,9 +16,9 @@ La V10 contenait 292 GLB de BodyParts3D 3.0, placés uniquement dans `models/mal
 
 Les modèles musculaires composites réunissent uniquement les portions recensées dans le manifeste. La peau source contient des surfaces internes et n'est pas étanche. La réduction conserve le repère commun et la morphologie générale mais ne garantit ni la topologie médicale ni une fidélité clinique. Le contrôle GLB ne détecte pas les auto-intersections ni les défauts anatomiques. Les fichiers dérivés du miroir restent sous CC BY-SA 2.1 Japan. Voir `LICENSE_BODY_PARTS_3D.txt` et les sources.
 
-Les autres structures et le mannequin féminin sont encore des approximations inventées. Le filtre « Maillages anatomiques seuls » permet d'écarter les formes schématiques. Les limites des maillages importés ont été vérifiées par rapport au manifeste, mais la fidélité morphologique n'a pas été validée par un professionnel. Les maillages importés sont normalisés ensemble, sans garantir une échelle clinique individuelle.
+Les autres structures sont encore des approximations inventées. Le dossier `female` contient 676 maillages décrits dans `data/female_manifest.json`, réels ou adaptés. Le filtre « Maillages anatomiques seuls » permet d'écarter les formes schématiques. Les limites des maillages importés ont été vérifiées par rapport au manifeste, mais la fidélité morphologique n'a pas été validée par un professionnel. Les maillages importés sont normalisés ensemble, sans garantir une échelle clinique individuelle.
 
-Ne pas importer de modèles sans vérifier la licence, la qualité, les côtés, l'échelle et les droits de redistribution. Une source féminine distincte reste à trouver. Voir docs/ROADMAP.md.
+Ne pas importer de modèles sans vérifier la licence, la qualité, les côtés, l'échelle et les droits de redistribution. Voir docs/ROADMAP.md.
 
 Les nouvelles structures fines V11 exigent un GLB de la morphologie sélectionnée ; sans modèle disponible, aucune primitive de secours n’est inventée.
 

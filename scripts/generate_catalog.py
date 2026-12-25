@@ -266,6 +266,8 @@ from anatomy_catalog_v15 import enrich_v15
 enrich_v15(parts, expansions, part)
 from brain_catalog_v16 import enrich_v16
 enrich_v16(parts, expansions, part)
+from female_catalog_v17 import enrich_v17
+enrich_v17(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

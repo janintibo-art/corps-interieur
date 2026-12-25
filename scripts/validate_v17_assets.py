@@ -1,0 +1,20 @@
+"""Contrôle des maillages féminins V17 (bibliothèque standard uniquement)."""
+import json
+from validate_v10_assets import ROOT, M, validate_glb
+F=json.loads((ROOT/'data/female_manifest.json').read_text())
+CATALOG={p['id']:p for p in json.loads((ROOT/'data/catalog.json').read_text())}
+if __name__=='__main__':
+    parts=F['parts']; total=0; degenerates=0
+    adapted={k for k,r in parts.items() if r['origin']=='adapted'}; native=set(parts)-adapted
+    assert native=={'skin','bladder','uterus','vagina'}|{f'{n}_{s}' for n in ('mammary_gland','uterine_tube','ovary') for s in ('droit','gauche')}
+    assert adapted==set(M)-{'skin','bladder','prostate','testis_droit','testis_gauche'}
+    assert {p.stem for p in (ROOT/'models/female').glob('*.glb')}==set(parts)
+    for id,r in parts.items():
+        assert CATALOG[id]['sex']!='male',id
+        count,degenerate,_=validate_glb(ROOT/r['asset'])
+        assert count==r['triangles'],(id,count,r['triangles'])
+        if id in adapted: assert count==validate_glb(ROOT/M[id]['asset'])[0] and r['fma']==M[id]['fma'],id  # même découpage que l'homme
+        else: assert degenerate==0 and r['source_nodes'],id
+        total+=count;degenerates+=degenerate
+    print(f'V17_GLB_OK {len(parts)} maillages féminins ({len(native)} réels, {len(adapted)} adaptés), {total} triangles, {degenerates} triangles de surface nulle')
+    assert degenerates==0

@@ -19,6 +19,9 @@ var sex: String = "male"
 var materials: Dictionary = {}
 var schematic_materials: Dictionary = {}
 var source_manifest: Dictionary = {}
+# Female meshes: reshaped from the male ones, or taken from a real female atlas.
+var female_manifest: Dictionary = {}
+const FEMALE_SCHEMATIC_SCALE: float = .93
 var source_parts: Dictionary = {}
 # HD scenes are instantiated only while their anatomical part is visible.
 # The standard mesh remains available for immediate fallback.
@@ -70,6 +73,9 @@ func _ready():
 	var imported_manifest = JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_manifest.json"))
 	if imported_manifest is Dictionary:
 		source_manifest = imported_manifest.get("parts",{})
+	var female_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/female_manifest.json"))
+	if female_data is Dictionary:
+		female_manifest=female_data.get("parts",{})
 	var hd_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_hd_manifest.json"))
 	if hd_data is Dictionary:
 		hd_manifest=hd_data.get("parts",{})
@@ -93,11 +99,12 @@ func rebuild():
 	standard_nodes.clear()
 	standard_bounds.clear()
 	hd_nodes.clear()
+	var records: Dictionary=source_manifest if sex=="male" else female_manifest
 	for p in catalog:
 		if p.sex != "both" and p.sex != sex:
 			continue
 		# Source-required fine structures remain absent unless the selected morphology
-		# has a mesh; never fake a matching geometry or reuse a male model for female.
+		# has its own mesh; the unadapted male model is never shown on the female body.
 		var source_required: bool=p.get("source_required",false)
 		var path = "res://models/" + sex + "/" + p.id + ".glb"
 		if not ResourceLoader.exists(path):
@@ -115,8 +122,8 @@ func rebuild():
 				group.add_child(mesh_scene)
 				register_imported(mesh_scene, p, group)
 				imported = real_bounds.has(p.id)
-				if imported and sex=="male" and source_manifest.has(p.id):
-					source_parts[p.id]=source_manifest[p.id]
+				if imported and records.has(p.id):
+					source_parts[p.id]=records[p.id]
 					standard_nodes[p.id]=mesh_scene
 					standard_bounds[p.id]=real_bounds[p.id]
 				if not imported:
@@ -130,9 +137,6 @@ func rebuild():
 				continue
 			for shape_data in p.shapes:
 				make_piece(group, shape_data, p)
-			if p.id == "skin" and sex == "female":
-				for x in [-1,1]:
-					make_piece(group,{"type":"ellipsoid","center":[x*0.075,1.365,0.083],"size":[0.125,0.12,0.10]},p)
 	if source_parts.is_empty(): source_only=false
 	refresh()
 
@@ -173,12 +177,25 @@ func register_imported(node: Node, p: Dictionary, group: Node3D):
 func is_source(id: String) -> bool:
 	return source_parts.has(id)
 
+func is_real_female(id: String) -> bool:
+	return sex=="female" and source_parts.has(id) and source_parts[id].get("origin","")=="native"
+
+func source_url(id: String) -> String:
+	return "https://doi.org/10.48539/HBM352.BTSQ.586" if is_real_female(id) else "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"
+
+func source_credit() -> String:
+	return "BodyParts3D / DBCLS · CC BY-SA 2.1 JP" if sex=="male" else "BodyParts3D adapté (CC BY-SA 2.1 JP) et HuBMAP (CC BY 4.0)"
+
 func source_description(id: String) -> String:
 	var color: String = color_note(id)
 	var suffix: String = "\n"+color if color!="" else ""
 	if is_source(id):
+		if is_real_female(id):
+			return "Maillage féminin réel • HuBMAP, atlas de référence humain (Visible Human Female) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
 		var note: String = index[id].get("mesh_notes","")
+		if sex=="female":
+			return "Adapté du modèle masculin aux proportions féminines moyennes • BodyParts3D 3.0 • "+fma+("\n"+note if note!="" else "")+suffix
 		var tier="maillage HD actif ("+str(hd_manifest[id].triangles)+" triangles)" if hd_nodes.has(id) else "maillage adapté et réduit"
 		if not hd_nodes.has(id) and hd_manifest.has(id) and not OS.has_feature("mobile"):
 			tier+=" · HD disponible en Ultra"
@@ -210,6 +227,7 @@ func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
 	var mesh_instance = MeshInstance3D.new()
 	mesh_instance.set_meta("pick_mesh",true)
 	group.add_child(mesh_instance)
+	var stature: float=1.0 if sex=="male" else FEMALE_SCHEMATIC_SCALE
 	if s.type == "ellipsoid":
 		var m = SphereMesh.new()
 		m.radius = 0.5
@@ -217,13 +235,13 @@ func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
 		m.radial_segments = 20
 		m.rings = 12
 		mesh_instance.mesh = m
-		mesh_instance.scale = vec(s.size)
-		mesh_instance.position = vec(s.center)
+		mesh_instance.scale = vec(s.size)*stature
+		mesh_instance.position = vec(s.center)*stature
 	elif s.type == "segment":
-		var a = vec(s.a)
-		var b = vec(s.b)
+		var a = vec(s.a)*stature
+		var b = vec(s.b)*stature
 		var d = b-a
-		var radius = float(s.radius)
+		var radius = float(s.radius)*stature
 		var m = CapsuleMesh.new()
 		m.radius = radius
 		m.height = d.length()+radius*2.0
@@ -519,6 +537,7 @@ func bounds_of(id: String) -> AABB:
 			b=AABB(low,a.max(z)+pad-low)
 		bounds=b if first else bounds.merge(b)
 		first=false
+	if sex=="female": bounds=AABB(bounds.position*FEMALE_SCHEMATIC_SCALE,bounds.size*FEMALE_SCHEMATIC_SCALE)
 	return bounds
 
 func extent_of(id: String) -> float:

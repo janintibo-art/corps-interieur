@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==688,"688 entrées")
+	check(atlas.catalog.size()==693,"693 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -28,7 +28,7 @@ func run_test():
 		check(not seen.has(p.id),"ID unique "+p.id)
 		seen[p.id]=true
 		if (p.shapes.is_empty() and not p.get("source_required",false)) or p.source.is_empty(): failures+=1
-		if p.get("source_required",false): check(p.shapes.is_empty() and atlas.is_source(p.id),"maillage obligatoire "+p.id)
+		if p.get("source_required",false) and p.sex!="female": check(p.shapes.is_empty() and atlas.is_source(p.id),"maillage obligatoire "+p.id)
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
@@ -184,7 +184,7 @@ func run_test():
 	flat.toggle_mesh_only(false)
 	# V11: fine upper-limb source structures and side-specific regions.
 	for p in atlas.catalog:
-		if p.get("source_required",false):
+		if p.get("source_required",false) and p.sex!="female":
 			var center: Vector3=atlas.center_of(p.id)
 			if p.id.ends_with("_droit") or p.id.ends_with("_gauche"):
 				check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
@@ -464,11 +464,26 @@ func run_test():
 	flat.switch_sex("female")
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
-	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and atlas.source_parts.is_empty() and not atlas.source_only,"modèle féminin sans mélange masculin")
-	check(not atlas.groups.has("muscle_abductor_hallucis_droit") and not atlas.region_available("muscles_foot_droit"),"muscles fins du pied féminin indisponibles")
-	check(flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_foot_droit")),"région pied féminin désactivée")
-	check(not atlas.groups.has("muscle_supraspinatus_droit") and not atlas.region_available("muscles_hand_droit"),"absence de faux maillages féminins")
-	check(flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région femme indisponible signalée")
+	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit"),"organes propres à chaque sexe")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==676,"676 maillages féminins chargés")
+	for id in atlas.source_parts:
+		var box: AABB=atlas.bounds_of(id)
+		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
+	var body: AABB=atlas.bounds_of("skin").grow(.004)
+	for id in atlas.groups:
+		check(body.encloses(atlas.bounds_of(id)),"dans la silhouette féminine : "+id)
+	for id in atlas.source_parts:
+		if (id.ends_with("_droit") or id.ends_with("_gauche")) and not id.begins_with("papillary"): check((atlas.center_of(id).x<0.0)==id.ends_with("_droit"),"latéralité féminine "+id)
+	check(atlas.source_description("uterus").contains("Maillage féminin réel") and atlas.source_description("femur_droit").contains("Adapté du modèle masculin"),"origine de chaque pièce indiquée")
+	check(atlas.source_url("skin").contains("HBM352") and atlas.source_url("femur_droit").contains("BodyParts3D"),"lien vers la bonne source")
+	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
+	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
+	flat.choose_region("viscera_pelvis")
+	check(atlas.groups.uterine_tube_droit.visible and atlas.groups.vagina.visible and atlas.groups.bladder.visible,"bassin féminin")
+	atlas.set_source_only(true)
+	check(atlas.source_only and not atlas.groups.thyroid.visible,"filtre maillages sur la femme")
+	atlas.set_source_only(false)
+	flat.choose_region("")
 	check(atlas.available_related("bladder").has("uterus") and not atlas.available_related("bladder").has("prostate"),"liens adaptés au sexe")
 	flat.query="femur"
 	flat.populate()
@@ -483,7 +498,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==688 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==693 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")

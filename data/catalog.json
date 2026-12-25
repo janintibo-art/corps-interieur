@@ -9895,7 +9895,8 @@
       "humerus_droit",
       "sternum",
       "deltoid_droit",
-      "muscle_pectoralis_minor_droit"
+      "muscle_pectoralis_minor_droit",
+      "mammary_gland_droit"
     ],
     "muscle_zone": "chest",
     "review_status": "introduction_non_validee",
@@ -9936,7 +9937,8 @@
       "humerus_gauche",
       "sternum",
       "deltoid_gauche",
-      "muscle_pectoralis_minor_gauche"
+      "muscle_pectoralis_minor_gauche",
+      "mammary_gland_gauche"
     ],
     "muscle_zone": "chest",
     "review_status": "introduction_non_validee",
@@ -11336,7 +11338,8 @@
       "prostate",
       "uterus",
       "ureter_droit",
-      "ureter_gauche"
+      "ureter_gauche",
+      "vagina"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : la paroi comporte notamment le détrusor, muscle lisse participant à la vidange. Les deux uretères débouchent dans la région du trigone.\nFonction : la vessie se distend pendant le remplissage ; des circuits nerveux coordonnent stockage et miction."
@@ -11436,7 +11439,10 @@
       "rectum_organ",
       "bladder",
       "ovary_droit",
-      "ovary_gauche"
+      "ovary_gauche",
+      "uterine_tube_droit",
+      "uterine_tube_gauche",
+      "vagina"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : fond, corps et col utérin. La muqueuse endométriale évolue au cours du cycle ; le myomètre forme une couche musculaire épaisse.\nRapports : situé habituellement entre la vessie en avant et le rectum en arrière."
@@ -11469,7 +11475,8 @@
     "sex": "female",
     "related": [
       "pituitary",
-      "uterus"
+      "uterus",
+      "uterine_tube_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
@@ -11535,7 +11542,8 @@
     "sex": "female",
     "related": [
       "pituitary",
-      "uterus"
+      "uterus",
+      "uterine_tube_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
@@ -11704,7 +11712,8 @@
       "colon",
       "bladder",
       "uterus",
-      "prostate"
+      "prostate",
+      "vagina"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
@@ -23547,5 +23556,109 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Sa sécrétion augmente à l'obscurité et diminue à la lumière."
+  },
+  {
+    "id": "mammary_gland_droit",
+    "name": "Glande mammaire droite",
+    "system": "reproductive",
+    "region": "Thorax",
+    "location": "Dans le sein, devant le muscle grand pectoral, côté droit",
+    "function": "Produit le lait après une grossesse.",
+    "structure": "Lobes glandulaires, conduits et sinus lactifères, mamelon et aréole.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "sein mamelon lait allaitement",
+    "related": [
+      "pectoralis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Chaque lobe est drainé par un conduit lactifère qui s'ouvre au mamelon. Le volume du sein dépend surtout du tissu graisseux, qui n'est pas représenté ici."
+  },
+  {
+    "id": "uterine_tube_droit",
+    "name": "Trompe utérine droite",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Entre l'utérus et l'ovaire, côté droit",
+    "function": "Conduit l'ovocyte vers l'utérus ; la fécondation y a habituellement lieu.",
+    "structure": "Isthme, ampoule et infundibulum bordé de franges.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "trompe de Fallope fécondation",
+    "related": [
+      "uterus",
+      "ovary_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les franges recueillent l'ovocyte libéré par l'ovaire. Les cils de la muqueuse et les contractions de la paroi le font avancer vers l'utérus."
+  },
+  {
+    "id": "mammary_gland_gauche",
+    "name": "Glande mammaire gauche",
+    "system": "reproductive",
+    "region": "Thorax",
+    "location": "Dans le sein, devant le muscle grand pectoral, côté gauche",
+    "function": "Produit le lait après une grossesse.",
+    "structure": "Lobes glandulaires, conduits et sinus lactifères, mamelon et aréole.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "sein mamelon lait allaitement",
+    "related": [
+      "pectoralis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Chaque lobe est drainé par un conduit lactifère qui s'ouvre au mamelon. Le volume du sein dépend surtout du tissu graisseux, qui n'est pas représenté ici."
+  },
+  {
+    "id": "uterine_tube_gauche",
+    "name": "Trompe utérine gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Entre l'utérus et l'ovaire, côté gauche",
+    "function": "Conduit l'ovocyte vers l'utérus ; la fécondation y a habituellement lieu.",
+    "structure": "Isthme, ampoule et infundibulum bordé de franges.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "trompe de Fallope fécondation",
+    "related": [
+      "uterus",
+      "ovary_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les franges recueillent l'ovocyte libéré par l'ovaire. Les cils de la muqueuse et les contractions de la paroi le font avancer vers l'utérus."
+  },
+  {
+    "id": "vagina",
+    "name": "Vagin",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Entre le col de l'utérus et la vulve, derrière la vessie et devant le rectum",
+    "function": "Reçoit le pénis lors d'un rapport, laisse passer les règles et le bébé lors de l'accouchement.",
+    "structure": "Conduit musculaire et élastique tapissé d'une muqueuse plissée.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "conduit génital",
+    "related": [
+      "uterus",
+      "bladder",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Sa paroi s'étire puis reprend sa forme. Le col de l'utérus fait saillie dans sa partie haute."
   }
 ]

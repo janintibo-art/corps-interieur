@@ -1,11 +1,20 @@
-# Corps Intérieur — V16
+# Corps Intérieur — V17
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V16 est une étape vers un atlas pédagogique complet. Le catalogue contient 688 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 621 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V17 est une étape vers un atlas pédagogique complet. Le catalogue contient 693 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 626 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Cette version intègre **671 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 042 076 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 472 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière reste schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Le modèle masculin intègre **671 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 042 076 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 472 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière reste schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 676 maillages, dont 10 issus d'un atlas féminin réel et 666 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+
+## Nouveautés V17 — Corps féminin
+- Le mannequin féminin schématique est remplacé par 676 maillages, avec les mêmes régions détaillées que l'homme.
+- Dix maillages viennent d'un atlas féminin réel (HuBMAP, d'après le Visible Human Female) : peau, glandes mammaires, vessie, utérus, trompes, ovaires et vagin.
+- Les 666 autres (os, muscles, dents, encéphale, vaisseaux, organes communs) sont les maillages masculins portés à des proportions féminines moyennes, tirées de mesures publiées, grâce au projet human-muscle-rig.
+- Chaque fiche dit si la pièce est féminine réelle ou adaptée. Le bouton Source 3D ouvre la bonne source.
+- La peau est ajustée au corps adapté : silhouette affinée ; mains, avant-bras et pieds repris de la peau adaptée. Une pièce adaptée montre des proportions moyennes, pas l'anatomie d'une femme réelle.
+- Cinq fiches de plus : glandes mammaires, trompes utérines et vagin.
+- Reconstruction : `scripts/build_female.py` puis `scripts/build_female_native.py`.
 
 ## Nouveautés V16 — Encéphale
 - L'encéphale schématique est remplacé, sur le modèle masculin, par un assemblage de vrais maillages.
@@ -78,7 +87,7 @@ Cette version intègre **671 maillages standard indépendants dérivés de BodyP
 - Homme / Femme, rotation libre, vues face/dos/profil, zoom, peau/muscles/organes/squelette.
 - Activation indépendante de 11 systèmes, sélection de structures via clic/toucher ou catalogue. Raccourcis régionaux : tête, thorax et rachis, chaque main et chaque pied, organes de la tête et du cou, thorax, abdomen et bassin. Cadrage sur la région et filtrage du catalogue correspondant.
 - Trois régions détaillées (« Cœur · détails », « Encéphale · surface » et « Encéphale · profondeur ») donnent accès aux sous-structures et aux repères voisins en masquant les enveloppes générales. Les sous-structures V7 restent masquées dans la vue d'ensemble sauf si sélectionnées ; elles restent accessibles depuis le catalogue. Le filtre source retire les formes schématiques.
-- 592 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
+- 597 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
 - Recherche par nom, région ou identifiant FMA (accents facultatifs), filtre par système et filtre « Maillages anatomiques seuls ».
 - Fiche liée au modèle : localisation, fonction, structure, détail le cas échéant, lien bibliographique.
 - Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur les limites du maillage importé.
@@ -121,4 +130,4 @@ Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionne
 - docs/ : guide, feuille de route, sources et tests V14.
 
 ## Avertissement de qualité
-Il reste à compléter les maillages, importer une morphologie féminine distincte et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V14 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.
+Il reste à compléter les maillages, trouver des os et des muscles féminins réels et valider les descriptions auprès d'une personne qualifiée en anatomie. Les tests V14 sont logiques et incluent l'import des maillages et la sélection 3D. Aucune validation médicale ni essai sur appareil Android ou casque n'a été réalisé. Cette archive est une mise à jour des sources, sans APK ni EXE. Les quatre exports GitHub et le rendu GPU sur les appareils cibles sont à confirmer.
