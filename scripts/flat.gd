@@ -65,6 +65,8 @@ var quality_elapsed := 0.0
 var graphics_key: DirectionalLight3D
 var graphics_fill: DirectionalLight3D
 var graphics_env: Environment
+# Super HD draws the 3D view at the real screen resolution, not at the interface one.
+var native_screen: TextureRect
 var zoom_slider: HSlider
 var zoom_caption: Label
 var zoom_base := 2.45
@@ -297,7 +299,7 @@ func _ready():
 	graphics_row.add_child(label("Qualité 3D",13))
 	graphics_menu=OptionButton.new()
 	graphics_menu.add_theme_font_size_override("font_size",13)
-	graphics_menu.tooltip_text="Éco : résolution 3D réduite ; Équilibrée : MSAA 2× ; Haute : MSAA 4× et ombres PC ; Ultra : MSAA 8×, ombres PC et variantes HD disponibles."
+	graphics_menu.tooltip_text="Éco : résolution 3D réduite ; Équilibrée : MSAA 2× ; Haute : MSAA 4× et ombres PC ; Ultra : MSAA 8×, ombres PC et variantes HD disponibles ; Super HD : maillages les plus fins, matières et lumière de studio."
 	quality_device=Quality.platform(false)
 	quality_level=Quality.default_level(quality_device) if quality_device=="phone" else Quality.load_level(quality_device)
 	if quality_device=="phone":
@@ -305,7 +307,7 @@ func _ready():
 		graphics_menu.add_item("Automatique")
 		graphics_menu.disabled=true
 	else:
-		for n in Quality.NAMES: graphics_menu.add_item(n)
+		for n in Quality.max_level(quality_device)+1: graphics_menu.add_item(Quality.NAMES[n])
 		graphics_menu.select(quality_level)
 		graphics_menu.item_selected.connect(func(n): set_quality(n,true))
 	graphics_row.add_child(graphics_menu)
@@ -453,10 +455,13 @@ func setup_lights(scene: Node3D):
 		l.light_energy = light_data[1]
 		l.light_color = light_data[2]
 		scene.add_child(l)
-		l.position = light_data[0]
-		l.look_at(Vector3(0,0.9,0))
 		if not is_instance_valid(graphics_key): graphics_key=l
 		else: graphics_fill=l
+	aim_lights()
+
+func aim_lights():
+	for pair in [[graphics_key,Vector3(-3,4,4)],[graphics_fill,Vector3(3,3,-4)]]:
+		pair[0].look_at_from_position(pair[1],Vector3(0,0.9,0))
 
 func simplified(s: String) -> String:
 	s=s.to_lower()
@@ -683,25 +688,58 @@ func camera_update():
 	last_motion=Time.get_ticks_msec()
 	cam.position = body_target + Vector3(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))*distance
 	cam.look_at(body_target)
+	if atlas.super_hd.active: Quality.SuperHD.follow_camera(cam,distance,graphics_key,graphics_fill,graphics_env)
 	mode_label.text="Vue 3D · "+("Face" if abs(wrapf(yaw,-PI,PI))<0.25 else "Rotation")
 	if is_instance_valid(zoom_slider):
 		zoom_slider.set_value_no_signal(clampf(log(distance/MAX_DISTANCE)/log(MIN_DISTANCE/MAX_DISTANCE)*100.0,0,100))
 		zoom_caption.text=str(roundi(zoom_base/distance*100.0))+" %"
 
 func set_quality(level: int, persist: bool=false):
-	quality_level=clampi(level,0,1 if quality_device=="phone" else 3)
+	var was_super: bool=atlas.super_hd.active
+	quality_level=clampi(level,0,Quality.max_level(quality_device))
 	Quality.apply(quality_level,quality_device,viewport,graphics_key,graphics_fill,graphics_env,view)
 	atlas.set_hd_enabled(quality_level==3 and quality_device=="pc")
+	atlas.super_hd.set_active(quality_level==4)
+	if was_super!=atlas.super_hd.active:
+		set_native_view(atlas.super_hd.active)
+		if not atlas.super_hd.active: aim_lights()
+		camera_update()
 	if is_instance_valid(details) and atlas.selected!="":
 		select_part(atlas.selected,false)
 	if persist and Quality.save_level(quality_device,quality_level)!=OK:
 		status.text="Impossible d’enregistrer la qualité."
 	update_graphics_label(float(Engine.get_frames_per_second()))
 
+func set_native_view(on: bool):
+	if native_screen==null:
+		native_screen=TextureRect.new()
+		native_screen.mouse_filter=Control.MOUSE_FILTER_IGNORE
+		native_screen.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
+		view.add_child(native_screen)
+		view.resized.connect(fit_native_view)
+		get_window().size_changed.connect(fit_native_view)
+	native_screen.visible=on
+	view.stretch=not on
+	viewport.get_parent().remove_child(viewport)
+	(self if on else view).add_child(viewport)
+	cam.current=true
+	native_screen.texture=viewport.get_texture() if on else null
+	fit_native_view()
+
+func fit_native_view():
+	if native_screen==null or not native_screen.visible or view.size.x<1: return
+	native_screen.size=view.size
+	var density: float=maxf(1.0,get_window().size.x/get_viewport_rect().size.x)
+	viewport.size=Vector2i((view.size*density).round())
+	# Supersampling on top of MSAA, reduced on very large screens.
+	viewport.scaling_3d_scale=clampf(sqrt(4500000.0/(viewport.size.x*viewport.size.y)),1.0,1.5)
+
 func update_graphics_label(fps: float):
 	graphics_label.text=Quality.NAMES[quality_level]+" · "+str(roundi(fps))+" FPS"
 	if atlas.hd_enabled:
 		graphics_label.text+=" · "+str(atlas.active_hd_count())+" HD"
+	if atlas.super_hd.active and atlas.super_hd.pending()>0:
+		graphics_label.text+=" · "+str(atlas.super_hd.pending())+" pièces en chargement"
 
 func _process(delta: float):
 	if not is_instance_valid(graphics_label): return

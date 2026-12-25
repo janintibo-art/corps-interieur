@@ -1,5 +1,6 @@
 extends Node3D
 const CUT_SHADER = preload("res://shaders/anatomical_cut.gdshader")
+const SuperHD = preload("res://scripts/super_hd.gd")
 const SLICE_LABELS = ["Sans coupe","Sagittale","Frontale","Transversale"]
 const SLICE_AXES = [Vector3.ZERO,Vector3.RIGHT,Vector3.BACK,Vector3.UP]
 const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "cardio":"Cardiovasculaire", "respiratory":"Respiratoire", "digestive":"Digestif", "urinary":"Urinaire", "nervous":"Nerveux", "lymphatic":"Lymphatique", "endocrine":"Endocrinien", "reproductive":"Reproducteur"}
@@ -40,9 +41,13 @@ var slice_normal: Vector3 = Vector3.RIGHT
 var slice_offset: float = 0.0
 var slice_materials: Dictionary = {}
 var slice_last_transform: Transform3D = Transform3D.IDENTITY
+var super_hd: Node
 
 func _ready():
 	set_process(false)
+	super_hd=SuperHD.new()
+	super_hd.atlas=self
+	add_child(super_hd)
 	for k in LAYERS:
 		enabled[k] = k == "skin"
 		var mat = StandardMaterial3D.new()
@@ -90,6 +95,7 @@ func vec(a: Array) -> Vector3:
 	return Vector3(float(a[0]),float(a[1]),float(a[2]))
 
 func rebuild():
+	super_hd.forget_scene()
 	for g in groups.values():
 		remove_child(g)
 		g.queue_free()
@@ -197,7 +203,8 @@ func source_description(id: String) -> String:
 		if sex=="female":
 			return "Adapté du modèle masculin aux proportions féminines moyennes • BodyParts3D 3.0 • "+fma+("\n"+note if note!="" else "")+suffix
 		var tier="maillage HD actif ("+str(hd_manifest[id].triangles)+" triangles)" if hd_nodes.has(id) else "maillage adapté et réduit"
-		if not hd_nodes.has(id) and hd_manifest.has(id) and not OS.has_feature("mobile"):
+		if super_hd.detailed(id): tier="maillage Super HD actif ("+str(super_hd.manifest[id].triangles)+" triangles), grain de surface décoratif"
+		elif not hd_nodes.has(id) and hd_manifest.has(id) and not OS.has_feature("mobile"):
 			tier+=" · HD disponible en Ultra"
 		return "BodyParts3D 3.0 • "+fma+" • "+tier+("\n"+note if note!="" else "")+suffix
 	var note: String = index[id].get("mesh_notes","") if index.has(id) else ""
@@ -328,8 +335,10 @@ func refresh():
 		var part_mat = materials[material_key(p)] if is_source(id) else schematic_materials[material_key(p)]
 		var final_material: StandardMaterial3D = selected_mat if selected == id else part_mat
 		var render_mat: Material = cut_material(final_material) if slice_mode!=0 else final_material
+		if super_hd.active: render_mat=super_hd.material_for(final_material,p,slice_mode!=0)
 		if standard_nodes.has(id):
 			switch_hd_for_part(id,show_it,render_mat)
+			if super_hd.active: super_hd.sync_part(id,show_it,render_mat)
 		else:
 			update_child(g,render_mat)
 	if slice_mode!=0: recalculate_slice()
@@ -435,7 +444,7 @@ func sync_slice_shader():
 	var world_normal: Vector3=(global_transform.basis.inverse().transposed()*slice_normal).normalized()
 	var world_origin: Vector3=global_transform*(slice_normal*slice_offset)
 	var world_distance: float=world_normal.dot(world_origin)
-	for material in slice_materials.values():
+	for material in slice_materials.values()+super_hd.materials.values():
 		material.set_shader_parameter("cut_normal",world_normal)
 		material.set_shader_parameter("cut_distance",world_distance)
 	slice_last_transform=global_transform
