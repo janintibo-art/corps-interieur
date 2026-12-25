@@ -12126,20 +12126,20 @@
   },
   "skin": {
    "origin": "native",
-   "note": "Ajustée au corps adapté : silhouette affinée. Les mains, les avant-bras et les pieds viennent de la peau adaptée du modèle masculin.",
+   "note": "Ajustée au corps adapté : silhouette affinée. Les mains, les avant-bras, les chevilles et les pieds viennent de la peau adaptée du modèle masculin.",
    "source_nodes": [
     "VH_F_skin"
    ],
-   "triangles": 76064,
+   "triangles": 95999,
    "bounds_min": [
-    -0.34169748425483704,
-    -0.018657827749848366,
-    -0.13540829718112946
+    -0.3410438895225525,
+    -0.018787890672683716,
+    -0.1353597640991211
    ],
    "bounds_max": [
-    0.34032970666885376,
-    1.6308765411376953,
-    0.15480540692806244
+    0.3396202325820923,
+    1.630872368812561,
+    0.154737189412117
    ],
    "asset": "models/female/skin.glb"
   },

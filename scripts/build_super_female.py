@@ -21,6 +21,9 @@ def manifest(root):
   if record["origin"]!="adapted" or not path.exists(): continue
   raw=path.read_bytes()
   parts[part]={"asset":f"models/super_female/{part}.chf","faces":male[part]["asset"],"faces_sha256":male[part]["sha256_chd"],"triangles":male[part]["triangles"],"vertices":struct.unpack_from("<I",raw,4)[0],"sha256_chf":hashlib.sha256(raw).hexdigest()}
+ # The skin is a mesh of its own (build_female_skin.py), so it carries its faces too.
+ raw=(root/"models/super_female/skin.chd").read_bytes(); vertices,triangles=struct.unpack_from("<II",raw,4)
+ parts["skin"]={"asset":"models/super_female/skin.chd","triangles":triangles,"vertices":vertices,"sha256_chd":hashlib.sha256(raw).hexdigest()}
  out={"adapted":records(root,"female_manifest.json")["adapted"],"geometry_tier":"super","parts":parts}
  (root/"data/female_super_manifest.json").write_text(json.dumps(out,ensure_ascii=False,indent=1)+"\n",encoding="utf-8",newline="\n")
  print("SUPER_FEMALE_MANIFEST_OK",len(parts),"triangles",sum(p["triangles"] for p in parts.values()))

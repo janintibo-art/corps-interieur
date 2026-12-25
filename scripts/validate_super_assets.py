@@ -60,6 +60,8 @@ if __name__=="__main__":
  with ProcessPoolExecutor() as pool: counts=list(pool.map(check,[(k,H[k],M[k]) for k in H],chunksize=8))
  print("SUPER_OK",len(counts),sum(counts))
  F,R=load("female_super_manifest.json"),load("female_manifest.json")
- assert set(F)=={k for k,r in R.items() if r["origin"]=="adapted"}
- with ProcessPoolExecutor() as pool: counts=list(pool.map(check_female,[(k,F[k],H[k],R[k]) for k in F],chunksize=8))
+ assert set(F)=={k for k,r in R.items() if r["origin"]=="adapted"}|{"skin"}
+ with ProcessPoolExecutor() as pool: counts=list(pool.map(check_female,[(k,F[k],H[k],R[k]) for k in F if k!="skin"],chunksize=8))
+ # The female skin has its own faces and no male counterpart; its STL and budget do not apply.
+ counts.append(check(("skin",{**F["skin"],"source_triangles":500000,"sha256_stl":0},{**R["skin"],"sha256_stl":0})))
  print("SUPER_FEMALE_OK",len(counts),sum(counts))

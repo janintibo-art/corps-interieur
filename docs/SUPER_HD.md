@@ -6,12 +6,13 @@ Cinquième niveau de « Qualité 3D », réservé à l'export *Windows Desktop*.
 - **Rendu** : Forward+ (feature `hd`), vue 3D à la résolution réelle de l'écran avec suréchantillonnage, ombres douces, ombrage de contact, lumière de studio qui suit la caméra.
 - **Matières** : une par type de tissu. Le fin grain de surface est un bruit décoratif, pas un détail anatomique ; les stries des muscles viennent de la source.
 - **Corps féminin** : 716 pièces adaptées, 15,8 millions de triangles, 80 Mo dans `models/super_female/*.chf`. Chaque sommet dense reprend le déplacement homme → femme de la V17 au point le plus proche ; les faces sont celles des fichiers masculins.
-- **Limites** : les 10 pièces féminines réelles (HuBMAP : peau, seins, utérus…) gardent leur maillage V17. Les pièces adaptées montrent des proportions moyennes, pas l'anatomie d'une vraie femme. Aucune validation médicale.
+- **Limites** : les 9 organes féminins réels (HuBMAP : seins, utérus…) gardent leur maillage V17. La peau féminine garde le corps et la tête de HuBMAP, lissés ; ses mains, avant-bras, chevilles et pieds viennent de la peau source masculine adaptée (`scripts/build_female_skin.py`, aussi sur téléphone). Les pièces adaptées montrent des proportions moyennes, pas l'anatomie d'une vraie femme. Aucune validation médicale.
 
 ## Reconstruire les maillages
 ```
 blender -b --python scripts/build_super_meshes.py -- <dossier des STL> .
 python scripts/build_super_meshes.py --manifest .
+blender -b --python scripts/build_female_skin.py -- . <skin.glb du commit 3321b76> <FMA7163.stl>
 blender -b --python scripts/build_super_female.py -- .
 python scripts/build_super_female.py --manifest .
 python scripts/validate_super_assets.py

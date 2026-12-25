@@ -359,7 +359,7 @@ func run_test():
 	var dense: ArrayMesh=SuperHD.read_mesh("res://models/super/muscle_masseter_droit.chd")
 	check(dense!=null and dense.surface_get_array_index_len(0)==int(atlas.super_hd.manifests.male.muscle_masseter_droit.triangles)*3 and dense.get_aabb().get_center().distance_to(atlas.center_of("muscle_masseter_droit"))<.003,"lecture d'un maillage Super HD")
 	var dense_female: Dictionary=atlas.super_hd.manifests.female
-	check(atlas.female_manifest.keys().all(func(k): return atlas.female_manifest[k].origin=="native" or dense_female.has(k)) and dense_female.values().all(func(r): return FileAccess.file_exists("res://"+r.asset)),"un maillage Super HD par pièce féminine adaptée")
+	check(atlas.female_manifest.keys().all(func(k): return (atlas.female_manifest[k].origin=="native" and k!="skin") or dense_female.has(k)) and dense_female.values().all(func(r): return FileAccess.file_exists("res://"+r.asset)),"un maillage Super HD par pièce féminine adaptée")
 	var her: ArrayMesh=SuperHD.read_mesh("res://"+dense_female.muscle_masseter_droit.faces,"res://"+dense_female.muscle_masseter_droit.asset)
 	var her_bounds: Dictionary=atlas.female_manifest.muscle_masseter_droit
 	check(her!=null and her.surface_get_array_index_len(0)==dense.surface_get_array_index_len(0) and her.get_aabb().position.distance_to(atlas.vec(her_bounds.bounds_min))<.003 and her.get_aabb().end.distance_to(atlas.vec(her_bounds.bounds_max))<.003,"lecture d'un maillage Super HD féminin")
