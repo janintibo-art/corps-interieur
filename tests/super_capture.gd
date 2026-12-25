@@ -5,7 +5,7 @@ const VIEWS = [
 	["peau",["skin"],"",0.0,0.0], ["muscles",["muscles"],"",0.35,0.0], ["dos",["muscles"],"",PI-0.3,0.0],
 	["squelette",["skeleton"],"",0.4,0.0], ["organes",["cardio","respiratory","digestive","urinary"],"",0.2,0.0],
 	["visage",[],"muscles_face",0.5,0.0], ["encephale",[],"viscera_brain_surface_detail",1.2,0.2],
-	["main",[],"hand_droit",0.0,0.0], ["coeur",[],"viscera_cardiac_detail",0.2,0.0]]
+	["main",[],"hand_droit",0.0,0.0], ["coeur",[],"viscera_cardiac_detail",0.2,0.0], ["cage",[],"cage",0.4,0.0], ["colonne",[],"spine",1.0,0.0]]
 var flat: Control
 
 func _initialize(): run.call_deferred()

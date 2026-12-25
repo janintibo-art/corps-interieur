@@ -5333,6 +5333,406 @@
    "triangles": 249963,
    "vertices": 125023,
    "sha256_chf": "d168ec2ad1d868c2759081031c3ff5428f477bdaa4115f543a678fe25d58ec53"
+  },
+  "disc_c2": {
+   "asset": "models/super_female/disc_c2.chf",
+   "faces": "models/super/disc_c2.chd",
+   "faces_sha256": "7c139f30f109d3fa6fffa0a14e6bf46e3f559b79330a4944a04cfef8b7719798",
+   "triangles": 3014,
+   "vertices": 1509,
+   "sha256_chf": "1cea76aeb36e00f127f445430982e736afdf4adc5551bff07479a0d61cea4990"
+  },
+  "disc_c3": {
+   "asset": "models/super_female/disc_c3.chf",
+   "faces": "models/super/disc_c3.chd",
+   "faces_sha256": "320bc5ad9e933b4a0714c9b091f05da2d6993dd3c14937ab447cede782543107",
+   "triangles": 3032,
+   "vertices": 1510,
+   "sha256_chf": "18c72453356868407bf9d167ac987ee127694937c91a14bf535c3a07e97c3b8b"
+  },
+  "disc_c4": {
+   "asset": "models/super_female/disc_c4.chf",
+   "faces": "models/super/disc_c4.chd",
+   "faces_sha256": "a156e6e6b6ffc6e6bae8e4d993f5e0d009ea4e3f04651e4a4ab8b330ba188648",
+   "triangles": 3516,
+   "vertices": 1760,
+   "sha256_chf": "b6025e16451ba2468d88ee02b89c96142ae12db810d9e5bebac6a68387b70e62"
+  },
+  "disc_c5": {
+   "asset": "models/super_female/disc_c5.chf",
+   "faces": "models/super/disc_c5.chd",
+   "faces_sha256": "b8c01b1b26e9363207bea5f5059f4e6599de0b2d29b910aa0833999894b523d5",
+   "triangles": 3444,
+   "vertices": 1724,
+   "sha256_chf": "9ffccdca8c5e0616478cbac8e0c2fec3b6e845676ddcf50a17a0615d1b3a0d53"
+  },
+  "disc_c6": {
+   "asset": "models/super_female/disc_c6.chf",
+   "faces": "models/super/disc_c6.chd",
+   "faces_sha256": "996683b5a492c667a1ced40344cc133114a49ba8d9003e8d5e1f91b18e6a9977",
+   "triangles": 3237,
+   "vertices": 1621,
+   "sha256_chf": "70272f70cc9d8ae316c6d5a19ace52e7af925c5dcde578a39d52ec9f8d1643dd"
+  },
+  "disc_c7": {
+   "asset": "models/super_female/disc_c7.chf",
+   "faces": "models/super/disc_c7.chd",
+   "faces_sha256": "51a92f9590b689c8558e8520bf4c30605573a9a9641bf9451f5ae81fca6eada6",
+   "triangles": 3912,
+   "vertices": 1958,
+   "sha256_chf": "3394db1f539256bf435b9be6258c8e3fc735f86801f487cca60848c2beb93e68"
+  },
+  "disc_t1": {
+   "asset": "models/super_female/disc_t1.chf",
+   "faces": "models/super/disc_t1.chd",
+   "faces_sha256": "93423b809221883fdb4be3ede72d35bd38295341ef8ee5e95b00ce0b0288a25a",
+   "triangles": 4280,
+   "vertices": 2142,
+   "sha256_chf": "d8f8f826afbc15e5dbb7063a204a0252bd6d451804136811ef22995407608087"
+  },
+  "disc_t2": {
+   "asset": "models/super_female/disc_t2.chf",
+   "faces": "models/super/disc_t2.chd",
+   "faces_sha256": "01997d9151f8a70b8ba9501ef25484881f394bd279e2ea50c89c8c326574204a",
+   "triangles": 4970,
+   "vertices": 2487,
+   "sha256_chf": "e02bb6dbe2fe5a5d21dd0ae8bcd1cdd2250b405352cd8aec07d48af565d1f68f"
+  },
+  "disc_t3": {
+   "asset": "models/super_female/disc_t3.chf",
+   "faces": "models/super/disc_t3.chd",
+   "faces_sha256": "f487e5a27bcd5240324d132ccab6ce09bd335c76739953b31621b8dfaead1710",
+   "triangles": 5174,
+   "vertices": 2589,
+   "sha256_chf": "d1dc9667c1bfcd0f0c1cff746056e0029d8a300b9e84248c75a722fd5133b9a2"
+  },
+  "disc_t4": {
+   "asset": "models/super_female/disc_t4.chf",
+   "faces": "models/super/disc_t4.chd",
+   "faces_sha256": "77210e4c23167d952de43ee759911610080afe4e3cad4edb9f0062f256265b70",
+   "triangles": 6308,
+   "vertices": 3156,
+   "sha256_chf": "d7745df85ec42f439a9335a055122268444d3b9974a1ed083f05f6464bb834d1"
+  },
+  "disc_t5": {
+   "asset": "models/super_female/disc_t5.chf",
+   "faces": "models/super/disc_t5.chd",
+   "faces_sha256": "dcecd3d8a35a2623bcdbf6a5c9a75510173698c5d1d5e5d4cb1e745b9d5bb06d",
+   "triangles": 7336,
+   "vertices": 3672,
+   "sha256_chf": "423c682b02ccbf3f11a94eaf82bcdbbb1f1cfaff4711eaadc7b5fc3972df7b7b"
+  },
+  "disc_t6": {
+   "asset": "models/super_female/disc_t6.chf",
+   "faces": "models/super/disc_t6.chd",
+   "faces_sha256": "bc112a7f88a92655a1ab169a8dcf270416600ed630b666669bcede58fdc53a20",
+   "triangles": 9058,
+   "vertices": 4531,
+   "sha256_chf": "97621750f74a4ca9cb6265a3b84660a1cddcd7da41d84d4a51bbdef62a198b8c"
+  },
+  "disc_t7": {
+   "asset": "models/super_female/disc_t7.chf",
+   "faces": "models/super/disc_t7.chd",
+   "faces_sha256": "3630953ba58d0ac84d4d5cbe95f857727beb4fde664fd8bc1ca968c8ea4c6699",
+   "triangles": 10386,
+   "vertices": 5197,
+   "sha256_chf": "b81090b1f8300cc3e5b06388d1d0baaea071b00525f280ca810aa3222262abd7"
+  },
+  "disc_t8": {
+   "asset": "models/super_female/disc_t8.chf",
+   "faces": "models/super/disc_t8.chd",
+   "faces_sha256": "baa2d075181d151529a12cb37b3d9fb404d29876fb2a4d0ef7dd1930c20f1571",
+   "triangles": 10201,
+   "vertices": 5107,
+   "sha256_chf": "bfa92d72666832027a839bbcbaad044ff8518470b6042f7570f6ce1235e4b1b1"
+  },
+  "disc_t9": {
+   "asset": "models/super_female/disc_t9.chf",
+   "faces": "models/super/disc_t9.chd",
+   "faces_sha256": "9c88c2a2b98cd575835de17c18fde3cbf193305b7b2f5083c45047b489d612e6",
+   "triangles": 5032,
+   "vertices": 2572,
+   "sha256_chf": "544fc5b22a68cf23447b58eb1f26cac168dccd67b1eac8c13d29705a299afb81"
+  },
+  "disc_t10": {
+   "asset": "models/super_female/disc_t10.chf",
+   "faces": "models/super/disc_t10.chd",
+   "faces_sha256": "84ad3203b51bb26d403f7d5bcd38832d4822b6da899f6ec62858d0d2705f931d",
+   "triangles": 11532,
+   "vertices": 5773,
+   "sha256_chf": "af7dfdb7b5f199442797c3a36898bfe26643dc0fbd32251742069adb1bf0789f"
+  },
+  "disc_t11": {
+   "asset": "models/super_female/disc_t11.chf",
+   "faces": "models/super/disc_t11.chd",
+   "faces_sha256": "7eeadc43cfba4d4a433d79a680ce538a2c2e14a6f4533250fd8c831a20860f6b",
+   "triangles": 14280,
+   "vertices": 7142,
+   "sha256_chf": "3b74a795d7de648ef9f18ec4829d520e9e251764473f36487ce330db5d3ade7e"
+  },
+  "disc_t12": {
+   "asset": "models/super_female/disc_t12.chf",
+   "faces": "models/super/disc_t12.chd",
+   "faces_sha256": "7b4095c77118c67422d62fcffbf9084eb25355aa7889131e2190d25ae7034f0b",
+   "triangles": 14538,
+   "vertices": 7271,
+   "sha256_chf": "fff096232378a6bbe5ae179ba37f9378fd0d056d758ba31b839186211f1d0ea0"
+  },
+  "disc_l1": {
+   "asset": "models/super_female/disc_l1.chf",
+   "faces": "models/super/disc_l1.chd",
+   "faces_sha256": "715f9780408d7a264004c9b31c6147a7c237e6cf3fed4a5f478a1df0291f7295",
+   "triangles": 14152,
+   "vertices": 7072,
+   "sha256_chf": "1833315e991e828bf717bca2c2c3d76eb2d5ce67c8577947ea5a060172b23d3d"
+  },
+  "disc_l2": {
+   "asset": "models/super_female/disc_l2.chf",
+   "faces": "models/super/disc_l2.chd",
+   "faces_sha256": "104fd1123509d04c68110bf4686b52cde78a820a6453831834e7b4bc26a2d50e",
+   "triangles": 13602,
+   "vertices": 6803,
+   "sha256_chf": "ae2c7d7398ac92179c52fcb63ae385b5a17e03c167ce9a4a7da6e2d6e16c36f8"
+  },
+  "disc_l3": {
+   "asset": "models/super_female/disc_l3.chf",
+   "faces": "models/super/disc_l3.chd",
+   "faces_sha256": "e58464b30b2820f09bf01fb045ff90be0741dc98cc0841a0f938100a688f65bf",
+   "triangles": 14270,
+   "vertices": 7137,
+   "sha256_chf": "1927a4f0270a1b1cb74f6864514340f9a468824ee75a524ed1d95a03137d83d4"
+  },
+  "disc_l4": {
+   "asset": "models/super_female/disc_l4.chf",
+   "faces": "models/super/disc_l4.chd",
+   "faces_sha256": "a1dc4d34f73cc07a00fea0ae2a692e9cf0e1dbd1e8c1085f1220e98c7ca2f92c",
+   "triangles": 14490,
+   "vertices": 7247,
+   "sha256_chf": "49bded84134c793eba79d9c32f783f29ea4834a58f2bc26e6b43a5f9c60d341a"
+  },
+  "disc_l5": {
+   "asset": "models/super_female/disc_l5.chf",
+   "faces": "models/super/disc_l5.chd",
+   "faces_sha256": "99f5a09c30fe52c392a709de0b8a5cced17d7b04833b67651a4f87cc1c59121b",
+   "triangles": 16178,
+   "vertices": 8091,
+   "sha256_chf": "3547ccfa2758529af4c1c6df177ef382a689d1e44a3cad146d517e9e46ec227a"
+  },
+  "costal_cartilage_1_droit": {
+   "asset": "models/super_female/costal_cartilage_1_droit.chf",
+   "faces": "models/super/costal_cartilage_1_droit.chd",
+   "faces_sha256": "d29da1643887289f6103308a6b15cce3e427b53695921e93f156231ffd352855",
+   "triangles": 2322,
+   "vertices": 1188,
+   "sha256_chf": "d1239b9c01a843a694629f05ca6a302e4cd3b0712bfb11e7c3355f0324798ced"
+  },
+  "costal_cartilage_2_droit": {
+   "asset": "models/super_female/costal_cartilage_2_droit.chf",
+   "faces": "models/super/costal_cartilage_2_droit.chd",
+   "faces_sha256": "8e16bd11db2ff47178e295f9a3c1235852821a25729585b34cc530563ff2ad9a",
+   "triangles": 2540,
+   "vertices": 1272,
+   "sha256_chf": "008abcd73512c27c58f381abec89f5fc061c8cc338565cf83335f31864bdbd95"
+  },
+  "costal_cartilage_3_droit": {
+   "asset": "models/super_female/costal_cartilage_3_droit.chf",
+   "faces": "models/super/costal_cartilage_3_droit.chd",
+   "faces_sha256": "a478ba626832f7ec44e43ed615baf5f38b92a793af27f3f2870b1038760c8784",
+   "triangles": 2694,
+   "vertices": 1351,
+   "sha256_chf": "31e8f091a414d1393119095949539fe82d125926d41d45baff07d1428bcb55c5"
+  },
+  "costal_cartilage_4_droit": {
+   "asset": "models/super_female/costal_cartilage_4_droit.chf",
+   "faces": "models/super/costal_cartilage_4_droit.chd",
+   "faces_sha256": "44f94944637996a170dc3f3a2dbd60bf7016b0326d3deb76cc62cce39e18f78f",
+   "triangles": 3481,
+   "vertices": 1759,
+   "sha256_chf": "1ac898280d628aa4f00892ab09e66cf96d2e7a1e7c41e437051203a36ac8679a"
+  },
+  "costal_cartilage_5_droit": {
+   "asset": "models/super_female/costal_cartilage_5_droit.chf",
+   "faces": "models/super/costal_cartilage_5_droit.chd",
+   "faces_sha256": "a2977a007da62361b01f11c69517763a76b8b6bd29fd62105e8fc6ac47fe150d",
+   "triangles": 4830,
+   "vertices": 2417,
+   "sha256_chf": "3afd27b32c8af8dfd5f6bb54f4c1ae6768f65bdbc9140ff4658b5eecce569fa5"
+  },
+  "costal_cartilage_6_droit": {
+   "asset": "models/super_female/costal_cartilage_6_droit.chf",
+   "faces": "models/super/costal_cartilage_6_droit.chd",
+   "faces_sha256": "7290145ffb44e680d924ec92cfeca0110b519e3174ece624ee1540b44922552c",
+   "triangles": 6078,
+   "vertices": 3041,
+   "sha256_chf": "9ccb0213dbe37f3165ffc5bd823a29d4e8cfac963092551a67d5175089585579"
+  },
+  "costal_cartilage_7_droit": {
+   "asset": "models/super_female/costal_cartilage_7_droit.chf",
+   "faces": "models/super/costal_cartilage_7_droit.chd",
+   "faces_sha256": "5a16cd10caaa9247d51c893f9a0c4b8e86493ba06ce99856734f0262ca4bdb4c",
+   "triangles": 10482,
+   "vertices": 5268,
+   "sha256_chf": "e45119c01c04d39638d79aef7121470ad3715e505009f6d92f31a6e765830108"
+  },
+  "costal_cartilage_8_10_droit": {
+   "asset": "models/super_female/costal_cartilage_8_10_droit.chf",
+   "faces": "models/super/costal_cartilage_8_10_droit.chd",
+   "faces_sha256": "909e36942341c46092892b03f5c86cf89daad1970917ea30a441e628f0ffd3b4",
+   "triangles": 19156,
+   "vertices": 9562,
+   "sha256_chf": "ca30967a051521b0ac897f2e008ac01e4acf9bb47e97888b5debe9a3c0b0c32d"
+  },
+  "costal_cartilage_1_gauche": {
+   "asset": "models/super_female/costal_cartilage_1_gauche.chf",
+   "faces": "models/super/costal_cartilage_1_gauche.chd",
+   "faces_sha256": "16a7cb49acc26684a949268cbbe2222708d220ba14ab98fbab36f541ab37efdb",
+   "triangles": 2204,
+   "vertices": 1104,
+   "sha256_chf": "822a9d67f7fb4fad89be554f3330fe4b4799a708e5cefc0d9ca4916c34cad0c3"
+  },
+  "costal_cartilage_2_gauche": {
+   "asset": "models/super_female/costal_cartilage_2_gauche.chf",
+   "faces": "models/super/costal_cartilage_2_gauche.chd",
+   "faces_sha256": "97b610c74d9808ec5cbb4e95e204db312ef86bf650009bc5ae6c610307f66279",
+   "triangles": 2350,
+   "vertices": 1177,
+   "sha256_chf": "be28686a1baaba7e4f654bf169b31c136b710b5ff09919a28a5d8ce8440b5ddd"
+  },
+  "costal_cartilage_3_gauche": {
+   "asset": "models/super_female/costal_cartilage_3_gauche.chf",
+   "faces": "models/super/costal_cartilage_3_gauche.chd",
+   "faces_sha256": "43794181eaa62451fa927616107b7ae234dd9810d1ab922124d45d259a7617cd",
+   "triangles": 2428,
+   "vertices": 1216,
+   "sha256_chf": "daec0b890adb68a5b01be11007cabc6d2e5f7b4e4528354dc192216e58bfbd59"
+  },
+  "costal_cartilage_4_gauche": {
+   "asset": "models/super_female/costal_cartilage_4_gauche.chf",
+   "faces": "models/super/costal_cartilage_4_gauche.chd",
+   "faces_sha256": "aff82255af1574b860501ae15d26c21a5223cb7eec6d3ec296fe1c062a01cc5e",
+   "triangles": 3220,
+   "vertices": 1612,
+   "sha256_chf": "9559a6731e1211fe91f65a3f2b9e0b663fc818a8647834b59f6a29a056ce7e07"
+  },
+  "costal_cartilage_5_gauche": {
+   "asset": "models/super_female/costal_cartilage_5_gauche.chf",
+   "faces": "models/super/costal_cartilage_5_gauche.chd",
+   "faces_sha256": "2a709f2ba54c9cfe82f8a108f699d95df4d1abd294d3a53a2b5f86f8e8cb4be5",
+   "triangles": 4536,
+   "vertices": 2270,
+   "sha256_chf": "d2de730eae2ba682becc08ef8c2fba26e3e0ffc25fce700d3d7168b979f54bbf"
+  },
+  "costal_cartilage_6_gauche": {
+   "asset": "models/super_female/costal_cartilage_6_gauche.chf",
+   "faces": "models/super/costal_cartilage_6_gauche.chd",
+   "faces_sha256": "e8264e923d3112e9384919aaad1bee6d4a5dc67a1296ac7b9cb017512d1e49da",
+   "triangles": 5966,
+   "vertices": 2985,
+   "sha256_chf": "3baa84621c65b913b5f986591a1ef536631e87d4cd3d7bd729047f39cb5973f1"
+  },
+  "costal_cartilage_7_gauche": {
+   "asset": "models/super_female/costal_cartilage_7_gauche.chf",
+   "faces": "models/super/costal_cartilage_7_gauche.chd",
+   "faces_sha256": "945508b48b9fab579153f77ef173189757fa92eaff386b43e76f6a8f2c519139",
+   "triangles": 9902,
+   "vertices": 4953,
+   "sha256_chf": "4c7e8225337c8dc1b301558d43bf93624dc20f32ecdd246050ded99e786aa48f"
+  },
+  "costal_cartilage_8_10_gauche": {
+   "asset": "models/super_female/costal_cartilage_8_10_gauche.chf",
+   "faces": "models/super/costal_cartilage_8_10_gauche.chd",
+   "faces_sha256": "953963470377bf0d0ce83302d18f534127baa79efdef3c54868739e26ef9e0e2",
+   "triangles": 18942,
+   "vertices": 9485,
+   "sha256_chf": "e53fc4f8f8b243c1b202110cb650e65c35258b2c6caf937feaebe5cce8b09a92"
+  },
+  "muscle_external_intercostal_droit": {
+   "asset": "models/super_female/muscle_external_intercostal_droit.chf",
+   "faces": "models/super/muscle_external_intercostal_droit.chd",
+   "faces_sha256": "1966fe4682c6b35d55e13ec85c3d0a8f4a93e3093b3ef8806b1db320e9af6ae0",
+   "triangles": 83373,
+   "vertices": 41011,
+   "sha256_chf": "00039067960fe3772527f641052a65c6a07a34861520d2c9aa2727248e7b1ce8"
+  },
+  "muscle_internal_intercostal_droit": {
+   "asset": "models/super_female/muscle_internal_intercostal_droit.chf",
+   "faces": "models/super/muscle_internal_intercostal_droit.chd",
+   "faces_sha256": "6a8130349ea31fe919bf4e91579df7f70ec54a9ef4fc376a1382fe3c5bbb9ea6",
+   "triangles": 82798,
+   "vertices": 41145,
+   "sha256_chf": "2d0a6a98211233354f5c1dfb70342d5347f79bf17a1b249509232855addcb1a0"
+  },
+  "muscle_innermost_intercostal_droit": {
+   "asset": "models/super_female/muscle_innermost_intercostal_droit.chf",
+   "faces": "models/super/muscle_innermost_intercostal_droit.chd",
+   "faces_sha256": "0d12261b7333253d7b0d6d46ddd54dacf6522c9e2b57d98f887ab1a82eaf1425",
+   "triangles": 81972,
+   "vertices": 40638,
+   "sha256_chf": "b5ef9ecce35ac756f58de4e3a6f622aed26a1a5c3d8df17d84012770c48d0491"
+  },
+  "muscle_transversus_thoracis_droit": {
+   "asset": "models/super_female/muscle_transversus_thoracis_droit.chf",
+   "faces": "models/super/muscle_transversus_thoracis_droit.chd",
+   "faces_sha256": "dcd812c839cc245cc589a040946a36bbbf02be730db33d495f49f33471169eee",
+   "triangles": 17527,
+   "vertices": 8686,
+   "sha256_chf": "29ee744b9e76e95c558770b87c9bb52e3a40ab0754fe0de62f6106c152405055"
+  },
+  "muscle_levatores_costarum_droit": {
+   "asset": "models/super_female/muscle_levatores_costarum_droit.chf",
+   "faces": "models/super/muscle_levatores_costarum_droit.chd",
+   "faces_sha256": "7c6dc9ccf12f0da4aed3ad11a7d3a9a8ff1156333c5588a2ee1e2da2a0464ae2",
+   "triangles": 88615,
+   "vertices": 44313,
+   "sha256_chf": "e9c3ef0735aa504baa80779abee92f3ed31bf6c98b73809fdcd404c13cb118a4"
+  },
+  "muscle_external_intercostal_gauche": {
+   "asset": "models/super_female/muscle_external_intercostal_gauche.chf",
+   "faces": "models/super/muscle_external_intercostal_gauche.chd",
+   "faces_sha256": "ad0dcfcad10abac5f9df0b5099ac2093221bcec1acbb74ed009382f21ece3cf6",
+   "triangles": 76602,
+   "vertices": 38168,
+   "sha256_chf": "db77a15daffc905953ccf42e7aa8348b4b130bb8986ea9e63e2e31d6f18af778"
+  },
+  "muscle_internal_intercostal_gauche": {
+   "asset": "models/super_female/muscle_internal_intercostal_gauche.chf",
+   "faces": "models/super/muscle_internal_intercostal_gauche.chd",
+   "faces_sha256": "82a4f3e2aac27e5c13de8e36abff60b19ac7b579380a339b52b460c9d0da89d7",
+   "triangles": 77179,
+   "vertices": 38549,
+   "sha256_chf": "852925bc67ccb2bfba7e6c6b7c501c3da141dc95ee000829449cb85afde6d4d8"
+  },
+  "muscle_innermost_intercostal_gauche": {
+   "asset": "models/super_female/muscle_innermost_intercostal_gauche.chf",
+   "faces": "models/super/muscle_innermost_intercostal_gauche.chd",
+   "faces_sha256": "1f35493d64bd86cd07c06aef04f786c88f6c0452ea176511b14ed8957b7e3950",
+   "triangles": 78009,
+   "vertices": 38922,
+   "sha256_chf": "883ea9fd0c3502dfbd21548252fd97c530b658744515d3544f18247e62e8af2f"
+  },
+  "muscle_transversus_thoracis_gauche": {
+   "asset": "models/super_female/muscle_transversus_thoracis_gauche.chf",
+   "faces": "models/super/muscle_transversus_thoracis_gauche.chd",
+   "faces_sha256": "d39615ffd9003bb33c1af8475f95de06d614a3c35b59269ba2a7268e24ed1101",
+   "triangles": 17393,
+   "vertices": 8617,
+   "sha256_chf": "84021e11141e0da6ad27b9a4f7f300ea9c03b02cdfb101c4d643b233a65c11f7"
+  },
+  "muscle_levatores_costarum_gauche": {
+   "asset": "models/super_female/muscle_levatores_costarum_gauche.chf",
+   "faces": "models/super/muscle_levatores_costarum_gauche.chd",
+   "faces_sha256": "6469ce4186f305ee34e70cc0208fe26809e09bf52f610d43068db05be5250105",
+   "triangles": 87976,
+   "vertices": 44056,
+   "sha256_chf": "bdec1e4e824323a8f19bd2b471b78a12e462e0839f966b1db1e7b82bb11418a4"
+  },
+  "muscle_diaphragm": {
+   "asset": "models/super_female/muscle_diaphragm.chf",
+   "faces": "models/super/muscle_diaphragm.chd",
+   "faces_sha256": "1e6bc01032411532312d3da3e1fdbb39c5a28d9544989c5372e2ec361d66ef41",
+   "triangles": 70000,
+   "vertices": 34998,
+   "sha256_chf": "fa4212cf090add17ff4dd5da92d0767ce0bf94f8cc34dbb96efba9707f114021"
   }
  }
 }
