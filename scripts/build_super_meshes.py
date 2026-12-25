@@ -1,6 +1,6 @@
 """Build the Super HD meshes (Windows screen version) from the upstream binary STL parts.
 Usage:
- blender -b --python scripts/build_super_meshes.py -- /path/to/stls . [shard/shards]
+ blender -b --python scripts/build_super_meshes.py -- /path/to/stls . [shard/shards] [part ...]
 Then, once every shard is done:
  python scripts/build_super_meshes.py --manifest .
 Same sources, same coordinates as import_bodyparts3d.py, far less reduction.
@@ -27,7 +27,7 @@ def manifest(root):
  (root/"data/bodyparts3d_super_manifest.json").write_text(json.dumps(out,ensure_ascii=False,indent=1)+"\n",encoding="utf-8",newline="\n")
  print("SUPER_MANIFEST_OK",len(parts),"triangles",sum(p["triangles"] for p in parts.values()))
 
-def build(source,root,shard,shards):
+def build(source,root,shard,shards,only):
  import bpy, numpy as np
  records=json.loads((root/"data/bodyparts3d_manifest.json").read_text(encoding="utf-8"))["parts"]
  out=root/"models/super"; out.mkdir(parents=True,exist_ok=True)
@@ -39,7 +39,7 @@ def build(source,root,shard,shards):
   return struct.pack("<II",len(raw),len(packed))+packed
  # Largest first, dealt round-robin, so that shards take similar times.
  order=sorted(records,key=lambda p:-records[p]["source_triangles"])
- for part in order[shard::shards]:
+ for part in only or order[shard::shards]:
   record=records[part]
   total=record["source_triangles"]
   budget=BUDGET.get(part,DEFAULT_BUDGET*(2 if len(record["fma"])>1 else 1))
@@ -80,6 +80,12 @@ def build(source,root,shard,shards):
    base+=n
    obj.to_mesh_clear(); bpy.data.objects.remove(obj); bpy.data.meshes.remove(mesh)
   positions=np.concatenate(positions); normals=np.concatenate(normals); faces=np.concatenate(faces)
+  # Some sources carry a few stray specks far from the structure (e.g. FMA22349, on the
+  # wrong side of the body). They are absent from the standard mesh: drop them here too.
+  inside=np.all((positions>np.array(record["bounds_min"])-.003)&(positions<np.array(record["bounds_max"])+.003),axis=1)
+  faces=faces[inside[faces].all(axis=1)]
+  used=np.zeros(len(positions),bool); used[faces]=True
+  faces=(np.cumsum(used)-1)[faces]; positions=positions[used]; normals=normals[used]
   # Rounded to 1/65536 m (15 micrometres) and 1/128: invisible, but smaller files.
   positions=(np.round(positions*65536)/65536).astype("<f4"); normals=(np.round(normals*128)/128).astype("<f4")
   data=b"CHD1"+struct.pack("<II",len(positions),len(faces))+blob(36,positions)+blob(36,normals)+blob(30,faces.astype("<i4").reshape(-1))
@@ -93,4 +99,4 @@ if __name__=="__main__":
  else:
   args=sys.argv[sys.argv.index("--")+1:]
   k,n=(int(x) for x in args[2].split("/")) if len(args)>2 else (0,1)
-  build(Path(args[0]).resolve(),Path(args[1]).resolve(),k,n)
+  build(Path(args[0]).resolve(),Path(args[1]).resolve(),k,n,args[3:])

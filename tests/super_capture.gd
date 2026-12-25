@@ -38,4 +38,60 @@ func run():
 			await RenderingServer.frame_post_draw
 			root.get_texture().get_image().save_jpg(out+"/"+v[0]+"_"+str(level)+".jpg",.93)
 			print("CAPTURE ",v[0]," niveau ",level," fps ",roundi(fps)," chargement ms ",loaded," triangles ",flat.viewport.get_render_info(Viewport.RENDER_INFO_TYPE_VISIBLE,Viewport.RENDER_INFO_PRIMITIVES_IN_FRAME)," vue ",flat.viewport.size)
+	if top==4: await interactions(out)
 	quit()
+
+var failures := 0
+func check(ok: bool, what: String):
+	if not ok: failures+=1
+	print("CAPTURE ","OK " if ok else "ÉCHEC ",what)
+
+func settle():
+	await process_frame
+	while flat.atlas.super_hd.pending()>0: await process_frame
+	for i in 5: await physics_frame
+
+func shot(path: String):
+	for i in 8: await process_frame
+	await RenderingServer.frame_post_draw
+	root.get_texture().get_image().save_jpg(path,.93)
+
+func interactions(out: String):
+	var atlas=flat.atlas
+	flat.set_quality(4)
+	flat.choose_region("muscles_jaw")
+	flat.yaw=-1.2; flat.pitch=0.0; flat.camera_update()
+	await settle()
+	var id="muscle_masseter_droit"
+	check(atlas.super_hd.detailed(id),"masséter Super HD affiché")
+	# A click on the screen position of the muscle must select it.
+	var where: Vector2=flat.cam.unproject_position(atlas.center_of(id))*flat.view.size/Vector2(flat.viewport.size)
+	flat.pick_view(where)
+	check(atlas.selected!="" and atlas.index[atlas.selected].system=="muscles","clic sur la vue : "+atlas.selected)
+	flat.select_part(id,false)
+	atlas.isolate(); flat.focus_selected()
+	await settle()
+	check(flat.details.text.contains("Super HD actif"),"fiche Super HD")
+	await shot(out+"/zoom_selection_4.jpg")
+	flat.reset_view()
+	flat.choose_region("")
+	flat.preset(["muscles","skeleton","nervous","digestive","respiratory","cardio"])
+	flat.yaw=0.9; flat.camera_update()
+	flat.set_slice_mode(1)
+	await settle()
+	await shot(out+"/coupe_4.jpg")
+	flat.set_slice_mode(0)
+	flat.set_quality(2)
+	await settle()
+	check(flat.view.stretch and flat.viewport.get_parent()==flat.view and atlas.super_hd.nodes.is_empty(),"retour en Haute")
+	check(atlas.standard_nodes[id].find_children("*","MeshInstance3D",true,false).all(func(m): return m.layers==1) or atlas.standard_nodes[id].layers==1,"maillage standard de nouveau visible")
+	await shot(out+"/retour_2.jpg")
+	flat.set_quality(4)
+	flat.switch_sex("female")
+	await settle()
+	check(atlas.super_hd.nodes.is_empty(),"aucun maillage masculin sur la femme")
+	await shot(out+"/femme_4.jpg")
+	flat.switch_sex("male")
+	await settle()
+	check(atlas.super_hd.detailed(id),"retour à l'homme")
+	print("CAPTURE_FIN échecs ",failures)

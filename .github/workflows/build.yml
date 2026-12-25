@@ -100,6 +100,7 @@ jobs:
           python3 scripts/validate_v16_assets.py
           python3 scripts/validate_v17_assets.py
           python3 scripts/validate_hd_assets.py
+          python3 scripts/validate_super_assets.py
           godot --headless --editor --import --quit 2>&1 | tee /tmp/import.log
           if grep -E 'SCRIPT ERROR|Parse Error' /tmp/import.log; then exit 1; fi
           godot --headless --script res://tests/smoke.gd 2>&1 | tee /tmp/test.log

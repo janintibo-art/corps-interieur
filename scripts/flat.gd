@@ -748,7 +748,8 @@ func _process(delta: float):
 		list_speed*=pow(.04,delta)
 	if quality_device=="phone" and DisplayServer.get_name()!="headless": sample_phone_speed(delta)
 	quality_elapsed+=delta
-	if quality_elapsed<2.0: return
+	# The loading count of Super HD must not linger.
+	if quality_elapsed<(.25 if atlas.super_hd.active and graphics_label.text.contains("chargement") else 2.0): return
 	quality_elapsed=0.0
 	# A changing label would force a redraw of an otherwise still phone screen.
 	if not compact: update_graphics_label(float(Engine.get_frames_per_second()))

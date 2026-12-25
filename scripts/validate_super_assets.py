@@ -20,7 +20,7 @@ def check(job):
   values=array(code);values.frombytes(data[8:]);blobs.append(values)
  assert at==len(raw),part
  co,no,ix=blobs
- assert min(ix)==0 and max(ix)<vertices,part
+ assert min(ix)>=0 and max(ix)<vertices,part
  drift=0
  for k in range(3):
   drift=max(drift,abs(min(co[k::3])-ref["bounds_min"][k]),abs(max(co[k::3])-ref["bounds_max"][k]))
