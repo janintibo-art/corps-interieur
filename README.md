@@ -1,14 +1,21 @@
-# Corps Intérieur — V17
+# Corps Intérieur — V18
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V17 est une étape vers un atlas pédagogique complet. Le catalogue contient 693 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 626 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V18 est une étape vers un atlas pédagogique complet. Le catalogue contient 743 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 676 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Le modèle masculin intègre **671 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 042 076 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 472 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière reste schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 676 maillages, dont 10 issus d'un atlas féminin réel et 666 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Le modèle masculin intègre **721 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 166 304 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 522 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 318 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière reste schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 676 maillages, dont 10 issus d'un atlas féminin réel et 666 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
 ## Super HD sur PC
-La version Windows (écran) ajoute un niveau de qualité « Super HD » : 671 maillages masculins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+La version Windows (écran) ajoute un niveau de qualité « Super HD » : 721 maillages masculins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
+## Nouveautés V18 — Colonne et cage thoracique
+- 23 disques intervertébraux, de C2-C3 à L5-S1, chacun avec sa fiche et ses deux vertèbres liées.
+- Cartilages costaux 1 à 7 de chaque côté ; les cartilages 8 à 10 forment une seule pièce par côté, comme dans la source.
+- 11 muscles de la respiration : diaphragme, intercostaux externes, internes et intimes, transverse du thorax, élévateurs des côtes. Les intercostaux forment une pièce par côté et par plan, pas une par espace.
+- Trois régions : Colonne vertébrale, Cage thoracique et Muscles · respiration.
+- Les 50 pièces existent pour l'homme, en Super HD sur PC, et pour la femme, où elles sont adaptées du modèle masculin.
 
 ## Nouveautés V17 — Corps féminin
 - Le mannequin féminin schématique est remplacé par 676 maillages, avec les mêmes régions détaillées que l'homme.
@@ -125,7 +132,7 @@ Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionne
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 671 maillages GLB standard sous licence CC BY-SA 2.1 JP.
+- models/male/ : 721 maillages GLB standard sous licence CC BY-SA 2.1 JP.
 - models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
 - data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.

@@ -1,0 +1,582 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "disc_c2": [
+      "FMA25058"
+    ],
+    "disc_c3": [
+      "FMA13896"
+    ],
+    "disc_c4": [
+      "FMA13897"
+    ],
+    "disc_c5": [
+      "FMA13898"
+    ],
+    "disc_c6": [
+      "FMA13899"
+    ],
+    "disc_c7": [
+      "FMA13900"
+    ],
+    "disc_t1": [
+      "FMA10458"
+    ],
+    "disc_t2": [
+      "FMA13495"
+    ],
+    "disc_t3": [
+      "FMA13500"
+    ],
+    "disc_t4": [
+      "FMA13501"
+    ],
+    "disc_t5": [
+      "FMA13502"
+    ],
+    "disc_t6": [
+      "FMA13503"
+    ],
+    "disc_t7": [
+      "FMA13504"
+    ],
+    "disc_t8": [
+      "FMA13505"
+    ],
+    "disc_t9": [
+      "FMA13506"
+    ],
+    "disc_t10": [
+      "FMA13507"
+    ],
+    "disc_t11": [
+      "FMA13508"
+    ],
+    "disc_t12": [
+      "FMA13509"
+    ],
+    "disc_l1": [
+      "FMA16033"
+    ],
+    "disc_l2": [
+      "FMA16034"
+    ],
+    "disc_l3": [
+      "FMA16035"
+    ],
+    "disc_l4": [
+      "FMA16036"
+    ],
+    "disc_l5": [
+      "FMA16037"
+    ],
+    "costal_cartilage_1_droit": [
+      "FMA7875"
+    ],
+    "costal_cartilage_2_droit": [
+      "FMA7886"
+    ],
+    "costal_cartilage_3_droit": [
+      "FMA7913"
+    ],
+    "costal_cartilage_4_droit": [
+      "FMA7976"
+    ],
+    "costal_cartilage_5_droit": [
+      "FMA8070"
+    ],
+    "costal_cartilage_6_droit": [
+      "FMA8194"
+    ],
+    "costal_cartilage_7_droit": [
+      "FMA8248"
+    ],
+    "costal_cartilage_8_10_droit": [
+      "BP28"
+    ],
+    "costal_cartilage_1_gauche": [
+      "FMA8005"
+    ],
+    "costal_cartilage_2_gauche": [
+      "FMA8031"
+    ],
+    "costal_cartilage_3_gauche": [
+      "FMA8058"
+    ],
+    "costal_cartilage_4_gauche": [
+      "FMA8167"
+    ],
+    "costal_cartilage_5_gauche": [
+      "FMA8112"
+    ],
+    "costal_cartilage_6_gauche": [
+      "FMA8221"
+    ],
+    "costal_cartilage_7_gauche": [
+      "FMA8275"
+    ],
+    "costal_cartilage_8_10_gauche": [
+      "BP24"
+    ],
+    "muscle_external_intercostal_droit": [
+      "FMA9756"
+    ],
+    "muscle_internal_intercostal_droit": [
+      "FMA9757"
+    ],
+    "muscle_innermost_intercostal_droit": [
+      "FMA9758"
+    ],
+    "muscle_transversus_thoracis_droit": [
+      "FMA9761"
+    ],
+    "muscle_levatores_costarum_droit": [
+      "FMA74075",
+      "FMA74077"
+    ],
+    "muscle_external_intercostal_gauche": [
+      "FMA9756"
+    ],
+    "muscle_internal_intercostal_gauche": [
+      "FMA9757"
+    ],
+    "muscle_innermost_intercostal_gauche": [
+      "FMA9758"
+    ],
+    "muscle_transversus_thoracis_gauche": [
+      "FMA9762"
+    ],
+    "muscle_levatores_costarum_gauche": [
+      "FMA74076",
+      "FMA74078"
+    ],
+    "muscle_diaphragm": [
+      "FMA13295"
+    ]
+  },
+  "zones": {
+    "disc_c2": "disc",
+    "disc_c3": "disc",
+    "disc_c4": "disc",
+    "disc_c5": "disc",
+    "disc_c6": "disc",
+    "disc_c7": "disc",
+    "disc_t1": "disc",
+    "disc_t2": "disc",
+    "disc_t3": "disc",
+    "disc_t4": "disc",
+    "disc_t5": "disc",
+    "disc_t6": "disc",
+    "disc_t7": "disc",
+    "disc_t8": "disc",
+    "disc_t9": "disc",
+    "disc_t10": "disc",
+    "disc_t11": "disc",
+    "disc_t12": "disc",
+    "disc_l1": "disc",
+    "disc_l2": "disc",
+    "disc_l3": "disc",
+    "disc_l4": "disc",
+    "disc_l5": "disc",
+    "costal_cartilage_1_droit": "cartilage",
+    "costal_cartilage_2_droit": "cartilage",
+    "costal_cartilage_3_droit": "cartilage",
+    "costal_cartilage_4_droit": "cartilage",
+    "costal_cartilage_5_droit": "cartilage",
+    "costal_cartilage_6_droit": "cartilage",
+    "costal_cartilage_7_droit": "cartilage",
+    "costal_cartilage_8_10_droit": "cartilage",
+    "costal_cartilage_1_gauche": "cartilage",
+    "costal_cartilage_2_gauche": "cartilage",
+    "costal_cartilage_3_gauche": "cartilage",
+    "costal_cartilage_4_gauche": "cartilage",
+    "costal_cartilage_5_gauche": "cartilage",
+    "costal_cartilage_6_gauche": "cartilage",
+    "costal_cartilage_7_gauche": "cartilage",
+    "costal_cartilage_8_10_gauche": "cartilage",
+    "muscle_external_intercostal_droit": "chest",
+    "muscle_internal_intercostal_droit": "chest",
+    "muscle_innermost_intercostal_droit": "chest",
+    "muscle_transversus_thoracis_droit": "chest",
+    "muscle_levatores_costarum_droit": "chest",
+    "muscle_external_intercostal_gauche": "chest",
+    "muscle_internal_intercostal_gauche": "chest",
+    "muscle_innermost_intercostal_gauche": "chest",
+    "muscle_transversus_thoracis_gauche": "chest",
+    "muscle_levatores_costarum_gauche": "chest",
+    "muscle_diaphragm": "chest"
+  },
+  "half": {
+    "costal_cartilage_1_droit": "droit",
+    "costal_cartilage_2_droit": "droit",
+    "costal_cartilage_3_droit": "droit",
+    "costal_cartilage_4_droit": "droit",
+    "costal_cartilage_5_droit": "droit",
+    "costal_cartilage_6_droit": "droit",
+    "costal_cartilage_7_droit": "droit",
+    "costal_cartilage_8_10_droit": "droit",
+    "costal_cartilage_1_gauche": "gauche",
+    "costal_cartilage_2_gauche": "gauche",
+    "costal_cartilage_3_gauche": "gauche",
+    "costal_cartilage_4_gauche": "gauche",
+    "costal_cartilage_5_gauche": "gauche",
+    "costal_cartilage_6_gauche": "gauche",
+    "costal_cartilage_7_gauche": "gauche",
+    "costal_cartilage_8_10_gauche": "gauche",
+    "muscle_external_intercostal_droit": "droit",
+    "muscle_internal_intercostal_droit": "droit",
+    "muscle_innermost_intercostal_droit": "droit",
+    "muscle_transversus_thoracis_droit": "droit",
+    "muscle_levatores_costarum_droit": "droit",
+    "muscle_external_intercostal_gauche": "gauche",
+    "muscle_internal_intercostal_gauche": "gauche",
+    "muscle_innermost_intercostal_gauche": "gauche",
+    "muscle_transversus_thoracis_gauche": "gauche",
+    "muscle_levatores_costarum_gauche": "gauche"
+  },
+  "files": {
+    "FMA25058": {
+      "name": "intervertebral disk of axis",
+      "path": "assets/BodyParts3D_data/stl/FMA25058.stl",
+      "size_bytes": 150784,
+      "git_blob_sha1": "1f6bd7a0bdf1b2a6db51774a604834bc59c2378f",
+      "sha256": "c84e88ea1eb26f8e726c5a33639e5049b279380a5696559fa233070b0bd49bc3"
+    },
+    "FMA13896": {
+      "name": "intervertebral disk of third cervical vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13896.stl",
+      "size_bytes": 151684,
+      "git_blob_sha1": "96315433859255ca3d306070e2267dd85f45d2d0",
+      "sha256": "1e2f0f453149795d909464ed55bb9cb1fbf1584197b98d13048db515eff585e1"
+    },
+    "FMA13897": {
+      "name": "intervertebral disk of fourth cervical vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13897.stl",
+      "size_bytes": 175884,
+      "git_blob_sha1": "ad190dec4660699b6e5f143c135beb6e50fc08ed",
+      "sha256": "36fe3d9b358511f9afa99bf543cd8532b02afdf019af38697f98d83b6e8c7e13"
+    },
+    "FMA13898": {
+      "name": "intervertebral disk of fifth cervical vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13898.stl",
+      "size_bytes": 172284,
+      "git_blob_sha1": "c9e7c468d6e6a78b3729ec7407f58a97751623be",
+      "sha256": "601612edf4d3f96974a5014c18dc0f8123a6a415d5aa328ac765b2b9d0562068"
+    },
+    "FMA13899": {
+      "name": "intervertebral disk of sixth cervical vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13899.stl",
+      "size_bytes": 161984,
+      "git_blob_sha1": "6bd7d31603abb74f3aa5a3993bb690d45c40112c",
+      "sha256": "bd80d97a2e7313b74d67e637cf1ae6c08d7f195611fd2d7390144ef66c58b571"
+    },
+    "FMA13900": {
+      "name": "intervertebral disk of seventh cervical vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13900.stl",
+      "size_bytes": 195684,
+      "git_blob_sha1": "4e4b0faa1be446a952989149f7c670d69e8fa461",
+      "sha256": "39f7aff010b15d208949c05c66a1c4c124b88a2a5519604b9939273429462241"
+    },
+    "FMA10458": {
+      "name": "intervertebral disk of first thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA10458.stl",
+      "size_bytes": 214084,
+      "git_blob_sha1": "5ef06950c000adc7decd248b73b6b538118c4f97",
+      "sha256": "cc345a834d869a0aed2547f71142aeaebba0a71b68f2fee741f4f494dc41a194"
+    },
+    "FMA13495": {
+      "name": "intervertebral disk of second thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13495.stl",
+      "size_bytes": 248584,
+      "git_blob_sha1": "6172cc6d4d5c24eeb6bd6707f5dfe9f0bb20e878",
+      "sha256": "75c91c3b0930182b006a11a61b90436518113c45ab734c5e560aa821b34f7e22"
+    },
+    "FMA13500": {
+      "name": "intervertebral disk of third thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13500.stl",
+      "size_bytes": 258784,
+      "git_blob_sha1": "2fe27a601ab19701b5c5c94c270d609d14817191",
+      "sha256": "9d028ee8a56721a902e1a8d1359318b6a54426e90e35b67178ad7c4bb846b32c"
+    },
+    "FMA13501": {
+      "name": "intervertebral disk of fourth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13501.stl",
+      "size_bytes": 315484,
+      "git_blob_sha1": "580cb69e793f90ae004c25d90f89a639f15b689c",
+      "sha256": "7ad74d432b393516f1907a7e83c8228bd6df9e3180cfcb6c29861a0f672ae65e"
+    },
+    "FMA13502": {
+      "name": "intervertebral disk of fifth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13502.stl",
+      "size_bytes": 366884,
+      "git_blob_sha1": "013e09662ac51c3302f2dfeaa3ae7354256e5648",
+      "sha256": "3a39249a51333c9cdcb3308355b61f32920d542b0a5ff09938c00e97ceff4d47"
+    },
+    "FMA13503": {
+      "name": "intervertebral disk of sixth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13503.stl",
+      "size_bytes": 452984,
+      "git_blob_sha1": "8da10b6709830f283a6f24a7b058c5100e3d7df2",
+      "sha256": "ef15f946681466de2638ba724dfacd9d903cdcf1936abeca672753fdc706abc1"
+    },
+    "FMA13504": {
+      "name": "intervertebral disk of seventh thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13504.stl",
+      "size_bytes": 519384,
+      "git_blob_sha1": "c5add18660cba1466615852f85e1885ff77a5bbd",
+      "sha256": "1ca0e40f60dec03ea0571f50b61413d3325cdd40044b1304e54992b1238e0cfb"
+    },
+    "FMA13505": {
+      "name": "intervertebral disk of eighth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13505.stl",
+      "size_bytes": 510184,
+      "git_blob_sha1": "54d1febd42086f5fc2aaa2cb76b4537f175eb139",
+      "sha256": "ff62cdbcc4d60401c8b610043e546dbac1963ff42dce010089a795a6e67169d5"
+    },
+    "FMA13506": {
+      "name": "intervertebral disk of ninth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13506.stl",
+      "size_bytes": 252084,
+      "git_blob_sha1": "03e14bc174a4b11cf8530146af62bc0aba87251d",
+      "sha256": "5f3a1dd5c642b516f433ead521e4534671e6e698908d3beeccdac132d3c59c8d"
+    },
+    "FMA13507": {
+      "name": "intervertebral disk of tenth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13507.stl",
+      "size_bytes": 576784,
+      "git_blob_sha1": "b493b97bec636e30d99d7e9ecc47ef36469c5033",
+      "sha256": "c4ab58c84e74b80d19c93f07cff462a9e266385973733c69471140266d50668f"
+    },
+    "FMA13508": {
+      "name": "intervertebral disk of eleventh thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13508.stl",
+      "size_bytes": 714084,
+      "git_blob_sha1": "1dbae68ae25d1fa5e9f460f3f229392219f33193",
+      "sha256": "6ed3fff864564a73d2f3e9c672a3e31d33f1dbae73bca2d2ce3e77780f798298"
+    },
+    "FMA13509": {
+      "name": "intervertebral disk of twelfth thoracic vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA13509.stl",
+      "size_bytes": 726984,
+      "git_blob_sha1": "0a86e17e559c8102df18f0a8954fd99f71fbaf97",
+      "sha256": "8e30dfa39af40b4d450620922bd6c09eef54084cb4ce62ebe65fd551cd161223"
+    },
+    "FMA16033": {
+      "name": "intervertebral disk of first lumbar vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA16033.stl",
+      "size_bytes": 707684,
+      "git_blob_sha1": "df6252234acee7997e488c25bf7cae37e008a8d7",
+      "sha256": "becd2da29043aa1503353e0b1639c5043ebaba3b0eed4b74575b906bf3b151df"
+    },
+    "FMA16034": {
+      "name": "intervertebral disk of second lumbar vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA16034.stl",
+      "size_bytes": 680184,
+      "git_blob_sha1": "acb1e8cca0655a41a2a3ca12dd1328b7b18eb069",
+      "sha256": "3b914501418e4ecf14d29a937cc31efa2f6f44f55e2064d7d1b837beecb840e1"
+    },
+    "FMA16035": {
+      "name": "intervertebral disk of third lumbar vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA16035.stl",
+      "size_bytes": 713584,
+      "git_blob_sha1": "e8b07fc95b493287704c5a44daedbad745ab89b3",
+      "sha256": "e5333841f907f9d2be40e38de5f83a10aa318389e9ddf5ffc2e8ca9d125c95f6"
+    },
+    "FMA16036": {
+      "name": "intervertebral disk of fourth lumbar vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA16036.stl",
+      "size_bytes": 724584,
+      "git_blob_sha1": "2af1da93b3143d6e16774af31312bdf6fa571136",
+      "sha256": "865f96b3f3bfed6536808edadd46c7ff742c6ee6e93eb7e8705863643cec7a94"
+    },
+    "FMA16037": {
+      "name": "intervertebral disk of fifth lumbar vertebra",
+      "path": "assets/BodyParts3D_data/stl/FMA16037.stl",
+      "size_bytes": 808984,
+      "git_blob_sha1": "36407254265a03123e46b9dc342c05c7e666d06e",
+      "sha256": "5685541c36f639d7764f9ac6c206c31d2ed03b0d2e3dbc751c0ff2e0a91c8ad6"
+    },
+    "FMA7875": {
+      "name": "right first costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA7875.stl",
+      "size_bytes": 117184,
+      "git_blob_sha1": "6d60244454f1b432c2bde63133ad52d22f77f6b0",
+      "sha256": "5a92e898b016f1d6cc485498ff0f0e207b31098feccabc85d5219f103c4cb206"
+    },
+    "FMA7886": {
+      "name": "right second costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA7886.stl",
+      "size_bytes": 127084,
+      "git_blob_sha1": "4d44c5ae0365090b9c602c32b644400be25b0019",
+      "sha256": "a714eaf849a06c058e7decd6f835395ae5d311087cb421b54ae8b8ad9037e8af"
+    },
+    "FMA7913": {
+      "name": "right third costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA7913.stl",
+      "size_bytes": 134784,
+      "git_blob_sha1": "ac841437ab3704c0b761d5ee5551e804a398d2bc",
+      "sha256": "46ee473827b2d0c86e89e987abd6a3a06bf58d83b1cf5a15ac74a4e329407fd8"
+    },
+    "FMA7976": {
+      "name": "right fourth costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA7976.stl",
+      "size_bytes": 174384,
+      "git_blob_sha1": "9d9ac17ade056cd94f10bcfb090f921376024e1a",
+      "sha256": "8eb4e349353481cb9fc5e61cc64335d09fdd835b704725d21a7a0259f579b2c8"
+    },
+    "FMA8070": {
+      "name": "right fifth costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8070.stl",
+      "size_bytes": 241584,
+      "git_blob_sha1": "eb0e8179aacabbb5e80cd0f001639a1f0f0fb06f",
+      "sha256": "4806b779a0c7ff894f258172c8d38ea27773846dfde5c3dbc4ec1970efc934aa"
+    },
+    "FMA8194": {
+      "name": "right sixth costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8194.stl",
+      "size_bytes": 303984,
+      "git_blob_sha1": "ef7f9f159dc07596675d58e923e9b7f5032ea06f",
+      "sha256": "0036ae34629bdc085cdca443267e6624fa645623b7baf0a34469920689778552"
+    },
+    "FMA8248": {
+      "name": "right seventh costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8248.stl",
+      "size_bytes": 524684,
+      "git_blob_sha1": "6baf7d074b118e9344cf1d419f0cb38937adb58a",
+      "sha256": "deed7fc150913c7f1a5944ede84f5c80314bf80ee320e086040694232e440b89"
+    },
+    "BP28": {
+      "name": "right costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/BP28.stl",
+      "size_bytes": 957884,
+      "git_blob_sha1": "61a63d9564545a96d4988f5d1cbae0339ed01cd1",
+      "sha256": "3830b7572af7fe795f3f80d5e13a8603f6bc2f5bb8d2070d1cbce0855f9fcb64"
+    },
+    "FMA8005": {
+      "name": "left first costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8005.stl",
+      "size_bytes": 110284,
+      "git_blob_sha1": "0e778f2c9a0ab12f1af45e27015903c38baa878e",
+      "sha256": "ec3ce37db56619908322f97ec11a3fac6af3783b1c1becf0584aba0b3aaa34d0"
+    },
+    "FMA8031": {
+      "name": "left second costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8031.stl",
+      "size_bytes": 117584,
+      "git_blob_sha1": "3ceff8c8f697e8040ff9454f78d963afe8f40d9e",
+      "sha256": "a1789b441e573b99c2ec9bc926bbbb4ea3e1320024a4d192a495eb6e6d17380b"
+    },
+    "FMA8058": {
+      "name": "left third costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8058.stl",
+      "size_bytes": 121484,
+      "git_blob_sha1": "88cf765e187f27efc714d6c3b4c0c52650dd855c",
+      "sha256": "94b352139f62506839687cef4dc7ffc9e8314094a4975cc0d9105f79eedc376a"
+    },
+    "FMA8167": {
+      "name": "left fourth costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8167.stl",
+      "size_bytes": 161084,
+      "git_blob_sha1": "ccb28f4648eeb80f8f8990b38748b65a363c30bb",
+      "sha256": "3ad3eed191f35c724b5beefaa835852b3e3f3e874871278bb5423cef17f2efcd"
+    },
+    "FMA8112": {
+      "name": "left fifth costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8112.stl",
+      "size_bytes": 226884,
+      "git_blob_sha1": "1fe9b06034e181fa453df7f5e443bf5742c03054",
+      "sha256": "ec2b2c0aa5181884e2661695f821e34e3a3774ae4cce7125b6d8eee8cc396945"
+    },
+    "FMA8221": {
+      "name": "left sixth costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8221.stl",
+      "size_bytes": 298384,
+      "git_blob_sha1": "ead3e49afdda52719757927c144d349c37ba241b",
+      "sha256": "a378b49e15d1a728170cc4a14642bd40d3a451f601e60e41204ce004f0025708"
+    },
+    "FMA8275": {
+      "name": "left seventh costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/FMA8275.stl",
+      "size_bytes": 495184,
+      "git_blob_sha1": "0e768aa470980c894ff287c17e5443c8fe30c0c6",
+      "sha256": "22f94e1cff58983b435c2c838bf28b286172c226b36499160c3bbcedeadff098"
+    },
+    "BP24": {
+      "name": "left costal cartilage",
+      "path": "assets/BodyParts3D_data/stl/BP24.stl",
+      "size_bytes": 947184,
+      "git_blob_sha1": "7506256f24d1408758831cf10405f2965f4d64be",
+      "sha256": "20cee8c685e48c0be5dc8a19c7291d226772bd509e9f58c096a52fa08312c6f8"
+    },
+    "FMA9756": {
+      "name": "external intercostal muscle",
+      "path": "assets/BodyParts3D_data/stl/FMA9756.stl",
+      "size_bytes": 40802884,
+      "git_blob_sha1": "fff53af0caca56bf1fdeefe39877a802ed9ec97c",
+      "sha256": "ae91483257e2c6a088e611f952e394da91d4fe51b8f2500cc77aa209de206f23"
+    },
+    "FMA9757": {
+      "name": "internal intercostal muscle",
+      "path": "assets/BodyParts3D_data/stl/FMA9757.stl",
+      "size_bytes": 36157784,
+      "git_blob_sha1": "0ef6e446245197a1533af1d37429d1b31fbce8a6",
+      "sha256": "d78e9e6e27b070ebb2f72669d4c91fc79d8c6981cfeaf78c177ff53e7ddc26ff"
+    },
+    "FMA9758": {
+      "name": "innermost intercostal muscle",
+      "path": "assets/BodyParts3D_data/stl/FMA9758.stl",
+      "size_bytes": 33900784,
+      "git_blob_sha1": "c651fa644dfd123cca669333d9c653b7b1745342",
+      "sha256": "ad2a3f8f991bbd80f805a2adfce7f8eb90fa8a81a1c098203b6d2c2c47679390"
+    },
+    "FMA9761": {
+      "name": "right transversus thoracis",
+      "path": "assets/BodyParts3D_data/stl/FMA9761.stl",
+      "size_bytes": 876484,
+      "git_blob_sha1": "e444564d4e23aac7d21007061fbf621b43c2c912",
+      "sha256": "d7ccf7edf44090aa76835adb6c3a829e64d8087a5b7e82cca924ad94c1284705"
+    },
+    "FMA74075": {
+      "name": "set of right levatores costarum longi",
+      "path": "assets/BodyParts3D_data/stl/FMA74075.stl",
+      "size_bytes": 2946284,
+      "git_blob_sha1": "a2a5910ab455e3ed862a2b34c61d5aff6386c78d",
+      "sha256": "6845ee4bd4bd085ad7492ff65ce0386262ac5579222bca7dc27e73096cf353cd"
+    },
+    "FMA74077": {
+      "name": "set of right levatores costarum breves",
+      "path": "assets/BodyParts3D_data/stl/FMA74077.stl",
+      "size_bytes": 1484784,
+      "git_blob_sha1": "771f64e601a8a86d4c2e1bcd7910c1cba7dbf834",
+      "sha256": "5f4e79cecba15c393611d7b6aced7e9f38df30cb984e5b04ae47d081bf0f03a0"
+    },
+    "FMA9762": {
+      "name": "left transversus thoracis",
+      "path": "assets/BodyParts3D_data/stl/FMA9762.stl",
+      "size_bytes": 869884,
+      "git_blob_sha1": "81cd8e58253b779d3f3932d5425dc159256c7081",
+      "sha256": "137fd9cd79e8cf37bdd49cbeab32781fd5c2fb8a85cf330455273e933891c0f1"
+    },
+    "FMA74076": {
+      "name": "set of left levatores costarum longi",
+      "path": "assets/BodyParts3D_data/stl/FMA74076.stl",
+      "size_bytes": 2912784,
+      "git_blob_sha1": "2e4488dd890facaa1c39299485e1726c44e0348e",
+      "sha256": "873cd0f9ba6a13a0cbc1c81cdf515d98eea89947f3555843ab077fee7c92742b"
+    },
+    "FMA74078": {
+      "name": "set of left levatores costarum breves",
+      "path": "assets/BodyParts3D_data/stl/FMA74078.stl",
+      "size_bytes": 1487084,
+      "git_blob_sha1": "fd8559d19f361632e8e50401323870118f452b88",
+      "sha256": "067337c2bf84bdd3770e7665b065ff5d5a18ec59a2c7d219d3c570be85350252"
+    },
+    "FMA13295": {
+      "name": "diaphragm",
+      "path": "assets/BodyParts3D_data/stl/FMA13295.stl",
+      "size_bytes": 10533384,
+      "git_blob_sha1": "abcb995643a3ac19e0eb9b761f8c1823714288e0",
+      "sha256": "c795e5300bf93f81805de8e2788449d9230da2c1bc93a005bb995c691b3fae84"
+    }
+  }
+}

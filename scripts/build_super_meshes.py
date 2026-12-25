@@ -43,6 +43,7 @@ def build(source,root,shard,shards,only):
   record=records[part]
   total=record["source_triangles"]
   budget=BUDGET.get(part,DEFAULT_BUDGET*(2 if len(record["fma"])>1 else 1))
+  if "_intercostal_" in part: budget=160000 # both sides share one source file; the other half is dropped below
   positions=[];normals=[];faces=[];base=0
   for fma in record["fma"]:
    raw=(source/(fma+".stl")).read_bytes()

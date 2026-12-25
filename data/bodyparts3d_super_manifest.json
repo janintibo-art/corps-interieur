@@ -6833,6 +6833,508 @@
     "FMA61822": "709107c09a8df8f820e332462490ee209bcdfd4921236ff69f6fa01c989f98d3",
     "FMA67944": "a023ac8cad7440cbb16814782f0d78643c9e81cdf04272971afa11a0100bd6fe"
    }
+  },
+  "disc_c2": {
+   "asset": "models/super/disc_c2.chd",
+   "triangles": 3014,
+   "vertices": 1509,
+   "source_triangles": 3014,
+   "sha256_chd": "7c139f30f109d3fa6fffa0a14e6bf46e3f559b79330a4944a04cfef8b7719798",
+   "sha256_stl": {
+    "FMA25058": "c84e88ea1eb26f8e726c5a33639e5049b279380a5696559fa233070b0bd49bc3"
+   }
+  },
+  "disc_c3": {
+   "asset": "models/super/disc_c3.chd",
+   "triangles": 3032,
+   "vertices": 1510,
+   "source_triangles": 3032,
+   "sha256_chd": "320bc5ad9e933b4a0714c9b091f05da2d6993dd3c14937ab447cede782543107",
+   "sha256_stl": {
+    "FMA13896": "1e2f0f453149795d909464ed55bb9cb1fbf1584197b98d13048db515eff585e1"
+   }
+  },
+  "disc_c4": {
+   "asset": "models/super/disc_c4.chd",
+   "triangles": 3516,
+   "vertices": 1760,
+   "source_triangles": 3516,
+   "sha256_chd": "a156e6e6b6ffc6e6bae8e4d993f5e0d009ea4e3f04651e4a4ab8b330ba188648",
+   "sha256_stl": {
+    "FMA13897": "36fe3d9b358511f9afa99bf543cd8532b02afdf019af38697f98d83b6e8c7e13"
+   }
+  },
+  "disc_c5": {
+   "asset": "models/super/disc_c5.chd",
+   "triangles": 3444,
+   "vertices": 1724,
+   "source_triangles": 3444,
+   "sha256_chd": "b8c01b1b26e9363207bea5f5059f4e6599de0b2d29b910aa0833999894b523d5",
+   "sha256_stl": {
+    "FMA13898": "601612edf4d3f96974a5014c18dc0f8123a6a415d5aa328ac765b2b9d0562068"
+   }
+  },
+  "disc_c6": {
+   "asset": "models/super/disc_c6.chd",
+   "triangles": 3237,
+   "vertices": 1621,
+   "source_triangles": 3238,
+   "sha256_chd": "996683b5a492c667a1ced40344cc133114a49ba8d9003e8d5e1f91b18e6a9977",
+   "sha256_stl": {
+    "FMA13899": "bd80d97a2e7313b74d67e637cf1ae6c08d7f195611fd2d7390144ef66c58b571"
+   }
+  },
+  "disc_c7": {
+   "asset": "models/super/disc_c7.chd",
+   "triangles": 3912,
+   "vertices": 1958,
+   "source_triangles": 3912,
+   "sha256_chd": "51a92f9590b689c8558e8520bf4c30605573a9a9641bf9451f5ae81fca6eada6",
+   "sha256_stl": {
+    "FMA13900": "39f7aff010b15d208949c05c66a1c4c124b88a2a5519604b9939273429462241"
+   }
+  },
+  "disc_t1": {
+   "asset": "models/super/disc_t1.chd",
+   "triangles": 4280,
+   "vertices": 2142,
+   "source_triangles": 4280,
+   "sha256_chd": "93423b809221883fdb4be3ede72d35bd38295341ef8ee5e95b00ce0b0288a25a",
+   "sha256_stl": {
+    "FMA10458": "cc345a834d869a0aed2547f71142aeaebba0a71b68f2fee741f4f494dc41a194"
+   }
+  },
+  "disc_t2": {
+   "asset": "models/super/disc_t2.chd",
+   "triangles": 4970,
+   "vertices": 2487,
+   "source_triangles": 4970,
+   "sha256_chd": "01997d9151f8a70b8ba9501ef25484881f394bd279e2ea50c89c8c326574204a",
+   "sha256_stl": {
+    "FMA13495": "75c91c3b0930182b006a11a61b90436518113c45ab734c5e560aa821b34f7e22"
+   }
+  },
+  "disc_t3": {
+   "asset": "models/super/disc_t3.chd",
+   "triangles": 5174,
+   "vertices": 2589,
+   "source_triangles": 5174,
+   "sha256_chd": "f487e5a27bcd5240324d132ccab6ce09bd335c76739953b31621b8dfaead1710",
+   "sha256_stl": {
+    "FMA13500": "9d028ee8a56721a902e1a8d1359318b6a54426e90e35b67178ad7c4bb846b32c"
+   }
+  },
+  "disc_t4": {
+   "asset": "models/super/disc_t4.chd",
+   "triangles": 6308,
+   "vertices": 3156,
+   "source_triangles": 6308,
+   "sha256_chd": "77210e4c23167d952de43ee759911610080afe4e3cad4edb9f0062f256265b70",
+   "sha256_stl": {
+    "FMA13501": "7ad74d432b393516f1907a7e83c8228bd6df9e3180cfcb6c29861a0f672ae65e"
+   }
+  },
+  "disc_t5": {
+   "asset": "models/super/disc_t5.chd",
+   "triangles": 7336,
+   "vertices": 3672,
+   "source_triangles": 7336,
+   "sha256_chd": "dcecd3d8a35a2623bcdbf6a5c9a75510173698c5d1d5e5d4cb1e745b9d5bb06d",
+   "sha256_stl": {
+    "FMA13502": "3a39249a51333c9cdcb3308355b61f32920d542b0a5ff09938c00e97ceff4d47"
+   }
+  },
+  "disc_t6": {
+   "asset": "models/super/disc_t6.chd",
+   "triangles": 9058,
+   "vertices": 4531,
+   "source_triangles": 9058,
+   "sha256_chd": "bc112a7f88a92655a1ab169a8dcf270416600ed630b666669bcede58fdc53a20",
+   "sha256_stl": {
+    "FMA13503": "ef15f946681466de2638ba724dfacd9d903cdcf1936abeca672753fdc706abc1"
+   }
+  },
+  "disc_t7": {
+   "asset": "models/super/disc_t7.chd",
+   "triangles": 10386,
+   "vertices": 5197,
+   "source_triangles": 10386,
+   "sha256_chd": "3630953ba58d0ac84d4d5cbe95f857727beb4fde664fd8bc1ca968c8ea4c6699",
+   "sha256_stl": {
+    "FMA13504": "1ca0e40f60dec03ea0571f50b61413d3325cdd40044b1304e54992b1238e0cfb"
+   }
+  },
+  "disc_t8": {
+   "asset": "models/super/disc_t8.chd",
+   "triangles": 10201,
+   "vertices": 5107,
+   "source_triangles": 10202,
+   "sha256_chd": "baa2d075181d151529a12cb37b3d9fb404d29876fb2a4d0ef7dd1930c20f1571",
+   "sha256_stl": {
+    "FMA13505": "ff62cdbcc4d60401c8b610043e546dbac1963ff42dce010089a795a6e67169d5"
+   }
+  },
+  "disc_t9": {
+   "asset": "models/super/disc_t9.chd",
+   "triangles": 5032,
+   "vertices": 2572,
+   "source_triangles": 5040,
+   "sha256_chd": "9c88c2a2b98cd575835de17c18fde3cbf193305b7b2f5083c45047b489d612e6",
+   "sha256_stl": {
+    "FMA13506": "5f3a1dd5c642b516f433ead521e4534671e6e698908d3beeccdac132d3c59c8d"
+   }
+  },
+  "disc_t10": {
+   "asset": "models/super/disc_t10.chd",
+   "triangles": 11532,
+   "vertices": 5773,
+   "source_triangles": 11534,
+   "sha256_chd": "84ad3203b51bb26d403f7d5bcd38832d4822b6da899f6ec62858d0d2705f931d",
+   "sha256_stl": {
+    "FMA13507": "c4ab58c84e74b80d19c93f07cff462a9e266385973733c69471140266d50668f"
+   }
+  },
+  "disc_t11": {
+   "asset": "models/super/disc_t11.chd",
+   "triangles": 14280,
+   "vertices": 7142,
+   "source_triangles": 14280,
+   "sha256_chd": "7eeadc43cfba4d4a433d79a680ce538a2c2e14a6f4533250fd8c831a20860f6b",
+   "sha256_stl": {
+    "FMA13508": "6ed3fff864564a73d2f3e9c672a3e31d33f1dbae73bca2d2ce3e77780f798298"
+   }
+  },
+  "disc_t12": {
+   "asset": "models/super/disc_t12.chd",
+   "triangles": 14538,
+   "vertices": 7271,
+   "source_triangles": 14538,
+   "sha256_chd": "7b4095c77118c67422d62fcffbf9084eb25355aa7889131e2190d25ae7034f0b",
+   "sha256_stl": {
+    "FMA13509": "8e30dfa39af40b4d450620922bd6c09eef54084cb4ce62ebe65fd551cd161223"
+   }
+  },
+  "disc_l1": {
+   "asset": "models/super/disc_l1.chd",
+   "triangles": 14152,
+   "vertices": 7072,
+   "source_triangles": 14152,
+   "sha256_chd": "715f9780408d7a264004c9b31c6147a7c237e6cf3fed4a5f478a1df0291f7295",
+   "sha256_stl": {
+    "FMA16033": "becd2da29043aa1503353e0b1639c5043ebaba3b0eed4b74575b906bf3b151df"
+   }
+  },
+  "disc_l2": {
+   "asset": "models/super/disc_l2.chd",
+   "triangles": 13602,
+   "vertices": 6803,
+   "source_triangles": 13602,
+   "sha256_chd": "104fd1123509d04c68110bf4686b52cde78a820a6453831834e7b4bc26a2d50e",
+   "sha256_stl": {
+    "FMA16034": "3b914501418e4ecf14d29a937cc31efa2f6f44f55e2064d7d1b837beecb840e1"
+   }
+  },
+  "disc_l3": {
+   "asset": "models/super/disc_l3.chd",
+   "triangles": 14270,
+   "vertices": 7137,
+   "source_triangles": 14270,
+   "sha256_chd": "e58464b30b2820f09bf01fb045ff90be0741dc98cc0841a0f938100a688f65bf",
+   "sha256_stl": {
+    "FMA16035": "e5333841f907f9d2be40e38de5f83a10aa318389e9ddf5ffc2e8ca9d125c95f6"
+   }
+  },
+  "disc_l4": {
+   "asset": "models/super/disc_l4.chd",
+   "triangles": 14490,
+   "vertices": 7247,
+   "source_triangles": 14490,
+   "sha256_chd": "a1dc4d34f73cc07a00fea0ae2a692e9cf0e1dbd1e8c1085f1220e98c7ca2f92c",
+   "sha256_stl": {
+    "FMA16036": "865f96b3f3bfed6536808edadd46c7ff742c6ee6e93eb7e8705863643cec7a94"
+   }
+  },
+  "disc_l5": {
+   "asset": "models/super/disc_l5.chd",
+   "triangles": 16178,
+   "vertices": 8091,
+   "source_triangles": 16178,
+   "sha256_chd": "99f5a09c30fe52c392a709de0b8a5cced17d7b04833b67651a4f87cc1c59121b",
+   "sha256_stl": {
+    "FMA16037": "5685541c36f639d7764f9ac6c206c31d2ed03b0d2e3dbc751c0ff2e0a91c8ad6"
+   }
+  },
+  "costal_cartilage_1_droit": {
+   "asset": "models/super/costal_cartilage_1_droit.chd",
+   "triangles": 2322,
+   "vertices": 1188,
+   "source_triangles": 2342,
+   "sha256_chd": "d29da1643887289f6103308a6b15cce3e427b53695921e93f156231ffd352855",
+   "sha256_stl": {
+    "FMA7875": "5a92e898b016f1d6cc485498ff0f0e207b31098feccabc85d5219f103c4cb206"
+   }
+  },
+  "costal_cartilage_2_droit": {
+   "asset": "models/super/costal_cartilage_2_droit.chd",
+   "triangles": 2540,
+   "vertices": 1272,
+   "source_triangles": 2540,
+   "sha256_chd": "8e16bd11db2ff47178e295f9a3c1235852821a25729585b34cc530563ff2ad9a",
+   "sha256_stl": {
+    "FMA7886": "a714eaf849a06c058e7decd6f835395ae5d311087cb421b54ae8b8ad9037e8af"
+   }
+  },
+  "costal_cartilage_3_droit": {
+   "asset": "models/super/costal_cartilage_3_droit.chd",
+   "triangles": 2694,
+   "vertices": 1351,
+   "source_triangles": 2694,
+   "sha256_chd": "a478ba626832f7ec44e43ed615baf5f38b92a793af27f3f2870b1038760c8784",
+   "sha256_stl": {
+    "FMA7913": "46ee473827b2d0c86e89e987abd6a3a06bf58d83b1cf5a15ac74a4e329407fd8"
+   }
+  },
+  "costal_cartilage_4_droit": {
+   "asset": "models/super/costal_cartilage_4_droit.chd",
+   "triangles": 3481,
+   "vertices": 1759,
+   "source_triangles": 3486,
+   "sha256_chd": "44f94944637996a170dc3f3a2dbd60bf7016b0326d3deb76cc62cce39e18f78f",
+   "sha256_stl": {
+    "FMA7976": "8eb4e349353481cb9fc5e61cc64335d09fdd835b704725d21a7a0259f579b2c8"
+   }
+  },
+  "costal_cartilage_5_droit": {
+   "asset": "models/super/costal_cartilage_5_droit.chd",
+   "triangles": 4830,
+   "vertices": 2417,
+   "source_triangles": 4830,
+   "sha256_chd": "a2977a007da62361b01f11c69517763a76b8b6bd29fd62105e8fc6ac47fe150d",
+   "sha256_stl": {
+    "FMA8070": "4806b779a0c7ff894f258172c8d38ea27773846dfde5c3dbc4ec1970efc934aa"
+   }
+  },
+  "costal_cartilage_6_droit": {
+   "asset": "models/super/costal_cartilage_6_droit.chd",
+   "triangles": 6078,
+   "vertices": 3041,
+   "source_triangles": 6078,
+   "sha256_chd": "7290145ffb44e680d924ec92cfeca0110b519e3174ece624ee1540b44922552c",
+   "sha256_stl": {
+    "FMA8194": "0036ae34629bdc085cdca443267e6624fa645623b7baf0a34469920689778552"
+   }
+  },
+  "costal_cartilage_7_droit": {
+   "asset": "models/super/costal_cartilage_7_droit.chd",
+   "triangles": 10482,
+   "vertices": 5268,
+   "source_triangles": 10492,
+   "sha256_chd": "5a16cd10caaa9247d51c893f9a0c4b8e86493ba06ce99856734f0262ca4bdb4c",
+   "sha256_stl": {
+    "FMA8248": "deed7fc150913c7f1a5944ede84f5c80314bf80ee320e086040694232e440b89"
+   }
+  },
+  "costal_cartilage_8_10_droit": {
+   "asset": "models/super/costal_cartilage_8_10_droit.chd",
+   "triangles": 19156,
+   "vertices": 9562,
+   "source_triangles": 19156,
+   "sha256_chd": "909e36942341c46092892b03f5c86cf89daad1970917ea30a441e628f0ffd3b4",
+   "sha256_stl": {
+    "BP28": "3830b7572af7fe795f3f80d5e13a8603f6bc2f5bb8d2070d1cbce0855f9fcb64"
+   }
+  },
+  "costal_cartilage_1_gauche": {
+   "asset": "models/super/costal_cartilage_1_gauche.chd",
+   "triangles": 2204,
+   "vertices": 1104,
+   "source_triangles": 2204,
+   "sha256_chd": "16a7cb49acc26684a949268cbbe2222708d220ba14ab98fbab36f541ab37efdb",
+   "sha256_stl": {
+    "FMA8005": "ec3ce37db56619908322f97ec11a3fac6af3783b1c1becf0584aba0b3aaa34d0"
+   }
+  },
+  "costal_cartilage_2_gauche": {
+   "asset": "models/super/costal_cartilage_2_gauche.chd",
+   "triangles": 2350,
+   "vertices": 1177,
+   "source_triangles": 2350,
+   "sha256_chd": "97b610c74d9808ec5cbb4e95e204db312ef86bf650009bc5ae6c610307f66279",
+   "sha256_stl": {
+    "FMA8031": "a1789b441e573b99c2ec9bc926bbbb4ea3e1320024a4d192a495eb6e6d17380b"
+   }
+  },
+  "costal_cartilage_3_gauche": {
+   "asset": "models/super/costal_cartilage_3_gauche.chd",
+   "triangles": 2428,
+   "vertices": 1216,
+   "source_triangles": 2428,
+   "sha256_chd": "43794181eaa62451fa927616107b7ae234dd9810d1ab922124d45d259a7617cd",
+   "sha256_stl": {
+    "FMA8058": "94b352139f62506839687cef4dc7ffc9e8314094a4975cc0d9105f79eedc376a"
+   }
+  },
+  "costal_cartilage_4_gauche": {
+   "asset": "models/super/costal_cartilage_4_gauche.chd",
+   "triangles": 3220,
+   "vertices": 1612,
+   "source_triangles": 3220,
+   "sha256_chd": "aff82255af1574b860501ae15d26c21a5223cb7eec6d3ec296fe1c062a01cc5e",
+   "sha256_stl": {
+    "FMA8167": "3ad3eed191f35c724b5beefaa835852b3e3f3e874871278bb5423cef17f2efcd"
+   }
+  },
+  "costal_cartilage_5_gauche": {
+   "asset": "models/super/costal_cartilage_5_gauche.chd",
+   "triangles": 4536,
+   "vertices": 2270,
+   "source_triangles": 4536,
+   "sha256_chd": "2a709f2ba54c9cfe82f8a108f699d95df4d1abd294d3a53a2b5f86f8e8cb4be5",
+   "sha256_stl": {
+    "FMA8112": "ec2b2c0aa5181884e2661695f821e34e3a3774ae4cce7125b6d8eee8cc396945"
+   }
+  },
+  "costal_cartilage_6_gauche": {
+   "asset": "models/super/costal_cartilage_6_gauche.chd",
+   "triangles": 5966,
+   "vertices": 2985,
+   "source_triangles": 5966,
+   "sha256_chd": "e8264e923d3112e9384919aaad1bee6d4a5dc67a1296ac7b9cb017512d1e49da",
+   "sha256_stl": {
+    "FMA8221": "a378b49e15d1a728170cc4a14642bd40d3a451f601e60e41204ce004f0025708"
+   }
+  },
+  "costal_cartilage_7_gauche": {
+   "asset": "models/super/costal_cartilage_7_gauche.chd",
+   "triangles": 9902,
+   "vertices": 4953,
+   "source_triangles": 9902,
+   "sha256_chd": "945508b48b9fab579153f77ef173189757fa92eaff386b43e76f6a8f2c519139",
+   "sha256_stl": {
+    "FMA8275": "22f94e1cff58983b435c2c838bf28b286172c226b36499160c3bbcedeadff098"
+   }
+  },
+  "costal_cartilage_8_10_gauche": {
+   "asset": "models/super/costal_cartilage_8_10_gauche.chd",
+   "triangles": 18942,
+   "vertices": 9485,
+   "source_triangles": 18942,
+   "sha256_chd": "953963470377bf0d0ce83302d18f534127baa79efdef3c54868739e26ef9e0e2",
+   "sha256_stl": {
+    "BP24": "20cee8c685e48c0be5dc8a19c7291d226772bd509e9f58c096a52fa08312c6f8"
+   }
+  },
+  "muscle_transversus_thoracis_droit": {
+   "asset": "models/super/muscle_transversus_thoracis_droit.chd",
+   "triangles": 17527,
+   "vertices": 8686,
+   "source_triangles": 17528,
+   "sha256_chd": "dcd812c839cc245cc589a040946a36bbbf02be730db33d495f49f33471169eee",
+   "sha256_stl": {
+    "FMA9761": "d7ccf7edf44090aa76835adb6c3a829e64d8087a5b7e82cca924ad94c1284705"
+   }
+  },
+  "muscle_levatores_costarum_droit": {
+   "asset": "models/super/muscle_levatores_costarum_droit.chd",
+   "triangles": 88615,
+   "vertices": 44313,
+   "source_triangles": 88618,
+   "sha256_chd": "7c6dc9ccf12f0da4aed3ad11a7d3a9a8ff1156333c5588a2ee1e2da2a0464ae2",
+   "sha256_stl": {
+    "FMA74075": "6845ee4bd4bd085ad7492ff65ce0386262ac5579222bca7dc27e73096cf353cd",
+    "FMA74077": "5f4e79cecba15c393611d7b6aced7e9f38df30cb984e5b04ae47d081bf0f03a0"
+   }
+  },
+  "muscle_transversus_thoracis_gauche": {
+   "asset": "models/super/muscle_transversus_thoracis_gauche.chd",
+   "triangles": 17393,
+   "vertices": 8617,
+   "source_triangles": 17396,
+   "sha256_chd": "d39615ffd9003bb33c1af8475f95de06d614a3c35b59269ba2a7268e24ed1101",
+   "sha256_stl": {
+    "FMA9762": "137fd9cd79e8cf37bdd49cbeab32781fd5c2fb8a85cf330455273e933891c0f1"
+   }
+  },
+  "muscle_levatores_costarum_gauche": {
+   "asset": "models/super/muscle_levatores_costarum_gauche.chd",
+   "triangles": 87976,
+   "vertices": 44056,
+   "source_triangles": 87994,
+   "sha256_chd": "6469ce4186f305ee34e70cc0208fe26809e09bf52f610d43068db05be5250105",
+   "sha256_stl": {
+    "FMA74076": "873cd0f9ba6a13a0cbc1c81cdf515d98eea89947f3555843ab077fee7c92742b",
+    "FMA74078": "067337c2bf84bdd3770e7665b065ff5d5a18ec59a2c7d219d3c570be85350252"
+   }
+  },
+  "muscle_diaphragm": {
+   "asset": "models/super/muscle_diaphragm.chd",
+   "triangles": 70000,
+   "vertices": 34998,
+   "source_triangles": 210666,
+   "sha256_chd": "1e6bc01032411532312d3da3e1fdbb39c5a28d9544989c5372e2ec361d66ef41",
+   "sha256_stl": {
+    "FMA13295": "c795e5300bf93f81805de8e2788449d9230da2c1bc93a005bb995c691b3fae84"
+   }
+  },
+  "muscle_internal_intercostal_droit": {
+   "asset": "models/super/muscle_internal_intercostal_droit.chd",
+   "triangles": 82798,
+   "vertices": 41145,
+   "source_triangles": 723154,
+   "sha256_chd": "6a8130349ea31fe919bf4e91579df7f70ec54a9ef4fc376a1382fe3c5bbb9ea6",
+   "sha256_stl": {
+    "FMA9757": "d78e9e6e27b070ebb2f72669d4c91fc79d8c6981cfeaf78c177ff53e7ddc26ff"
+   }
+  },
+  "muscle_innermost_intercostal_droit": {
+   "asset": "models/super/muscle_innermost_intercostal_droit.chd",
+   "triangles": 81972,
+   "vertices": 40638,
+   "source_triangles": 678014,
+   "sha256_chd": "0d12261b7333253d7b0d6d46ddd54dacf6522c9e2b57d98f887ab1a82eaf1425",
+   "sha256_stl": {
+    "FMA9758": "ad2a3f8f991bbd80f805a2adfce7f8eb90fa8a81a1c098203b6d2c2c47679390"
+   }
+  },
+  "muscle_external_intercostal_gauche": {
+   "asset": "models/super/muscle_external_intercostal_gauche.chd",
+   "triangles": 76602,
+   "vertices": 38168,
+   "source_triangles": 816056,
+   "sha256_chd": "ad0dcfcad10abac5f9df0b5099ac2093221bcec1acbb74ed009382f21ece3cf6",
+   "sha256_stl": {
+    "FMA9756": "ae91483257e2c6a088e611f952e394da91d4fe51b8f2500cc77aa209de206f23"
+   }
+  },
+  "muscle_internal_intercostal_gauche": {
+   "asset": "models/super/muscle_internal_intercostal_gauche.chd",
+   "triangles": 77179,
+   "vertices": 38549,
+   "source_triangles": 723154,
+   "sha256_chd": "82a4f3e2aac27e5c13de8e36abff60b19ac7b579380a339b52b460c9d0da89d7",
+   "sha256_stl": {
+    "FMA9757": "d78e9e6e27b070ebb2f72669d4c91fc79d8c6981cfeaf78c177ff53e7ddc26ff"
+   }
+  },
+  "muscle_innermost_intercostal_gauche": {
+   "asset": "models/super/muscle_innermost_intercostal_gauche.chd",
+   "triangles": 78009,
+   "vertices": 38922,
+   "source_triangles": 678014,
+   "sha256_chd": "1f35493d64bd86cd07c06aef04f786c88f6c0452ea176511b14ed8957b7e3950",
+   "sha256_stl": {
+    "FMA9758": "ad2a3f8f991bbd80f805a2adfce7f8eb90fa8a81a1c098203b6d2c2c47679390"
+   }
+  },
+  "muscle_external_intercostal_droit": {
+   "asset": "models/super/muscle_external_intercostal_droit.chd",
+   "triangles": 83373,
+   "vertices": 41011,
+   "source_triangles": 816056,
+   "sha256_chd": "1966fe4682c6b35d55e13ec85c3d0a8f4a93e3093b3ef8806b1db320e9af6ae0",
+   "sha256_stl": {
+    "FMA9756": "ae91483257e2c6a088e611f952e394da91d4fe51b8f2500cc77aa209de206f23"
+   }
   }
  }
 }

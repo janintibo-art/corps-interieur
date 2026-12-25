@@ -12315,6 +12315,908 @@
     0.017967095598578453
    ],
    "asset": "models/female/uterine_tube_droit.glb"
+  },
+  "disc_c2": {
+   "origin": "adapted",
+   "fma": [
+    "FMA25058"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.011942748911678791,
+    1.435563087463379,
+    -0.005031402222812176
+   ],
+   "bounds_max": [
+    0.010876589454710484,
+    1.444200038909912,
+    0.012188225984573364
+   ],
+   "asset": "models/female/disc_c2.glb"
+  },
+  "disc_c3": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13896"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.012025810778141022,
+    1.4210141897201538,
+    -0.0035493881441652775
+   ],
+   "bounds_max": [
+    0.010229718871414661,
+    1.429394245147705,
+    0.011973535642027855
+   ],
+   "asset": "models/female/disc_c3.glb"
+  },
+  "disc_c4": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13897"
+   ],
+   "triangles": 898,
+   "bounds_min": [
+    -0.013702700845897198,
+    1.403713345527649,
+    -0.003767196787521243
+   ],
+   "bounds_max": [
+    0.011909340508282185,
+    1.4154102802276611,
+    0.011068497784435749
+   ],
+   "asset": "models/female/disc_c4.glb"
+  },
+  "disc_c5": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13898"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.015458475798368454,
+    1.3893580436706543,
+    -0.0054039983078837395
+   ],
+   "bounds_max": [
+    0.011576496064662933,
+    1.4003804922103882,
+    0.008872549049556255
+   ],
+   "asset": "models/female/disc_c5.glb"
+  },
+  "disc_c6": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13899"
+   ],
+   "triangles": 899,
+   "bounds_min": [
+    -0.015194319188594818,
+    1.3762249946594238,
+    -0.010355954058468342
+   ],
+   "bounds_max": [
+    0.011966492980718613,
+    1.3869521617889404,
+    0.005888059269636869
+   ],
+   "asset": "models/female/disc_c6.glb"
+  },
+  "disc_c7": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13900"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.01637788489460945,
+    1.3630094528198242,
+    -0.015127535909414291
+   ],
+   "bounds_max": [
+    0.01212693378329277,
+    1.3747634887695312,
+    0.0014628712087869644
+   ],
+   "asset": "models/female/disc_c7.glb"
+  },
+  "disc_t1": {
+   "origin": "adapted",
+   "fma": [
+    "FMA10458"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.016415128484368324,
+    1.347914695739746,
+    -0.022190222516655922
+   ],
+   "bounds_max": [
+    0.012734118849039078,
+    1.3576641082763672,
+    -0.0036048591136932373
+   ],
+   "asset": "models/female/disc_t1.glb"
+  },
+  "disc_t2": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13495"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.017049018293619156,
+    1.3282209634780884,
+    -0.030451880767941475
+   ],
+   "bounds_max": [
+    0.012920700944960117,
+    1.3401738405227661,
+    -0.00901480671018362
+   ],
+   "asset": "models/female/disc_t2.glb"
+  },
+  "disc_t3": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13500"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.016238518059253693,
+    1.3096529245376587,
+    -0.03991314396262169
+   ],
+   "bounds_max": [
+    0.01222803071141243,
+    1.3210550546646118,
+    -0.015252692624926567
+   ],
+   "asset": "models/female/disc_t3.glb"
+  },
+  "disc_t4": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13501"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.015743980184197426,
+    1.28855562210083,
+    -0.04765332490205765
+   ],
+   "bounds_max": [
+    0.01184916589409113,
+    1.3006280660629272,
+    -0.01915309578180313
+   ],
+   "asset": "models/female/disc_t4.glb"
+  },
+  "disc_t5": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13502"
+   ],
+   "triangles": 899,
+   "bounds_min": [
+    -0.01555551402270794,
+    1.2667312622070312,
+    -0.05084443837404251
+   ],
+   "bounds_max": [
+    0.011880834586918354,
+    1.276456594467163,
+    -0.020501816645264626
+   ],
+   "asset": "models/female/disc_t5.glb"
+  },
+  "disc_t6": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13503"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.0167173333466053,
+    1.2433891296386719,
+    -0.05353236570954323
+   ],
+   "bounds_max": [
+    0.013077170588076115,
+    1.2522189617156982,
+    -0.01993751898407936
+   ],
+   "asset": "models/female/disc_t6.glb"
+  },
+  "disc_t7": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13504"
+   ],
+   "triangles": 898,
+   "bounds_min": [
+    -0.01752924732863903,
+    1.2169504165649414,
+    -0.051809441298246384
+   ],
+   "bounds_max": [
+    0.013910546898841858,
+    1.228367805480957,
+    -0.016780290752649307
+   ],
+   "asset": "models/female/disc_t7.glb"
+  },
+  "disc_t8": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13505"
+   ],
+   "triangles": 899,
+   "bounds_min": [
+    -0.018907703459262848,
+    1.1922187805175781,
+    -0.04713434725999832
+   ],
+   "bounds_max": [
+    0.014798996970057487,
+    1.2038745880126953,
+    -0.013296247459948063
+   ],
+   "asset": "models/female/disc_t8.glb"
+  },
+  "disc_t9": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13506"
+   ],
+   "triangles": 882,
+   "bounds_min": [
+    -0.018378399312496185,
+    1.1655091047286987,
+    -0.04219994321465492
+   ],
+   "bounds_max": [
+    0.016716554760932922,
+    1.1789422035217285,
+    -0.007973220199346542
+   ],
+   "asset": "models/female/disc_t9.glb"
+  },
+  "disc_t10": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13507"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.020068669691681862,
+    1.1388764381408691,
+    -0.03446100652217865
+   ],
+   "bounds_max": [
+    0.017848115414381027,
+    1.154244303703308,
+    0.00030024736770428717
+   ],
+   "asset": "models/female/disc_t10.glb"
+  },
+  "disc_t11": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13508"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.02057603932917118,
+    1.109840989112854,
+    -0.02785179764032364
+   ],
+   "bounds_max": [
+    0.018304070457816124,
+    1.1265490055084229,
+    0.01063469611108303
+   ],
+   "asset": "models/female/disc_t11.glb"
+  },
+  "disc_t12": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13509"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.022061586380004883,
+    1.0790798664093018,
+    -0.01886836439371109
+   ],
+   "bounds_max": [
+    0.020747758448123932,
+    1.0966054201126099,
+    0.019731298089027405
+   ],
+   "asset": "models/female/disc_t12.glb"
+  },
+  "disc_l1": {
+   "origin": "adapted",
+   "fma": [
+    "FMA16033"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.02161375805735588,
+    1.049127221107483,
+    -0.009170448407530785
+   ],
+   "bounds_max": [
+    0.020366381853818893,
+    1.0637508630752563,
+    0.02758462354540825
+   ],
+   "asset": "models/female/disc_l1.glb"
+  },
+  "disc_l2": {
+   "origin": "adapted",
+   "fma": [
+    "FMA16034"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.02318958379328251,
+    1.0168845653533936,
+    -0.005132500547915697
+   ],
+   "bounds_max": [
+    0.02232026308774948,
+    1.0276072025299072,
+    0.032435279339551926
+   ],
+   "asset": "models/female/disc_l2.glb"
+  },
+  "disc_l3": {
+   "origin": "adapted",
+   "fma": [
+    "FMA16035"
+   ],
+   "triangles": 898,
+   "bounds_min": [
+    -0.024141190573573112,
+    0.9783440828323364,
+    -0.005311755463480949
+   ],
+   "bounds_max": [
+    0.023186596110463142,
+    0.9914448857307434,
+    0.032583240419626236
+   ],
+   "asset": "models/female/disc_l3.glb"
+  },
+  "disc_l4": {
+   "origin": "adapted",
+   "fma": [
+    "FMA16036"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.027869079262018204,
+    0.9408948421478271,
+    -0.011595719493925571
+   ],
+   "bounds_max": [
+    0.028173966333270073,
+    0.9609672427177429,
+    0.028243817389011383
+   ],
+   "asset": "models/female/disc_l4.glb"
+  },
+  "disc_l5": {
+   "origin": "adapted",
+   "fma": [
+    "FMA16037"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.026591822504997253,
+    0.9011445045471191,
+    -0.022289039567112923
+   ],
+   "bounds_max": [
+    0.02941642701625824,
+    0.9322038292884827,
+    0.018853072077035904
+   ],
+   "asset": "models/female/disc_l5.glb"
+  },
+  "costal_cartilage_1_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA7875"
+   ],
+   "triangles": 895,
+   "bounds_min": [
+    -0.05127290263772011,
+    1.3099191188812256,
+    0.03473564609885216
+   ],
+   "bounds_max": [
+    -0.02221047878265381,
+    1.3276913166046143,
+    0.05713426694273949
+   ],
+   "asset": "models/female/costal_cartilage_1_droit.glb"
+  },
+  "costal_cartilage_2_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA7886"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.04272671788930893,
+    1.278377652168274,
+    0.06067294999957085
+   ],
+   "bounds_max": [
+    -0.012107109650969505,
+    1.293076515197754,
+    0.08338961750268936
+   ],
+   "asset": "models/female/costal_cartilage_2_droit.glb"
+  },
+  "costal_cartilage_3_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA7913"
+   ],
+   "triangles": 899,
+   "bounds_min": [
+    -0.049113038927316666,
+    1.2491928339004517,
+    0.07063350081443787
+   ],
+   "bounds_max": [
+    -0.014372480101883411,
+    1.266618251800537,
+    0.0918935015797615
+   ],
+   "asset": "models/female/costal_cartilage_3_droit.glb"
+  },
+  "costal_cartilage_4_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA7976"
+   ],
+   "triangles": 896,
+   "bounds_min": [
+    -0.06570654362440109,
+    1.2194048166275024,
+    0.08569356054067612
+   ],
+   "bounds_max": [
+    -0.014863179996609688,
+    1.2457140684127808,
+    0.09771450608968735
+   ],
+   "asset": "models/female/costal_cartilage_4_droit.glb"
+  },
+  "costal_cartilage_5_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8070"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.07811085879802704,
+    1.1873559951782227,
+    0.0943087488412857
+   ],
+   "bounds_max": [
+    -0.01819665916264057,
+    1.2222727537155151,
+    0.10874798893928528
+   ],
+   "asset": "models/female/costal_cartilage_5_droit.glb"
+  },
+  "costal_cartilage_6_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8194"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    -0.08871213346719742,
+    1.1551754474639893,
+    0.09109455347061157
+   ],
+   "bounds_max": [
+    -0.014950606971979141,
+    1.205138921737671,
+    0.11330412328243256
+   ],
+   "asset": "models/female/costal_cartilage_6_droit.glb"
+  },
+  "costal_cartilage_7_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8248"
+   ],
+   "triangles": 890,
+   "bounds_min": [
+    -0.10504445433616638,
+    1.121715784072876,
+    0.07833787053823471
+   ],
+   "bounds_max": [
+    -0.0064454153180122375,
+    1.1928621530532837,
+    0.11233807355165482
+   ],
+   "asset": "models/female/costal_cartilage_7_droit.glb"
+  },
+  "costal_cartilage_8_10_droit": {
+   "origin": "adapted",
+   "fma": [
+    "BP28"
+   ],
+   "triangles": 2200,
+   "bounds_min": [
+    -0.11605631560087204,
+    1.01717209815979,
+    0.028909124433994293
+   ],
+   "bounds_max": [
+    -0.03935560956597328,
+    1.1372138261795044,
+    0.10817354917526245
+   ],
+   "asset": "models/female/costal_cartilage_8_10_droit.glb"
+  },
+  "costal_cartilage_1_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8005"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.020811591297388077,
+    1.3099266290664673,
+    0.03503258898854256
+   ],
+   "bounds_max": [
+    0.04955906420946121,
+    1.3283257484436035,
+    0.05711926892399788
+   ],
+   "asset": "models/female/costal_cartilage_1_gauche.glb"
+  },
+  "costal_cartilage_2_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8031"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.010665852576494217,
+    1.2783654928207397,
+    0.06044045835733414
+   ],
+   "bounds_max": [
+    0.04102843254804611,
+    1.2934154272079468,
+    0.08340204507112503
+   ],
+   "asset": "models/female/costal_cartilage_2_gauche.glb"
+  },
+  "costal_cartilage_3_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8058"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.01290388498455286,
+    1.2492587566375732,
+    0.07062575221061707
+   ],
+   "bounds_max": [
+    0.04641130939126015,
+    1.2666667699813843,
+    0.091853566467762
+   ],
+   "asset": "models/female/costal_cartilage_3_gauche.glb"
+  },
+  "costal_cartilage_4_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8167"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.013420980423688889,
+    1.219461441040039,
+    0.0856638103723526
+   ],
+   "bounds_max": [
+    0.06403332948684692,
+    1.2457866668701172,
+    0.09775876998901367
+   ],
+   "asset": "models/female/costal_cartilage_4_gauche.glb"
+  },
+  "costal_cartilage_5_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8112"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.01673656702041626,
+    1.1874016523361206,
+    0.0943920835852623
+   ],
+   "bounds_max": [
+    0.07654757797718048,
+    1.2222462892532349,
+    0.10876292735338211
+   ],
+   "asset": "models/female/costal_cartilage_5_gauche.glb"
+  },
+  "costal_cartilage_6_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8221"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.013423684984445572,
+    1.1551413536071777,
+    0.09128625690937042
+   ],
+   "bounds_max": [
+    0.08722156286239624,
+    1.2051242589950562,
+    0.11327828466892242
+   ],
+   "asset": "models/female/costal_cartilage_6_gauche.glb"
+  },
+  "costal_cartilage_7_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA8275"
+   ],
+   "triangles": 900,
+   "bounds_min": [
+    0.004918718244880438,
+    1.1216657161712646,
+    0.07909487187862396
+   ],
+   "bounds_max": [
+    0.10350531339645386,
+    1.1927248239517212,
+    0.11232653260231018
+   ],
+   "asset": "models/female/costal_cartilage_7_gauche.glb"
+  },
+  "costal_cartilage_8_10_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "BP24"
+   ],
+   "triangles": 2194,
+   "bounds_min": [
+    0.03790205717086792,
+    1.0171003341674805,
+    0.027892867103219032
+   ],
+   "bounds_max": [
+    0.11397510021924973,
+    1.1371097564697266,
+    0.10815361887216568
+   ],
+   "asset": "models/female/costal_cartilage_8_10_gauche.glb"
+  },
+  "muscle_external_intercostal_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9756"
+   ],
+   "triangles": 8944,
+   "bounds_min": [
+    -0.1297880858182907,
+    1.0274968147277832,
+    -0.0793766900897026
+   ],
+   "bounds_max": [
+    -0.02807547338306904,
+    1.3675493001937866,
+    0.09651880711317062
+   ],
+   "asset": "models/female/muscle_external_intercostal_droit.glb"
+  },
+  "muscle_internal_intercostal_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9757"
+   ],
+   "triangles": 8944,
+   "bounds_min": [
+    -0.1281861811876297,
+    1.0341922044754028,
+    -0.07621488720178604
+   ],
+   "bounds_max": [
+    -0.012925256974995136,
+    1.3356561660766602,
+    0.1117248609662056
+   ],
+   "asset": "models/female/muscle_internal_intercostal_droit.glb"
+  },
+  "muscle_innermost_intercostal_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9758"
+   ],
+   "triangles": 8960,
+   "bounds_min": [
+    -0.12449973821640015,
+    1.0411300659179688,
+    -0.07285767048597336
+   ],
+   "bounds_max": [
+    -0.04017621651291847,
+    1.3366928100585938,
+    0.09764782339334488
+   ],
+   "asset": "models/female/muscle_innermost_intercostal_droit.glb"
+  },
+  "muscle_transversus_thoracis_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9761"
+   ],
+   "triangles": 4000,
+   "bounds_min": [
+    -0.08128444105386734,
+    1.1580277681350708,
+    0.05823804438114166
+   ],
+   "bounds_max": [
+    -0.003159299958497286,
+    1.2903436422348022,
+    0.10492067039012909
+   ],
+   "asset": "models/female/muscle_transversus_thoracis_droit.glb"
+  },
+  "muscle_levatores_costarum_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA74075",
+    "FMA74077"
+   ],
+   "triangles": 7995,
+   "bounds_min": [
+    -0.07112619280815125,
+    1.0801987648010254,
+    -0.0798516795039177
+   ],
+   "bounds_max": [
+    -0.023175714537501335,
+    1.3809248208999634,
+    -0.011705872602760792
+   ],
+   "asset": "models/female/muscle_levatores_costarum_droit.glb"
+  },
+  "muscle_external_intercostal_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9756"
+   ],
+   "triangles": 8906,
+   "bounds_min": [
+    0.026434851810336113,
+    1.0270088911056519,
+    -0.0793788954615593
+   ],
+   "bounds_max": [
+    0.1286107748746872,
+    1.367910623550415,
+    0.0974496603012085
+   ],
+   "asset": "models/female/muscle_external_intercostal_gauche.glb"
+  },
+  "muscle_internal_intercostal_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9757"
+   ],
+   "triangles": 8929,
+   "bounds_min": [
+    0.012119746766984463,
+    1.0342501401901245,
+    -0.07604401558637619
+   ],
+   "bounds_max": [
+    0.12663884460926056,
+    1.3363468647003174,
+    0.11163682490587234
+   ],
+   "asset": "models/female/muscle_internal_intercostal_gauche.glb"
+  },
+  "muscle_innermost_intercostal_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9758"
+   ],
+   "triangles": 8919,
+   "bounds_min": [
+    0.038548972457647324,
+    1.0402781963348389,
+    -0.07288359850645065
+   ],
+   "bounds_max": [
+    0.12281503528356552,
+    1.3369849920272827,
+    0.09745447337627411
+   ],
+   "asset": "models/female/muscle_innermost_intercostal_gauche.glb"
+  },
+  "muscle_transversus_thoracis_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA9762"
+   ],
+   "triangles": 3999,
+   "bounds_min": [
+    0.0016956778708845377,
+    1.1581056118011475,
+    0.05836627259850502
+   ],
+   "bounds_max": [
+    0.07953140139579773,
+    1.2904750108718872,
+    0.10489429533481598
+   ],
+   "asset": "models/female/muscle_transversus_thoracis_gauche.glb"
+  },
+  "muscle_levatores_costarum_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA74076",
+    "FMA74078"
+   ],
+   "triangles": 7985,
+   "bounds_min": [
+    0.022289220243692398,
+    1.0802690982818604,
+    -0.07977727055549622
+   ],
+   "bounds_max": [
+    0.06973467767238617,
+    1.3812475204467773,
+    -0.010515055619180202
+   ],
+   "asset": "models/female/muscle_levatores_costarum_gauche.glb"
+  },
+  "muscle_diaphragm": {
+   "origin": "adapted",
+   "fma": [
+    "FMA13295"
+   ],
+   "triangles": 9000,
+   "bounds_min": [
+    -0.1162596270442009,
+    0.9936439990997314,
+    -0.048886701464653015
+   ],
+   "bounds_max": [
+    0.1137470006942749,
+    1.2054252624511719,
+    0.10240446776151657
+   ],
+   "asset": "models/female/muscle_diaphragm.glb"
   }
  },
  "adapted": {

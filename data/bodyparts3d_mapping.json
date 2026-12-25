@@ -2125,5 +2125,157 @@
     "FMA72976",
     "FMA61822",
     "FMA67944"
+  ],
+  "disc_c2": [
+    "FMA25058"
+  ],
+  "disc_c3": [
+    "FMA13896"
+  ],
+  "disc_c4": [
+    "FMA13897"
+  ],
+  "disc_c5": [
+    "FMA13898"
+  ],
+  "disc_c6": [
+    "FMA13899"
+  ],
+  "disc_c7": [
+    "FMA13900"
+  ],
+  "disc_t1": [
+    "FMA10458"
+  ],
+  "disc_t2": [
+    "FMA13495"
+  ],
+  "disc_t3": [
+    "FMA13500"
+  ],
+  "disc_t4": [
+    "FMA13501"
+  ],
+  "disc_t5": [
+    "FMA13502"
+  ],
+  "disc_t6": [
+    "FMA13503"
+  ],
+  "disc_t7": [
+    "FMA13504"
+  ],
+  "disc_t8": [
+    "FMA13505"
+  ],
+  "disc_t9": [
+    "FMA13506"
+  ],
+  "disc_t10": [
+    "FMA13507"
+  ],
+  "disc_t11": [
+    "FMA13508"
+  ],
+  "disc_t12": [
+    "FMA13509"
+  ],
+  "disc_l1": [
+    "FMA16033"
+  ],
+  "disc_l2": [
+    "FMA16034"
+  ],
+  "disc_l3": [
+    "FMA16035"
+  ],
+  "disc_l4": [
+    "FMA16036"
+  ],
+  "disc_l5": [
+    "FMA16037"
+  ],
+  "costal_cartilage_1_droit": [
+    "FMA7875"
+  ],
+  "costal_cartilage_2_droit": [
+    "FMA7886"
+  ],
+  "costal_cartilage_3_droit": [
+    "FMA7913"
+  ],
+  "costal_cartilage_4_droit": [
+    "FMA7976"
+  ],
+  "costal_cartilage_5_droit": [
+    "FMA8070"
+  ],
+  "costal_cartilage_6_droit": [
+    "FMA8194"
+  ],
+  "costal_cartilage_7_droit": [
+    "FMA8248"
+  ],
+  "costal_cartilage_8_10_droit": [
+    "BP28"
+  ],
+  "costal_cartilage_1_gauche": [
+    "FMA8005"
+  ],
+  "costal_cartilage_2_gauche": [
+    "FMA8031"
+  ],
+  "costal_cartilage_3_gauche": [
+    "FMA8058"
+  ],
+  "costal_cartilage_4_gauche": [
+    "FMA8167"
+  ],
+  "costal_cartilage_5_gauche": [
+    "FMA8112"
+  ],
+  "costal_cartilage_6_gauche": [
+    "FMA8221"
+  ],
+  "costal_cartilage_7_gauche": [
+    "FMA8275"
+  ],
+  "costal_cartilage_8_10_gauche": [
+    "BP24"
+  ],
+  "muscle_external_intercostal_droit": [
+    "FMA9756"
+  ],
+  "muscle_internal_intercostal_droit": [
+    "FMA9757"
+  ],
+  "muscle_innermost_intercostal_droit": [
+    "FMA9758"
+  ],
+  "muscle_transversus_thoracis_droit": [
+    "FMA9761"
+  ],
+  "muscle_levatores_costarum_droit": [
+    "FMA74075",
+    "FMA74077"
+  ],
+  "muscle_external_intercostal_gauche": [
+    "FMA9756"
+  ],
+  "muscle_internal_intercostal_gauche": [
+    "FMA9757"
+  ],
+  "muscle_innermost_intercostal_gauche": [
+    "FMA9758"
+  ],
+  "muscle_transversus_thoracis_gauche": [
+    "FMA9762"
+  ],
+  "muscle_levatores_costarum_gauche": [
+    "FMA74076",
+    "FMA74078"
+  ],
+  "muscle_diaphragm": [
+    "FMA13295"
   ]
 }

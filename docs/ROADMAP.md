@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V18
+721 maillages masculins standard (199 os, 23 disques, 16 cartilages costaux, 483 autres structures), 726 maillages féminins (10 réels, 716 adaptés), 743 fiches (676 enrichies). 318 muscles ou groupes. Manquent encore : les ligaments de la colonne, la moelle épinière (absente du miroir), les cavités du cœur, le coccyx et les osselets. Prochaine étape possible avec la source actuelle : plancher pelvien et ligaments inguinaux.
+
 ## État en V17
 Modèle féminin : 676 maillages (10 réels de l'atlas HuBMAP, 666 adaptés du modèle masculin), 693 fiches (626 enrichies). Aucune source libre trouvée ne fournit le squelette complet et les muscles d'une femme : ces pièces suivent des proportions moyennes publiées. L'atlas HuBMAP contient aussi colonne, bassin, cœur, foie et reins féminins, utilisables plus tard. Prochaine étape conseillée : disques intervertébraux, cartilages costaux, muscles intercostaux et diaphragme.
 

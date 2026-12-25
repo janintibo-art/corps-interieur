@@ -1137,7 +1137,8 @@
       "muscle_rectus_capitis_posterior_major_droit",
       "muscle_rectus_capitis_posterior_major_gauche",
       "muscle_obliquus_capitis_inferior_droit",
-      "muscle_obliquus_capitis_inferior_gauche"
+      "muscle_obliquus_capitis_inferior_gauche",
+      "disc_c2"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'axis porte un processus odontoïde, autour duquel l'atlas peut tourner. Cette disposition contribue à la rotation de la tête."
@@ -1172,7 +1173,9 @@
       "muscle_longus_capitis_droit",
       "muscle_longus_capitis_gauche",
       "muscle_scalenus_anterior_droit",
-      "muscle_scalenus_anterior_gauche"
+      "muscle_scalenus_anterior_gauche",
+      "disc_c2",
+      "disc_c3"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1207,7 +1210,9 @@
       "muscle_levator_scapulae_droit",
       "muscle_levator_scapulae_gauche",
       "muscle_scalenus_medius_droit",
-      "muscle_scalenus_medius_gauche"
+      "muscle_scalenus_medius_gauche",
+      "disc_c3",
+      "disc_c4"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1240,7 +1245,9 @@
     "sex": "both",
     "related": [
       "muscle_scalenus_posterior_droit",
-      "muscle_scalenus_posterior_gauche"
+      "muscle_scalenus_posterior_gauche",
+      "disc_c4",
+      "disc_c5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1279,7 +1286,9 @@
       "muscle_scalenus_medius_droit",
       "muscle_scalenus_medius_gauche",
       "muscle_scalenus_anterior_droit",
-      "muscle_scalenus_anterior_gauche"
+      "muscle_scalenus_anterior_gauche",
+      "disc_c5",
+      "disc_c6"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1320,7 +1329,11 @@
       "muscle_longus_colli_droit",
       "muscle_longus_colli_gauche",
       "muscle_semispinalis_capitis_droit",
-      "muscle_semispinalis_capitis_gauche"
+      "muscle_semispinalis_capitis_gauche",
+      "disc_c6",
+      "disc_c7",
+      "muscle_levatores_costarum_droit",
+      "muscle_levatores_costarum_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1353,7 +1366,9 @@
     "sex": "both",
     "related": [
       "muscle_rhomboid_minor_droit",
-      "muscle_rhomboid_minor_gauche"
+      "muscle_rhomboid_minor_gauche",
+      "disc_c7",
+      "disc_t1"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1384,6 +1399,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t1",
+      "disc_t2"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1415,7 +1434,9 @@
     "sex": "both",
     "related": [
       "muscle_longus_colli_droit",
-      "muscle_longus_colli_gauche"
+      "muscle_longus_colli_gauche",
+      "disc_t2",
+      "disc_t3"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1446,6 +1467,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t3",
+      "disc_t4"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1481,7 +1506,9 @@
       "muscle_longissimus_thoracis_droit",
       "muscle_longissimus_thoracis_gauche",
       "muscle_splenius_cervicis_droit",
-      "muscle_splenius_cervicis_gauche"
+      "muscle_splenius_cervicis_gauche",
+      "disc_t4",
+      "disc_t5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1512,6 +1539,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t5",
+      "disc_t6",
+      "muscle_levatores_costarum_droit",
+      "muscle_levatores_costarum_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1541,6 +1574,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t6",
+      "disc_t7"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1570,6 +1607,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t7",
+      "disc_t8"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1599,6 +1640,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t8",
+      "disc_t9"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1628,6 +1673,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t9",
+      "disc_t10"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1657,6 +1706,10 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "related": [
+      "disc_t10",
+      "disc_t11"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -1692,7 +1745,9 @@
       "muscle_trapezius_droit",
       "muscle_trapezius_gauche",
       "muscle_multifidus_droit",
-      "muscle_multifidus_gauche"
+      "muscle_multifidus_gauche",
+      "disc_t11",
+      "disc_t12"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1731,7 +1786,10 @@
       "muscle_quadratus_lumborum_droit",
       "muscle_quadratus_lumborum_gauche",
       "muscle_longissimus_thoracis_droit",
-      "muscle_longissimus_thoracis_gauche"
+      "muscle_longissimus_thoracis_gauche",
+      "disc_t12",
+      "disc_l1",
+      "muscle_diaphragm"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1764,7 +1822,9 @@
     "sex": "both",
     "related": [
       "muscle_psoas_major_droit",
-      "muscle_psoas_major_gauche"
+      "muscle_psoas_major_gauche",
+      "disc_l1",
+      "disc_l2"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1797,7 +1857,9 @@
     "sex": "both",
     "related": [
       "muscle_psoas_major_droit",
-      "muscle_psoas_major_gauche"
+      "muscle_psoas_major_gauche",
+      "disc_l2",
+      "disc_l3"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1832,7 +1894,9 @@
       "muscle_psoas_major_droit",
       "muscle_psoas_major_gauche",
       "muscle_quadratus_lumborum_droit",
-      "muscle_quadratus_lumborum_gauche"
+      "muscle_quadratus_lumborum_gauche",
+      "disc_l3",
+      "disc_l4"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1869,7 +1933,9 @@
       "muscle_multifidus_droit",
       "muscle_multifidus_gauche",
       "muscle_iliocostalis_lumborum_droit",
-      "muscle_iliocostalis_lumborum_gauche"
+      "muscle_iliocostalis_lumborum_gauche",
+      "disc_l4",
+      "disc_l5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1904,7 +1970,8 @@
       "muscle_piriformis_droit",
       "muscle_piriformis_gauche",
       "muscle_multifidus_droit",
-      "muscle_multifidus_gauche"
+      "muscle_multifidus_gauche",
+      "disc_l5"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sacrum est issu de la fusion de vertèbres sacrées. Sa base s'articule avec la cinquième vertèbre lombaire et ses surfaces latérales avec les os coxaux. Les foramens sacrés permettent le passage de structures nerveuses."
@@ -1977,7 +2044,24 @@
       "muscle_sternohyoid_droit",
       "muscle_sternohyoid_gauche",
       "muscle_sternothyroid_droit",
-      "muscle_sternothyroid_gauche"
+      "muscle_sternothyroid_gauche",
+      "costal_cartilage_1_droit",
+      "costal_cartilage_2_droit",
+      "costal_cartilage_3_droit",
+      "costal_cartilage_4_droit",
+      "costal_cartilage_5_droit",
+      "costal_cartilage_6_droit",
+      "costal_cartilage_7_droit",
+      "muscle_transversus_thoracis_droit",
+      "costal_cartilage_1_gauche",
+      "costal_cartilage_2_gauche",
+      "costal_cartilage_3_gauche",
+      "costal_cartilage_4_gauche",
+      "costal_cartilage_5_gauche",
+      "costal_cartilage_6_gauche",
+      "costal_cartilage_7_gauche",
+      "muscle_transversus_thoracis_gauche",
+      "muscle_diaphragm"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sternum est formé d'un manubrium supérieur, d'un corps et d'un processus xiphoïde inférieur. Il reçoit en haut les clavicules. Les cartilages costaux antérieurs s'y attachent directement ou indirectement selon le niveau. Il constitue la partie antérieure de la cage thoracique."
@@ -2107,6 +2191,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_1_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -2235,6 +2322,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_1_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -2363,6 +2453,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_2_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -2491,6 +2584,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_2_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -2619,6 +2715,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_3_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -2747,6 +2846,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_3_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -2875,6 +2977,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_4_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3003,6 +3108,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_4_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3131,6 +3239,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_5_droit",
+      "muscle_external_intercostal_droit",
+      "muscle_internal_intercostal_droit",
+      "muscle_innermost_intercostal_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3259,6 +3373,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_5_gauche",
+      "muscle_external_intercostal_gauche",
+      "muscle_internal_intercostal_gauche",
+      "muscle_innermost_intercostal_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3387,6 +3507,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_6_droit",
+      "muscle_external_intercostal_droit",
+      "muscle_internal_intercostal_droit",
+      "muscle_innermost_intercostal_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3515,6 +3641,12 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_6_gauche",
+      "muscle_external_intercostal_gauche",
+      "muscle_internal_intercostal_gauche",
+      "muscle_innermost_intercostal_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3643,6 +3775,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_7_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3771,6 +3906,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_7_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -3899,6 +4037,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_8_10_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -4027,6 +4168,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_8_10_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -4155,6 +4299,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_8_10_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -4283,6 +4430,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_8_10_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -4411,6 +4561,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_8_10_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -4539,6 +4692,9 @@
     ],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
     "sex": "both",
+    "related": [
+      "costal_cartilage_8_10_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": ""
   },
@@ -10682,7 +10838,8 @@
       "subclavian_artery_gauche",
       "valve_aortic",
       "coronary_right",
-      "coronary_left"
+      "coronary_left",
+      "muscle_diaphragm"
     ],
     "study_group": "cardiac",
     "review_status": "introduction_non_validee",
@@ -10722,7 +10879,8 @@
       "liver",
       "renal_vein_droit",
       "renal_vein_gauche",
-      "atrium_right"
+      "atrium_right",
+      "muscle_diaphragm"
     ],
     "study_group": "cardiac",
     "review_status": "introduction_non_validee",
@@ -10760,7 +10918,8 @@
       "bronchi",
       "pulmonary_arteries",
       "pulmonary_veins",
-      "heart"
+      "heart",
+      "muscle_diaphragm"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le poumon comporte un sommet, une base reposant sur le diaphragme et des faces costale et médiastinale. Les bronches entrent avec les vaisseaux par le hile.\nSes trois lobes sont séparés par des fissures. Les voies aériennes se ramifient jusqu'aux zones alvéolaires, où les gaz diffusent entre l'air et les capillaires.\nLa plèvre viscérale recouvre le poumon ; la plèvre pariétale tapisse la paroi thoracique."
@@ -10797,7 +10956,8 @@
       "bronchi",
       "pulmonary_arteries",
       "pulmonary_veins",
-      "heart"
+      "heart",
+      "muscle_diaphragm"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le poumon gauche est divisé en deux lobes et présente une incisure qui laisse de la place au cœur. Les bronches entrent avec les vaisseaux par le hile.\nLes ramifications bronchiques conduisent l'air vers les alvéoles ; leur proximité avec les capillaires permet les échanges gazeux. Les deux feuillets pleuraux facilitent les mouvements respiratoires."
@@ -10870,7 +11030,8 @@
       "stomach",
       "gallbladder",
       "vena_cava",
-      "celiac_trunk"
+      "celiac_trunk",
+      "muscle_diaphragm"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : le foie comporte des lobes et un tissu organisé en unités microscopiques traversées par des vaisseaux et des canalicules biliaires.\nCirculation : il reçoit du sang de l'artère hépatique et de la veine porte ; les veines hépatiques rejoignent la veine cave inférieure.\nFonctions : production de bile, stockage et traitement de nutriments, synthèse de protéines plasmatiques et transformation de certaines substances."
@@ -11645,7 +11806,8 @@
     "sex": "both",
     "related": [
       "trachea",
-      "stomach"
+      "stomach",
+      "muscle_diaphragm"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le tube œsophagien traverse le cou et la cage thoracique puis franchit le diaphragme. Les contractions péristaltiques déplacent le bol alimentaire.\nSa muqueuse est adaptée au passage des aliments ; sa jonction inférieure avec l'estomac aide à contrôler le reflux."
@@ -23660,5 +23822,1250 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Sa paroi s'étire puis reprend sa forme. Le col de l'utérus fait saillie dans sa partie haute."
+  },
+  {
+    "id": "disc_c2",
+    "name": "Disque intervertébral C2-C3",
+    "system": "skeleton",
+    "region": "Cou",
+    "location": "Entre C2 et C3",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of axis",
+    "related": [
+      "c2",
+      "c3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_c3",
+    "name": "Disque intervertébral C3-C4",
+    "system": "skeleton",
+    "region": "Cou",
+    "location": "Entre C3 et C4",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of third cervical vertebra",
+    "related": [
+      "c3",
+      "c4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_c4",
+    "name": "Disque intervertébral C4-C5",
+    "system": "skeleton",
+    "region": "Cou",
+    "location": "Entre C4 et C5",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of fourth cervical vertebra",
+    "related": [
+      "c4",
+      "c5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_c5",
+    "name": "Disque intervertébral C5-C6",
+    "system": "skeleton",
+    "region": "Cou",
+    "location": "Entre C5 et C6",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of fifth cervical vertebra",
+    "related": [
+      "c5",
+      "c6"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_c6",
+    "name": "Disque intervertébral C6-C7",
+    "system": "skeleton",
+    "region": "Cou",
+    "location": "Entre C6 et C7",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of sixth cervical vertebra",
+    "related": [
+      "c6",
+      "c7"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_c7",
+    "name": "Disque intervertébral C7-T1",
+    "system": "skeleton",
+    "region": "Cou",
+    "location": "Entre C7 et T1",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of seventh cervical vertebra",
+    "related": [
+      "c7",
+      "t1"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t1",
+    "name": "Disque intervertébral T1-T2",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T1 et T2",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of first thoracic vertebra",
+    "related": [
+      "t1",
+      "t2"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t2",
+    "name": "Disque intervertébral T2-T3",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T2 et T3",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of second thoracic vertebra",
+    "related": [
+      "t2",
+      "t3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t3",
+    "name": "Disque intervertébral T3-T4",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T3 et T4",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of third thoracic vertebra",
+    "related": [
+      "t3",
+      "t4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t4",
+    "name": "Disque intervertébral T4-T5",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T4 et T5",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of fourth thoracic vertebra",
+    "related": [
+      "t4",
+      "t5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t5",
+    "name": "Disque intervertébral T5-T6",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T5 et T6",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of fifth thoracic vertebra",
+    "related": [
+      "t5",
+      "t6"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t6",
+    "name": "Disque intervertébral T6-T7",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T6 et T7",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of sixth thoracic vertebra",
+    "related": [
+      "t6",
+      "t7"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t7",
+    "name": "Disque intervertébral T7-T8",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T7 et T8",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of seventh thoracic vertebra",
+    "related": [
+      "t7",
+      "t8"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t8",
+    "name": "Disque intervertébral T8-T9",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T8 et T9",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of eighth thoracic vertebra",
+    "related": [
+      "t8",
+      "t9"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t9",
+    "name": "Disque intervertébral T9-T10",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T9 et T10",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of ninth thoracic vertebra",
+    "related": [
+      "t9",
+      "t10"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t10",
+    "name": "Disque intervertébral T10-T11",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T10 et T11",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of tenth thoracic vertebra",
+    "related": [
+      "t10",
+      "t11"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t11",
+    "name": "Disque intervertébral T11-T12",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T11 et T12",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of eleventh thoracic vertebra",
+    "related": [
+      "t11",
+      "t12"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_t12",
+    "name": "Disque intervertébral T12-L1",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Entre T12 et L1",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of twelfth thoracic vertebra",
+    "related": [
+      "t12",
+      "l1"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_l1",
+    "name": "Disque intervertébral L1-L2",
+    "system": "skeleton",
+    "region": "Abdomen",
+    "location": "Entre L1 et L2",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of first lumbar vertebra",
+    "related": [
+      "l1",
+      "l2"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_l2",
+    "name": "Disque intervertébral L2-L3",
+    "system": "skeleton",
+    "region": "Abdomen",
+    "location": "Entre L2 et L3",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of second lumbar vertebra",
+    "related": [
+      "l2",
+      "l3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_l3",
+    "name": "Disque intervertébral L3-L4",
+    "system": "skeleton",
+    "region": "Abdomen",
+    "location": "Entre L3 et L4",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of third lumbar vertebra",
+    "related": [
+      "l3",
+      "l4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres."
+  },
+  {
+    "id": "disc_l4",
+    "name": "Disque intervertébral L4-L5",
+    "system": "skeleton",
+    "region": "Abdomen",
+    "location": "Entre L4 et L5",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of fourth lumbar vertebra",
+    "related": [
+      "l4",
+      "l5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres. C'est l'un des deux étages où les hernies discales lombaires sont les plus fréquentes."
+  },
+  {
+    "id": "disc_l5",
+    "name": "Disque intervertébral L5-S1",
+    "system": "skeleton",
+    "region": "Abdomen",
+    "location": "Entre L5 et S1",
+    "function": "Amortit les charges et permet de petits mouvements entre les vertèbres.",
+    "structure": "Anneau fibreux et noyau pulpeux, réunis ici en une seule pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#4f93b5",
+    "aliases": "disque colonne rachis hernie intervertebral disk of fifth lumbar vertebra",
+    "related": [
+      "l5",
+      "sacrum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'anneau de fibrocartilage entoure un noyau gélatineux riche en eau. Le disque n'a presque pas de vaisseaux : il se nourrit surtout à travers les plateaux des vertèbres. C'est l'un des deux étages où les hernies discales lombaires sont les plus fréquentes."
+  },
+  {
+    "id": "costal_cartilage_1_droit",
+    "name": "Cartilage costal 1 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la première côte, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right first costal cartilage",
+    "related": [
+      "sternum",
+      "rib_1_droite"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'unit au manubrium par une articulation presque immobile. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_2_droit",
+    "name": "Cartilage costal 2 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 2, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right second costal cartilage",
+    "related": [
+      "sternum",
+      "rib_2_droite"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_3_droit",
+    "name": "Cartilage costal 3 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 3, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right third costal cartilage",
+    "related": [
+      "sternum",
+      "rib_3_droite",
+      "muscle_transversus_thoracis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_4_droit",
+    "name": "Cartilage costal 4 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 4, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right fourth costal cartilage",
+    "related": [
+      "sternum",
+      "rib_4_droite",
+      "muscle_transversus_thoracis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_5_droit",
+    "name": "Cartilage costal 5 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 5, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right fifth costal cartilage",
+    "related": [
+      "sternum",
+      "rib_5_droite",
+      "muscle_transversus_thoracis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_6_droit",
+    "name": "Cartilage costal 6 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 6, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right sixth costal cartilage",
+    "related": [
+      "sternum",
+      "rib_6_droite"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_7_droit",
+    "name": "Cartilage costal 7 droit",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 7, côté droit",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique right seventh costal cartilage",
+    "related": [
+      "sternum",
+      "rib_7_droite",
+      "costal_cartilage_8_10_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_8_10_droit",
+    "name": "Cartilages costaux 8 à 10 droits",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Bord inférieur de la cage thoracique, côté droit",
+    "function": "Relient les côtes 8 à 10 au sternum par l'intermédiaire du cartilage 7.",
+    "structure": "Cartilages hyalins réunis en une seule pièce dans la source.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "rebord costal cage thoracique right costal cartilage",
+    "related": [
+      "costal_cartilage_7_droit",
+      "rib_8_droite",
+      "rib_9_droite",
+      "rib_10_droite"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ils forment avec le cartilage 7 le rebord costal, que l'on peut suivre du doigt sous la peau."
+  },
+  {
+    "id": "muscle_external_intercostal_droit",
+    "name": "Intercostaux externes · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Entre les côtes, plan superficiel · côté droit",
+    "function": "Élèvent les côtes à l'inspiration.",
+    "structure": "Onze lames obliques vers le bas et l'avant.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Les muscles des onze espaces intercostaux de ce côté forment une seule pièce. La source réunit les deux côtés dans un même fichier, séparé ici au milieu du corps.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration external intercostal muscle",
+    "related": [
+      "muscle_internal_intercostal_droit",
+      "rib_5_droite",
+      "rib_6_droite",
+      "muscle_levatores_costarum_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ils s'arrêtent en avant près des cartilages costaux, où une membrane les prolonge."
+  },
+  {
+    "id": "muscle_internal_intercostal_droit",
+    "name": "Intercostaux internes · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Entre les côtes, sous les intercostaux externes · côté droit",
+    "function": "Abaissent les côtes, surtout lors d'une expiration forcée.",
+    "structure": "Onze lames obliques vers le bas et l'arrière.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Les muscles des onze espaces intercostaux de ce côté forment une seule pièce. La source réunit les deux côtés dans un même fichier, séparé ici au milieu du corps.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration internal intercostal muscle",
+    "related": [
+      "muscle_external_intercostal_droit",
+      "muscle_innermost_intercostal_droit",
+      "rib_5_droite",
+      "rib_6_droite"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Leurs fibres croisent celles des intercostaux externes. La partie placée entre les cartilages participe plutôt à l'inspiration."
+  },
+  {
+    "id": "muscle_innermost_intercostal_droit",
+    "name": "Intercostaux intimes · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Face profonde des espaces intercostaux · côté droit",
+    "function": "Agissent avec les intercostaux internes.",
+    "structure": "Lames minces, orientées comme les intercostaux internes.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Les muscles des onze espaces intercostaux de ce côté forment une seule pièce. La source réunit les deux côtés dans un même fichier, séparé ici au milieu du corps.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration innermost intercostal muscle",
+    "related": [
+      "muscle_internal_intercostal_droit",
+      "rib_5_droite",
+      "rib_6_droite"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les vaisseaux et le nerf intercostaux passent entre ce plan et celui des intercostaux internes."
+  },
+  {
+    "id": "muscle_transversus_thoracis_droit",
+    "name": "Transverse du thorax · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Face profonde du sternum et des cartilages costaux · côté droit",
+    "function": "Abaisse les cartilages costaux à l'expiration.",
+    "structure": "Digitations en éventail partant du bas du sternum.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration right transversus thoracis",
+    "related": [
+      "sternum",
+      "costal_cartilage_3_droit",
+      "costal_cartilage_4_droit",
+      "costal_cartilage_5_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il tapisse la paroi antérieure du thorax, devant le péricarde."
+  },
+  {
+    "id": "muscle_levatores_costarum_droit",
+    "name": "Élévateurs des côtes · droit",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Arrière du thorax, des vertèbres aux côtes · côté droit",
+    "function": "Participent à l'élévation des côtes.",
+    "structure": "Douze petits muscles, avec des faisceaux courts et longs.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Faisceaux courts et longs assemblés ; les muscles ne sont pas sélectionnables un par un.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration set of right levatores costarum longi set of right levatores costarum breves",
+    "related": [
+      "c7",
+      "t6",
+      "muscle_external_intercostal_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Chacun descend d'un processus transverse vers la côte située au-dessous."
+  },
+  {
+    "id": "costal_cartilage_1_gauche",
+    "name": "Cartilage costal 1 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la première côte, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left first costal cartilage",
+    "related": [
+      "sternum",
+      "rib_1_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'unit au manubrium par une articulation presque immobile. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_2_gauche",
+    "name": "Cartilage costal 2 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 2, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left second costal cartilage",
+    "related": [
+      "sternum",
+      "rib_2_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_3_gauche",
+    "name": "Cartilage costal 3 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 3, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left third costal cartilage",
+    "related": [
+      "sternum",
+      "rib_3_gauche",
+      "muscle_transversus_thoracis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_4_gauche",
+    "name": "Cartilage costal 4 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 4, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left fourth costal cartilage",
+    "related": [
+      "sternum",
+      "rib_4_gauche",
+      "muscle_transversus_thoracis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_5_gauche",
+    "name": "Cartilage costal 5 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 5, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left fifth costal cartilage",
+    "related": [
+      "sternum",
+      "rib_5_gauche",
+      "muscle_transversus_thoracis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_6_gauche",
+    "name": "Cartilage costal 6 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 6, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left sixth costal cartilage",
+    "related": [
+      "sternum",
+      "rib_6_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_7_gauche",
+    "name": "Cartilage costal 7 gauche",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Relie le sternum à la côte 7, côté gauche",
+    "function": "Donne de la souplesse à la cage thoracique pendant la respiration.",
+    "structure": "Cartilage hyalin prolongeant la côte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "cage thoracique left seventh costal cartilage",
+    "related": [
+      "sternum",
+      "rib_7_gauche",
+      "costal_cartilage_8_10_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'articule avec le sternum. Les cartilages costaux tendent à se calcifier avec l'âge."
+  },
+  {
+    "id": "costal_cartilage_8_10_gauche",
+    "name": "Cartilages costaux 8 à 10 gauches",
+    "system": "skeleton",
+    "region": "Thorax",
+    "location": "Bord inférieur de la cage thoracique, côté gauche",
+    "function": "Relient les côtes 8 à 10 au sternum par l'intermédiaire du cartilage 7.",
+    "structure": "Cartilages hyalins réunis en une seule pièce dans la source.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "aliases": "rebord costal cage thoracique left costal cartilage",
+    "related": [
+      "costal_cartilage_7_gauche",
+      "rib_8_gauche",
+      "rib_9_gauche",
+      "rib_10_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ils forment avec le cartilage 7 le rebord costal, que l'on peut suivre du doigt sous la peau."
+  },
+  {
+    "id": "muscle_external_intercostal_gauche",
+    "name": "Intercostaux externes · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Entre les côtes, plan superficiel · côté gauche",
+    "function": "Élèvent les côtes à l'inspiration.",
+    "structure": "Onze lames obliques vers le bas et l'avant.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Les muscles des onze espaces intercostaux de ce côté forment une seule pièce. La source réunit les deux côtés dans un même fichier, séparé ici au milieu du corps.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration external intercostal muscle",
+    "related": [
+      "muscle_internal_intercostal_gauche",
+      "rib_5_gauche",
+      "rib_6_gauche",
+      "muscle_levatores_costarum_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ils s'arrêtent en avant près des cartilages costaux, où une membrane les prolonge."
+  },
+  {
+    "id": "muscle_internal_intercostal_gauche",
+    "name": "Intercostaux internes · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Entre les côtes, sous les intercostaux externes · côté gauche",
+    "function": "Abaissent les côtes, surtout lors d'une expiration forcée.",
+    "structure": "Onze lames obliques vers le bas et l'arrière.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Les muscles des onze espaces intercostaux de ce côté forment une seule pièce. La source réunit les deux côtés dans un même fichier, séparé ici au milieu du corps.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration internal intercostal muscle",
+    "related": [
+      "muscle_external_intercostal_gauche",
+      "muscle_innermost_intercostal_gauche",
+      "rib_5_gauche",
+      "rib_6_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Leurs fibres croisent celles des intercostaux externes. La partie placée entre les cartilages participe plutôt à l'inspiration."
+  },
+  {
+    "id": "muscle_innermost_intercostal_gauche",
+    "name": "Intercostaux intimes · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Face profonde des espaces intercostaux · côté gauche",
+    "function": "Agissent avec les intercostaux internes.",
+    "structure": "Lames minces, orientées comme les intercostaux internes.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Les muscles des onze espaces intercostaux de ce côté forment une seule pièce. La source réunit les deux côtés dans un même fichier, séparé ici au milieu du corps.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration innermost intercostal muscle",
+    "related": [
+      "muscle_internal_intercostal_gauche",
+      "rib_5_gauche",
+      "rib_6_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les vaisseaux et le nerf intercostaux passent entre ce plan et celui des intercostaux internes."
+  },
+  {
+    "id": "muscle_transversus_thoracis_gauche",
+    "name": "Transverse du thorax · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Face profonde du sternum et des cartilages costaux · côté gauche",
+    "function": "Abaisse les cartilages costaux à l'expiration.",
+    "structure": "Digitations en éventail partant du bas du sternum.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration left transversus thoracis",
+    "related": [
+      "sternum",
+      "costal_cartilage_3_gauche",
+      "costal_cartilage_4_gauche",
+      "costal_cartilage_5_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il tapisse la paroi antérieure du thorax, devant le péricarde."
+  },
+  {
+    "id": "muscle_levatores_costarum_gauche",
+    "name": "Élévateurs des côtes · gauche",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Arrière du thorax, des vertèbres aux côtes · côté gauche",
+    "function": "Participent à l'élévation des côtes.",
+    "structure": "Douze petits muscles, avec des faisceaux courts et longs.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Faisceaux courts et longs assemblés ; les muscles ne sont pas sélectionnables un par un.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration inspiration expiration set of left levatores costarum longi set of left levatores costarum breves",
+    "related": [
+      "c7",
+      "t6",
+      "muscle_external_intercostal_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Chacun descend d'un processus transverse vers la côte située au-dessous."
+  },
+  {
+    "id": "muscle_diaphragm",
+    "name": "Diaphragme",
+    "system": "muscles",
+    "region": "Thorax musculaire",
+    "location": "Entre le thorax et l'abdomen",
+    "function": "Principal muscle de l'inspiration.",
+    "structure": "Coupole musculaire autour d'un centre tendineux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "chest",
+    "breathing": true,
+    "aliases": "respiration hoquet inspiration coupole diaphragm",
+    "related": [
+      "esophagus",
+      "aorta",
+      "vena_cava",
+      "lung_droit",
+      "lung_gauche",
+      "liver",
+      "sternum",
+      "l1"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "En se contractant il s'abaisse et agrandit le thorax : l'air entre dans les poumons. Il laisse passer l'œsophage, l'aorte et la veine cave inférieure."
   }
 ]

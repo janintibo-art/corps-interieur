@@ -18,10 +18,12 @@ manifest_file=root/("data/bodyparts3d_hd_manifest.json" if hd else "data/bodypar
 manifest={}
 verified_sources={}
 verified_zones={}
+halves={} # parts kept on one side only: source files that join both sides, or stray islands
 for receipt in sorted((root/"data").glob("bodyparts3d_v*_sources.json")):
  data=json.loads(receipt.read_text())
  verified_sources.update(data["files"])
  verified_zones.update(data.get("zones",{}))
+ halves.update(data.get("half",{}))
 if "--only-new" in args[2:] and manifest_file.exists():
  previous=json.loads(manifest_file.read_text())
  for part,record in previous["parts"].items():
@@ -59,6 +61,20 @@ def read_stl(path):
  return verts,faces,n,hashlib.sha256(b).hexdigest()
 
 
+def keep_half(verts,faces,side):
+ """Keep the connected islands lying on one side of the median plane (right: x<0)."""
+ parent=list(range(len(verts)))
+ def root(i):
+  while parent[i]!=i: parent[i]=parent[parent[i]];i=parent[i]
+  return i
+ for a,b,c in faces: parent[root(b)]=root(a);parent[root(c)]=root(a)
+ total={}
+ for i,v in enumerate(verts):
+  t=total.setdefault(root(i),[0.0,0]);t[0]+=v[0];t[1]+=1
+ kept=[f for f in faces if (total[root(f[0])][0]<0)==(side=="droit")]
+ order={i:n for n,i in enumerate(sorted({i for f in kept for i in f}))}
+ return [verts[i] for i in order],[tuple(order[i] for i in f) for f in kept]
+
 def glb_summary(path):
  raw=path.read_bytes()
  magic,version,length=struct.unpack_from("<4sII",raw,0)
@@ -82,11 +98,16 @@ for part,ids in mapping.items():
   raw=source/(fma+".stl")
   verts,faces,n,sha=read_stl(raw);total_input+=n;hashes[fma]=sha
   if hd and sha!=base_manifest["parts"][part]["sha256_stl"][fma]: raise ValueError(f"HD source mismatch {part}: {fma}")
+  if part in halves: verts,faces=keep_half(verts,faces,halves[part])
   mesh=bpy.data.meshes.new(fma);mesh.from_pydata(verts,[],faces);mesh.validate();mesh.update()
   obj=bpy.data.objects.new(fma,mesh);bpy.context.collection.objects.link(obj)
   # preserve fine shapes, target a practical mesh budget for mobile.
   if hd: goal=int(hd_plan[part])
   elif part=="skin": goal=32000
+  elif part.endswith(("_intercostal_droit","_intercostal_gauche")): goal=8960
+  elif part=="muscle_diaphragm": goal=9000
+  elif verified_zones.get(part)=="disc": goal=900
+  elif verified_zones.get(part)=="cartilage": goal=2200 if "8_10" in part else 900
   elif part=="brain": goal=max(700,int(n*.055))
   elif part=="cerebellum": goal=16000
   elif part=="cerebral_white_matter": goal=14000
@@ -121,7 +142,7 @@ for part,ids in mapping.items():
  obj.data.validate(verbose=False, clean_customdata=True)
  # Remove numerically collapsed triangles after reduction (negligible area in metres).
  bm=bmesh.new();bm.from_mesh(obj.data)
- collapsed=[f for f in bm.faces if f.calc_area()<=1e-14]
+ collapsed=[f for f in bm.faces if f.calc_area()<=(1e-11 if part in halves else 1e-14)]
  if collapsed:
   bmesh.ops.delete(bm,geom=collapsed,context="FACES")
   bm.to_mesh(obj.data)
@@ -134,7 +155,7 @@ for part,ids in mapping.items():
  out=destination/(part+".glb")
  bpy.ops.export_scene.gltf(filepath=str(out), export_format="GLB", use_selection=True, export_yup=True, export_materials="NONE", export_normals=True)
  actual_triangles,bmin,bmax,glb_sha=glb_summary(out)
- manifest[part]={"fma":ids,"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":str(out.relative_to(root))}
+ manifest[part]={"fma":ids,**({"half":halves[part]} if part in halves else {}),"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":str(out.relative_to(root))}
  triangles=actual_triangles
  print("ATLAS_ASSET",part,triangles,flush=True)
  for mesh in list(bpy.data.meshes):
