@@ -1,0 +1,537 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "muscle_rectus_capitis_posterior_major_droit": [
+      "FMA32530"
+    ],
+    "muscle_rectus_capitis_posterior_major_gauche": [
+      "FMA32531"
+    ],
+    "muscle_rectus_capitis_posterior_minor_droit": [
+      "FMA32532"
+    ],
+    "muscle_rectus_capitis_posterior_minor_gauche": [
+      "FMA32533"
+    ],
+    "muscle_obliquus_capitis_superior_droit": [
+      "FMA32534"
+    ],
+    "muscle_obliquus_capitis_superior_gauche": [
+      "FMA32535"
+    ],
+    "muscle_obliquus_capitis_inferior_droit": [
+      "FMA32536"
+    ],
+    "muscle_obliquus_capitis_inferior_gauche": [
+      "FMA32537"
+    ],
+    "muscle_rectus_capitis_anterior_droit": [
+      "FMA46313"
+    ],
+    "muscle_rectus_capitis_anterior_gauche": [
+      "FMA46314"
+    ],
+    "muscle_rectus_capitis_lateralis_droit": [
+      "FMA46317"
+    ],
+    "muscle_rectus_capitis_lateralis_gauche": [
+      "FMA46318"
+    ],
+    "muscle_temporoparietalis_droit": [
+      "FMA46763"
+    ],
+    "muscle_temporoparietalis_gauche": [
+      "FMA46764"
+    ],
+    "muscle_procerus_droit": [
+      "FMA55610"
+    ],
+    "muscle_procerus_gauche": [
+      "FMA55611"
+    ],
+    "muscle_corrugator_supercilii_droit": [
+      "FMA46796"
+    ],
+    "muscle_corrugator_supercilii_gauche": [
+      "FMA46797"
+    ],
+    "muscle_depressor_septi_nasi_droit": [
+      "FMA55608"
+    ],
+    "muscle_depressor_septi_nasi_gauche": [
+      "FMA55609"
+    ],
+    "tooth_11": [
+      "FMA55681"
+    ],
+    "tooth_12": [
+      "FMA55680"
+    ],
+    "tooth_13": [
+      "FMA55798"
+    ],
+    "tooth_14": [
+      "FMA55689"
+    ],
+    "tooth_15": [
+      "FMA55688"
+    ],
+    "tooth_16": [
+      "FMA55698"
+    ],
+    "tooth_17": [
+      "FMA55697"
+    ],
+    "tooth_21": [
+      "FMA55682"
+    ],
+    "tooth_22": [
+      "FMA55683"
+    ],
+    "tooth_23": [
+      "FMA55799"
+    ],
+    "tooth_24": [
+      "FMA55690"
+    ],
+    "tooth_25": [
+      "FMA55691"
+    ],
+    "tooth_26": [
+      "FMA55699"
+    ],
+    "tooth_27": [
+      "FMA55700"
+    ],
+    "tooth_31": [
+      "FMA57143"
+    ],
+    "tooth_32": [
+      "FMA57141"
+    ],
+    "tooth_33": [
+      "FMA55687"
+    ],
+    "tooth_34": [
+      "FMA55693"
+    ],
+    "tooth_35": [
+      "FMA55692"
+    ],
+    "tooth_36": [
+      "FMA55704"
+    ],
+    "tooth_37": [
+      "FMA55703"
+    ],
+    "tooth_41": [
+      "FMA57142"
+    ],
+    "tooth_42": [
+      "FMA57140"
+    ],
+    "tooth_43": [
+      "FMA55686"
+    ],
+    "tooth_44": [
+      "FMA55694"
+    ],
+    "tooth_45": [
+      "FMA55695"
+    ],
+    "tooth_46": [
+      "FMA55705"
+    ],
+    "tooth_47": [
+      "FMA55706"
+    ]
+  },
+  "zones": {
+    "muscle_rectus_capitis_posterior_major_droit": "neck",
+    "muscle_rectus_capitis_posterior_major_gauche": "neck",
+    "muscle_rectus_capitis_posterior_minor_droit": "neck",
+    "muscle_rectus_capitis_posterior_minor_gauche": "neck",
+    "muscle_obliquus_capitis_superior_droit": "neck",
+    "muscle_obliquus_capitis_superior_gauche": "neck",
+    "muscle_obliquus_capitis_inferior_droit": "neck",
+    "muscle_obliquus_capitis_inferior_gauche": "neck",
+    "muscle_rectus_capitis_anterior_droit": "neck",
+    "muscle_rectus_capitis_anterior_gauche": "neck",
+    "muscle_rectus_capitis_lateralis_droit": "neck",
+    "muscle_rectus_capitis_lateralis_gauche": "neck",
+    "muscle_temporoparietalis_droit": "face",
+    "muscle_temporoparietalis_gauche": "face",
+    "muscle_procerus_droit": "face",
+    "muscle_procerus_gauche": "face",
+    "muscle_corrugator_supercilii_droit": "face",
+    "muscle_corrugator_supercilii_gauche": "face",
+    "muscle_depressor_septi_nasi_droit": "face",
+    "muscle_depressor_septi_nasi_gauche": "face",
+    "tooth_11": "teeth",
+    "tooth_12": "teeth",
+    "tooth_13": "teeth",
+    "tooth_14": "teeth",
+    "tooth_15": "teeth",
+    "tooth_16": "teeth",
+    "tooth_17": "teeth",
+    "tooth_21": "teeth",
+    "tooth_22": "teeth",
+    "tooth_23": "teeth",
+    "tooth_24": "teeth",
+    "tooth_25": "teeth",
+    "tooth_26": "teeth",
+    "tooth_27": "teeth",
+    "tooth_31": "teeth",
+    "tooth_32": "teeth",
+    "tooth_33": "teeth",
+    "tooth_34": "teeth",
+    "tooth_35": "teeth",
+    "tooth_36": "teeth",
+    "tooth_37": "teeth",
+    "tooth_41": "teeth",
+    "tooth_42": "teeth",
+    "tooth_43": "teeth",
+    "tooth_44": "teeth",
+    "tooth_45": "teeth",
+    "tooth_46": "teeth",
+    "tooth_47": "teeth"
+  },
+  "files": {
+    "FMA32530": {
+      "name": "right rectus capitis posterior major",
+      "path": "assets/BodyParts3D_data/stl/FMA32530.stl",
+      "size_bytes": 394684,
+      "git_blob_sha1": "e7007964ad6a6b10d70e8bfd97868a8a8d1150f9",
+      "sha256": "1bc88416efe4c32d0518b58ef7eb82c24c20915c53b41031c20fe91ed3936d4a"
+    },
+    "FMA32531": {
+      "name": "left rectus capitis posterior major",
+      "path": "assets/BodyParts3D_data/stl/FMA32531.stl",
+      "size_bytes": 391984,
+      "git_blob_sha1": "aeb6f10dfdd774f9434fd3dd4929c75ad809f63a",
+      "sha256": "17815a84d387b50d74bcb436e5f082d1966a2ec3437e794f6ae5fad141324b74"
+    },
+    "FMA32532": {
+      "name": "right rectus capitis posterior minor",
+      "path": "assets/BodyParts3D_data/stl/FMA32532.stl",
+      "size_bytes": 219884,
+      "git_blob_sha1": "d72b42fcc78b4d91d62358d534ed5f634e36af7e",
+      "sha256": "9bc0ae291c71530dd4c93a77477efabc9d0075cf4ef2d563103bfc57d684122f"
+    },
+    "FMA32533": {
+      "name": "left rectus capitis posterior minor",
+      "path": "assets/BodyParts3D_data/stl/FMA32533.stl",
+      "size_bytes": 215184,
+      "git_blob_sha1": "86691da7041996ef078423ec712f3bffc0ea5a03",
+      "sha256": "6602edfb5c00389b93f07909eb4f5cc5a40b2e48969e89a16279a8418b5c42b6"
+    },
+    "FMA32534": {
+      "name": "right obliquus capitis superior",
+      "path": "assets/BodyParts3D_data/stl/FMA32534.stl",
+      "size_bytes": 359284,
+      "git_blob_sha1": "896b3e2054ad6740ac090bc1f91643924f9e7aa2",
+      "sha256": "3161bf635f94d4c38e0ef06d3501d0786307885871b2053392575f9add2ba07d"
+    },
+    "FMA32535": {
+      "name": "left obliquus capitis superior",
+      "path": "assets/BodyParts3D_data/stl/FMA32535.stl",
+      "size_bytes": 356884,
+      "git_blob_sha1": "7ca5db5b6b4e606463d35dc47f5f17fa66b4e5c2",
+      "sha256": "ed43bc7627bc6bba5cc06942fa5f9205fd655fc312dc83b82036c8b44fd1dd55"
+    },
+    "FMA32536": {
+      "name": "right obliquus capitis inferior",
+      "path": "assets/BodyParts3D_data/stl/FMA32536.stl",
+      "size_bytes": 270684,
+      "git_blob_sha1": "fa58ac00c72cfa34fd3b313ccf7f47267cae27c9",
+      "sha256": "cc6edb4169d5cd2277149d776d227c20f5cf25d0e7da23b6f2a5773fbbad2c3c"
+    },
+    "FMA32537": {
+      "name": "left obliquus capitis inferior",
+      "path": "assets/BodyParts3D_data/stl/FMA32537.stl",
+      "size_bytes": 261484,
+      "git_blob_sha1": "da5c9aeac58856d42d77189ddfedf54040c60f4e",
+      "sha256": "d8c965fe9a9018bc12881c29bc92dd85160ff7f66718b4292c0fa72cde2ecc63"
+    },
+    "FMA46313": {
+      "name": "right rectus capitis anterior",
+      "path": "assets/BodyParts3D_data/stl/FMA46313.stl",
+      "size_bytes": 201784,
+      "git_blob_sha1": "8681459035d1198c7a54e6261fe5f10c8e9f70b9",
+      "sha256": "d403256a7350fde1fbb1decc30cca351a33b6f50a2ba0e95b9432032f4cfc552"
+    },
+    "FMA46314": {
+      "name": "left rectus capitis anterior",
+      "path": "assets/BodyParts3D_data/stl/FMA46314.stl",
+      "size_bytes": 199384,
+      "git_blob_sha1": "64529f0013020608aa11ecbffdc01182b306b7f8",
+      "sha256": "9935e7c7c2f29cab52d08b530c60cbbc48f2efc9a4f68132bba73201f3a79ccf"
+    },
+    "FMA46317": {
+      "name": "right rectus capitis lateralis",
+      "path": "assets/BodyParts3D_data/stl/FMA46317.stl",
+      "size_bytes": 180884,
+      "git_blob_sha1": "721c61d06335c066cb1873339f34c8f57e786117",
+      "sha256": "3eec3cdc0538228df7864d1b84772dd72e8c961d52d782df0160f0ca299043b1"
+    },
+    "FMA46318": {
+      "name": "left rectus capitis lateralis",
+      "path": "assets/BodyParts3D_data/stl/FMA46318.stl",
+      "size_bytes": 179884,
+      "git_blob_sha1": "5c81eb88ffda898643432722e28a88106fc2759d",
+      "sha256": "f67594fc68bcd03bc44022b612150334270eda3de9fa406212e0f119e32833ce"
+    },
+    "FMA46763": {
+      "name": "right temporoparietalis",
+      "path": "assets/BodyParts3D_data/stl/FMA46763.stl",
+      "size_bytes": 6096384,
+      "git_blob_sha1": "c92d8d44717c6cee3efbfd95278d0aa85acfbdbd",
+      "sha256": "e62daa86524fe2a2c598901e7b8fe60140b127a01068cf7f5b32487fdadf346a"
+    },
+    "FMA46764": {
+      "name": "left temporoparietalis",
+      "path": "assets/BodyParts3D_data/stl/FMA46764.stl",
+      "size_bytes": 6081084,
+      "git_blob_sha1": "9db10074b5540a561a4b5175d252a62490ddd9c5",
+      "sha256": "f261e6c1712ef3250210a407e10a201ed2c81c59abc09213141f8fed37d8be40"
+    },
+    "FMA55610": {
+      "name": "right procerus",
+      "path": "assets/BodyParts3D_data/stl/FMA55610.stl",
+      "size_bytes": 274584,
+      "git_blob_sha1": "12e40520035d0fd67b891e4f1b34f57d9eb2e90e",
+      "sha256": "1bda61db28f4e592d907983dee7f425c27faf26153b845ad454283d5184e3968"
+    },
+    "FMA55611": {
+      "name": "left procerus",
+      "path": "assets/BodyParts3D_data/stl/FMA55611.stl",
+      "size_bytes": 274184,
+      "git_blob_sha1": "264cd9c7f46051d8db420f3e348daca5e35b762b",
+      "sha256": "9dcaf42f0cb05e0bd854f0d439fe4c4cb4af2e0b206820dc224b298e2daf7d28"
+    },
+    "FMA46796": {
+      "name": "right corrugator supercilii",
+      "path": "assets/BodyParts3D_data/stl/FMA46796.stl",
+      "size_bytes": 139284,
+      "git_blob_sha1": "3eaf47abe2117c145c813508e193215834ab14cd",
+      "sha256": "3ebd2d5cd67006538ee054943a87344b86cebb3856de77eeb53a4bce05e1cb0b"
+    },
+    "FMA46797": {
+      "name": "left corrugator supercilii",
+      "path": "assets/BodyParts3D_data/stl/FMA46797.stl",
+      "size_bytes": 138484,
+      "git_blob_sha1": "e99a00db4b5ba17faaacae7ab1f67dc83de8dc6f",
+      "sha256": "62158210e1254c024a18ba2268c33fb01abfd87cb492f99a80fdd41920543d70"
+    },
+    "FMA55608": {
+      "name": "right depressor septi nasi",
+      "path": "assets/BodyParts3D_data/stl/FMA55608.stl",
+      "size_bytes": 129084,
+      "git_blob_sha1": "50750740ce933854cfa04e7185ef9f3c1e4e181a",
+      "sha256": "ac70607f86eb061e4a7c29fb84ce78e634a0577ea1955faa5ed2e6bdb4f6ec79"
+    },
+    "FMA55609": {
+      "name": "left depressor septi nasi",
+      "path": "assets/BodyParts3D_data/stl/FMA55609.stl",
+      "size_bytes": 127284,
+      "git_blob_sha1": "b070a503d8ce70a798b86c6e072167c840216d1e",
+      "sha256": "d5540a81a4c9b2786177be1ceb5f3292232038014d1a375904d34a055414ac00"
+    },
+    "FMA55681": {
+      "name": "right upper central secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55681.stl",
+      "size_bytes": 322384,
+      "git_blob_sha1": "19a66cf63f4718158c7a38ac4d9bfaba6c34131c",
+      "sha256": "f9b97d30e28e0530ceae510686614fcf518f5442b42816fd48a29af1a1f28ec5"
+    },
+    "FMA55680": {
+      "name": "right upper lateral secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55680.stl",
+      "size_bytes": 342184,
+      "git_blob_sha1": "0ac0218c275b30412d2355a1288b3c65418d3797",
+      "sha256": "95b2c9a73f4acca66ce3804950e69f5d676d035cd481ff6ac25abfaea324a258"
+    },
+    "FMA55798": {
+      "name": "right upper secondary canine tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55798.stl",
+      "size_bytes": 348384,
+      "git_blob_sha1": "fcf02a005993d78d5679f98080fc182bc495399c",
+      "sha256": "ed6746c668157d2fa9074ed3a00068a3a1018fc683aab5dc189557ebccfc81f7"
+    },
+    "FMA55689": {
+      "name": "right upper first secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55689.stl",
+      "size_bytes": 402784,
+      "git_blob_sha1": "74062a6d62eea694dfd6e9f16b7ef62d34322c78",
+      "sha256": "6e93a9b2699f7bdf5e16a009ad47cad9906c367d47cd345988f10910689e4e80"
+    },
+    "FMA55688": {
+      "name": "right upper second secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55688.stl",
+      "size_bytes": 366584,
+      "git_blob_sha1": "b27e397357cae001643176fc46dffdcd48fac407",
+      "sha256": "e46433442c66c783d6d4cbf6b585dc10a6c3ab3abec72624cc2d38f5214360d2"
+    },
+    "FMA55698": {
+      "name": "right upper first secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55698.stl",
+      "size_bytes": 539384,
+      "git_blob_sha1": "518e9774d9c826d22bf7929efcdfb8fb50cfcb05",
+      "sha256": "3944de47e0b1ad5cd83e581b04baae16ad60d4c73eccccbe77eda0f93f9aeab2"
+    },
+    "FMA55697": {
+      "name": "right upper second secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55697.stl",
+      "size_bytes": 462784,
+      "git_blob_sha1": "9b928dc860a1af3b8e3ff767e6e685e53e881893",
+      "sha256": "1cacc611a0216a07f6dcb3dd777b3ec33c7ed7977329735390d310e9d85988ab"
+    },
+    "FMA55682": {
+      "name": "left upper central secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55682.stl",
+      "size_bytes": 322284,
+      "git_blob_sha1": "71f06c2e1ee43c11122ca3ba015e94c4d23b8b24",
+      "sha256": "a865442be1fbdfd16b4174002c8efc590afb0af0ee4a709da4bd7554ae382eb0"
+    },
+    "FMA55683": {
+      "name": "left upper lateral secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55683.stl",
+      "size_bytes": 344884,
+      "git_blob_sha1": "8ffa4ab072fd9e2d379e842a27f9ab0a8d3c0f41",
+      "sha256": "b1bd6e5252cfbb4c5fb2b2bdb4cc019fad4453efc78042cb247364798a7759b5"
+    },
+    "FMA55799": {
+      "name": "left upper secondary canine tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55799.stl",
+      "size_bytes": 348384,
+      "git_blob_sha1": "ec073cfb19f5d16cd31f44ce1acdd910c44c424e",
+      "sha256": "4e419b98ebbca1d0f77317f4b9ae2d987bd98608f09dbaebec1ebcf9d40470e2"
+    },
+    "FMA55690": {
+      "name": "left upper first secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55690.stl",
+      "size_bytes": 402984,
+      "git_blob_sha1": "55c0a4ac783055143c945b69a080fb493e2d70ba",
+      "sha256": "002a49aca9eeb242424fcb904063a78ea49023cf79f638cbc01ddc960113489f"
+    },
+    "FMA55691": {
+      "name": "left upper second secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55691.stl",
+      "size_bytes": 366784,
+      "git_blob_sha1": "b82ca42ac32f1a5180e2c88e3d03c6a28bafd9fe",
+      "sha256": "1f9bd6cb02d622790b812f676eb7510efbe66fdabf5fd11e3394fef8d030028c"
+    },
+    "FMA55699": {
+      "name": "left upper first secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55699.stl",
+      "size_bytes": 539484,
+      "git_blob_sha1": "a3a4580321e42b781da3ca68f0f902e85cd11152",
+      "sha256": "b4fd03826d7204d9786141792c4b29521a66d5c18768c037a57d5cb89bd392b1"
+    },
+    "FMA55700": {
+      "name": "left upper second secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55700.stl",
+      "size_bytes": 462284,
+      "git_blob_sha1": "2d26fb012278fc0528579f54ada1f06bb41e262f",
+      "sha256": "ad82e6cde92bed7e6a425f5e733a21ad445ec9c3aff038ef91cf091cd1612ad1"
+    },
+    "FMA57143": {
+      "name": "left lower central secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA57143.stl",
+      "size_bytes": 229884,
+      "git_blob_sha1": "f41463a3c5009fdc972f1a59b0eb58789e5ecd52",
+      "sha256": "a1e7443d8e9179938ee942ddc619b2587c7b8e77199430112bf726a62b84464a"
+    },
+    "FMA57141": {
+      "name": "left lower lateral secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA57141.stl",
+      "size_bytes": 240284,
+      "git_blob_sha1": "158b551aa7e07ecd2206ff02545588ddd553f399",
+      "sha256": "282dfaa6527effdc3207752db77770fe83289f5bca05a6fc2d53f725e652f8a0"
+    },
+    "FMA55687": {
+      "name": "left lower secondary canine tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55687.stl",
+      "size_bytes": 295384,
+      "git_blob_sha1": "6bcb790f8f69546300987f55a7bbb0e04e30b3e5",
+      "sha256": "1b056063581a365190b2eaf1991509902fcaef62c3f106b4a4168f0957833cde"
+    },
+    "FMA55693": {
+      "name": "left lower first secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55693.stl",
+      "size_bytes": 294384,
+      "git_blob_sha1": "1e4417ecea3a3150c00f8d6f527664db103b2ba2",
+      "sha256": "bcb674a84db3d6ea6199d076e19324acf06d6bbbb7e54d61d11cd14b65a86b99"
+    },
+    "FMA55692": {
+      "name": "left lower second secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55692.stl",
+      "size_bytes": 281084,
+      "git_blob_sha1": "4548d0d7ec2380471ac2b43a0b852c75ae7eb66f",
+      "sha256": "1da52cc756f3bc2c014322baa6ae0e56dd417d296c20691468852bf7825f465a"
+    },
+    "FMA55704": {
+      "name": "left lower first secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55704.stl",
+      "size_bytes": 440584,
+      "git_blob_sha1": "6a9cce15a4b889b9fa5ca84f60ba1d066f976702",
+      "sha256": "a6b2eba1ecfc739634ea19e82210d584ddc8634ac1fe0fb02380f37a5e907d8c"
+    },
+    "FMA55703": {
+      "name": "left lower second secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55703.stl",
+      "size_bytes": 404484,
+      "git_blob_sha1": "652e9e12d5e06f75aa330bfca91b7f136ceebb5d",
+      "sha256": "54edfccad23111696fdef7439f412f9f1afde598fc79ec849c620e8d25c49675"
+    },
+    "FMA57142": {
+      "name": "right lower central secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA57142.stl",
+      "size_bytes": 230084,
+      "git_blob_sha1": "4ff3299e08e11f13dd0c784d525af31d6f4718fc",
+      "sha256": "cec1f659f43089d3b89e17c435364b5441e68e13fbea84203063873bbfe71fc6"
+    },
+    "FMA57140": {
+      "name": "right lower lateral secondary incisor tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA57140.stl",
+      "size_bytes": 239584,
+      "git_blob_sha1": "cf205ba68347aac4af567a33bc04f7bdd16e4824",
+      "sha256": "e4c60decce8ca5a3a9e335853ce215267ca72c232f8475ce4d763ea49be91a8d"
+    },
+    "FMA55686": {
+      "name": "right lower secondary canine tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55686.stl",
+      "size_bytes": 294784,
+      "git_blob_sha1": "1c451bd3991e8f6804fe0ff291dc71e36bcdddd7",
+      "sha256": "a448f3fd190a34efa6e5f77ac67267acc97e9ea1166f2d6b1d769a568cda5d4f"
+    },
+    "FMA55694": {
+      "name": "right lower first secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55694.stl",
+      "size_bytes": 295084,
+      "git_blob_sha1": "9733cd3353c97b82a8d06384f1f4dc38e779be9d",
+      "sha256": "663d2a09fec95607aec307c5c3def9eab2367f5f320fd8837de70260d7ba2007"
+    },
+    "FMA55695": {
+      "name": "right lower second secondary premolar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55695.stl",
+      "size_bytes": 281284,
+      "git_blob_sha1": "db06c73ff8d124be25c4aa324c580d45b4376db5",
+      "sha256": "cd45a0e020941d34148c4a42e3acdd1ed4d0be0bb8f12f90ce534d45690cd5d7"
+    },
+    "FMA55705": {
+      "name": "right lower first secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55705.stl",
+      "size_bytes": 440984,
+      "git_blob_sha1": "516bf49c31b45f7c48ed405835c5ecb3f005c153",
+      "sha256": "a6692865e4fc253886dd802a6d2b42875025e413341a800a5c89627ee2759863"
+    },
+    "FMA55706": {
+      "name": "right lower second secondary molar tooth",
+      "path": "assets/BodyParts3D_data/stl/FMA55706.stl",
+      "size_bytes": 405184,
+      "git_blob_sha1": "c54cbc81b364f5ba6b9f6d75b295f7f3e5fb6d01",
+      "sha256": "d19d10f6b9ac68e04e49dca66f46f4e1fd536cd69fd26dfed04816929bf46c08"
+    }
+  }
+}

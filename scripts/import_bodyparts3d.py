@@ -92,6 +92,7 @@ for part,ids in mapping.items():
   elif verified_zones.get(part) in ("face","jaw"): goal=3000 if verified_zones[part]=="face" else 4000
   elif verified_zones.get(part) in ("back","abdomen","chest","neck"): goal=6000 if verified_zones.get(part) in ("back","abdomen") else 4000
   elif part.startswith("muscle_"): goal=2000 if verified_zones.get(part) in ("hand","foot") else 3000 if len(ids)==1 else 2600
+  elif part.startswith("tooth_"): goal=1400
   elif part.startswith(("carp_","tars_","meta_","ph_")): goal=1200
   elif part in ("lung_droit","lung_gauche","small_intestine","colon"): goal=4800
   elif part in ("bronchi","pulmonary_arteries","pulmonary_veins"): goal=11000

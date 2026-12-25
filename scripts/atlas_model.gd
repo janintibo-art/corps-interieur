@@ -6,7 +6,7 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -21,7 +21,7 @@ var schematic_materials: Dictionary = {}
 var source_manifest: Dictionary = {}
 var source_parts: Dictionary = {}
 # HD scenes are instantiated only while their anatomical part is visible.
-# The standard mesh and collision remain available for immediate fallback.
+# The standard mesh remains available for immediate fallback.
 var hd_manifest: Dictionary = {}
 var hd_enabled := false
 var hd_nodes: Dictionary = {}
@@ -57,6 +57,11 @@ func _ready():
 	var schematic_vein = vein.duplicate()
 	schematic_vein.albedo_color=vein.albedo_color.lerp(Color("#798f96"),.53)
 	schematic_materials["vein"]=schematic_vein
+	var enamel = StandardMaterial3D.new()
+	enamel.albedo_color=Color("#e9e2cf")
+	enamel.roughness=.35
+	materials["tooth"]=enamel
+	schematic_materials["tooth"]=enamel
 	selected_mat = StandardMaterial3D.new()
 	selected_mat.albedo_color = Color("#58f3cf")
 	selected_mat.emission_enabled = true
@@ -132,6 +137,7 @@ func rebuild():
 	refresh()
 
 func material_key(p: Dictionary) -> String:
+	if p.get("study_group","")=="teeth": return "tooth"
 	return "vein" if p.get("color_role","")=="vein" else p.system
 
 func color_note(id: String) -> String:
@@ -151,18 +157,8 @@ func register_imported(node: Node, p: Dictionary, group: Node3D):
 			real_bounds[p.id] = real_bounds[p.id].merge(transformed)
 		else:
 			real_bounds[p.id] = transformed
-		var body = StaticBody3D.new()
-		body.set_meta("part_id",p.id)
-		node.add_child(body)
-		var shape = CollisionShape3D.new()
-		var collision_mesh = node.mesh.create_trimesh_shape()
-		if collision_mesh is ConcavePolygonShape3D:
-			collision_mesh.backface_collision = true
-		shape.shape = collision_mesh
-		body.add_child(shape)
 	for c in node.get_children():
-		if not c is StaticBody3D:
-			register_imported(c,p,group)
+		register_imported(c,p,group)
 
 func is_source(id: String) -> bool:
 	return source_parts.has(id)
@@ -201,27 +197,18 @@ func set_source_only(value: bool):
 	refresh()
 
 func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
-	var body = StaticBody3D.new()
-	body.set_meta("part_id",p.id)
-	group.add_child(body)
 	var mesh_instance = MeshInstance3D.new()
 	mesh_instance.set_meta("pick_mesh",true)
-	body.add_child(mesh_instance)
-	var col = CollisionShape3D.new()
-	body.add_child(col)
+	group.add_child(mesh_instance)
 	if s.type == "ellipsoid":
-		var size_v = vec(s.size)
 		var m = SphereMesh.new()
 		m.radius = 0.5
 		m.height = 1.0
 		m.radial_segments = 20
 		m.rings = 12
 		mesh_instance.mesh = m
-		mesh_instance.scale = size_v
-		var shape = BoxShape3D.new()
-		shape.size = size_v
-		col.shape = shape
-		body.position = vec(s.center)
+		mesh_instance.scale = vec(s.size)
+		mesh_instance.position = vec(s.center)
 	elif s.type == "segment":
 		var a = vec(s.a)
 		var b = vec(s.b)
@@ -233,13 +220,9 @@ func make_piece(group: Node3D, s: Dictionary, p: Dictionary):
 		m.radial_segments = 12
 		m.rings = 6
 		mesh_instance.mesh = m
-		var shape = CapsuleShape3D.new()
-		shape.radius = radius
-		shape.height = m.height
-		col.shape = shape
-		body.position = (a+b)*0.5
+		mesh_instance.position = (a+b)*0.5
 		if d.length() > 0.00001:
-			body.quaternion = Quaternion(Vector3.UP,d.normalized())
+			mesh_instance.quaternion = Quaternion(Vector3.UP,d.normalized())
 	mesh_instance.material_override = materials[material_key(p)]
 
 func matches_region(id: String, key: String) -> bool:
@@ -261,6 +244,7 @@ func matches_region(id: String, key: String) -> bool:
 		if not ORGAN_LAYERS.has(p.system): return false
 		var place: String = p.region.to_lower()
 		match key:
+			"viscera_teeth": return p.get("study_group","")=="teeth"
 			"viscera_head": return place.contains("tête") or place.contains("cou")
 			"viscera_thorax": return place.contains("thorax")
 			"viscera_abdomen": return place.contains("abdomen")
@@ -317,7 +301,7 @@ func refresh():
 		if standard_nodes.has(id):
 			switch_hd_for_part(id,show_it,render_mat)
 		else:
-			update_child(g,show_it,render_mat)
+			update_child(g,render_mat)
 	if slice_mode!=0: recalculate_slice()
 
 func set_hd_enabled(value: bool):
@@ -335,7 +319,6 @@ func switch_hd_for_part(id: String, active: bool, mat: Material):
 	var requested: bool=hd_enabled and active and sex=="male" and hd_manifest.has(id)
 	if not requested and hd_nodes.has(id):
 		var old: Node3D=hd_nodes[id]
-		update_child(old,false,mat)
 		group.remove_child(old)
 		old.queue_free()
 		hd_nodes.erase(id)
@@ -361,11 +344,11 @@ func switch_hd_for_part(id: String, active: bool, mat: Material):
 					scene.free()
 	var use_hd=hd_nodes.has(id)
 	standard.visible=not use_hd
-	update_child(standard,active and not use_hd,mat)
+	if not use_hd: update_child(standard,mat)
 	if use_hd:
 		var variant: Node3D=hd_nodes[id]
 		variant.visible=active
-		update_child(variant,active,mat)
+		update_child(variant,mat)
 
 func cut_material(base: StandardMaterial3D) -> ShaderMaterial:
 	var key: int=base.get_instance_id()
@@ -444,13 +427,11 @@ func clipped_ray(from: Vector3, to: Vector3) -> Array:
 	var crossing: Vector3=from.lerp(to,clampf(a/(a-b),0.0,1.0))
 	return [crossing,to] if a>0.0 else [from,crossing]
 
-func update_child(node: Node, active: bool, mat: Material):
-	if node is StaticBody3D:
-		node.collision_layer = 1 if active else 0
+func update_child(node: Node, mat: Material):
 	if node is MeshInstance3D and node.has_meta("pick_mesh"):
 		node.material_override = mat
 	for child in node.get_children():
-		update_child(child,active,mat)
+		update_child(child,mat)
 
 func set_sex(value: String):
 	region_filter=""
@@ -530,15 +511,56 @@ func extent_of(id: String) -> float:
 func center_of(id: String) -> Vector3:
 	return bounds_of(id).get_center()
 
+# Building a collision shape for every mesh at startup cost seconds and hundreds of
+# megabytes. The shape of a mesh is now built the first time a ray crosses its bounds,
+# kept for later, and only listens during the query.
 func pick_hit(from: Vector3, to: Vector3) -> Dictionary:
 	var segment: Array=clipped_ray(from,to)
 	if segment.is_empty() or segment[0].is_equal_approx(segment[1]): return {}
+	var candidates: Array[StaticBody3D]=[]
+	for id in groups:
+		if not groups[id].visible: continue
+		for mesh_node in pickable_meshes(groups[id]):
+			var inverse: Transform3D=mesh_node.global_transform.affine_inverse()
+			if mesh_node.mesh.get_aabb().grow(0.0001).intersects_segment(inverse*segment[0],inverse*segment[1])==null: continue
+			candidates.append(collision_body(mesh_node,id))
+	for body in candidates: body.collision_layer=1
 	var query = PhysicsRayQueryParameters3D.create(segment[0],segment[1],1)
 	query.hit_back_faces=true
-	var hit: Dictionary=get_world_3d().direct_space_state.intersect_ray(query)
+	var hit: Dictionary=get_world_3d().direct_space_state.intersect_ray(query) if not candidates.is_empty() else {}
+	for body in candidates: body.collision_layer=0
 	if hit.has("collider") and hit.collider.has_meta("part_id") and slice_contains(global_transform.affine_inverse()*hit.position):
 		return hit
 	return {}
+
+func pickable_meshes(node: Node3D) -> Array[MeshInstance3D]:
+	var result: Array[MeshInstance3D]=[]
+	if not node.visible: return result
+	if node is MeshInstance3D and node.has_meta("pick_mesh"): result.append(node)
+	for child in node.get_children():
+		if child is Node3D and not child is StaticBody3D: result.append_array(pickable_meshes(child))
+	return result
+
+func collision_body(mesh_node: MeshInstance3D, id: String) -> StaticBody3D:
+	if mesh_node.has_meta("pick_body"): return mesh_node.get_meta("pick_body")
+	var collision_mesh: ConcavePolygonShape3D=mesh_node.mesh.create_trimesh_shape()
+	var stretch: Vector3=mesh_node.scale
+	if not stretch.is_equal_approx(Vector3.ONE):
+		# Physics bodies do not support the uneven scale of schematic ellipsoids.
+		var faces: PackedVector3Array=collision_mesh.get_faces()
+		for i in range(faces.size()): faces[i]*=stretch
+		collision_mesh.set_faces(faces)
+	collision_mesh.backface_collision=true
+	var shape := CollisionShape3D.new()
+	shape.shape=collision_mesh
+	var body := StaticBody3D.new()
+	body.set_meta("part_id",id)
+	body.collision_layer=0
+	body.add_child(shape)
+	body.scale=Vector3.ONE/stretch
+	mesh_node.add_child(body)
+	mesh_node.set_meta("pick_body",body)
+	return body
 
 func pick(from: Vector3, to: Vector3) -> String:
 	var hit: Dictionary=pick_hit(from,to)

@@ -72,6 +72,26 @@ var panning := false
 var fingers: Dictionary = {}
 var touch_moved := false
 var touch_travel := 0.0
+# Phone layout: the 3D view fills the screen and one drawer opens at a time.
+var compact := false
+var drawer := ""
+var margin: MarginContainer
+var left_panel: Control
+var right_panel: Control
+var drawer_buttons: Dictionary = {}
+var catalogue_controls: Array[Control] = []
+var fiche_controls: Array[Control] = []
+var region_buttons: Dictionary = {}
+var fiche_scroll: ScrollContainer
+var slice_toggle: Button
+var list_dragging := false
+var list_travel := 0.0
+var list_speed := 0.0
+var search_index: Dictionary = {}
+var last_motion := -1000
+var motion_time := 0.0
+var motion_frames := 0
+const TOUCH_SIZE=44
 const MIN_DISTANCE=.012
 const MAX_DISTANCE=4.5
 
@@ -91,7 +111,7 @@ func style(bg: Color, border: Color, r: int = 12) -> StyleBoxFlat:
 func button(txt: String, cb: Callable) -> Button:
 	var b = Button.new()
 	b.text = txt
-	b.custom_minimum_size.y = 35
+	b.custom_minimum_size.y = TOUCH_SIZE if compact else 35
 	b.pressed.connect(cb)
 	return b
 
@@ -114,11 +134,13 @@ func box(parent: Node, title: String, min_width: int) -> VBoxContainer:
 	return v
 
 func _ready():
+	setup_screen()
 	study.save_path=study_path
 	study.load_favorites()
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var theme_obj = Theme.new()
 	theme_obj.default_font_size = 16
+	if compact: theme_obj.set_constant("v_separation","PopupMenu",8)
 	for type in ["Button","OptionButton","LineEdit","CheckButton"]:
 		theme_obj.set_stylebox("normal",type,style(Color("#203a48"),Color("#385564"),8))
 		theme_obj.set_stylebox("hover",type,style(Color("#284f5b"),Color("#63cabb"),8))
@@ -133,10 +155,10 @@ func _ready():
 	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
-	var margin = MarginContainer.new()
+	margin = MarginContainer.new()
 	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	for side in ["top","left","bottom","right"]:
-		margin.add_theme_constant_override("margin_"+side,14)
+		margin.add_theme_constant_override("margin_"+side,8 if compact else 14)
 	add_child(margin)
 	var all = VBoxContainer.new()
 	all.add_theme_constant_override("separation",10)
@@ -154,13 +176,14 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V14",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V15",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
 	sex_button.item_selected.connect(func(i): switch_sex("male" if i == 0 else "female"))
 	header.add_child(sex_button)
-	header.add_child(button("Crédits 3D",open_credits))
+	var credits_button = button("Crédits 3D",open_credits)
+	header.add_child(credits_button)
 	var reset_button = button("Réinitialiser",reset_view)
 	header.add_child(reset_button)
 	quiz_button=button("Quiz 3D",toggle_quiz)
@@ -172,7 +195,8 @@ func _ready():
 	content.add_theme_constant_override("separation",10)
 	all.add_child(content)
 	var left = box(content,"SYSTÈMES",250)
-	blocked_controls.append(left.get_parent())
+	left_panel=left.get_parent()
+	blocked_controls.append(left_panel)
 	var scroll = ScrollContainer.new()
 	scroll.custom_minimum_size.y = 210
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -243,7 +267,7 @@ func _ready():
 	camera_update()
 	var controls = HBoxContainer.new()
 	mid.add_child(controls)
-	status = label("Glisser : tourner  ·  clic : sélectionner",14,Color("#92b9be"))
+	status = label(opening_hint(),14,Color("#92b9be"))
 	status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	status.clip_text=true
 	status.tooltip_text="Souris : glisser pour tourner, molette pour zoomer, clic droit ou milieu glissé pour déplacer le cadrage. Tactile : pincer ou écarter deux doigts, déplacer deux doigts pour cadrer."
@@ -293,6 +317,7 @@ func _ready():
 	camera_update()
 	# Catalogue + fiche
 	var right = box(content,"ENCYCLOPÉDIE",335)
+	right_panel=right.get_parent()
 	search = LineEdit.new()
 	search.placeholder_text = "Chercher un os, organe, muscle…"
 	search.text_changed.connect(func(t): query=t; populate())
@@ -349,9 +374,14 @@ func _ready():
 	build_quiz_panel(right)
 	source_status = label("",12,Color("#e9bf88"))
 	all.add_child(source_status)
+	if compact:
+		header.move_child(quiz_button,header.get_child_count()-1)
+		for hidden_control in [logo,title_box,controls,graphics_row,mode_label,hint,region_menu]: hidden_control.hide()
+		build_compact_layout(header,credits_button,left,checks,scroll,right,bar,mid,full_button,study_row,actions,source_row)
 	update_source_status()
 	populate()
 	clear_detail()
+	apply_drawer()
 	if startup_notice != "": status.text=startup_notice
 
 func build_slice_bar(parent: VBoxContainer):
@@ -430,13 +460,36 @@ func setup_lights(scene: Node3D):
 
 func simplified(s: String) -> String:
 	s=s.to_lower()
-	for pair_value in [["é","e"],["è","e"],["ê","e"],["ë","e"],["à","a"],["â","a"],["î","i"],["ï","i"],["ô","o"],["ü","u"],["ù","u"],["ç","c"],["œ","oe"]]:
+	for pair_value in [["é","e"],["è","e"],["ê","e"],["ë","e"],["à","a"],["â","a"],["î","i"],["ï","i"],["ô","o"],["ü","u"],["ù","u"],["û","u"],["ç","c"],["œ","oe"],["æ","ae"],["’","'"]]:
 		s=s.replace(pair_value[0],pair_value[1])
 	return s
+
+func searchable_text(p: Dictionary) -> String:
+	if not search_index.has(p.id):
+		search_index[p.id]=simplified(p.name+" "+p.region+" "+p.location+" "+p.get("aliases",""))
+	var text: String=search_index[p.id]
+	if atlas.is_source(p.id): text+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].fma)).to_lower()
+	return text
+
+func matches_query(p: Dictionary, words: PackedStringArray) -> bool:
+	# Every typed word must be found, in any order: « abaisseur droit », « femur gauche ».
+	var text: String=searchable_text(p)
+	for word in words:
+		if not text.contains(word): return false
+	return true
+
+func list_name(p: Dictionary) -> String:
+	# Long names are cut at the end of the row, where the side used to be.
+	if p.get("study_group","")=="teeth":
+		return p.id.trim_prefix("tooth_")+" · "+p.name.get_slice(" (",0)
+	for side in [[" · droit","D · "],[" · gauche","G · "]]:
+		if p.name.ends_with(side[0]): return side[1]+p.name.trim_suffix(side[0])
+	return p.name
 
 func populate():
 	list.clear()
 	rows.clear()
+	var words: PackedStringArray=simplified(query).split(" ",false)
 	var candidates: Array = []
 	for p in atlas.catalog:
 		if p.sex != "both" and p.sex != atlas.sex: continue
@@ -445,15 +498,14 @@ func populate():
 		if atlas.source_only and not atlas.is_source(p.id): continue
 		if fav_only.button_pressed and not study.favorites.has(p.id): continue
 		if not atlas.matches_region(p.id,atlas.region_filter): continue
-		var text_to_search: String = p.name+" "+p.region+" "+p.location+" "+p.get("aliases","")
-		if atlas.is_source(p.id): text_to_search+=" "+", ".join(PackedStringArray(atlas.source_parts[p.id].fma))
-		if not query.strip_edges().is_empty() and not simplified(text_to_search).contains(simplified(query.strip_edges())): continue
+		if not matches_query(p,words): continue
 		candidates.append(p)
 	candidates.sort_custom(func(a,b): return simplified(a.name)<simplified(b.name))
 	for p in candidates:
 		rows.append(p.id)
-		list.add_item(("★ " if study.favorites.has(p.id) else "")+p.name+("  ·  3D" if atlas.is_source(p.id) else "  ·  Schéma" if p.get("detail_only",false) else ""))
+		list.add_item(("★ " if study.favorites.has(p.id) else "")+list_name(p)+("  ·  3D" if atlas.is_source(p.id) else "  ·  Schéma" if p.get("detail_only",false) else ""))
 		if atlas.is_source(p.id): list.set_item_custom_fg_color(rows.size()-1,Color("#94ecdb"))
+		list.set_item_tooltip(rows.size()-1,p.name)
 		if p.id == atlas.selected: list.select(rows.size()-1)
 	list.tooltip_text = str(rows.size())+" structures"
 
@@ -473,7 +525,11 @@ func select_part(id: String, reveal: bool):
 	status.text = p.name
 	update_favorite_button()
 	sync_layers()
-	if id in rows: list.select(rows.find(id))
+	if id in rows:
+		list.select(rows.find(id))
+	else:
+		list.deselect_all()
+	if is_instance_valid(fiche_scroll): fiche_scroll.scroll_vertical=0
 
 func on_detail_link(meta: Variant):
 	var link: String = str(meta)
@@ -503,7 +559,7 @@ func update_source_status():
 	if atlas.sex=="male":
 		source_status.text=str(atlas.source_parts.size())+" maillages BodyParts3D / DBCLS · CC BY-SA 2.1 JP · autres formes schématiques."
 	else:
-		source_status.text="Modèle féminin schématique. Muscles détaillés V11 à V14 disponibles sur le modèle masculin uniquement."
+		source_status.text="Modèle féminin schématique. Muscles détaillés V11 à V15 disponibles sur le modèle masculin uniquement."
 	if atlas.slice_mode!=0: source_status.text+=" · Coupe géométrique, sans surface de section."
 	mesh_only.disabled=atlas.source_parts.is_empty()
 	mesh_only.set_pressed_no_signal(atlas.source_only)
@@ -523,6 +579,9 @@ func sync_layers():
 		for i in range(keys.size()):
 			region_menu.set_item_disabled(i,not atlas.region_available(keys[i]))
 		region_menu.select(keys.find(atlas.region_filter))
+	for k in region_buttons:
+		region_buttons[k].disabled=not atlas.region_available(k)
+		region_buttons[k].set_pressed_no_signal(k==atlas.region_filter)
 	for k in layer_checks: layer_checks[k].set_pressed_no_signal(atlas.enabled[k])
 	update_source_status()
 
@@ -534,6 +593,7 @@ func switch_sex(s: String):
 	clear_detail()
 	reset_camera()
 	sync_layers()
+	status.text="Modèle féminin · schématique" if s=="female" else "Modèle masculin"
 
 func set_system(key: String,on: bool):
 	var was_region: bool = atlas.region_filter!=""
@@ -606,6 +666,9 @@ func reset_camera():
 func reset_view():
 	atlas.set_slice(0)
 	sync_slice_controls()
+	if is_instance_valid(slice_toggle):
+		slice_toggle.set_pressed_no_signal(false)
+		slice_bar.hide()
 	phase=0
 	atlas.selected=""
 	atlas.set_source_only(false)
@@ -613,10 +676,14 @@ func reset_view():
 	clear_detail()
 	populate()
 	reset_camera()
-	status.text="Glisser : tourner · clic : sélectionner"
+	status.text=opening_hint()
+
+func opening_hint() -> String:
+	return "Un doigt : tourner · deux doigts : zoomer · toucher : sélectionner" if compact else "Glisser : tourner  ·  clic : sélectionner"
 
 func camera_update():
 	if not is_instance_valid(cam): return
+	last_motion=Time.get_ticks_msec()
 	cam.position = body_target + Vector3(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))*distance
 	cam.look_at(body_target)
 	mode_label.text="Vue 3D · "+("Face" if abs(wrapf(yaw,-PI,PI))<0.25 else "Rotation")
@@ -641,14 +708,26 @@ func update_graphics_label(fps: float):
 
 func _process(delta: float):
 	if not is_instance_valid(graphics_label): return
+	if not list_dragging and absf(list_speed)>5.0:
+		list.get_v_scroll_bar().value-=list_speed*delta
+		list_speed*=pow(.04,delta)
+	if quality_device=="phone" and DisplayServer.get_name()!="headless": sample_phone_speed(delta)
 	quality_elapsed+=delta
 	if quality_elapsed<2.0: return
 	quality_elapsed=0.0
-	var fps=float(Engine.get_frames_per_second())
-	if quality_device=="phone" and DisplayServer.get_name()!="headless":
-		var next=quality_controller.next_phone_level(quality_level,fps)
-		if next!=quality_level: set_quality(next)
-	update_graphics_label(fps)
+	# A changing label would force a redraw of an otherwise still phone screen.
+	if not compact: update_graphics_label(float(Engine.get_frames_per_second()))
+
+func sample_phone_speed(delta: float):
+	# Only frames drawn while the model moves say something about its cost.
+	if Time.get_ticks_msec()-last_motion>150: return
+	motion_time+=delta
+	motion_frames+=1
+	if motion_time<2.0: return
+	var next=quality_controller.next_phone_level(quality_level,motion_frames/motion_time)
+	motion_time=0.0
+	motion_frames=0
+	if next!=quality_level: set_quality(next)
 
 func change_zoom(factor: float):
 	distance=clampf(distance/maxf(factor,.01),MIN_DISTANCE,MAX_DISTANCE)
@@ -665,7 +744,9 @@ func pick_view(pos: Vector2):
 	var from=cam.project_ray_origin(v)
 	var to=from+cam.project_ray_normal(v)*10.0
 	var hit=atlas.pick(from,to)
-	if hit!="": select_part(hit,false)
+	if hit=="": return
+	select_part(hit,false)
+	if compact and drawer in ["systems","catalogue"]: set_drawer("fiche")
 
 func orbit_motion(relative: Vector2):
 	yaw-=relative.x*.008
@@ -731,7 +812,9 @@ func on_view_input(event: InputEvent):
 
 func update_favorite_button():
 	favorite_button.disabled=atlas.selected==""
-	favorite_button.text="★ Retirer" if study.favorites.has(atlas.selected) else "☆ Ajouter"
+	var kept: bool=study.favorites.has(atlas.selected)
+	if compact: favorite_button.text="★" if kept else "☆"
+	else: favorite_button.text="★ Retirer" if kept else "☆ Ajouter"
 
 func toggle_favorite():
 	if atlas.selected=="": return
@@ -768,6 +851,7 @@ func build_quiz_panel(parent: VBoxContainer):
 	quiz_next=button("Question suivante",advance_quiz)
 	quiz_panel.add_child(quiz_next)
 	quiz_panel.add_child(button("Quitter le quiz",stop_quiz))
+	if compact: compact_quiz(prompt)
 
 func toggle_quiz():
 	if quiz_active: stop_quiz()
@@ -797,6 +881,7 @@ func start_quiz():
 		if control is BaseButton: control.disabled=true
 		else: control.hide()
 	quiz_panel.show()
+	apply_drawer()
 	show_quiz_question()
 
 func show_quiz_question():
@@ -885,6 +970,7 @@ func stop_quiz():
 	populate()
 	if atlas.selected=="": clear_detail()
 	else: select_part(atlas.selected,false)
+	apply_drawer()
 	status.text="Retour à l’atlas"
 
 func open_credits():
@@ -892,11 +978,205 @@ func open_credits():
 	pop.title="Provenance et licences des modèles 3D"
 	pop.ok_button_text="Fermer"
 	add_child(pop)
+	var room: Vector2=get_viewport_rect().size
 	var txt=RichTextLabel.new()
-	txt.custom_minimum_size=Vector2(650,400)
 	txt.text=FileAccess.get_file_as_string("res://models/LICENSE_BODY_PARTS_3D.txt")
-	txt.selection_enabled=true
-	pop.add_child(txt)
+	txt.fit_content=true
+	txt.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	txt.mouse_filter=Control.MOUSE_FILTER_PASS
+	txt.selection_enabled=not compact
+	var frame=ScrollContainer.new()
+	frame.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+	frame.custom_minimum_size=Vector2(minf(650,room.x-80),minf(400,room.y-130))
+	frame.add_child(txt)
+	pop.add_child(frame)
 	pop.confirmed.connect(pop.queue_free)
 	pop.close_requested.connect(pop.queue_free)
-	pop.popup_centered(Vector2i(700,500))
+	pop.popup_centered()
+
+# --- Téléphone -------------------------------------------------------------
+
+func setup_screen():
+	if not OS.has_feature("mobile") and not "--telephone" in OS.get_cmdline_user_args() and not compact: return
+	get_tree().quit_on_go_back=false
+	# Nothing moves by itself in the atlas: redraw only when something changes.
+	OS.low_processor_usage_mode=true
+	OS.low_processor_usage_mode_sleep_usec=8000
+	var pixels := Vector2(DisplayServer.window_get_size())
+	if pixels.x<=0 or pixels.y<=0: return
+	var fitted: float=minf(pixels.x/1280.0,pixels.y/720.0)
+	var wanted: float=compact_factor(DisplayServer.screen_get_dpi(),fitted)
+	# A tablet is large enough for the three columns.
+	compact=compact or wanted>1.2
+	if compact: get_window().content_scale_factor=wanted
+
+static func compact_factor(dpi: int, fitted: float) -> float:
+	# 160 dpi is the Android reference: one interface unit then measures about 1 dp.
+	return clampf(dpi/160.0/maxf(fitted,.01),1.0,2.0)
+
+func build_compact_layout(header: HBoxContainer, credits_button: Button, left: VBoxContainer, checks: VBoxContainer, scroll: ScrollContainer, right: VBoxContainer, bar: HBoxContainer, mid: VBoxContainer, full_button: Button, study_row: HBoxContainer, actions: HBoxContainer, source_row: HBoxContainer):
+	header.add_theme_constant_override("separation",6)
+	header.get_parent().add_theme_constant_override("separation",6)
+	for entry in [["systems","Systèmes"],["catalogue","Catalogue"],["fiche","Fiche"]]:
+		var key: String=entry[0]
+		var b=button(entry[1],func(): set_drawer("" if drawer==key else key))
+		b.toggle_mode=true
+		drawer_buttons[key]=b
+		header.add_child(b)
+	header.move_child(drawer_buttons.systems,0)
+	var gap=Control.new()
+	gap.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	header.add_child(gap)
+	header.move_child(gap,drawer_buttons.catalogue.get_index())
+	# Left drawer: a single list that scrolls under the finger.
+	left.get_child(0).hide()
+	left_panel.custom_minimum_size.x=270
+	for child in left.get_children():
+		if child!=scroll and child.visible: child.reparent(checks)
+	checks.add_child(label("RÉGIONS",15,Color("#74e1d3")))
+	for key in Model.REGIONS:
+		if key=="": continue
+		var b=button(Model.REGIONS[key],func(): choose_region("" if atlas.region_filter==key else key))
+		b.toggle_mode=true
+		b.alignment=HORIZONTAL_ALIGNMENT_LEFT
+		b.add_theme_font_size_override("font_size",14)
+		region_buttons[key]=b
+		checks.add_child(b)
+	credits_button.reparent(checks)
+	source_status.reparent(checks)
+	source_status.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+	scroll.scroll_deadzone=12
+	for child in checks.get_children():
+		child.mouse_filter=Control.MOUSE_FILTER_PASS
+		child.custom_minimum_size.y=TOUCH_SIZE if child is BaseButton else 0
+	# Bottom bar: views, cut and return to the whole body; pinching replaces the zoom slider.
+	mid.move_child(bar,-1)
+	for child in bar.get_children(): child.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	slice_toggle=button("Coupe",toggle_slice_bar)
+	slice_toggle.toggle_mode=true
+	slice_toggle.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	bar.add_child(slice_toggle)
+	blocked_controls.append(slice_toggle)
+	full_button.reparent(bar)
+	full_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	for b in bar.get_children(): b.add_theme_font_size_override("font_size",14)
+	slice_bar.hide()
+	# Right drawer: catalogue or fiche, never both.
+	right_panel.custom_minimum_size.x=330
+	right.get_child(0).hide()
+	library_controls.erase(right.get_child(0))
+	catalogue_controls.assign([search,category,study_row,list])
+	list.custom_minimum_size.y=60
+	fiche_scroll=ScrollContainer.new()
+	fiche_scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+	fiche_scroll.size_flags_vertical=Control.SIZE_EXPAND_FILL
+	fiche_scroll.scroll_deadzone=12
+	right.add_child(fiche_scroll)
+	right.move_child(fiche_scroll,actions.get_index())
+	var column=VBoxContainer.new()
+	column.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	column.mouse_filter=Control.MOUSE_FILTER_PASS
+	fiche_scroll.add_child(column)
+	details.reparent(column)
+	source_row.reparent(column)
+	details.fit_content=true
+	details.scroll_active=false
+	details.selection_enabled=false
+	details.custom_minimum_size.y=0
+	details.mouse_filter=Control.MOUSE_FILTER_PASS
+	source_row.mouse_filter=Control.MOUSE_FILTER_PASS
+	for b in source_row.get_children(): b.mouse_filter=Control.MOUSE_FILTER_PASS
+	favorite_button.reparent(actions)
+	for b in actions.get_children(): b.add_theme_font_size_override("font_size",14)
+	fiche_controls.assign([fiche_scroll,actions])
+	library_controls.erase(details)
+	library_controls.erase(source_row)
+	library_controls.append(fiche_scroll)
+	# ItemList does not follow a finger: this layer scrolls it and turns a tap into a choice.
+	var finger=Control.new()
+	finger.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	finger.gui_input.connect(on_list_touch)
+	list.add_child(finger)
+	get_viewport().size_changed.connect(fit_safe_area)
+	fit_safe_area()
+
+func fit_safe_area():
+	# Keep the controls clear of the camera notch and rounded corners.
+	var pixels := Vector2(DisplayServer.window_get_size())
+	var safe := Rect2(DisplayServer.get_display_safe_area())
+	if pixels.x<=0 or safe.size.x<=0: return
+	var unit: float=get_viewport_rect().size.x/pixels.x
+	margin.add_theme_constant_override("margin_left",roundi(maxf(8,safe.position.x*unit)))
+	margin.add_theme_constant_override("margin_right",roundi(maxf(8,(pixels.x-safe.end.x)*unit)))
+
+func compact_quiz(prompt: Label):
+	prompt.hide()
+	quiz_panel.get_child(-1).hide()
+	quiz_panel.add_theme_constant_override("separation",5)
+	quiz_title.add_theme_font_size_override("font_size",17)
+	var answers=ScrollContainer.new()
+	answers.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+	answers.size_flags_vertical=Control.SIZE_EXPAND_FILL
+	quiz_panel.add_child(answers)
+	quiz_panel.move_child(answers,quiz_next.get_index())
+	var column=VBoxContainer.new()
+	column.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	answers.add_child(column)
+	quiz_feedback.reparent(column)
+	quiz_feedback.size_flags_vertical=Control.SIZE_FILL
+	for b in quiz_options:
+		b.reparent(column)
+		b.custom_minimum_size.y=TOUCH_SIZE
+		b.mouse_filter=Control.MOUSE_FILTER_PASS
+		b.add_theme_font_size_override("font_size",14)
+
+func set_drawer(key: String):
+	drawer=key
+	apply_drawer()
+
+func apply_drawer():
+	if not compact: return
+	for key in drawer_buttons:
+		drawer_buttons[key].set_pressed_no_signal(key==drawer and not quiz_active)
+		drawer_buttons[key].disabled=quiz_active
+	left_panel.visible=drawer=="systems" and not quiz_active
+	right_panel.visible=quiz_active or drawer in ["catalogue","fiche"]
+	slice_bar.visible=slice_toggle.button_pressed and not quiz_active
+	if quiz_active: return
+	for control in catalogue_controls: control.visible=drawer=="catalogue"
+	for control in fiche_controls: control.visible=drawer=="fiche"
+
+func toggle_slice_bar():
+	slice_bar.visible=slice_toggle.button_pressed
+	set_slice_mode(maxi(atlas.slice_mode,1) if slice_toggle.button_pressed else 0)
+
+func on_list_touch(event: InputEvent):
+	if event is InputEventMouseButton and event.button_index==MOUSE_BUTTON_LEFT:
+		list_dragging=event.pressed
+		if event.pressed:
+			list_travel=0.0
+			list_speed=0.0
+		elif list_travel<10:
+			var i: int=list.get_item_at_position(event.position,true)
+			if i>=0:
+				select_part(rows[i],true)
+				focus_selected()
+				set_drawer("fiche")
+	elif event is InputEventMouseMotion and list_dragging:
+		list_travel+=absf(event.relative.y)
+		if list_travel>=10: list.get_v_scroll_bar().value-=event.relative.y
+		list_speed=event.velocity.y
+
+func _notification(what: int):
+	if what==NOTIFICATION_WM_GO_BACK_REQUEST: go_back()
+
+func go_back():
+	# Android back: undo the latest step, and leave only from the opening view.
+	for child in get_children():
+		if child is AcceptDialog and child.visible:
+			child.queue_free()
+			return
+	if quiz_active: stop_quiz()
+	elif drawer!="": set_drawer("")
+	elif atlas.isolated!="" or atlas.selected!="" or atlas.region_filter!="" or atlas.slice_mode!=0: reset_view()
+	else: get_tree().quit()

@@ -1,13 +1,18 @@
-# Corps Intérieur — V14
+# Corps Intérieur — V15
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V14 est une étape vers un atlas pédagogique complet. Le catalogue contient 577 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 510 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V15 est une étape vers un atlas pédagogique complet. Le catalogue contient 625 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 558 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Cette version intègre **559 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 1 702 975 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 360 maillages non osseux incluent la peau, 287 muscles ou groupes musculaires, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Cette version intègre **607 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 1 811 995 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 408 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
-La mise à jour V14 est incrémentale : appliquer au dépôt V13 (ne pas remplacer le projet entier par cette archive).
+## Nouveautés V15 — Téléphone, démarrage rapide, dents et nuque
+- Interface téléphone dédiée : la vue 3D occupe l'écran, un seul volet s'ouvre à la fois (Systèmes, Catalogue ou Fiche), les textes et boutons suivent la densité de l'écran et les listes défilent sous le doigt. Les tablettes et le PC gardent les trois colonnes. Aperçu sur PC : `godot --path . -- --telephone`.
+- Le bouton Retour d'Android annule la dernière étape au lieu de fermer l'application. L'écran n'est redessiné que lorsque quelque chose change, pour ménager la batterie.
+- Démarrage : les formes de collision ne sont plus construites pour toutes les pièces au lancement, mais à la première sélection qui les concerne. Mesures dans `docs/TESTS_V15.md`.
+- Recherche : les mots peuvent être tapés dans n'importe quel ordre et l'apostrophe du clavier est acceptée. Le côté droit ou gauche se lit au début des noms longs (D ou G).
+- 48 maillages masculins : 28 dents permanentes (sans les dents de sagesse, absentes de la source) avec leur région Dents, 12 muscles profonds entre le crâne et les premières vertèbres, 8 muscles du visage.
 
 ## Nouveautés V14 — Visage, cou et anatomie haute définition
 - 61 nouveaux maillages standard du modèle masculin (69 STL contrôlés) : expression du visage (29), mastication (8), muscles du cou (24). L'orbiculaire de la bouche est une structure unique ; les muscles droit et gauche sont distincts quand la source les distingue.
@@ -51,7 +56,7 @@ La mise à jour V14 est incrémentale : appliquer au dépôt V13 (ne pas remplac
 - Trois plans orthogonaux solidaires du modèle : sagittal (gauche/droite), frontal (avant/arrière), transversal (haut/bas).
 - Sur écran : choisissez le plan au-dessus de la vue 3D, déplacez son curseur de 0 à 100 % et utilisez Inverser pour conserver l'autre côté. L'intervalle s'adapte aux structures visibles, à la région et à une éventuelle isolation.
 - Sur casque VR : cinq commandes spatiales à gauche du panneau existant : Coupe / axe (cycle Sans coupe → Sagittale → Frontale → Transversale), Plan − / Plan + (déplacement par 10 %), Inverser et Sans coupe. Le plan reste attaché à l'anatomie lors de la rotation et du zoom.
-- La sélection des modèles par rayon est limitée au demi-espace conservé. Pour les primitives schématiques, les volumes de collision restent approximatifs ; utilisez la fiche ou faites pivoter le modèle si nécessaire.
+- La sélection des modèles par rayon est limitée au demi-espace conservé. 
 - Les matériaux, les couleurs des systèmes et le statut des maillages sont conservés. Désactiver la coupe restaure la vue d'origine. Le quiz V8 suspend temporairement la coupe et la restaure au retour.
 - **Ce sont des coupes visuelles de maillages** : elles ne génèrent pas une surface anatomique ou histologique au niveau du plan, ne correspondent pas à un scanner médical et ne dévoilent que les structures réellement présentes dans la scène. Pas de nouveau maillage en V9. Les réglages de coupe ne sont pas sauvegardés entre deux sessions.
 
@@ -65,7 +70,7 @@ La mise à jour V14 est incrémentale : appliquer au dépôt V13 (ne pas remplac
 - Homme / Femme, rotation libre, vues face/dos/profil, zoom, peau/muscles/organes/squelette.
 - Activation indépendante de 11 systèmes, sélection de structures via clic/toucher ou catalogue. Raccourcis régionaux : tête, thorax et rachis, chaque main et chaque pied, organes de la tête et du cou, thorax, abdomen et bassin. Cadrage sur la région et filtrage du catalogue correspondant.
 - Deux régions détaillées (« Cœur · détails » et « Encéphale · détails ») donnent accès aux sous-structures et aux repères voisins en masquant les enveloppes générales. Les sous-structures V7 restent masquées dans la vue d'ensemble sauf si sélectionnées ; elles restent accessibles depuis le catalogue. Le filtre source retire les formes schématiques.
-- 477 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
+- 527 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
 - Recherche par nom, région ou identifiant FMA (accents facultatifs), filtre par système et filtre « Maillages anatomiques seuls ».
 - Fiche liée au modèle : localisation, fonction, structure, détail le cas échéant, lien bibliographique.
 - Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur les limites du maillage importé.
@@ -89,8 +94,9 @@ La mise à jour V14 est incrémentale : appliquer au dépôt V13 (ne pas remplac
 ```bash
 godot --headless --editor --import --quit
 godot --headless --script res://tests/smoke.gd
+godot --headless --script res://tests/ui_phone_v15.gd
 ```
-Résultat attendu : TESTS_OK. Ce test n'établit pas le fonctionnement sur le matériel Android/XR.
+Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionnement sur le matériel Android/XR.
 
 ## Arborescence
 - data/catalog.json : catalogue en français et géométries de test.
@@ -99,7 +105,7 @@ Résultat attendu : TESTS_OK. Ce test n'établit pas le fonctionnement sur le ma
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 559 maillages GLB standard sous licence CC BY-SA 2.1 JP.
+- models/male/ : 607 maillages GLB standard sous licence CC BY-SA 2.1 JP.
 - models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
 - data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.

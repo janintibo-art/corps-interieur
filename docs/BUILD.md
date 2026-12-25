@@ -30,7 +30,7 @@ Ouvrir Actions sur le dépôt, attendre la fin des 4 jobs puis télécharger les
 | windows-vr | CorpsInterieurVR.exe |
 | quest | CorpsInterieurVR.apk |
 
-Les APK sont des exports *debug* signés pour essais, pas des versions de magasin. Si aucun secret de signature stable n'est configuré, le workflow crée une clé de développement lors de chaque job : une mise à jour Android peut nécessiter la désinstallation de l'ancienne version. Pour les versions suivantes, configurer le secret GitHub facultatif ANDROID_DEBUG_KEYSTORE_BASE64 avec le même keystore de développement (alias androiddebugkey, mot de passe android). Une publication nécessitera une véritable clé release distincte non stockée dans les sources.
+Les APK sont des exports *debug* signés pour essais, pas des versions de magasin. Si aucun secret de signature stable n'est configuré, le workflow crée une clé de développement lors de chaque job : une mise à jour Android peut nécessiter la désinstallation de l'ancienne version. Désinstaller supprime aussi les favoris. Pour les versions suivantes, configurer le secret GitHub ANDROID_DEBUG_KEYSTORE_BASE64 avec le même keystore de développement (alias androiddebugkey, mot de passe android). Une publication nécessitera une véritable clé release distincte non stockée dans les sources.
 
 L'environnement de création de ce ZIP n'avait ni modèles d'export Windows/Android ni SDK Android. Les quatre jobs n'ont donc pas été exécutés à distance : des ajustements CI restent possibles. Le plugin OpenXR Vendors n'est pas inclus dans le ZIP ; le job Quest le récupère à la version indiquée.
 

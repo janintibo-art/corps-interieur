@@ -363,7 +363,7 @@ func rotate_model(angle: float):
 
 func update_provenance():
 	if atlas.sex=="female":
-		provenance.text="Modèle féminin schématique · muscles V11 à V14 sur homme"
+		provenance.text="Modèle féminin schématique · muscles V11 à V15 sur homme"
 	else:
 		provenance.text=("Sources seules · " if atlas.source_only else "Mode mixte · ")+"BodyParts3D / DBCLS CC BY-SA 2.1 JP"
 

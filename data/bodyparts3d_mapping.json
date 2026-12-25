@@ -1756,5 +1756,149 @@
   ],
   "muscle_orbicularis_oris": [
     "FMA46841"
+  ],
+  "muscle_rectus_capitis_posterior_major_droit": [
+    "FMA32530"
+  ],
+  "muscle_rectus_capitis_posterior_major_gauche": [
+    "FMA32531"
+  ],
+  "muscle_rectus_capitis_posterior_minor_droit": [
+    "FMA32532"
+  ],
+  "muscle_rectus_capitis_posterior_minor_gauche": [
+    "FMA32533"
+  ],
+  "muscle_obliquus_capitis_superior_droit": [
+    "FMA32534"
+  ],
+  "muscle_obliquus_capitis_superior_gauche": [
+    "FMA32535"
+  ],
+  "muscle_obliquus_capitis_inferior_droit": [
+    "FMA32536"
+  ],
+  "muscle_obliquus_capitis_inferior_gauche": [
+    "FMA32537"
+  ],
+  "muscle_rectus_capitis_anterior_droit": [
+    "FMA46313"
+  ],
+  "muscle_rectus_capitis_anterior_gauche": [
+    "FMA46314"
+  ],
+  "muscle_rectus_capitis_lateralis_droit": [
+    "FMA46317"
+  ],
+  "muscle_rectus_capitis_lateralis_gauche": [
+    "FMA46318"
+  ],
+  "muscle_temporoparietalis_droit": [
+    "FMA46763"
+  ],
+  "muscle_temporoparietalis_gauche": [
+    "FMA46764"
+  ],
+  "muscle_procerus_droit": [
+    "FMA55610"
+  ],
+  "muscle_procerus_gauche": [
+    "FMA55611"
+  ],
+  "muscle_corrugator_supercilii_droit": [
+    "FMA46796"
+  ],
+  "muscle_corrugator_supercilii_gauche": [
+    "FMA46797"
+  ],
+  "muscle_depressor_septi_nasi_droit": [
+    "FMA55608"
+  ],
+  "muscle_depressor_septi_nasi_gauche": [
+    "FMA55609"
+  ],
+  "tooth_11": [
+    "FMA55681"
+  ],
+  "tooth_12": [
+    "FMA55680"
+  ],
+  "tooth_13": [
+    "FMA55798"
+  ],
+  "tooth_14": [
+    "FMA55689"
+  ],
+  "tooth_15": [
+    "FMA55688"
+  ],
+  "tooth_16": [
+    "FMA55698"
+  ],
+  "tooth_17": [
+    "FMA55697"
+  ],
+  "tooth_21": [
+    "FMA55682"
+  ],
+  "tooth_22": [
+    "FMA55683"
+  ],
+  "tooth_23": [
+    "FMA55799"
+  ],
+  "tooth_24": [
+    "FMA55690"
+  ],
+  "tooth_25": [
+    "FMA55691"
+  ],
+  "tooth_26": [
+    "FMA55699"
+  ],
+  "tooth_27": [
+    "FMA55700"
+  ],
+  "tooth_31": [
+    "FMA57143"
+  ],
+  "tooth_32": [
+    "FMA57141"
+  ],
+  "tooth_33": [
+    "FMA55687"
+  ],
+  "tooth_34": [
+    "FMA55693"
+  ],
+  "tooth_35": [
+    "FMA55692"
+  ],
+  "tooth_36": [
+    "FMA55704"
+  ],
+  "tooth_37": [
+    "FMA55703"
+  ],
+  "tooth_41": [
+    "FMA57142"
+  ],
+  "tooth_42": [
+    "FMA57140"
+  ],
+  "tooth_43": [
+    "FMA55686"
+  ],
+  "tooth_44": [
+    "FMA55694"
+  ],
+  "tooth_45": [
+    "FMA55695"
+  ],
+  "tooth_46": [
+    "FMA55705"
+  ],
+  "tooth_47": [
+    "FMA55706"
   ]
 }

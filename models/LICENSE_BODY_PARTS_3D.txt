@@ -1,4 +1,4 @@
-CRÉDITS — Maillages anatomiques V14
+CRÉDITS — Maillages anatomiques V15
 
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 Licence actuelle du dépôt officiel : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
@@ -25,3 +25,6 @@ Les 92 GLB V12 proviennent du même miroir épinglé (96 STL vérifiés ; journa
 Les 40 maillages V13 proviennent du même miroir épinglé (48 STL vérifiés ; journal data/bodyparts3d_v13_sources.json). Leur licence et attribution s’appliquent également à docs/apercu_maillages_v13.png.
 
 Les 61 nouveaux GLB V14 et 22 variantes HD proviennent du même miroir épinglé. Les empreintes des fichiers sources sont conservées dans les manifestes standard et HD. La licence et attribution s’appliquent également à docs/apercu_maillages_v14.png.
+
+
+Les 48 GLB V15 proviennent du même miroir épinglé (48 STL ; journal data/bodyparts3d_v15_sources.json), sous la même licence et avec la même attribution.

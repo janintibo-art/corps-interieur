@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V15
+607 maillages standard (199 os, 408 autres structures), 625 fiches (558 enrichies). 307 muscles ou groupes, 28 dents. Interface téléphone, collisions à la demande, recherche tolérante. Prochaine étape conseillée : l'encéphale. La source contient déjà le cervelet, une grande partie des circonvolutions, les noyaux gris et les nerfs optiques, alors que l'encéphale affiché est encore une forme schématique. Ensuite : disques intervertébraux et cartilages costaux, muscles intercostaux, diaphragme. Les quatre cavités du cœur et la moelle épinière ne sont pas fournies comme fichiers isolés par le miroir.
+
 ## État en V14
 559 maillages anatomiques standard (199 os, 360 autres structures), 577 fiches (510 enrichies), 477 fiches liées. 287 muscles ou groupes. +61 structures du visage, de la mastication et du cou ; 3 régions supplémentaires. 22 variantes HD indépendantes pour PC/PCVR Ultra, chargées à la demande, absentes des archives de ressources Android/Quest. Prochaine étape : compléter les muscles sous-occipitaux, les intercostaux et les petites structures, puis élargir les couvertures HD et féminine. Mesures matérielles indispensables.
 
