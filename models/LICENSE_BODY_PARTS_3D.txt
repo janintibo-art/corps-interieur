@@ -1,4 +1,4 @@
-CRÉDITS — Maillages anatomiques V15
+CRÉDITS — Maillages anatomiques V16
 
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 Licence actuelle du dépôt officiel : https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
@@ -28,3 +28,5 @@ Les 61 nouveaux GLB V14 et 22 variantes HD proviennent du même miroir épinglé
 
 
 Les 48 GLB V15 proviennent du même miroir épinglé (48 STL ; journal data/bodyparts3d_v15_sources.json), sous la même licence et avec la même attribution.
+
+Les 64 GLB V16, dont l'encéphale assemblé, proviennent du même miroir épinglé (67 STL ; journal data/bodyparts3d_v16_sources.json), sous la même licence et avec la même attribution.

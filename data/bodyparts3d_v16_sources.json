@@ -1,0 +1,767 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "gyrus_frontal_superior_droit": [
+      "FMA72653"
+    ],
+    "gyrus_frontal_superior_gauche": [
+      "FMA72654"
+    ],
+    "gyrus_frontal_middle_droit": [
+      "FMA72655"
+    ],
+    "gyrus_frontal_middle_gauche": [
+      "FMA72656"
+    ],
+    "gyrus_frontal_inferior_droit": [
+      "FMA72701"
+    ],
+    "gyrus_frontal_inferior_gauche": [
+      "FMA72702"
+    ],
+    "gyrus_precentral_droit": [
+      "FMA72661"
+    ],
+    "gyrus_precentral_gauche": [
+      "FMA72662"
+    ],
+    "gyrus_postcentral_droit": [
+      "FMA72665"
+    ],
+    "gyrus_postcentral_gauche": [
+      "FMA72666"
+    ],
+    "gyrus_supramarginal_droit": [
+      "FMA72667"
+    ],
+    "gyrus_supramarginal_gauche": [
+      "FMA72668"
+    ],
+    "gyrus_angular_droit": [
+      "FMA72669"
+    ],
+    "gyrus_angular_gauche": [
+      "FMA72670"
+    ],
+    "gyrus_temporal_superior_droit": [
+      "FMA72800",
+      "FMA72804"
+    ],
+    "gyrus_temporal_superior_gauche": [
+      "FMA72801",
+      "FMA72805"
+    ],
+    "gyrus_temporal_middle_droit": [
+      "FMA72685"
+    ],
+    "gyrus_temporal_middle_gauche": [
+      "FMA72686"
+    ],
+    "gyrus_temporal_inferior_droit": [
+      "FMA72687"
+    ],
+    "gyrus_temporal_inferior_gauche": [
+      "FMA72688"
+    ],
+    "gyrus_fusiform_droit": [
+      "FMA72689"
+    ],
+    "gyrus_fusiform_gauche": [
+      "FMA72690"
+    ],
+    "gyrus_parahippocampal_droit": [
+      "FMA72705"
+    ],
+    "gyrus_parahippocampal_gauche": [
+      "FMA72706"
+    ],
+    "gyrus_cingulate_droit": [
+      "FMA72717"
+    ],
+    "gyrus_cingulate_gauche": [
+      "FMA72718"
+    ],
+    "insula_droit": [
+      "FMA72977"
+    ],
+    "insula_gauche": [
+      "FMA72978"
+    ],
+    "caudate_droit": [
+      "FMA72826"
+    ],
+    "caudate_gauche": [
+      "FMA72827"
+    ],
+    "putamen_droit": [
+      "FMA72828"
+    ],
+    "putamen_gauche": [
+      "FMA72829"
+    ],
+    "globus_pallidus_droit": [
+      "FMA72830"
+    ],
+    "globus_pallidus_gauche": [
+      "FMA72831"
+    ],
+    "internal_capsule_droit": [
+      "FMA72908"
+    ],
+    "internal_capsule_gauche": [
+      "FMA72909"
+    ],
+    "fornix_droit": [
+      "FMA72924"
+    ],
+    "fornix_gauche": [
+      "FMA72925"
+    ],
+    "choroid_plexus_droit": [
+      "FMA274027"
+    ],
+    "choroid_plexus_gauche": [
+      "FMA274029"
+    ],
+    "optic_nerve_droit": [
+      "FMA50875"
+    ],
+    "optic_nerve_gauche": [
+      "FMA50878"
+    ],
+    "optic_tract_droit": [
+      "FMA62382"
+    ],
+    "optic_tract_gauche": [
+      "FMA67936"
+    ],
+    "lateral_geniculate_droit": [
+      "FMA73303"
+    ],
+    "lateral_geniculate_gauche": [
+      "FMA73304"
+    ],
+    "medial_geniculate_droit": [
+      "FMA73309"
+    ],
+    "medial_geniculate_gauche": [
+      "FMA73310"
+    ],
+    "superior_colliculus_droit": [
+      "FMA73422"
+    ],
+    "superior_colliculus_gauche": [
+      "FMA73423"
+    ],
+    "inferior_colliculus_droit": [
+      "FMA73434"
+    ],
+    "inferior_colliculus_gauche": [
+      "FMA73435"
+    ],
+    "cerebellum": [
+      "FMA67944"
+    ],
+    "cerebral_white_matter": [
+      "FMA61822"
+    ],
+    "corpus_callosum": [
+      "FMA86464"
+    ],
+    "septum_pellucidum": [
+      "FMA61844"
+    ],
+    "anterior_commissure": [
+      "FMA61961"
+    ],
+    "posterior_commissure": [
+      "FMA62072"
+    ],
+    "mammillary_bodies": [
+      "FMA74877"
+    ],
+    "cerebral_peduncles": [
+      "FMA62394"
+    ],
+    "optic_chiasm": [
+      "FMA62045"
+    ],
+    "eyeballs": [
+      "FMA12513"
+    ],
+    "pineal": [
+      "FMA62033"
+    ],
+    "brain": [
+      "FMA72653",
+      "FMA72654",
+      "FMA72655",
+      "FMA72656",
+      "FMA72701",
+      "FMA72702",
+      "FMA72661",
+      "FMA72662",
+      "FMA72665",
+      "FMA72666",
+      "FMA72667",
+      "FMA72668",
+      "FMA72669",
+      "FMA72670",
+      "FMA72800",
+      "FMA72804",
+      "FMA72801",
+      "FMA72805",
+      "FMA72685",
+      "FMA72686",
+      "FMA72687",
+      "FMA72688",
+      "FMA72689",
+      "FMA72690",
+      "FMA72705",
+      "FMA72706",
+      "FMA72717",
+      "FMA72718",
+      "FMA72975",
+      "FMA72976",
+      "FMA61822",
+      "FMA67944"
+    ]
+  },
+  "zones": {
+    "gyrus_frontal_superior_droit": "cortex",
+    "gyrus_frontal_superior_gauche": "cortex",
+    "gyrus_frontal_middle_droit": "cortex",
+    "gyrus_frontal_middle_gauche": "cortex",
+    "gyrus_frontal_inferior_droit": "cortex",
+    "gyrus_frontal_inferior_gauche": "cortex",
+    "gyrus_precentral_droit": "cortex",
+    "gyrus_precentral_gauche": "cortex",
+    "gyrus_postcentral_droit": "cortex",
+    "gyrus_postcentral_gauche": "cortex",
+    "gyrus_supramarginal_droit": "cortex",
+    "gyrus_supramarginal_gauche": "cortex",
+    "gyrus_angular_droit": "cortex",
+    "gyrus_angular_gauche": "cortex",
+    "gyrus_temporal_superior_droit": "cortex",
+    "gyrus_temporal_superior_gauche": "cortex",
+    "gyrus_temporal_middle_droit": "cortex",
+    "gyrus_temporal_middle_gauche": "cortex",
+    "gyrus_temporal_inferior_droit": "cortex",
+    "gyrus_temporal_inferior_gauche": "cortex",
+    "gyrus_fusiform_droit": "cortex",
+    "gyrus_fusiform_gauche": "cortex",
+    "gyrus_parahippocampal_droit": "cortex",
+    "gyrus_parahippocampal_gauche": "cortex",
+    "gyrus_cingulate_droit": "cortex",
+    "gyrus_cingulate_gauche": "cortex",
+    "insula_droit": "deep",
+    "insula_gauche": "deep",
+    "caudate_droit": "deep",
+    "caudate_gauche": "deep",
+    "putamen_droit": "deep",
+    "putamen_gauche": "deep",
+    "globus_pallidus_droit": "deep",
+    "globus_pallidus_gauche": "deep",
+    "internal_capsule_droit": "deep",
+    "internal_capsule_gauche": "deep",
+    "fornix_droit": "deep",
+    "fornix_gauche": "deep",
+    "choroid_plexus_droit": "deep",
+    "choroid_plexus_gauche": "deep",
+    "optic_nerve_droit": "deep",
+    "optic_nerve_gauche": "deep",
+    "optic_tract_droit": "deep",
+    "optic_tract_gauche": "deep",
+    "lateral_geniculate_droit": "deep",
+    "lateral_geniculate_gauche": "deep",
+    "medial_geniculate_droit": "deep",
+    "medial_geniculate_gauche": "deep",
+    "superior_colliculus_droit": "deep",
+    "superior_colliculus_gauche": "deep",
+    "inferior_colliculus_droit": "deep",
+    "inferior_colliculus_gauche": "deep",
+    "cerebellum": "deep",
+    "cerebral_white_matter": "deep",
+    "corpus_callosum": "deep",
+    "septum_pellucidum": "deep",
+    "anterior_commissure": "deep",
+    "posterior_commissure": "deep",
+    "mammillary_bodies": "deep",
+    "cerebral_peduncles": "deep",
+    "optic_chiasm": "deep",
+    "eyeballs": "deep",
+    "pineal": "deep",
+    "brain": "assembly"
+  },
+  "files": {
+    "FMA72653": {
+      "name": "right superior frontal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72653.stl",
+      "size_bytes": 1522484,
+      "git_blob_sha1": "5cead12a6665ae645a7337f3f3cd08965df41f52",
+      "sha256": "bfdfb291520f28f3243e5b6969449e9d0ce70fcbe7f2e1862629cea21110eb94"
+    },
+    "FMA72654": {
+      "name": "left superior frontal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72654.stl",
+      "size_bytes": 1522584,
+      "git_blob_sha1": "9fbe3ba0ef668a35e9d1d11392e705ea67ff7676",
+      "sha256": "54aa6966cf6dee412cd16f2fc9ba4222a47910c59cc7a147dbac87d62689a13d"
+    },
+    "FMA72655": {
+      "name": "right middle frontal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72655.stl",
+      "size_bytes": 777984,
+      "git_blob_sha1": "3c7e9e5342f994c582b6aaf47372cff72cf3d5a8",
+      "sha256": "3996b19ea6ddce123eb1c41798cfff26f8af125fa63492a98454c6ea994bf26e"
+    },
+    "FMA72656": {
+      "name": "left middle frontal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72656.stl",
+      "size_bytes": 777284,
+      "git_blob_sha1": "f54254ca996e3f690c01f1bfb756793172fad6ea",
+      "sha256": "e97ef0b0a99f9d5b76d96363555cc27dca101c0f39ec340f38517e106a68d05b"
+    },
+    "FMA72701": {
+      "name": "right accessory short gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72701.stl",
+      "size_bytes": 767384,
+      "git_blob_sha1": "7de7ecd873d53dcf30e3f7ceae52989aff7e0c65",
+      "sha256": "dae4a0cd8dbeeb27170af29c1f03a7626fa5fbb3c21748c71f07ab67177dafc3"
+    },
+    "FMA72702": {
+      "name": "left accessory short gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72702.stl",
+      "size_bytes": 766584,
+      "git_blob_sha1": "8bbfdc81f2d477b60805cac711ca88877636eef4",
+      "sha256": "68aec4cd4cb4a7c28c9f28e2056b64fd202237281012faba38736b03ab951d7a"
+    },
+    "FMA72661": {
+      "name": "right precentral gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72661.stl",
+      "size_bytes": 941984,
+      "git_blob_sha1": "ce50e40df1758a2ea71f4330cf69bea5713da4e4",
+      "sha256": "136dc5cab4297753d7d26af60990c9e94b78997d6bf6a61d2beea08c726fd497"
+    },
+    "FMA72662": {
+      "name": "left precentral gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72662.stl",
+      "size_bytes": 941884,
+      "git_blob_sha1": "0bd34ac51510424d4641481cf231f72d51433c08",
+      "sha256": "533692c92294c4f5ad4158a51ab681cfefb4bd0f729a70df2e983693a1b51b2b"
+    },
+    "FMA72665": {
+      "name": "right postcentral gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72665.stl",
+      "size_bytes": 843184,
+      "git_blob_sha1": "3ff147e6df8d1176a7c37e2335a842cb7c9d0f90",
+      "sha256": "26aa859a22bed7bb4165f41b456f532ace9de8e7583754f894ec239615558829"
+    },
+    "FMA72666": {
+      "name": "left postcentral gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72666.stl",
+      "size_bytes": 842984,
+      "git_blob_sha1": "ec06cb7bcafdbb95be1e0bb0824022f67ef14fa2",
+      "sha256": "30fd9c050762f100770d42a71c64976cce10c49440f03e991702fe8514ebceb3"
+    },
+    "FMA72667": {
+      "name": "right supramarginal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72667.stl",
+      "size_bytes": 489184,
+      "git_blob_sha1": "9e8984ddf032956bf1a6b0fbee4be32c4dc9db48",
+      "sha256": "babd989df0c238866ab1ae6c9e94d1fb3ec5b7d457ee25576a31a120831e9f97"
+    },
+    "FMA72668": {
+      "name": "left supramarginal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72668.stl",
+      "size_bytes": 488984,
+      "git_blob_sha1": "e7bb318a0e1375c0dfeefddf53bbb281a6eaf61c",
+      "sha256": "ac0d7b383407477f53f13304de628ec848e8273f41b9ca5895a34697834e6f1b"
+    },
+    "FMA72669": {
+      "name": "right angular gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72669.stl",
+      "size_bytes": 658684,
+      "git_blob_sha1": "3b1eb5cb156f4f05b857caa6df73dcd740ad5ec1",
+      "sha256": "8d269ad9da1d34453e23ac41ce4cf1e94734f48023373b7f2502beaed17cfeb1"
+    },
+    "FMA72670": {
+      "name": "left angular gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72670.stl",
+      "size_bytes": 658284,
+      "git_blob_sha1": "5ede5f59e8d99824a7a4d2682b8b681e98f757df",
+      "sha256": "206507829901707be007389c3ebdbae07ebb942ec983d4582c3c2b76fef6ae34"
+    },
+    "FMA72800": {
+      "name": "anterior part of right superior temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72800.stl",
+      "size_bytes": 417484,
+      "git_blob_sha1": "3fddf2cbe22f553e849d894e30025df5f6d8a0d1",
+      "sha256": "19cde3a87977e5e3ba6c4a7f5570686108354193ce1e57c4b2607461ef6444cf"
+    },
+    "FMA72804": {
+      "name": "posterior part of right superior temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72804.stl",
+      "size_bytes": 523684,
+      "git_blob_sha1": "a714e2c60ea7aa1847763ef6bbd692a64bd465e8",
+      "sha256": "812a311901ebf3947d8bf37341b91e9ce25560c14cb65834ea4a1e707310af51"
+    },
+    "FMA72801": {
+      "name": "anterior part of left superior temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72801.stl",
+      "size_bytes": 416984,
+      "git_blob_sha1": "68930f7aac7506d432287f971ff2c232fd9dc4d3",
+      "sha256": "72022c802774b46f1ed6b3ae4afc705649d0a0a55a4eb50eef01ba40cb1278cb"
+    },
+    "FMA72805": {
+      "name": "posterior part of left superior temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72805.stl",
+      "size_bytes": 523684,
+      "git_blob_sha1": "8e2607857cec2425a80a8c2bfb77ce871846fa99",
+      "sha256": "8ee112c9d3387d6dcceacca5c13b27792466a55ecad95766c0cdee541a7e8210"
+    },
+    "FMA72685": {
+      "name": "right middle temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72685.stl",
+      "size_bytes": 646384,
+      "git_blob_sha1": "b9b6b9d8f22f2a99d95907b91e61ae9921e60b10",
+      "sha256": "a39ee61dc99086d7d1be44c42157de54e04f9defa85074c63dc43b0bd1ef028f"
+    },
+    "FMA72686": {
+      "name": "left middle temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72686.stl",
+      "size_bytes": 645984,
+      "git_blob_sha1": "39654cd59bce72ec6764c679a07b8bbb5d900c59",
+      "sha256": "b7e58d0f86e4dd335eabf01b5459526f6a7fe66821b03ccb43d879ba70d56332"
+    },
+    "FMA72687": {
+      "name": "right inferior temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72687.stl",
+      "size_bytes": 652884,
+      "git_blob_sha1": "c45a636e4c72e216f3b0851b5cc2c0f47518e211",
+      "sha256": "ec04eabe123163d811f4eb4cbca8baf6cfc018ee5994bfe48b04a6b1991ad479"
+    },
+    "FMA72688": {
+      "name": "left inferior temporal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72688.stl",
+      "size_bytes": 652084,
+      "git_blob_sha1": "5c0b14dfa348a19db63527d73cf9fc42ba858552",
+      "sha256": "fe75592f16a8c604c07f17e788e22f34801467f14f4a1e9d1066da3759a7616f"
+    },
+    "FMA72689": {
+      "name": "right fusiform gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72689.stl",
+      "size_bytes": 307584,
+      "git_blob_sha1": "4f1c51df04c005486435b899370e3ef5cc0ded85",
+      "sha256": "5f7263b7768b54a4ef8b8e31a1d0ef7a7d8f72ccce5011fcbfce66b36a27ad58"
+    },
+    "FMA72690": {
+      "name": "left fusiform gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72690.stl",
+      "size_bytes": 307484,
+      "git_blob_sha1": "505e9478dea62b6569f98d8745aba0dd39a030db",
+      "sha256": "f7573954276f752193fe5b80b2ebab8e717d0e6c2b11f8ccea12c632c8abea3a"
+    },
+    "FMA72705": {
+      "name": "right parahippocampal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72705.stl",
+      "size_bytes": 172784,
+      "git_blob_sha1": "0dc6087db60c22aca039a26bb19d59776d494296",
+      "sha256": "fd317edc429ea14f0cc4398198bfb5a6f3a06d1ab9b2b24e5d41a63756899e0a"
+    },
+    "FMA72706": {
+      "name": "left parahippocampal gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72706.stl",
+      "size_bytes": 172684,
+      "git_blob_sha1": "e021f0864fb3baa94fb156232c8f950ad0a8df3f",
+      "sha256": "fa2679accd8a5134422e3d06012d30ac7db37cac3dcccba5526b9c9c3c55438b"
+    },
+    "FMA72717": {
+      "name": "right cingulate gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72717.stl",
+      "size_bytes": 585884,
+      "git_blob_sha1": "d204676804727edc685d249138590fd204fb6c42",
+      "sha256": "052c22b760864144c50cc50077a3bdb111d7ed57e5f025ed9c061829b353b5dc"
+    },
+    "FMA72718": {
+      "name": "left cingulate gyrus",
+      "path": "assets/BodyParts3D_data/stl/FMA72718.stl",
+      "size_bytes": 586284,
+      "git_blob_sha1": "d3c46619e13f1125b61854d4ab76752a3794afdd",
+      "sha256": "e83fc7ef26bafad285d81a236a5651132bd7eb1232f488ebb01f14202bffd927"
+    },
+    "FMA72977": {
+      "name": "right insula",
+      "path": "assets/BodyParts3D_data/stl/FMA72977.stl",
+      "size_bytes": 612084,
+      "git_blob_sha1": "05f474a9ff0ad66023babc1a4f89c6638f2b780d",
+      "sha256": "2586b9df7a37d40d5082b0fa212856e285c6cbebb0bac3c7cbf1af06678f949a"
+    },
+    "FMA72978": {
+      "name": "left insula",
+      "path": "assets/BodyParts3D_data/stl/FMA72978.stl",
+      "size_bytes": 612184,
+      "git_blob_sha1": "19213e2e96339279a64254a731fa52078f9c1f55",
+      "sha256": "8ab8b6fdee006cf8776db3b3c9857dd10aa9d60cd1851c2e7975eb7978c8d57b"
+    },
+    "FMA72826": {
+      "name": "right caudate nucleus",
+      "path": "assets/BodyParts3D_data/stl/FMA72826.stl",
+      "size_bytes": 563684,
+      "git_blob_sha1": "adf2e387aae4fd349afa71cacd686e3ae1368a86",
+      "sha256": "d8d364a08d7e98a5a57752b09be2540fbd75f6bd2ec5a20994490f6263991e8d"
+    },
+    "FMA72827": {
+      "name": "left caudate nucleus",
+      "path": "assets/BodyParts3D_data/stl/FMA72827.stl",
+      "size_bytes": 558084,
+      "git_blob_sha1": "3a56e32573fecc7b48da63db98fe485aaf398eb2",
+      "sha256": "8a307894f4f4a2cd557fdd9f41c14c581289082f80b35be1af19a34a48412d28"
+    },
+    "FMA72828": {
+      "name": "right putamen",
+      "path": "assets/BodyParts3D_data/stl/FMA72828.stl",
+      "size_bytes": 1533584,
+      "git_blob_sha1": "4ddfbbed2a443277073bd890425e8696d27cc579",
+      "sha256": "ee203a0755d3ccbcb6bb535a6109dae9584549aef263e1a46899ce176566e483"
+    },
+    "FMA72829": {
+      "name": "left putamen",
+      "path": "assets/BodyParts3D_data/stl/FMA72829.stl",
+      "size_bytes": 1531884,
+      "git_blob_sha1": "8a0c51e87ef68a2d01a066a0258b3c346305d038",
+      "sha256": "8b85165d23e1b12ea53e10f6b48939853058628cb32a4b1cf362ed58d6cbaef0"
+    },
+    "FMA72830": {
+      "name": "right globus pallidus",
+      "path": "assets/BodyParts3D_data/stl/FMA72830.stl",
+      "size_bytes": 1160384,
+      "git_blob_sha1": "81da66986f3852ad6d87cd3094ee68ed0e7c378a",
+      "sha256": "53088c84419a96800e728e7f0eab42333f09b1b610a0d8acaa485c0cd7787d1e"
+    },
+    "FMA72831": {
+      "name": "left globus pallidus",
+      "path": "assets/BodyParts3D_data/stl/FMA72831.stl",
+      "size_bytes": 1536984,
+      "git_blob_sha1": "3fcdbffc8aeab830091b4d552b58c5bb4b41c826",
+      "sha256": "15bff551aaeaa83ba9411ce8d724e353a88a497491346c6450a9f40a0732b915"
+    },
+    "FMA72908": {
+      "name": "anterior limb of right internal capsule",
+      "path": "assets/BodyParts3D_data/stl/FMA72908.stl",
+      "size_bytes": 2436184,
+      "git_blob_sha1": "cdd9223c1d66d2fb61ac28a536d6aedc3563a0c8",
+      "sha256": "5affafa6e817b3879f61aef14d23174e567b02f256c87eb6ea7c00b8c4b4904a"
+    },
+    "FMA72909": {
+      "name": "anterior limb of left internal capsule",
+      "path": "assets/BodyParts3D_data/stl/FMA72909.stl",
+      "size_bytes": 2435684,
+      "git_blob_sha1": "21a471c6e13d167023377e275aa2c66d0a715e8b",
+      "sha256": "49c59151e342f7335274e65b9697200d96ebfbc431fcc2110a7435581acfcbe7"
+    },
+    "FMA72924": {
+      "name": "right fornix of forebrain",
+      "path": "assets/BodyParts3D_data/stl/FMA72924.stl",
+      "size_bytes": 1465084,
+      "git_blob_sha1": "fc0a01cbf9a7f4b03951856c914b6be34a5f231d",
+      "sha256": "a52c3b7a772e63baecfe1e9767518ea0b81335827c42b69e026dec9d489e8215"
+    },
+    "FMA72925": {
+      "name": "left fornix of forebrain",
+      "path": "assets/BodyParts3D_data/stl/FMA72925.stl",
+      "size_bytes": 1468684,
+      "git_blob_sha1": "848c5f90bc73c975f4c135d4d276557b04ef16f4",
+      "sha256": "80869ce2f13e426d38e732c6ebfd3c30e67143b3515c6420bb24d9b5e6c0f594"
+    },
+    "FMA274027": {
+      "name": "choroid plexus of right cerebral hemisphere",
+      "path": "assets/BodyParts3D_data/stl/FMA274027.stl",
+      "size_bytes": 1077984,
+      "git_blob_sha1": "023e498578c3c2314e11d424aeed9943bd78eabf",
+      "sha256": "b95c98a8fd511c812023e8a4e4bcef44a5c98c9fb9606144e5791fa716d08aef"
+    },
+    "FMA274029": {
+      "name": "choroid plexus of left cerebral hemisphere",
+      "path": "assets/BodyParts3D_data/stl/FMA274029.stl",
+      "size_bytes": 1075484,
+      "git_blob_sha1": "b7ca9c7729d3e7c379b3d3bf6e2b53bc1673b996",
+      "sha256": "6da7b5185eb43f999bd338b67647d6ce5ebfd85e539e18f0955fdddd1ccb2a10"
+    },
+    "FMA50875": {
+      "name": "right optic nerve",
+      "path": "assets/BodyParts3D_data/stl/FMA50875.stl",
+      "size_bytes": 515584,
+      "git_blob_sha1": "ec27a27e5dca4c0962fe84d81717ecd0b35540f7",
+      "sha256": "e9f65589fc60b5193e4cf381742e790abcde510b691463ddacf3f6e522e163b7"
+    },
+    "FMA50878": {
+      "name": "left optic nerve",
+      "path": "assets/BodyParts3D_data/stl/FMA50878.stl",
+      "size_bytes": 515184,
+      "git_blob_sha1": "f1241c1f68cfa79da59dcf62cb93bd22a760286d",
+      "sha256": "6b8e244b2a7280ece5df8d4194b6a4dd2cf66dedd90371922f24ac4b0d114006"
+    },
+    "FMA62382": {
+      "name": "right optic tract",
+      "path": "assets/BodyParts3D_data/stl/FMA62382.stl",
+      "size_bytes": 505584,
+      "git_blob_sha1": "f4234aee56e271b30f416eba258836a2651d64a4",
+      "sha256": "d0e96f05fdcba0d06e7ef4a690ed62a720efa1157fc471213b483e135027a164"
+    },
+    "FMA67936": {
+      "name": "left optic tract",
+      "path": "assets/BodyParts3D_data/stl/FMA67936.stl",
+      "size_bytes": 506184,
+      "git_blob_sha1": "9048f3c2d5eb4a8594da113cbb675f1086185632",
+      "sha256": "acee34ecaed0aae14807950b0072c860cce7975ab4bdc5953b628db5c18c77cb"
+    },
+    "FMA73303": {
+      "name": "right lateral geniculate body",
+      "path": "assets/BodyParts3D_data/stl/FMA73303.stl",
+      "size_bytes": 131084,
+      "git_blob_sha1": "840da85b0851ae21ee474ace4da328c906f9f010",
+      "sha256": "3419dc93e9a5f33d2907ca774c192fb359006c71cbd44475f9e7f1f7ba922929"
+    },
+    "FMA73304": {
+      "name": "left lateral geniculate body",
+      "path": "assets/BodyParts3D_data/stl/FMA73304.stl",
+      "size_bytes": 34384,
+      "git_blob_sha1": "a8ecc3e364e3f26ea12bde76f9a648d5703ad7b0",
+      "sha256": "5bf59a6eaa4f900093dd6d5189c21186f6ec6e0a1a267025024d93d55de88bb9"
+    },
+    "FMA73309": {
+      "name": "right medial geniculate body",
+      "path": "assets/BodyParts3D_data/stl/FMA73309.stl",
+      "size_bytes": 10484,
+      "git_blob_sha1": "c132016639468c279e29d02b914d06fcb770d43e",
+      "sha256": "85e7666c652cf06988ca9fee2514890db1ecc37408c5562ba9c57b27aa44de16"
+    },
+    "FMA73310": {
+      "name": "left medial geniculate body",
+      "path": "assets/BodyParts3D_data/stl/FMA73310.stl",
+      "size_bytes": 10084,
+      "git_blob_sha1": "337580f1c74183912a52b1ed90a8479e5d149bf2",
+      "sha256": "c69c45f8ad20285e3f438b52a4ca7ebb4bc0e5c21e6272d589e505bc482a00ce"
+    },
+    "FMA73422": {
+      "name": "right superior colliculus",
+      "path": "assets/BodyParts3D_data/stl/FMA73422.stl",
+      "size_bytes": 10284,
+      "git_blob_sha1": "1147b65569736f5ec2f318a5ab464d92dd6dc393",
+      "sha256": "0cbb1b8bf6038a3e7a6dc79599cec2eddd7e345abb64f863782c31ab28f79d1c"
+    },
+    "FMA73423": {
+      "name": "left superior colliculus",
+      "path": "assets/BodyParts3D_data/stl/FMA73423.stl",
+      "size_bytes": 10284,
+      "git_blob_sha1": "316bcb2adfc377520a527db6a23d25f4222690e7",
+      "sha256": "fef46963f7fefc70763b36291f1eef25aa061c946cc30fce7c3ef4c727dec75b"
+    },
+    "FMA73434": {
+      "name": "right inferior colliculus",
+      "path": "assets/BodyParts3D_data/stl/FMA73434.stl",
+      "size_bytes": 13584,
+      "git_blob_sha1": "c0ae9c48865038bc3b823b52f508e743dec17bf0",
+      "sha256": "08b813f96fc4350186cc011e0fa0883554321cfa87e1dd15c51263bdd20a8f40"
+    },
+    "FMA73435": {
+      "name": "left inferior colliculus",
+      "path": "assets/BodyParts3D_data/stl/FMA73435.stl",
+      "size_bytes": 13584,
+      "git_blob_sha1": "14f0dd41da1d15e3df05748c64f57950f45ad0de",
+      "sha256": "0362deeae6c28d231604ac6a3d63ddc13f72d1faa799f9594bdff37ed736c197"
+    },
+    "FMA67944": {
+      "name": "cerebellum",
+      "path": "assets/BodyParts3D_data/stl/FMA67944.stl",
+      "size_bytes": 11925384,
+      "git_blob_sha1": "c0395f31486be6bc7492f98a212d8873a242ebc4",
+      "sha256": "a023ac8cad7440cbb16814782f0d78643c9e81cdf04272971afa11a0100bd6fe"
+    },
+    "FMA61822": {
+      "name": "white matter structure of cerebral hemisphere",
+      "path": "assets/BodyParts3D_data/stl/FMA61822.stl",
+      "size_bytes": 8828284,
+      "git_blob_sha1": "c72be62723a4cf135b34ae06f52f2f83ae0c1afd",
+      "sha256": "709107c09a8df8f820e332462490ee209bcdfd4921236ff69f6fa01c989f98d3"
+    },
+    "FMA86464": {
+      "name": "corpus callosum",
+      "path": "assets/BodyParts3D_data/stl/FMA86464.stl",
+      "size_bytes": 6627684,
+      "git_blob_sha1": "a335294e81f5797327da903b45babed5b1603a19",
+      "sha256": "81abbbe732159738890a03907d28084d5facd9c132e09a473a4d9128ffa9e4c8"
+    },
+    "FMA61844": {
+      "name": "septum pellucidum",
+      "path": "assets/BodyParts3D_data/stl/FMA61844.stl",
+      "size_bytes": 1250684,
+      "git_blob_sha1": "bf793aa1e3bac97e93c983863e3e9a8d1316f73e",
+      "sha256": "fad509b6f3202fd4ef548ff72562c35f235815e4f9e37600b3e3d56da188ba7d"
+    },
+    "FMA61961": {
+      "name": "anterior commissure",
+      "path": "assets/BodyParts3D_data/stl/FMA61961.stl",
+      "size_bytes": 184584,
+      "git_blob_sha1": "c1c27b1550efa02676d959ba681fabfc6fe2285e",
+      "sha256": "ceb8a676040b644e93681209f0b24a2581dff73a65527222adc80073f38a3dc4"
+    },
+    "FMA62072": {
+      "name": "posterior commissure",
+      "path": "assets/BodyParts3D_data/stl/FMA62072.stl",
+      "size_bytes": 189384,
+      "git_blob_sha1": "5c7a978a4675ade7ed3f1c71443396694665ee6d",
+      "sha256": "6bb179395b1b4222796c2b52b6c9763cf28facf96edbee9553eec17d88f92dc5"
+    },
+    "FMA74877": {
+      "name": "mammillary body",
+      "path": "assets/BodyParts3D_data/stl/FMA74877.stl",
+      "size_bytes": 83384,
+      "git_blob_sha1": "12be26dd46f86443013172279e81033fd9295e49",
+      "sha256": "16bc2230ec63503d07ef30e472a871f658f4e88e133a9f3fb6576f0b010ea93d"
+    },
+    "FMA62394": {
+      "name": "peduncle of midbrain",
+      "path": "assets/BodyParts3D_data/stl/FMA62394.stl",
+      "size_bytes": 2341784,
+      "git_blob_sha1": "3486d907ea39177fc1c3e7cea7aa9102d8573789",
+      "sha256": "8378143d06714d5222981f31b982eb0d4dbf6fde04ddd740b7f510d68335334b"
+    },
+    "FMA62045": {
+      "name": "optic chiasm",
+      "path": "assets/BodyParts3D_data/stl/FMA62045.stl",
+      "size_bytes": 387684,
+      "git_blob_sha1": "11bc026db3ddac362db64026bf73f0e4797c0081",
+      "sha256": "aa1949a04dbbd42e15cc5b63a2849ba8120c8819be1f15f766d53f86e09ad67b"
+    },
+    "FMA12513": {
+      "name": "eyeball",
+      "path": "assets/BodyParts3D_data/stl/FMA12513.stl",
+      "size_bytes": 816584,
+      "git_blob_sha1": "5b3b8f35b1df6a1d34442867b140760501f5c6d4",
+      "sha256": "40247bcd489f8af5b627a9b0e1035051bbdbb8119237175760b6fd1c48671fa1"
+    },
+    "FMA62033": {
+      "name": "pineal body",
+      "path": "assets/BodyParts3D_data/stl/FMA62033.stl",
+      "size_bytes": 126884,
+      "git_blob_sha1": "2291b57a386db77f0ad993d1559b434579e5979f",
+      "sha256": "0197845b598e4f51525bc339bbe06263a4a1fe2567be9b5ce2fd1c15721e5a11"
+    },
+    "FMA72975": {
+      "name": "right occipital lobe",
+      "path": "assets/BodyParts3D_data/stl/FMA72975.stl",
+      "size_bytes": 938184,
+      "git_blob_sha1": "cde4e714282d35fd8649ebfba4e364bf6800a4f0",
+      "sha256": "1ce0984b5f92adef2278d7adb2d6eada578f20da6d00ce642eb085af60711138"
+    },
+    "FMA72976": {
+      "name": "left occipital lobe",
+      "path": "assets/BodyParts3D_data/stl/FMA72976.stl",
+      "size_bytes": 937384,
+      "git_blob_sha1": "78ad274e7c9e3a3203569b288625a93fa1f26592",
+      "sha256": "8f718a0c60a316c7e6b60fa440909865927de819d2229c2c513f9dee97644a0a"
+    }
+  }
+}

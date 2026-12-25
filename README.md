@@ -1,11 +1,19 @@
-# Corps Intérieur — V15
+# Corps Intérieur — V16
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V15 est une étape vers un atlas pédagogique complet. Le catalogue contient 625 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 558 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V16 est une étape vers un atlas pédagogique complet. Le catalogue contient 688 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 621 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Cette version intègre **607 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 1 811 995 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 408 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale complet reste aussi schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Cette version intègre **671 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 042 076 triangles exportés. Les 199 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 472 maillages non osseux incluent la peau, 307 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière reste schématique. Il manque encore les six osselets auditifs et le coccyx. Les systèmes musculaire et organiques restent incomplets ; les modèles féminins ne sont pas importés. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+
+## Nouveautés V16 — Encéphale
+- L'encéphale schématique est remplacé, sur le modèle masculin, par un assemblage de vrais maillages.
+- Encéphale · surface : 26 gyrus, lobes occipitaux, cervelet, substance blanche et tronc cérébral, avec une teinte de repérage par lobe.
+- Encéphale · profondeur : insula, noyaux gris, capsule interne, corps calleux, fornix, plexus choroïdes, thalamus, hippocampe et ventricules.
+- Voie visuelle complète à suivre de fiche en fiche : yeux, nerfs optiques, chiasma, tractus, corps géniculés, lobes occipitaux.
+- Quand une pièce de l'encéphale est choisie, l'enveloppe assemblée s'efface pour ne pas la cacher.
+- 64 maillages et 63 fiches de plus. La source nomme « accessory short gyrus » la pièce qui occupe la place du gyrus frontal inférieur ; la fiche le signale.
 
 ## Nouveautés V15 — Téléphone, démarrage rapide, dents et nuque
 - Interface téléphone dédiée : la vue 3D occupe l'écran, un seul volet s'ouvre à la fois (Systèmes, Catalogue ou Fiche), les textes et boutons suivent la densité de l'écran et les listes défilent sous le doigt. Les tablettes et le PC gardent les trois colonnes. Aperçu sur PC : `godot --path . -- --telephone`.
@@ -69,8 +77,8 @@ Cette version intègre **607 maillages standard indépendants dérivés de BodyP
 ## Fonctionnalités écran
 - Homme / Femme, rotation libre, vues face/dos/profil, zoom, peau/muscles/organes/squelette.
 - Activation indépendante de 11 systèmes, sélection de structures via clic/toucher ou catalogue. Raccourcis régionaux : tête, thorax et rachis, chaque main et chaque pied, organes de la tête et du cou, thorax, abdomen et bassin. Cadrage sur la région et filtrage du catalogue correspondant.
-- Deux régions détaillées (« Cœur · détails » et « Encéphale · détails ») donnent accès aux sous-structures et aux repères voisins en masquant les enveloppes générales. Les sous-structures V7 restent masquées dans la vue d'ensemble sauf si sélectionnées ; elles restent accessibles depuis le catalogue. Le filtre source retire les formes schématiques.
-- 527 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
+- Trois régions détaillées (« Cœur · détails », « Encéphale · surface » et « Encéphale · profondeur ») donnent accès aux sous-structures et aux repères voisins en masquant les enveloppes générales. Les sous-structures V7 restent masquées dans la vue d'ensemble sauf si sélectionnées ; elles restent accessibles depuis le catalogue. Le filtre source retire les formes schématiques.
+- 592 fiches proposent des liens entre structures associées ; choisir un lien ouvre et isole la structure, même si elle appartient à un autre système. Veines en bleu et artères en rouge (repères pédagogiques, non indication d’oxygénation).
 - Recherche par nom, région ou identifiant FMA (accents facultatifs), filtre par système et filtre « Maillages anatomiques seuls ».
 - Fiche liée au modèle : localisation, fonction, structure, détail le cas échéant, lien bibliographique.
 - Surbrillance, isolement, masquage individuel réversible, restauration, cadrage sur les limites du maillage importé.
@@ -105,7 +113,7 @@ Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionne
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 607 maillages GLB standard sous licence CC BY-SA 2.1 JP.
+- models/male/ : 671 maillages GLB standard sous licence CC BY-SA 2.1 JP.
 - models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
 - data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.

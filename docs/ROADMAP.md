@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V16
+671 maillages standard (199 os, 472 autres structures), 688 fiches (621 enrichies). Encéphale assemblé et ses pièces : 26 gyrus, cervelet, noyaux gris, voie visuelle. Manquent dans la source : lobule pariétal supérieur, face orbitaire du lobe frontal, moelle épinière. Prochaine étape conseillée : disques intervertébraux, cartilages costaux, muscles intercostaux et diaphragme.
+
 ## État en V15
 607 maillages standard (199 os, 408 autres structures), 625 fiches (558 enrichies). 307 muscles ou groupes, 28 dents. Interface téléphone, collisions à la demande, recherche tolérante. Prochaine étape conseillée : l'encéphale. La source contient déjà le cervelet, une grande partie des circonvolutions, les noyaux gris et les nerfs optiques, alors que l'encéphale affiché est encore une forme schématique. Ensuite : disques intervertébraux et cartilages costaux, muscles intercostaux, diaphragme. Les quatre cavités du cœur et la moelle épinière ne sont pas fournies comme fichiers isolés par le miroir.
 

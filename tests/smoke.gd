@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==625,"625 entrées")
+	check(atlas.catalog.size()==688,"688 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,14 +32,14 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==607 and atlas.source_parts.size()==607,"607 structures importées")
+	check(atlas.source_manifest.size()==671 and atlas.source_parts.size()==671,"671 structures importées")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
 		var lower: Vector3=atlas.vec(record.bounds_min)
 		var upper: Vector3=atlas.vec(record.bounds_max)
 		check(b.position.distance_to(lower)<.002 and b.end.distance_to(upper)<.002,"limites réelles "+id)
-	check(atlas.is_source("femur_gauche") and not atlas.is_source("brain"),"statut source / schéma")
+	check(atlas.is_source("femur_gauche") and not atlas.is_source("spinal"),"statut source / schéma")
 	flat.toggle_mesh_only(true)
 	check(atlas.groups.skin.visible and atlas.is_source("skin"),"peau source conservée par le filtre")
 	check(atlas.bounds_of("skin").size.y>1.7 and atlas.source_description("skin").contains("surfaces internes"),"surface cutanée et limites documentées")
@@ -112,7 +112,7 @@ func run_test():
 	flat.on_detail_link("atlas:papillary_gauche")
 	check(atlas.selected=="papillary_gauche" and atlas.isolated=="papillary_gauche","navigation cardiaque")
 	flat.choose_region("viscera_brain_detail")
-	check(atlas.groups.hippocampus_droit.visible and atlas.groups.occipital_lobe_gauche.visible and not atlas.groups.brain.visible and not atlas.groups.valve_mitral.visible,"détails cérébraux")
+	check(atlas.groups.hippocampus_droit.visible and atlas.groups.caudate_gauche.visible and not atlas.groups.gyrus_precentral_droit.visible and not atlas.groups.brain.visible and not atlas.groups.valve_mitral.visible,"détails cérébraux")
 	flat.select_part("cerebral_aqueduct",true)
 	check(flat.details.text.contains("atlas:brain_ventricle_fourth"),"liaison système ventriculaire")
 	flat.on_detail_link("atlas:brain_ventricle_fourth")
@@ -311,6 +311,19 @@ func run_test():
 		flat.choose_region(pair[0])
 		var target=pair[2]
 		check(flat.rows.size()==pair[1] and atlas.groups[target].visible and not atlas.groups.muscle_soleus_droit.visible,"V14 région "+pair[0])
+	# V16: brain surface, deep nuclei and visual pathway.
+	flat.choose_region("viscera_brain_surface_detail")
+	check(flat.rows.size()==33 and atlas.groups.gyrus_precentral_droit.visible and atlas.groups.cerebellum.visible and atlas.groups.pons.visible and not atlas.groups.caudate_droit.visible,"surface de l'encéphale")
+	check(atlas.material_key(atlas.index.gyrus_precentral_droit)!=atlas.material_key(atlas.index.gyrus_postcentral_droit),"teintes distinctes autour du sillon central")
+	check(atlas.center_of("gyrus_precentral_gauche").z>atlas.center_of("gyrus_postcentral_gauche").z and atlas.center_of("cerebellum").y<atlas.center_of("corpus_callosum").y,"disposition avant/arrière et haut/bas")
+	flat.select_part("optic_chiasm",true)
+	check(flat.details.text.contains("atlas:optic_nerve_droit"),"voie visuelle reliée")
+	flat.choose_region("")
+	flat.preset(["nervous"])
+	check(atlas.is_source("brain") and atlas.groups.brain.visible and not atlas.groups.gyrus_precentral_droit.visible,"encéphale assemblé dans la vue générale")
+	flat.select_part("gyrus_angular_gauche",true)
+	check(atlas.groups.gyrus_angular_gauche.visible and not atlas.groups.brain.visible,"pièce étudiée sans l'enveloppe assemblée")
+	flat.choose_region("")
 	# V15: teeth, suboccipital muscles and tolerant search.
 	flat.choose_region("viscera_teeth")
 	check(flat.rows.size()==28 and atlas.groups.tooth_11.visible and not atlas.groups.liver.visible,"28 dents isolées")
@@ -470,7 +483,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==625 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==688 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")

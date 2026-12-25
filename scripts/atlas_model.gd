@@ -6,7 +6,7 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_detail":"Encéphale · détails", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -138,10 +138,20 @@ func rebuild():
 
 func material_key(p: Dictionary) -> String:
 	if p.get("study_group","")=="teeth": return "tooth"
+	if p.has("color"):
+		# Tints that tell neighbouring parts of the brain apart.
+		if not materials.has(p.color):
+			var tint = StandardMaterial3D.new()
+			tint.albedo_color=Color(p.color)
+			tint.roughness=.65
+			materials[p.color]=tint
+			schematic_materials[p.color]=tint
+		return p.color
 	return "vein" if p.get("color_role","")=="vein" else p.system
 
 func color_note(id: String) -> String:
 	if not index.has(id): return ""
+	if index[id].has("color"): return "Teinte de repérage : elle distingue les structures voisines et n'a rien de naturel."
 	match index[id].get("color_role",""):
 		"vein": return "Bleu : code de repérage des veines, indépendamment de l'oxygénation."
 		"artery": return "Rouge : code de repérage des artères, indépendamment de l'oxygénation."
@@ -230,6 +240,7 @@ func matches_region(id: String, key: String) -> bool:
 	if not index.has(id): return false
 	var p: Dictionary = index[id]
 	if key=="viscera_cardiac_detail": return p.get("study_group","")=="cardiac"
+	if key=="viscera_brain_surface_detail": return p.get("study_group","")=="cortex" or p.get("surface",false)
 	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
 	if key.begins_with("muscles_"):
 		if p.system!="muscles": return false
@@ -292,6 +303,7 @@ func refresh():
 		var g: Node3D = groups[id]
 		var p = index[id]
 		var show_it = matches_region(id,region_filter) and not hidden.has(id) and (not source_only or is_source(id)) and (id == isolated if isolated != "" else enabled.get(p.system,false))
+		if id=="brain" and isolated!=id and shows_brain_detail(selected): show_it=false
 		if p.get("detail_only",false) and not region_filter.ends_with("_detail") and selected!=id and isolated!=id:
 			show_it=false
 		g.visible = show_it
@@ -303,6 +315,11 @@ func refresh():
 		else:
 			update_child(g,render_mat)
 	if slice_mode!=0: recalculate_slice()
+
+func shows_brain_detail(id: String) -> bool:
+	# The assembled brain would cover, or overlap exactly, the piece being studied.
+	if not index.has(id): return false
+	return index[id].get("detail_only",false) and index[id].get("study_group","") in ["cortex","brain"]
 
 func set_hd_enabled(value: bool):
 	value=value and not OS.has_feature("mobile")

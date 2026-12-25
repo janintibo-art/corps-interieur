@@ -87,6 +87,10 @@ for part,ids in mapping.items():
   # preserve fine shapes, target a practical mesh budget for mobile.
   if hd: goal=int(hd_plan[part])
   elif part=="skin": goal=32000
+  elif part=="brain": goal=max(700,int(n*.055))
+  elif part=="cerebellum": goal=16000
+  elif part=="cerebral_white_matter": goal=14000
+  elif verified_zones.get(part)=="cortex": goal=3000//len(ids)
   elif part=="heart": goal=10000
   elif part.startswith(("deltoid_","biceps_","triceps_","pectoralis_","rectus_","quadriceps_","hamstrings_","gastrocnemius_","latissimus_","gluteus_")): goal=3200 if len(ids)>1 else 4200
   elif verified_zones.get(part) in ("face","jaw"): goal=3000 if verified_zones[part]=="face" else 4000

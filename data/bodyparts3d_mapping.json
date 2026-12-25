@@ -1900,5 +1900,230 @@
   ],
   "tooth_47": [
     "FMA55706"
+  ],
+  "gyrus_frontal_superior_droit": [
+    "FMA72653"
+  ],
+  "gyrus_frontal_superior_gauche": [
+    "FMA72654"
+  ],
+  "gyrus_frontal_middle_droit": [
+    "FMA72655"
+  ],
+  "gyrus_frontal_middle_gauche": [
+    "FMA72656"
+  ],
+  "gyrus_frontal_inferior_droit": [
+    "FMA72701"
+  ],
+  "gyrus_frontal_inferior_gauche": [
+    "FMA72702"
+  ],
+  "gyrus_precentral_droit": [
+    "FMA72661"
+  ],
+  "gyrus_precentral_gauche": [
+    "FMA72662"
+  ],
+  "gyrus_postcentral_droit": [
+    "FMA72665"
+  ],
+  "gyrus_postcentral_gauche": [
+    "FMA72666"
+  ],
+  "gyrus_supramarginal_droit": [
+    "FMA72667"
+  ],
+  "gyrus_supramarginal_gauche": [
+    "FMA72668"
+  ],
+  "gyrus_angular_droit": [
+    "FMA72669"
+  ],
+  "gyrus_angular_gauche": [
+    "FMA72670"
+  ],
+  "gyrus_temporal_superior_droit": [
+    "FMA72800",
+    "FMA72804"
+  ],
+  "gyrus_temporal_superior_gauche": [
+    "FMA72801",
+    "FMA72805"
+  ],
+  "gyrus_temporal_middle_droit": [
+    "FMA72685"
+  ],
+  "gyrus_temporal_middle_gauche": [
+    "FMA72686"
+  ],
+  "gyrus_temporal_inferior_droit": [
+    "FMA72687"
+  ],
+  "gyrus_temporal_inferior_gauche": [
+    "FMA72688"
+  ],
+  "gyrus_fusiform_droit": [
+    "FMA72689"
+  ],
+  "gyrus_fusiform_gauche": [
+    "FMA72690"
+  ],
+  "gyrus_parahippocampal_droit": [
+    "FMA72705"
+  ],
+  "gyrus_parahippocampal_gauche": [
+    "FMA72706"
+  ],
+  "gyrus_cingulate_droit": [
+    "FMA72717"
+  ],
+  "gyrus_cingulate_gauche": [
+    "FMA72718"
+  ],
+  "insula_droit": [
+    "FMA72977"
+  ],
+  "insula_gauche": [
+    "FMA72978"
+  ],
+  "caudate_droit": [
+    "FMA72826"
+  ],
+  "caudate_gauche": [
+    "FMA72827"
+  ],
+  "putamen_droit": [
+    "FMA72828"
+  ],
+  "putamen_gauche": [
+    "FMA72829"
+  ],
+  "globus_pallidus_droit": [
+    "FMA72830"
+  ],
+  "globus_pallidus_gauche": [
+    "FMA72831"
+  ],
+  "internal_capsule_droit": [
+    "FMA72908"
+  ],
+  "internal_capsule_gauche": [
+    "FMA72909"
+  ],
+  "fornix_droit": [
+    "FMA72924"
+  ],
+  "fornix_gauche": [
+    "FMA72925"
+  ],
+  "choroid_plexus_droit": [
+    "FMA274027"
+  ],
+  "choroid_plexus_gauche": [
+    "FMA274029"
+  ],
+  "optic_nerve_droit": [
+    "FMA50875"
+  ],
+  "optic_nerve_gauche": [
+    "FMA50878"
+  ],
+  "optic_tract_droit": [
+    "FMA62382"
+  ],
+  "optic_tract_gauche": [
+    "FMA67936"
+  ],
+  "lateral_geniculate_droit": [
+    "FMA73303"
+  ],
+  "lateral_geniculate_gauche": [
+    "FMA73304"
+  ],
+  "medial_geniculate_droit": [
+    "FMA73309"
+  ],
+  "medial_geniculate_gauche": [
+    "FMA73310"
+  ],
+  "superior_colliculus_droit": [
+    "FMA73422"
+  ],
+  "superior_colliculus_gauche": [
+    "FMA73423"
+  ],
+  "inferior_colliculus_droit": [
+    "FMA73434"
+  ],
+  "inferior_colliculus_gauche": [
+    "FMA73435"
+  ],
+  "cerebellum": [
+    "FMA67944"
+  ],
+  "cerebral_white_matter": [
+    "FMA61822"
+  ],
+  "corpus_callosum": [
+    "FMA86464"
+  ],
+  "septum_pellucidum": [
+    "FMA61844"
+  ],
+  "anterior_commissure": [
+    "FMA61961"
+  ],
+  "posterior_commissure": [
+    "FMA62072"
+  ],
+  "mammillary_bodies": [
+    "FMA74877"
+  ],
+  "cerebral_peduncles": [
+    "FMA62394"
+  ],
+  "optic_chiasm": [
+    "FMA62045"
+  ],
+  "eyeballs": [
+    "FMA12513"
+  ],
+  "pineal": [
+    "FMA62033"
+  ],
+  "brain": [
+    "FMA72653",
+    "FMA72654",
+    "FMA72655",
+    "FMA72656",
+    "FMA72701",
+    "FMA72702",
+    "FMA72661",
+    "FMA72662",
+    "FMA72665",
+    "FMA72666",
+    "FMA72667",
+    "FMA72668",
+    "FMA72669",
+    "FMA72670",
+    "FMA72800",
+    "FMA72804",
+    "FMA72801",
+    "FMA72805",
+    "FMA72685",
+    "FMA72686",
+    "FMA72687",
+    "FMA72688",
+    "FMA72689",
+    "FMA72690",
+    "FMA72705",
+    "FMA72706",
+    "FMA72717",
+    "FMA72718",
+    "FMA72975",
+    "FMA72976",
+    "FMA61822",
+    "FMA67944"
   ]
 }
