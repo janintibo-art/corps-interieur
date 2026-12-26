@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==867,"867 entrées")
+	check(atlas.catalog.size()==884,"884 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==841 and atlas.male_native.size()==89 and atlas.male_derived.size()==5,"747 structures BodyParts3D et 89 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==858 and atlas.male_native.size()==106 and atlas.male_derived.size()==5,"747 structures BodyParts3D et 106 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -141,6 +141,14 @@ func run_test():
 	flat.choose_region("viscera_pelvis")
 	check(atlas.available_related("prostate").has("urethra_male") and atlas.available_related("testis_droit").has("epididymis_droit"),"V22 liens")
 	flat.choose_region("viscera_head")
+	# V27: larynx.
+	flat.choose_region("viscera_head")
+	check(atlas.groups.trachea.visible and not atlas.groups.larynx_cricoid.visible,"pièces du larynx sur demande")
+	flat.select_part("larynx_cricoid",true)
+	check(atlas.groups.larynx_cricoid.visible and not atlas.groups.trachea.visible,"le cricoïde choisi remplace celui de la trachée")
+	flat.choose_region("viscera_larynx_detail")
+	check(flat.rows.size()==19 and atlas.groups.larynx_epiglottis.visible and atlas.groups.larynx_vocalis.visible and atlas.groups.laryngeal_cartilage.visible and atlas.groups.hyoid.visible and not atlas.groups.trachea.visible,"région du larynx")
+	check(atlas.source_url("larynx_vocalis").contains("HBM646") and atlas.available_related("laryngeal_cartilage").has("larynx_epiglottis"),"source et liens du larynx")
 	# V26: inside of the kidneys.
 	flat.choose_region("viscera_abdomen")
 	check(atlas.groups.kidney_droit.visible and not atlas.groups.kidney_cortex_droit.visible,"intérieur du rein sur demande")
@@ -243,7 +251,7 @@ func run_test():
 	var muscle_count=0
 	for p in atlas.catalog:
 		if p.system=="muscles" and atlas.is_source(p.id): muscle_count+=1
-	check(muscle_count==330,"330 muscles et groupes musculaires sourcés")
+	check(muscle_count==341,"341 muscles et groupes musculaires sourcés")
 	for muscle in ["deltoid","biceps","triceps","pectoralis","rectus","quadriceps","hamstrings","gastrocnemius","latissimus","gluteus"]:
 		check(atlas.center_of(muscle+"_droit").x<0.0 and atlas.center_of(muscle+"_gauche").x>0.0,"latéralité musculaire "+muscle)
 	check(atlas.is_source("scapula_gauche") and atlas.is_source("skin") and atlas.is_source("heart"),"peau, scapula gauche et paroi cardiaque")
@@ -557,7 +565,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit") and not atlas.groups.has("urethra_male") and not atlas.groups.has("epididymis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==844,"844 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==861,"861 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -571,6 +579,7 @@ func run_test():
 	check(atlas.is_real_female("valve_aortic") and atlas.source_description("ventricle_left").contains("Adapté du modèle masculin") and atlas.region_available("viscera_valves_detail"),"cœur féminin détaillé")
 	check(atlas.is_real_female("eye_retina_droit") and atlas.region_available("viscera_eye_gauche_detail"),"œil féminin détaillé")
 	check(atlas.is_real_female("kidney_cortex_droit") and not atlas.is_real_female("kidney_droit") and atlas.region_available("viscera_kidney_droit_detail"),"rein féminin détaillé")
+	check(atlas.is_real_female("larynx_cricoid") and not atlas.is_real_female("larynx_vocalis") and atlas.source_description("larynx_vocalis").contains("Adapté du modèle masculin") and atlas.source_url("larynx_vocalis").contains("HBM646"),"origine des pièces du larynx féminin")
 	check(not atlas.region_available("viscera_prostate_detail"),"région de la prostate absente chez la femme")
 	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
 	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
@@ -598,7 +607,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==867 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==884 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -671,6 +680,8 @@ func run_test():
 	for side in ["droit","gauche"]:
 		vr.command("region")
 		check(vr.atlas.region_filter=="viscera_kidney_"+side+"_detail" and vr.atlas.groups["kidney_pyramids_"+side].visible,"VR intérieur du rein "+side)
+	vr.command("region")
+	check(vr.atlas.region_filter=="viscera_larynx_detail" and vr.atlas.groups.larynx_arytenoid_droit.visible and vr.atlas.groups.larynx_vocalis.visible,"VR larynx")
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
 	vr.command("region")

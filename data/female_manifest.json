@@ -15546,6 +15546,329 @@
     -0.001315113389864564
    ],
    "asset": "models/female/kidney_pelvis_gauche.glb"
+  },
+  "larynx_cricoid": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_F_cricoid_cartilage"
+   ],
+   "triangles": 2999,
+   "bounds_min": [
+    -0.012640629895031452,
+    1.382172703742981,
+    0.011740390211343765
+   ],
+   "bounds_max": [
+    0.011053227819502354,
+    1.4005818367004395,
+    0.030087636783719063
+   ],
+   "asset": "models/female/larynx_cricoid.glb"
+  },
+  "larynx_epiglottis": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_F_epiglotic_cartilage"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    -0.009596672840416431,
+    1.4031895399093628,
+    0.018581291660666466
+   ],
+   "bounds_max": [
+    0.006155137903988361,
+    1.425610899925232,
+    0.03065076656639576
+   ],
+   "asset": "models/female/larynx_epiglottis.glb"
+  },
+  "larynx_arytenoid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_F_arytenoid_cartilage_R"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    -0.009348480962216854,
+    1.3962756395339966,
+    0.01505964808166027
+   ],
+   "bounds_max": [
+    -0.0018138926243409514,
+    1.4098972082138062,
+    0.02484617568552494
+   ],
+   "asset": "models/female/larynx_arytenoid_droit.glb"
+  },
+  "larynx_arytenoid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_F_arytenoid_cartilage_L"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    0.0009234161698259413,
+    1.3964221477508545,
+    0.016093118116259575
+   ],
+   "bounds_max": [
+    0.008914620615541935,
+    1.4102569818496704,
+    0.025123726576566696
+   ],
+   "asset": "models/female/larynx_arytenoid_gauche.glb"
+  },
+  "larynx_corniculate_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_F_corniculate_cartilage_R"
+   ],
+   "triangles": 776,
+   "bounds_min": [
+    -0.005615329835563898,
+    1.4096037149429321,
+    0.0188984926789999
+   ],
+   "bounds_max": [
+    -0.0007987815188243985,
+    1.4135640859603882,
+    0.022712809965014458
+   ],
+   "asset": "models/female/larynx_corniculate_droit.glb"
+  },
+  "larynx_corniculate_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_F_corniculate_cartilage_L"
+   ],
+   "triangles": 574,
+   "bounds_min": [
+    0.0012823493452742696,
+    1.4091206789016724,
+    0.018475312739610672
+   ],
+   "bounds_max": [
+    0.004293349571526051,
+    1.413120150566101,
+    0.021748021245002747
+   ],
+   "asset": "models/female/larynx_corniculate_gauche.glb"
+  },
+  "larynx_cricothyroid_droit": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_cricothyroid_R"
+   ],
+   "triangles": 1510,
+   "bounds_min": [
+    -0.013271467760205269,
+    1.3823777437210083,
+    0.01729106344282627
+   ],
+   "bounds_max": [
+    -0.001458516577258706,
+    1.400563359260559,
+    0.03174887225031853
+   ],
+   "asset": "models/female/larynx_cricothyroid_droit.glb"
+  },
+  "larynx_cricothyroid_gauche": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_cricothyroid_L"
+   ],
+   "triangles": 1734,
+   "bounds_min": [
+    0.0006443681195378304,
+    1.3814371824264526,
+    0.01633717492222786
+   ],
+   "bounds_max": [
+    0.012067600153386593,
+    1.4003806114196777,
+    0.0313313752412796
+   ],
+   "asset": "models/female/larynx_cricothyroid_gauche.glb"
+  },
+  "larynx_posterior_cricoarytenoid_droit": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_posterior_cricoarytenoid_R"
+   ],
+   "triangles": 2198,
+   "bounds_min": [
+    -0.010820979252457619,
+    1.3870521783828735,
+    0.01100105233490467
+   ],
+   "bounds_max": [
+    -0.0007019878830760717,
+    1.4008302688598633,
+    0.017864501103758812
+   ],
+   "asset": "models/female/larynx_posterior_cricoarytenoid_droit.glb"
+  },
+  "larynx_posterior_cricoarytenoid_gauche": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_posterior_cricoarytenoid_L"
+   ],
+   "triangles": 1966,
+   "bounds_min": [
+    -0.00013612082693725824,
+    1.3871628046035767,
+    0.011006505228579044
+   ],
+   "bounds_max": [
+    0.009179745800793171,
+    1.400759220123291,
+    0.017710283398628235
+   ],
+   "asset": "models/female/larynx_posterior_cricoarytenoid_gauche.glb"
+  },
+  "larynx_lateral_cricoarytenoid_droit": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_lateral_cricoarytenoid_R"
+   ],
+   "triangles": 1536,
+   "bounds_min": [
+    -0.009696589782834053,
+    1.388608455657959,
+    0.016617268323898315
+   ],
+   "bounds_max": [
+    -0.004271079320460558,
+    1.403032660484314,
+    0.02848673425614834
+   ],
+   "asset": "models/female/larynx_lateral_cricoarytenoid_droit.glb"
+  },
+  "larynx_lateral_cricoarytenoid_gauche": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_lateral_cricoarytenoid_L"
+   ],
+   "triangles": 1328,
+   "bounds_min": [
+    0.003958203364163637,
+    1.389097809791565,
+    0.01726754754781723
+   ],
+   "bounds_max": [
+    0.009286534041166306,
+    1.4044642448425293,
+    0.027973176911473274
+   ],
+   "asset": "models/female/larynx_lateral_cricoarytenoid_gauche.glb"
+  },
+  "larynx_thyroarytenoid_droit": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_thyroarytenoid_R"
+   ],
+   "triangles": 1328,
+   "bounds_min": [
+    -0.012479834258556366,
+    1.4012725353240967,
+    0.015472435392439365
+   ],
+   "bounds_max": [
+    -0.0007718681590631604,
+    1.4194825887680054,
+    0.03582478687167168
+   ],
+   "asset": "models/female/larynx_thyroarytenoid_droit.glb"
+  },
+  "larynx_thyroarytenoid_gauche": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_thyroarytenoid_L"
+   ],
+   "triangles": 1307,
+   "bounds_min": [
+    -0.0017620162107050419,
+    1.4013075828552246,
+    0.015368756838142872
+   ],
+   "bounds_max": [
+    0.009610372595489025,
+    1.4229573011398315,
+    0.03572733327746391
+   ],
+   "asset": "models/female/larynx_thyroarytenoid_gauche.glb"
+  },
+  "larynx_vocalis": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_vocalis"
+   ],
+   "triangles": 1046,
+   "bounds_min": [
+    -0.004084315150976181,
+    1.4006925821304321,
+    0.021292636170983315
+   ],
+   "bounds_max": [
+    0.0028577283956110477,
+    1.40481698513031,
+    0.03607043996453285
+   ],
+   "asset": "models/female/larynx_vocalis.glb"
+  },
+  "larynx_interarytenoid": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_arytenoid"
+   ],
+   "triangles": 2156,
+   "bounds_min": [
+    -0.00995135772973299,
+    1.3977938890457153,
+    0.01161680556833744
+   ],
+   "bounds_max": [
+    0.0076012578792870045,
+    1.4105836153030396,
+    0.019532710313796997
+   ],
+   "asset": "models/female/larynx_interarytenoid.glb"
+  },
+  "larynx_thyroepiglottic": {
+   "origin": "male_atlas",
+   "note": "Muscle de l'atlas masculin ajusté au larynx féminin : l'atlas féminin ne le contient pas.",
+   "source_nodes": [
+    "VH_M_thyroepiglottideus"
+   ],
+   "triangles": 956,
+   "bounds_min": [
+    -0.012646147049963474,
+    1.4013960361480713,
+    0.017916612327098846
+   ],
+   "bounds_max": [
+    0.007933340035378933,
+    1.426294207572937,
+    0.03623262792825699
+   ],
+   "asset": "models/female/larynx_thyroepiglottic.glb"
   }
  },
  "adapted": {

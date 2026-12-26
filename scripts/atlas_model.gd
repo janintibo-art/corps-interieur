@@ -10,7 +10,7 @@ const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella_droit"], "gauche":["femur_gauche","tibia_gauche","fibula_gauche","patella_gauche"]}
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "viscera_kidney_droit_detail":"Rein droit · intérieur", "viscera_kidney_gauche_detail":"Rein gauche · intérieur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "viscera_kidney_droit_detail":"Rein droit · intérieur", "viscera_kidney_gauche_detail":"Rein gauche · intérieur", "viscera_larynx_detail":"Larynx · cartilages et muscles", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -203,11 +203,15 @@ func is_source(id: String) -> bool:
 func is_hubmap(id: String) -> bool:
 	return source_parts.has(id) and source_parts[id].get("origin","")=="native"
 
+func from_male_atlas(id: String) -> bool:
+	# HuBMAP male pieces fitted to the female body, absent from the female atlas.
+	return source_parts.has(id) and source_parts[id].get("origin","")=="male_atlas"
+
 func is_real_female(id: String) -> bool:
 	return sex=="female" and is_hubmap(id)
 
 func source_url(id: String) -> String:
-	if sex=="male" and is_hubmap(id): return "https://doi.org/10.48539/HBM646.RKKC.257"
+	if (sex=="male" and is_hubmap(id)) or from_male_atlas(id): return "https://doi.org/10.48539/HBM646.RKKC.257"
 	return "https://doi.org/10.48539/HBM352.BTSQ.586" if is_real_female(id) else "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"
 
 func source_credit() -> String:
@@ -219,6 +223,8 @@ func source_description(id: String) -> String:
 	if is_source(id):
 		if is_real_female(id) and id=="skin":
 			return "Peau composée • HuBMAP, Visible Human Female (CC BY 4.0) et BodyParts3D 3.0 adapté (CC BY-SA 2.1 JP) • "+str(source_parts[id].get("note",""))+suffix
+		if from_male_atlas(id):
+			return "Adapté du modèle masculin • HuBMAP, atlas de référence humain (Visible Human Male) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
 		if is_real_female(id):
 			return "Maillage féminin réel • HuBMAP, atlas de référence humain (Visible Human Female) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
 		if is_hubmap(id):
@@ -296,6 +302,7 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="viscera_prostate_detail": return p.get("study_group","")=="prostate" or id in ["urethra_male","seminal_vesicle_droit","seminal_vesicle_gauche"]
 	if key.begins_with("viscera_eye_"): return p.get("study_group","")=="eye" and id.ends_with("_droit" if key.contains("_droit_") else "_gauche")
 	if key.begins_with("viscera_kidney_"): return p.get("study_group","")=="kidney" and id.ends_with("_droit" if key.contains("_droit_") else "_gauche")
+	if key=="viscera_larynx_detail": return p.get("study_group","")=="larynx" or id in ["laryngeal_cartilage","hyoid"]
 	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
 	# The pelvic floor is unreadable without the bones it hangs from.
 	if key=="muscles_pelvicfloor" and id in PELVIC_BONES: return true
@@ -350,6 +357,9 @@ func set_region(key: String):
 	selected=""
 	for k in LAYERS: enabled[k]=(k=="muscles") if muscles else ORGAN_LAYERS.has(k) if organs else k=="skeleton"
 	if key=="muscles_pelvicfloor": enabled.skeleton=true
+	if key=="viscera_larynx_detail":
+		enabled.skeleton=true
+		enabled.muscles=true
 	refresh()
 
 func region_bounds() -> AABB:
@@ -374,6 +384,8 @@ func refresh():
 		if id=="prostate" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="prostate": show_it=false
 		if id=="eyeballs" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="eye": show_it=false
 		if isolated!=id and replaced_by_kidney_detail(id): show_it=false
+		# The trachea mesh has a cricoid of its own.
+		if id=="trachea" and isolated!=id and selected=="larynx_cricoid": show_it=false
 		if p.get("detail_only",false) and not region_filter.ends_with("_detail") and selected!=id and isolated!=id:
 			show_it=false
 		g.visible = show_it

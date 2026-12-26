@@ -1784,6 +1784,329 @@
     0.004713065922260284
    ],
    "asset": "models/male/kidney_pelvis_gauche.glb"
+  },
+  "larynx_cricoid": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_cricoid_cartilage"
+   ],
+   "triangles": 2130,
+   "bounds_min": [
+    -0.012309116311371326,
+    1.4997221231460571,
+    0.014890699647367
+   ],
+   "bounds_max": [
+    0.011105786077678204,
+    1.5236448049545288,
+    0.03686050698161125
+   ],
+   "asset": "models/male/larynx_cricoid.glb"
+  },
+  "larynx_epiglottis": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_epiglottic_cartilage"
+   ],
+   "triangles": 814,
+   "bounds_min": [
+    -0.012550650164484978,
+    1.5291759967803955,
+    0.019045820459723473
+   ],
+   "bounds_max": [
+    0.007725362200289965,
+    1.559246301651001,
+    0.03490081802010536
+   ],
+   "asset": "models/male/larynx_epiglottis.glb"
+  },
+  "larynx_arytenoid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_arytenoid_cartilage_R"
+   ],
+   "triangles": 1206,
+   "bounds_min": [
+    -0.009670065715909004,
+    1.5181008577346802,
+    0.018581053242087364
+   ],
+   "bounds_max": [
+    -0.0019502433715388179,
+    1.5314592123031616,
+    0.03143416345119476
+   ],
+   "asset": "models/male/larynx_arytenoid_droit.glb"
+  },
+  "larynx_arytenoid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_arytenoid_cartilage_L"
+   ],
+   "triangles": 1320,
+   "bounds_min": [
+    0.0021472456865012646,
+    1.5181992053985596,
+    0.01832108572125435
+   ],
+   "bounds_max": [
+    0.00946981180459261,
+    1.5313372611999512,
+    0.03147513046860695
+   ],
+   "asset": "models/male/larynx_arytenoid_gauche.glb"
+  },
+  "larynx_corniculate_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_corniculate_cartilage_R"
+   ],
+   "triangles": 338,
+   "bounds_min": [
+    -0.0062087164260447025,
+    1.5312209129333496,
+    0.018273480236530304
+   ],
+   "bounds_max": [
+    -0.001968909054994583,
+    1.5342025756835938,
+    0.02279101125895977
+   ],
+   "asset": "models/male/larynx_corniculate_droit.glb"
+  },
+  "larynx_corniculate_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_corniculate_cartilage_L"
+   ],
+   "triangles": 254,
+   "bounds_min": [
+    0.0012783468700945377,
+    1.5312288999557495,
+    0.01827124133706093
+   ],
+   "bounds_max": [
+    0.005153235048055649,
+    1.5341860055923462,
+    0.02209061197936535
+   ],
+   "asset": "models/male/larynx_corniculate_gauche.glb"
+  },
+  "larynx_cricothyroid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_cricothyroid_R"
+   ],
+   "triangles": 1510,
+   "bounds_min": [
+    -0.01510088611394167,
+    1.5028198957443237,
+    0.02101605199277401
+   ],
+   "bounds_max": [
+    -0.0013938157353550196,
+    1.5234187841415405,
+    0.03888918459415436
+   ],
+   "asset": "models/male/larynx_cricothyroid_droit.glb"
+  },
+  "larynx_cricothyroid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_cricothyroid_L"
+   ],
+   "triangles": 1734,
+   "bounds_min": [
+    0.0010234963847324252,
+    1.50169837474823,
+    0.019739653915166855
+   ],
+   "bounds_max": [
+    0.013977876864373684,
+    1.5230735540390015,
+    0.03830884397029877
+   ],
+   "asset": "models/male/larynx_cricothyroid_gauche.glb"
+  },
+  "larynx_posterior_cricoarytenoid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_posterior_cricoarytenoid_R"
+   ],
+   "triangles": 2198,
+   "bounds_min": [
+    -0.012289870530366898,
+    1.5075087547302246,
+    0.01356511376798153
+   ],
+   "bounds_max": [
+    -0.0007967861602082849,
+    1.5234557390213013,
+    0.02159707248210907
+   ],
+   "asset": "models/male/larynx_posterior_cricoarytenoid_droit.glb"
+  },
+  "larynx_posterior_cricoarytenoid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_posterior_cricoarytenoid_L"
+   ],
+   "triangles": 1966,
+   "bounds_min": [
+    -0.00010037215542979538,
+    1.5076643228530884,
+    0.013421619310975075
+   ],
+   "bounds_max": [
+    0.010623479261994362,
+    1.5233608484268188,
+    0.021315831691026688
+   ],
+   "asset": "models/male/larynx_posterior_cricoarytenoid_gauche.glb"
+  },
+  "larynx_lateral_cricoarytenoid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_lateral_cricoarytenoid_R"
+   ],
+   "triangles": 1536,
+   "bounds_min": [
+    -0.010961507447063923,
+    1.5098735094070435,
+    0.020116059109568596
+   ],
+   "bounds_max": [
+    -0.004688004497438669,
+    1.526252031326294,
+    0.034767426550388336
+   ],
+   "asset": "models/male/larynx_lateral_cricoarytenoid_droit.glb"
+  },
+  "larynx_lateral_cricoarytenoid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_lateral_cricoarytenoid_L"
+   ],
+   "triangles": 1328,
+   "bounds_min": [
+    0.0047742025926709175,
+    1.5104953050613403,
+    0.020863188430666924
+   ],
+   "bounds_max": [
+    0.010905669070780277,
+    1.527885913848877,
+    0.03416895493865013
+   ],
+   "asset": "models/male/larynx_lateral_cricoarytenoid_gauche.glb"
+  },
+  "larynx_thyroarytenoid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_thyroarytenoid_R"
+   ],
+   "triangles": 1328,
+   "bounds_min": [
+    -0.014097833074629307,
+    1.5248035192489624,
+    0.018117209896445274
+   ],
+   "bounds_max": [
+    -0.0006421467405743897,
+    1.5453310012817383,
+    0.04303719848394394
+   ],
+   "asset": "models/male/larynx_thyroarytenoid_droit.glb"
+  },
+  "larynx_thyroarytenoid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_thyroarytenoid_L"
+   ],
+   "triangles": 1307,
+   "bounds_min": [
+    -0.001824473380111158,
+    1.52484130859375,
+    0.01795818656682968
+   ],
+   "bounds_max": [
+    0.011041675694286823,
+    1.5491604804992676,
+    0.04293014109134674
+   ],
+   "asset": "models/male/larynx_thyroarytenoid_gauche.glb"
+  },
+  "larynx_vocalis": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_vocalis"
+   ],
+   "triangles": 1046,
+   "bounds_min": [
+    -0.0044818758033216,
+    1.5240957736968994,
+    0.025466188788414
+   ],
+   "bounds_max": [
+    0.003447480732575059,
+    1.528375267982483,
+    0.04335435852408409
+   ],
+   "asset": "models/male/larynx_vocalis.glb"
+  },
+  "larynx_interarytenoid": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_arytenoid"
+   ],
+   "triangles": 2156,
+   "bounds_min": [
+    -0.011224537156522274,
+    1.5200432538986206,
+    0.013767189346253872
+   ],
+   "bounds_max": [
+    0.008833128958940506,
+    1.534775972366333,
+    0.023383760824799538
+   ],
+   "asset": "models/male/larynx_interarytenoid.glb"
+  },
+  "larynx_thyroepiglottic": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le cartilage thyroïde et le haut de la trachée de l'application.",
+   "source_nodes": [
+    "VH_M_thyroepiglottideus"
+   ],
+   "triangles": 956,
+   "bounds_min": [
+    -0.014336461201310158,
+    1.5249814987182617,
+    0.02049139328300953
+   ],
+   "bounds_max": [
+    0.008986495435237885,
+    1.5530496835708618,
+    0.043516628444194794
+   ],
+   "asset": "models/male/larynx_thyroepiglottic.glb"
   }
  }
 }
