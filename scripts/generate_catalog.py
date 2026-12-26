@@ -284,6 +284,8 @@ from heart_catalog_v24 import enrich_v24
 enrich_v24(parts, expansions, part)
 from eye_catalog_v25 import enrich_v25
 enrich_v25(parts, expansions, part)
+from kidney_catalog_v26 import enrich_v26
+enrich_v26(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

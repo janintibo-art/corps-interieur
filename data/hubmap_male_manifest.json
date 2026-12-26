@@ -1501,6 +1501,289 @@
     0.08996143192052841
    ],
    "asset": "models/male/eye_zonule_gauche.glb"
+  },
+  "kidney_cortex_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_outer_cortex_of_kidney_R"
+   ],
+   "triangles": 9000,
+   "bounds_min": [
+    -0.10327734053134918,
+    1.0743951797485352,
+    -0.04413897171616554
+   ],
+   "bounds_max": [
+    -0.0392000637948513,
+    1.1830332279205322,
+    0.01376389991492033
+   ],
+   "asset": "models/male/kidney_cortex_droit.glb"
+  },
+  "kidney_columns_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_renal_column_R"
+   ],
+   "triangles": 14000,
+   "bounds_min": [
+    -0.0918731838464737,
+    1.0843002796173096,
+    -0.03596297279000282
+   ],
+   "bounds_max": [
+    -0.04805835336446762,
+    1.172153353691101,
+    0.005206214264035225
+   ],
+   "asset": "models/male/kidney_columns_droit.glb"
+  },
+  "kidney_pyramids_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_renal_papilla_R_a",
+    "VH_M_renal_papilla_R_b",
+    "VH_M_renal_papilla_R_c",
+    "VH_M_renal_papilla_R_d",
+    "VH_M_renal_papilla_R_e",
+    "VH_M_renal_papilla_R_f",
+    "VH_M_renal_papilla_R_g",
+    "VH_M_renal_papilla_R_h",
+    "VH_M_renal_papilla_R_i",
+    "VH_M_renal_papilla_R_j",
+    "VH_M_renal_pyramid_a",
+    "VH_M_renal_pyramid_b",
+    "VH_M_renal_pyramid_c",
+    "VH_M_renal_pyramid_d",
+    "VH_M_renal_pyramid_e",
+    "VH_M_renal_pyramid_f",
+    "VH_M_renal_pyramid_g",
+    "VH_M_renal_pyramid_h",
+    "VH_M_renal_pyramid_i",
+    "VH_M_renal_pyramid_j"
+   ],
+   "triangles": 14354,
+   "bounds_min": [
+    -0.09334144741296768,
+    1.0822128057479858,
+    -0.03670571744441986
+   ],
+   "bounds_max": [
+    -0.04863554239273071,
+    1.1737494468688965,
+    0.0059747593477368355
+   ],
+   "asset": "models/male/kidney_pyramids_droit.glb"
+  },
+  "kidney_minor_calyces_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_minor_calyx_R_a",
+    "VH_M_minor_calyx_R_b",
+    "VH_M_minor_calyx_R_c",
+    "VH_M_minor_calyx_R_d",
+    "VH_M_minor_calyx_R_e",
+    "VH_M_minor_calyx_R_f",
+    "VH_M_minor_calyx_R_g",
+    "VH_M_minor_calyx_R_h",
+    "VH_M_minor_calyx_R_i"
+   ],
+   "triangles": 7989,
+   "bounds_min": [
+    -0.07432384043931961,
+    1.104537844657898,
+    -0.023409521207213402
+   ],
+   "bounds_max": [
+    -0.05659164860844612,
+    1.1553658246994019,
+    0.005609715823084116
+   ],
+   "asset": "models/male/kidney_minor_calyces_droit.glb"
+  },
+  "kidney_major_calyces_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_major_calyx_R_a",
+    "VH_M_major_calyx_R_b"
+   ],
+   "triangles": 4998,
+   "bounds_min": [
+    -0.06819425523281097,
+    1.109453797340393,
+    -0.013132710941135883
+   ],
+   "bounds_max": [
+    -0.0507320910692215,
+    1.1500084400177002,
+    0.006239243317395449
+   ],
+   "asset": "models/male/kidney_major_calyces_droit.glb"
+  },
+  "kidney_pelvis_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_renal_pelvis_R"
+   ],
+   "triangles": 2860,
+   "bounds_min": [
+    -0.06025705859065056,
+    1.113078236579895,
+    0.0010956464102491736
+   ],
+   "bounds_max": [
+    -0.04527081921696663,
+    1.127629041671753,
+    0.0066314456053078175
+   ],
+   "asset": "models/male/kidney_pelvis_droit.glb"
+  },
+  "kidney_cortex_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_outer_cortex_of_kidney_L"
+   ],
+   "triangles": 8999,
+   "bounds_min": [
+    0.027364308014512062,
+    1.0907853841781616,
+    -0.034868743270635605
+   ],
+   "bounds_max": [
+    0.0913686528801918,
+    1.2004883289337158,
+    0.012603148818016052
+   ],
+   "asset": "models/male/kidney_cortex_gauche.glb"
+  },
+  "kidney_columns_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_renal_column_L"
+   ],
+   "triangles": 14000,
+   "bounds_min": [
+    0.036970771849155426,
+    1.0991860628128052,
+    -0.025798363611102104
+   ],
+   "bounds_max": [
+    0.0819803774356842,
+    1.1904443502426147,
+    0.005317014642059803
+   ],
+   "asset": "models/male/kidney_columns_gauche.glb"
+  },
+  "kidney_pyramids_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_renal_papilla_L_a",
+    "VH_M_renal_papilla_L_b",
+    "VH_M_renal_papilla_L_c",
+    "VH_M_renal_papilla_L_d",
+    "VH_M_renal_papilla_L_e",
+    "VH_M_renal_papilla_L_f",
+    "VH_M_renal_papilla_L_g",
+    "VH_M_renal_papilla_L_h",
+    "VH_M_renal_papilla_L_i",
+    "VH_M_renal_pyramid_L_a",
+    "VH_M_renal_pyramid_L_b",
+    "VH_M_renal_pyramid_L_c",
+    "VH_M_renal_pyramid_L_d",
+    "VH_M_renal_pyramid_L_e",
+    "VH_M_renal_pyramid_L_f",
+    "VH_M_renal_pyramid_L_g",
+    "VH_M_renal_pyramid_L_h",
+    "VH_M_renal_pyramid_L_i"
+   ],
+   "triangles": 14401,
+   "bounds_min": [
+    0.03449967876076698,
+    1.0977329015731812,
+    -0.02749013714492321
+   ],
+   "bounds_max": [
+    0.08450987190008163,
+    1.1929701566696167,
+    0.005492914002388716
+   ],
+   "asset": "models/male/kidney_pyramids_gauche.glb"
+  },
+  "kidney_minor_calyces_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_minor_calyx_L_a",
+    "VH_M_minor_calyx_L_b",
+    "VH_M_minor_calyx_L_c",
+    "VH_M_minor_calyx_L_d",
+    "VH_M_minor_calyx_L_e",
+    "VH_M_minor_calyx_L_f",
+    "VH_M_minor_calyx_L_g",
+    "VH_M_minor_calyx_L_h",
+    "VH_M_minor_calyx_L_i"
+   ],
+   "triangles": 7993,
+   "bounds_min": [
+    0.051671482622623444,
+    1.1183961629867554,
+    -0.01809876412153244
+   ],
+   "bounds_max": [
+    0.06948364526033401,
+    1.1724320650100708,
+    -0.0012398966355249286
+   ],
+   "asset": "models/male/kidney_minor_calyces_gauche.glb"
+  },
+  "kidney_major_calyces_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_major_calyx_L_a",
+    "VH_M_major_calyx_L_b",
+    "VH_M_major_calyx_L_c"
+   ],
+   "triangles": 4996,
+   "bounds_min": [
+    0.04983045905828476,
+    1.1238813400268555,
+    -0.013365305960178375
+   ],
+   "bounds_max": [
+    0.06446670740842819,
+    1.1651954650878906,
+    -0.0005626765196211636
+   ],
+   "asset": "models/male/kidney_major_calyces_gauche.glb"
+  },
+  "kidney_pelvis_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée à la forme du rein de l'application.",
+   "source_nodes": [
+    "VH_M_renal_pelvis_L"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    0.03983382135629654,
+    1.127637505531311,
+    -0.00347679341211915
+   ],
+   "bounds_max": [
+    0.05714857950806618,
+    1.1466056108474731,
+    0.004713065922260284
+   ],
+   "asset": "models/male/kidney_pelvis_gauche.glb"
   }
  }
 }

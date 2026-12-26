@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==855,"855 entrées")
+	check(atlas.catalog.size()==867,"867 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==829 and atlas.male_native.size()==77 and atlas.male_derived.size()==5,"747 structures BodyParts3D et 77 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==841 and atlas.male_native.size()==89 and atlas.male_derived.size()==5,"747 structures BodyParts3D et 89 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -140,6 +140,17 @@ func run_test():
 	check(atlas.source_url("prostate_transition_zone").contains("HBM646"),"source HuBMAP de la zone")
 	flat.choose_region("viscera_pelvis")
 	check(atlas.available_related("prostate").has("urethra_male") and atlas.available_related("testis_droit").has("epididymis_droit"),"V22 liens")
+	flat.choose_region("viscera_head")
+	# V26: inside of the kidneys.
+	flat.choose_region("viscera_abdomen")
+	check(atlas.groups.kidney_droit.visible and not atlas.groups.kidney_cortex_droit.visible,"intérieur du rein sur demande")
+	flat.select_part("kidney_pyramids_droit",true)
+	check(atlas.groups.kidney_pyramids_droit.visible and not atlas.groups.kidney_droit.visible and atlas.groups.kidney_gauche.visible and atlas.groups.ureter_droit.visible,"la pièce choisie remplace le rein du même côté")
+	flat.select_part("kidney_pelvis_droit",true)
+	check(not atlas.groups.ureter_droit.visible and atlas.groups.ureter_gauche.visible,"le bassinet choisi remplace celui de l'uretère")
+	check(atlas.source_url("kidney_pelvis_droit").contains("HBM646") and atlas.available_related("kidney_pelvis_droit").has("ureter_droit"),"source et liens du rein")
+	flat.choose_region("viscera_kidney_gauche_detail")
+	check(flat.rows.size()==6 and atlas.groups.kidney_cortex_gauche.visible and not atlas.groups.kidney_cortex_droit.visible and not atlas.groups.kidney_gauche.visible,"région du rein gauche")
 	flat.choose_region("viscera_head")
 	# V25: inside of the eye.
 	check(atlas.groups.eyeballs.visible and not atlas.groups.eye_lens_droit.visible,"intérieur de l'œil sur demande")
@@ -546,7 +557,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit") and not atlas.groups.has("urethra_male") and not atlas.groups.has("epididymis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==832,"832 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==844,"844 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -559,6 +570,7 @@ func run_test():
 	check(atlas.source_url("skin").contains("HBM352") and atlas.source_url("femur_droit").contains("BodyParts3D"),"lien vers la bonne source")
 	check(atlas.is_real_female("valve_aortic") and atlas.source_description("ventricle_left").contains("Adapté du modèle masculin") and atlas.region_available("viscera_valves_detail"),"cœur féminin détaillé")
 	check(atlas.is_real_female("eye_retina_droit") and atlas.region_available("viscera_eye_gauche_detail"),"œil féminin détaillé")
+	check(atlas.is_real_female("kidney_cortex_droit") and not atlas.is_real_female("kidney_droit") and atlas.region_available("viscera_kidney_droit_detail"),"rein féminin détaillé")
 	check(not atlas.region_available("viscera_prostate_detail"),"région de la prostate absente chez la femme")
 	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
 	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
@@ -586,7 +598,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==855 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==867 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -656,6 +668,9 @@ func run_test():
 	for side in ["droit","gauche"]:
 		vr.command("region")
 		check(vr.atlas.region_filter=="viscera_eye_"+side+"_detail" and vr.atlas.groups["eye_iris_"+side].visible,"VR intérieur de l'œil "+side)
+	for side in ["droit","gauche"]:
+		vr.command("region")
+		check(vr.atlas.region_filter=="viscera_kidney_"+side+"_detail" and vr.atlas.groups["kidney_pyramids_"+side].visible,"VR intérieur du rein "+side)
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
 	vr.command("region")
