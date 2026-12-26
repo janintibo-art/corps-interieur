@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V24
+807 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 55 HuBMAP), 810 féminins (68 réels, 742 adaptés), 833 fiches (767 enrichies). Correction : les versions précédentes disaient que les cavités du cœur manquaient dans les sources ; elles y étaient. Pistes présentes dans les atlas HuBMAP : intérieur du rein, œil (rétine, cristallin, iris), cartilages du larynx. Manquent toujours : urètre féminin, racines et nerfs spinaux, osselets.
+
 ## État en V23
 801 maillages masculins (747 BodyParts3D, 54 HuBMAP), 804 féminins (67 réels, 737 adaptés), 832 fiches (766 enrichies). Manquent toujours : urètre féminin, racines et nerfs spinaux, cavités du cœur, osselets.
 

@@ -280,6 +280,8 @@ from genital_catalog_v22 import enrich_v22
 enrich_v22(parts, expansions, part)
 from duct_catalog_v23 import enrich_v23
 enrich_v23(parts, expansions, part)
+from heart_catalog_v24 import enrich_v24
+enrich_v24(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

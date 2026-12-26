@@ -9,7 +9,7 @@ const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella_droit"], "gauche":["femur_gauche","tibia_gauche","fibula_gauche","patella_gauche"]}
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -26,6 +26,7 @@ var source_manifest: Dictionary = {}
 var female_manifest: Dictionary = {}
 # Male parts from the HuBMAP atlas, absent from BodyParts3D.
 var male_native: Dictionary = {}
+var male_derived: Dictionary = {}
 const FEMALE_SCHEMATIC_SCALE: float = .93
 var source_parts: Dictionary = {}
 # HD scenes are instantiated only while their anatomical part is visible.
@@ -88,6 +89,9 @@ func _ready():
 	var native_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/hubmap_male_manifest.json"))
 	if native_data is Dictionary:
 		male_native=native_data.get("parts",{})
+	var heart_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/heart_v24_manifest.json"))
+	if heart_data is Dictionary:
+		male_derived=heart_data.get("parts",{})
 	var hd_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_hd_manifest.json"))
 	if hd_data is Dictionary:
 		hd_manifest=hd_data.get("parts",{})
@@ -112,7 +116,7 @@ func rebuild():
 	standard_nodes.clear()
 	standard_bounds.clear()
 	hd_nodes.clear()
-	var records: Dictionary=source_manifest.merged(male_native) if sex=="male" else female_manifest
+	var records: Dictionary=source_manifest.merged(male_native).merged(male_derived) if sex=="male" else female_manifest
 	for p in catalog:
 		if p.sex != "both" and p.sex != sex:
 			continue
@@ -280,6 +284,7 @@ func matches_region(id: String, key: String) -> bool:
 	if not index.has(id): return false
 	var p: Dictionary = index[id]
 	if key=="viscera_cardiac_detail": return p.get("study_group","")=="cardiac"
+	if key=="viscera_valves_detail": return id=="ventricular_septum" or id.begins_with("valve_") or id.begins_with("papillary_")
 	if key=="viscera_brain_surface_detail": return p.get("study_group","")=="cortex" or p.get("surface",false)
 	if key=="viscera_cord_detail": return p.get("study_group","")=="cord"
 	if key=="viscera_prostate_detail": return p.get("study_group","")=="prostate" or id in ["urethra_male","seminal_vesicle_droit","seminal_vesicle_gauche"]

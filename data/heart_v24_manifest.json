@@ -1,0 +1,116 @@
+{
+ "dataset": "BodyParts3D 3.0",
+ "license": "CC BY-SA 2.1 Japan",
+ "parts": {
+  "ventricle_left": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    0.0004152510955464095,
+    1.2734647989273071,
+    -0.0032193907536566257
+   ],
+   "bounds_max": [
+    0.08515866100788116,
+    1.3700915575027466,
+    0.0888088271021843
+   ],
+   "asset": "models/male/ventricle_left.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "ventricle_right": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.028541993349790573,
+    1.274901270866394,
+    0.02811986580491066
+   ],
+   "bounds_max": [
+    0.06505675613880157,
+    1.3733175992965698,
+    0.09863799810409546
+   ],
+   "asset": "models/male/ventricle_right.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "atrium_right": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.03876297175884247,
+    1.2829253673553467,
+    0.004424699116498232
+   ],
+   "bounds_max": [
+    0.010678509250283241,
+    1.3862664699554443,
+    0.08116446435451508
+   ],
+   "asset": "models/male/atrium_right.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "atrium_left": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.025449113920331,
+    1.300633192062378,
+    -0.019112305715680122
+   ],
+   "bounds_max": [
+    0.08210022002458572,
+    1.3790396451950073,
+    0.05567924678325653
+   ],
+   "asset": "models/male/atrium_left.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "ventricular_septum": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.003990179859101772,
+    1.2817187309265137,
+    0.025546981021761894
+   ],
+   "bounds_max": [
+    0.06755470484495163,
+    1.367677092552185,
+    0.0831938236951828
+   ],
+   "asset": "models/male/ventricular_septum.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  }
+ }
+}

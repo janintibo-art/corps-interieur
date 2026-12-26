@@ -14706,6 +14706,135 @@
     -0.004502229858189821
    ],
    "asset": "models/female/spinal.glb"
+  },
+  "ventricle_left": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    4.57221940450836e-05,
+    1.1829694509506226,
+    -0.0028292150236666203
+   ],
+   "bounds_max": [
+    0.07572121918201447,
+    1.2671703100204468,
+    0.07629173249006271
+   ],
+   "asset": "models/female/ventricle_left.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "ventricle_right": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.02552087791264057,
+    1.1843416690826416,
+    0.02256389707326889
+   ],
+   "bounds_max": [
+    0.05741141736507416,
+    1.2708338499069214,
+    0.08427902311086655
+   ],
+   "asset": "models/female/ventricle_right.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "atrium_right": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.03499114140868187,
+    1.191348910331726,
+    0.0036883673164993525
+   ],
+   "bounds_max": [
+    0.010066384449601173,
+    1.2810918092727661,
+    0.06818164885044098
+   ],
+   "asset": "models/female/atrium_right.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "atrium_left": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.023631170392036438,
+    1.2074341773986816,
+    -0.018678097054362297
+   ],
+   "bounds_max": [
+    0.07278579473495483,
+    1.2753571271896362,
+    0.046325940638780594
+   ],
+   "asset": "models/female/atrium_left.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "ventricular_septum": {
+   "origin": "derived",
+   "note": "Pièce découpée dans la paroi du cœur ; ses bords de découpe sont approchés.",
+   "triangles": 9000,
+   "bounds_min": [
+    -0.0033489950001239777,
+    1.1905502080917358,
+    0.020507166162133217
+   ],
+   "bounds_max": [
+    0.05964631959795952,
+    1.2647992372512817,
+    0.07071089744567871
+   ],
+   "asset": "models/female/ventricular_septum.glb",
+   "fma": [
+    "FMA7274"
+   ],
+   "sha256_stl": {
+    "FMA7274": "ed570773264c7abf73db5f5da20e5e4f69943315e8c5995da850a2821988b0a2"
+   }
+  },
+  "valve_aortic": {
+   "origin": "native",
+   "note": "Valve de l'atlas placée à la racine de l'aorte de l'application.",
+   "source_nodes": [
+    "VH_F_aortic_valve"
+   ],
+   "triangles": 4136,
+   "bounds_min": [
+    0.005110640544444323,
+    1.2334880828857422,
+    0.017424656078219414
+   ],
+   "bounds_max": [
+    0.0313938669860363,
+    1.2591350078582764,
+    0.04195142909884453
+   ],
+   "asset": "models/female/valve_aortic.glb"
   }
  },
  "adapted": {

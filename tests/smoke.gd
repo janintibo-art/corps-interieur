@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==832,"832 entrées")
+	check(atlas.catalog.size()==833,"833 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==801 and atlas.male_native.size()==54,"747 structures BodyParts3D et 54 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==807 and atlas.male_native.size()==55 and atlas.male_derived.size()==5,"747 structures BodyParts3D et 55 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -146,9 +146,17 @@ func run_test():
 	flat.toggle_mesh_only(false)
 	flat.choose_region("viscera_cardiac_detail")
 	check(atlas.groups.valve_mitral.visible and atlas.groups.ventricle_right.visible and not atlas.groups.heart.visible,"détails cardiaques sans enveloppe")
-	check(atlas.is_source("valve_mitral") and atlas.is_source("valve_tricuspid") and atlas.is_source("coronary_left") and not atlas.is_source("ventricle_right"),"sources cardiaques et cavités schématiques")
+	check(atlas.is_source("valve_mitral") and atlas.is_source("valve_tricuspid") and atlas.is_source("coronary_left") and atlas.is_source("ventricle_right") and atlas.is_source("ventricular_septum") and atlas.is_source("valve_aortic"),"cavités, septum et valves sourcés")
 	flat.toggle_mesh_only(true)
-	check(not atlas.groups.ventricle_right.visible and atlas.groups.valve_pulmonary.visible,"filtre source dans étude cardiaque")
+	check(atlas.groups.ventricle_right.visible and atlas.groups.valve_pulmonary.visible,"cavités conservées par le filtre source")
+	# V24: chambers cut from the heart wall, aortic valve from HuBMAP.
+	check(atlas.source_url("ventricle_left").contains("BodyParts3D") and atlas.source_url("valve_aortic").contains("HBM646"),"origine des cavités et de la valve aortique")
+	check(atlas.source_description("ventricle_left").contains("découpée dans la paroi"),"découpe signalée")
+	for id in ["ventricle_left","ventricle_right","atrium_left","atrium_right","ventricular_septum"]:
+		check(atlas.bounds_of("heart").grow(.002).encloses(atlas.bounds_of(id)),"cavité dans le cœur : "+id)
+	flat.choose_region("viscera_valves_detail")
+	check(flat.rows.size()==7 and atlas.groups.valve_aortic.visible and atlas.groups.ventricular_septum.visible and not atlas.groups.ventricle_left.visible,"valves et septum sans les parois")
+	flat.choose_region("viscera_cardiac_detail")
 	flat.select_part("valve_mitral",true)
 	check(flat.details.text.contains("atlas:papillary_gauche"),"liens cardiaques adaptés au filtre")
 	flat.on_detail_link("atlas:papillary_gauche")
@@ -239,7 +247,7 @@ func run_test():
 			var center: Vector3=atlas.center_of(p.id)
 			if p.id.ends_with("_droit") or p.id.ends_with("_gauche"):
 				check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
-			elif p.get("study_group","")!="teeth":
+			elif p.get("study_group","") not in ["teeth","cardiac"]: # the heart leans to the left
 				check(absf(center.x)<.015,"structure médiane "+p.id)
 	flat.choose_region("muscles_shoulder")
 	check(flat.rows.size()==12 and atlas.groups.muscle_subscapularis_droit.visible and not atlas.groups.muscle_pronator_teres_droit.visible,"région coiffe des rotateurs")
@@ -396,7 +404,7 @@ func run_test():
 	var dense: ArrayMesh=SuperHD.read_mesh("res://models/super/muscle_masseter_droit.chd")
 	check(dense!=null and dense.surface_get_array_index_len(0)==int(atlas.super_hd.manifests.male.muscle_masseter_droit.triangles)*3 and dense.get_aabb().get_center().distance_to(atlas.center_of("muscle_masseter_droit"))<.003,"lecture d'un maillage Super HD")
 	var dense_female: Dictionary=atlas.super_hd.manifests.female
-	check(atlas.female_manifest.keys().all(func(k): return (atlas.female_manifest[k].origin=="native" and k!="skin") or dense_female.has(k)) and dense_female.values().all(func(r): return FileAccess.file_exists("res://"+r.asset)),"un maillage Super HD par pièce féminine adaptée")
+	check(atlas.female_manifest.keys().all(func(k): return (atlas.female_manifest[k].origin!="adapted" and k!="skin") or dense_female.has(k)) and dense_female.values().all(func(r): return FileAccess.file_exists("res://"+r.asset)),"un maillage Super HD par pièce féminine adaptée")
 	var her: ArrayMesh=SuperHD.read_mesh("res://"+dense_female.muscle_masseter_droit.faces,"res://"+dense_female.muscle_masseter_droit.asset)
 	var her_bounds: Dictionary=atlas.female_manifest.muscle_masseter_droit
 	check(her!=null and her.surface_get_array_index_len(0)==dense.surface_get_array_index_len(0) and her.get_aabb().position.distance_to(atlas.vec(her_bounds.bounds_min))<.003 and her.get_aabb().end.distance_to(atlas.vec(her_bounds.bounds_max))<.003,"lecture d'un maillage Super HD féminin")
@@ -526,7 +534,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit") and not atlas.groups.has("urethra_male") and not atlas.groups.has("epididymis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==804,"804 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==810,"810 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -537,6 +545,7 @@ func run_test():
 		if (id.ends_with("_droit") or id.ends_with("_gauche")) and not id.begins_with("papillary"): check((atlas.center_of(id).x<0.0)==id.ends_with("_droit"),"latéralité féminine "+id)
 	check(atlas.source_description("uterus").contains("Maillage féminin réel") and atlas.source_description("femur_droit").contains("Adapté du modèle masculin"),"origine de chaque pièce indiquée")
 	check(atlas.source_url("skin").contains("HBM352") and atlas.source_url("femur_droit").contains("BodyParts3D"),"lien vers la bonne source")
+	check(atlas.is_real_female("valve_aortic") and atlas.source_description("ventricle_left").contains("Adapté du modèle masculin") and atlas.region_available("viscera_valves_detail"),"cœur féminin détaillé")
 	check(not atlas.region_available("viscera_prostate_detail"),"région de la prostate absente chez la femme")
 	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
 	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
@@ -564,7 +573,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==832 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==833 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")

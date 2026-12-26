@@ -36,11 +36,12 @@ MODÈLE FÉMININ (V17)
 Peau, glandes mammaires, vessie, utérus, trompes, ovaires et vagin : Kristen Browne, Heidi Schlehlein, 2023, 3D Reference Organ Set for Female, v1.5, HuBMAP, d'après le Visible Human Female de la National Library of Medicine. DOI https://doi.org/10.48539/HBM352.BTSQ.586. Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
 Modifications : pièces réunies, triangles réduits, posture et silhouette ajustées au corps adapté. Les mains, avant-bras et pieds de la peau viennent de la peau BodyParts3D adaptée ; la peau féminine est donc redistribuée sous CC BY-SA 2.1 Japan, avec les deux attributions.
 
-LIGAMENTS (V20), MOELLE ÉPINIÈRE (V21), CONDUITS ET PROSTATE (V23) HUBMAP
+LIGAMENTS (V20), MOELLE ÉPINIÈRE (V21), CONDUITS ET PROSTATE (V23), VALVE AORTIQUE (V24) HUBMAP
 
-Ligaments et ménisques du genou masculin, moelle épinière masculine et ses segments, conduits déférents et éjaculateurs, zones de la prostate : Kristen Browne, Heidi Schlehlein, 2023, 3D Reference Organ Set for Male, v1.5, HuBMAP, d'après le Visible Human Male de la National Library of Medicine. DOI https://doi.org/10.48539/HBM646.RKKC.257. Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
-Ligaments et ménisques du genou féminin, ligaments de l'utérus et de l'ovaire, moelle épinière féminine et ses segments : 3D Reference Organ Set for Female, v1.5, mêmes auteurs, même licence, DOI ci-dessus.
+Ligaments et ménisques du genou masculin, moelle épinière masculine et ses segments, conduits déférents et éjaculateurs, zones de la prostate, valve aortique : Kristen Browne, Heidi Schlehlein, 2023, 3D Reference Organ Set for Male, v1.5, HuBMAP, d'après le Visible Human Male de la National Library of Medicine. DOI https://doi.org/10.48539/HBM646.RKKC.257. Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
+Ligaments et ménisques du genou féminin, ligaments de l'utérus et de l'ovaire, moelle épinière féminine et ses segments, valve aortique : 3D Reference Organ Set for Female, v1.5, mêmes auteurs, même licence, DOI ci-dessus.
 Modifications : pièces déplacées, mises à l'échelle et légèrement déformées pour suivre les os et les organes du modèle ; ménisques séparés ; trous de la moelle rebouchés ; zones de la prostate étirées, conduits déférents épaissis.
+Les cavités du cœur et le septum interventriculaire (V24) ne viennent pas de HuBMAP : ils sont découpés dans FMA7274 de BodyParts3D et restent sous CC BY-SA 2.1 Japan.
 
 AUTRES MAILLAGES FÉMININS
 

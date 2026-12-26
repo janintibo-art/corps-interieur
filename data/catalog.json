@@ -10868,7 +10868,8 @@
       "ventricle_right",
       "ventricle_left",
       "lung_droit",
-      "lung_gauche"
+      "lung_gauche",
+      "ventricular_septum"
     ],
     "mesh_notes": "FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités et la valve aortique restent schématiques ; les détails des valves et des vaisseaux disponibles sont accessibles par la région Cœur · détails.",
     "review_status": "introduction_non_validee",
@@ -13449,36 +13450,24 @@
     "region": "Thorax",
     "location": "Orifice entre ventricule gauche et aorte ascendante.",
     "function": "Contrôle le passage vers l'aorte et limite le reflux.",
-    "structure": "Valve semi-lunaire.",
+    "structure": "Valve semi-lunaire, formée de trois cuspides.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          0.018,
-          1.355,
-          0.018
-        ],
-        "size": [
-          0.022,
-          0.013,
-          0.022
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "valvule aortique",
-    "mesh_notes": "",
+    "mesh_notes": "Valve de l'atlas HuBMAP, placée à la racine de l'aorte.",
     "related": [
       "heart",
       "ventricle_left",
       "aorta"
     ],
+    "source_required": true,
+    "color": "#f0e2b8",
     "review_status": "introduction_non_validee",
-    "detail": "Ses cuspides répondent aux différences de pression du cycle cardiaque."
+    "detail": "Elle s'ouvre quand le ventricule gauche se contracte et se ferme quand il se relâche.\nLes deux petites ouvertures au-dessus des cuspides sont les départs des artères coronaires."
   },
   {
     "id": "papillary_droit",
@@ -13561,29 +13550,15 @@
     "region": "Thorax",
     "location": "Partie supérieure droite du cœur.",
     "function": "Reçoit le retour veineux systémique.",
-    "structure": "Cavité supérieure droite, séparée de l'atrium gauche par un septum.",
+    "structure": "Cavité à paroi mince, dans le prolongement des deux veines caves.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          -0.036,
-          1.35,
-          0.025
-        ],
-        "size": [
-          0.047,
-          0.048,
-          0.045
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "oreillette droite",
-    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "mesh_notes": "Pièce découpée dans la paroi du cœur de BodyParts3D : la limite avec les pièces voisines est approchée.",
     "related": [
       "heart",
       "vena_cava",
@@ -13591,8 +13566,10 @@
       "coronary_sinus",
       "valve_tricuspid"
     ],
+    "source_required": true,
+    "color": "#6880ae",
     "review_status": "introduction_non_validee",
-    "detail": "Les veines caves et le sinus coronaire rejoignent cette cavité."
+    "detail": "Les veines caves et le sinus coronaire y ramènent le sang pauvre en oxygène. Il passe ensuite dans le ventricule droit par la valve tricuspide.\nSur ce modèle, la pièce comprend la fin des veines caves."
   },
   {
     "id": "atrium_left",
@@ -13601,36 +13578,24 @@
     "region": "Thorax",
     "location": "Partie supérieure gauche et postérieure du cœur.",
     "function": "Reçoit le sang des veines pulmonaires.",
-    "structure": "Cavité supérieure gauche.",
+    "structure": "Cavité à paroi mince, la plus en arrière du cœur.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          0.037,
-          1.35,
-          -0.014
-        ],
-        "size": [
-          0.042,
-          0.044,
-          0.04
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "oreillette gauche",
-    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "mesh_notes": "Pièce découpée dans la paroi du cœur de BodyParts3D : la limite avec les pièces voisines est approchée.",
     "related": [
       "heart",
       "pulmonary_veins",
       "valve_mitral"
     ],
+    "source_required": true,
+    "color": "#c67a5b",
     "review_status": "introduction_non_validee",
-    "detail": "Communique avec le ventricule gauche par la valve mitrale."
+    "detail": "Les veines pulmonaires y amènent le sang oxygéné. Il passe ensuite dans le ventricule gauche par la valve mitrale.\nUne petite poche, l'auricule gauche, se prolonge vers l'avant."
   },
   {
     "id": "ventricle_right",
@@ -13639,36 +13604,25 @@
     "region": "Thorax",
     "location": "Partie antérieure et inférieure du cœur droit.",
     "function": "Éjecte le sang vers le circuit pulmonaire.",
-    "structure": "Cavité musculaire située entre les valves tricuspide et pulmonaire.",
+    "structure": "Cavité à paroi musculaire assez mince, enroulée devant le ventricule gauche.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          -0.018,
-          1.29,
-          0.041
-        ],
-        "size": [
-          0.058,
-          0.067,
-          0.048
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "ventricule droit VD",
-    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "mesh_notes": "Pièce découpée dans la paroi du cœur de BodyParts3D : la limite avec les pièces voisines est approchée.",
     "related": [
       "heart",
       "valve_tricuspid",
-      "valve_pulmonary"
+      "valve_pulmonary",
+      "ventricular_septum"
     ],
+    "source_required": true,
+    "color": "#4163a6",
     "review_status": "introduction_non_validee",
-    "detail": "Son trajet d'éjection conduit au tronc pulmonaire."
+    "detail": "Elle envoie le sang vers les poumons par la valve pulmonaire. La pression y est bien plus basse que dans le ventricule gauche, d'où une paroi plus mince."
   },
   {
     "id": "ventricle_left",
@@ -13677,36 +13631,25 @@
     "region": "Thorax",
     "location": "Partie gauche et inférieure, vers la pointe cardiaque.",
     "function": "Éjecte le sang vers le circuit systémique.",
-    "structure": "Cavité à paroi musculaire épaisse.",
+    "structure": "Cavité à paroi musculaire épaisse, qui forme la pointe du cœur.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          0.038,
-          1.285,
-          0.009
-        ],
-        "size": [
-          0.055,
-          0.083,
-          0.05
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "ventricule gauche VG",
-    "mesh_notes": "Volume schématique de repérage, pas un contour de cavité mesuré.",
+    "mesh_notes": "Pièce découpée dans la paroi du cœur de BodyParts3D : la limite avec les pièces voisines est approchée.",
     "related": [
       "heart",
       "valve_mitral",
-      "valve_aortic"
+      "valve_aortic",
+      "ventricular_septum"
     ],
+    "source_required": true,
+    "color": "#b23c44",
     "review_status": "introduction_non_validee",
-    "detail": "Le sang sort par la valve aortique. La paroi participe à la pression d'éjection systémique."
+    "detail": "Elle envoie le sang dans tout le corps par la valve aortique. Sa paroi est environ trois fois plus épaisse que celle du ventricule droit."
   },
   {
     "id": "thalamus_droit",
@@ -27480,5 +27423,31 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Elle grossit souvent avec l'âge. Cette augmentation bénigne peut serrer l'urètre et gêner la miction. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
+  },
+  {
+    "id": "ventricular_septum",
+    "name": "Septum interventriculaire",
+    "system": "cardio",
+    "region": "Thorax",
+    "location": "Cloison entre les deux ventricules",
+    "function": "Sépare le sang pauvre en oxygène, à droite, du sang oxygéné, à gauche.",
+    "structure": "Cloison surtout musculaire, avec une petite partie fibreuse près des valves.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cardiac",
+    "color": "#c9a25e",
+    "aliases": "cloison ventricules septum cardiaque communication interventriculaire",
+    "mesh_notes": "Pièce découpée dans la paroi du cœur de BodyParts3D : la limite avec les pièces voisines est approchée.",
+    "related": [
+      "ventricle_left",
+      "ventricle_right",
+      "heart"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il bombe normalement vers le ventricule droit et se contracte avec le ventricule gauche.\nUne partie du système électrique du cœur y descend vers la pointe."
   }
 ]
