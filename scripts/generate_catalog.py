@@ -296,6 +296,8 @@ from digestive_catalog_v30 import enrich_v30
 enrich_v30(parts, expansions, part)
 from eye_muscle_catalog_v31 import enrich_v31
 enrich_v31(parts, expansions, part)
+from lymphatic_catalog_v32 import enrich_v32
+enrich_v32(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

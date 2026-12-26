@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==964,"964 entrées")
+	check(atlas.catalog.size()==972,"972 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==938 and atlas.male_native.size()==129 and atlas.male_derived.size()==62,"747 structures BodyParts3D et 129 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==946 and atlas.male_native.size()==135 and atlas.male_derived.size()==64,"747 structures BodyParts3D et 135 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -178,6 +178,19 @@ func run_test():
 	for item in [["viscera_lobes_detail",5,"lung_lobe_middle_droit"],["viscera_bronchi_detail",7,"bronchi_main_gauche"],["viscera_lung_droit_detail",14,"lung_segment_medial_droit"],["viscera_lung_gauche_detail",13,"lung_segment_lingular_superior_gauche"]]:
 		flat.choose_region(item[0])
 		check(flat.rows.size()==item[1] and atlas.groups[item[2]].visible and not atlas.groups.lung_droit.visible and not atlas.groups.bronchi.visible,"région "+item[0])
+	# V32: thymus, tonsils and lymph node.
+	flat.choose_region("viscera_thorax")
+	check(atlas.groups.thymus.visible and not atlas.groups.thymus_lobe_droit.visible,"lobes du thymus sur demande")
+	flat.select_part("thymus_lobe_droit",true)
+	check(atlas.groups.thymus_lobe_droit.visible and not atlas.groups.thymus.visible,"le lobe choisi remplace le thymus")
+	flat.choose_region("viscera_thymus_detail")
+	check(flat.rows.size()==4 and atlas.groups.thymus_lobe_gauche.visible and atlas.groups.heart.visible and not atlas.groups.thymus.visible,"région du thymus")
+	flat.choose_region("")
+	flat.select_part("tonsil_palatine_gauche",true)
+	check(atlas.region_filter=="viscera_tonsil_detail" and flat.rows.size()>0 and atlas.groups.tonsil_palatine_droit.visible and atlas.groups.hyoid.visible and atlas.groups.palatine_droit.visible and not atlas.groups.mandible.visible,"amygdales avec la gorge")
+	flat.choose_region("viscera_node_detail")
+	check(flat.rows.size()==4 and atlas.groups.lymph_node_medulla.visible and atlas.materials[atlas.index.lymph_node_capsule.color].transparency==BaseMaterial3D.TRANSPARENCY_ALPHA,"ganglion ouvert, capsule transparente")
+	check(atlas.source_url("tonsil_palatine_droit").contains("HBM646") and atlas.source_url("thymus_lobe_droit").contains("BodyParts3D") and atlas.available_related("thymus").has("thymus_lobe_gauche"),"source et liens lymphatiques")
 	# V31: muscles that move the eyes.
 	flat.choose_region("viscera_head")
 	check(atlas.groups.eyeballs.visible and not atlas.groups.eye_muscle_rectus_medial_droit.visible,"muscles de l'œil sur demande")
@@ -325,7 +338,7 @@ func run_test():
 			var center: Vector3=atlas.center_of(p.id)
 			if p.id.ends_with("_droit") or p.id.ends_with("_gauche"):
 				check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
-			elif p.get("study_group","") not in ["teeth","cardiac","liver","digestive_tract"]: # the liver lies on the right, the heart leans to the left
+			elif p.get("study_group","") not in ["teeth","cardiac","liver","digestive_tract","lymph_node"]: # the liver lies on the right, the heart leans to the left
 				check(absf(center.x)<.015,"structure médiane "+p.id)
 	flat.choose_region("muscles_shoulder")
 	check(flat.rows.size()==12 and atlas.groups.muscle_subscapularis_droit.visible and not atlas.groups.muscle_pronator_teres_droit.visible,"région coiffe des rotateurs")
@@ -612,7 +625,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit") and not atlas.groups.has("urethra_male") and not atlas.groups.has("epididymis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==941,"941 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==949,"949 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -626,6 +639,7 @@ func run_test():
 	check(atlas.is_real_female("valve_aortic") and atlas.source_description("ventricle_left").contains("Adapté du modèle masculin") and atlas.region_available("viscera_valves_detail"),"cœur féminin détaillé")
 	check(atlas.is_real_female("eye_retina_droit") and atlas.region_available("viscera_eye_gauche_detail"),"œil féminin détaillé")
 	check(atlas.is_real_female("eye_muscle_rectus_medial_droit") and atlas.region_available("viscera_eyemuscles_detail"),"muscles de l'œil féminins")
+	check(atlas.is_real_female("tonsil_palatine_droit") and not atlas.is_real_female("thymus_lobe_droit") and atlas.region_available("viscera_node_detail"),"lymphatique féminin")
 	check(atlas.is_real_female("kidney_cortex_droit") and not atlas.is_real_female("kidney_droit") and atlas.region_available("viscera_kidney_droit_detail"),"rein féminin détaillé")
 	check(atlas.is_real_female("larynx_cricoid") and not atlas.is_real_female("larynx_vocalis") and atlas.source_description("larynx_vocalis").contains("Adapté du modèle masculin") and atlas.source_url("larynx_vocalis").contains("HBM646"),"origine des pièces du larynx féminin")
 	check(atlas.source_description("lung_segment_apical_droit").contains("Adapté du modèle masculin") and atlas.region_available("viscera_lung_droit_detail"),"poumon féminin détaillé")
@@ -658,7 +672,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==964 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==972 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -744,6 +758,9 @@ func run_test():
 	for item in [["pancreas","pancreas_neck"],["intestine","colon_sigmoid"]]:
 		vr.command("region")
 		check(vr.atlas.region_filter=="viscera_"+item[0]+"_detail" and vr.atlas.groups[item[1]].visible,"VR digestif "+item[0])
+	for item in [["thymus","thymus_lobe_droit"],["tonsil","tonsil_palatine_droit"],["node","lymph_node_medulla"]]:
+		vr.command("region")
+		check(vr.atlas.region_filter=="viscera_"+item[0]+"_detail" and vr.atlas.groups[item[1]].visible,"VR lymphatique "+item[0])
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
 	vr.command("region")

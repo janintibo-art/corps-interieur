@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V32
+946 maillages masculins (747 BodyParts3D, 64 découpés dans BodyParts3D, 135 HuBMAP), 949 féminins (137 réels, 812 adaptés), 972 fiches (906 enrichies). Pistes présentes dans les atlas HuBMAP : artères du foie, faces de la rate. Manquent toujours : amygdales pharyngée et linguale, paroi du pharynx, langue, releveur de la paupière, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
+
 ## État en V31
 938 maillages masculins (747 BodyParts3D, 62 découpés dans BodyParts3D, 129 HuBMAP), 941 féminins (131 réels, 810 adaptés), 964 fiches (898 enrichies). Pistes présentes dans les atlas HuBMAP : artères du foie, thymus, amygdales. Manquent toujours : releveur de la paupière, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
 

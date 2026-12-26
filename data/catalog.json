@@ -540,6 +540,9 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
     "aliases": "Os palatin",
+    "related": [
+      "tonsil_palatine_droit"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Sa lame horizontale complète le palais dur ; sa lame perpendiculaire participe à la paroi de la cavité nasale."
   },
@@ -570,6 +573,9 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
     "sex": "both",
     "aliases": "Os palatin",
+    "related": [
+      "tonsil_palatine_gauche"
+    ],
     "review_status": "introduction_non_validee",
     "detail": "Sa lame horizontale complète le palais dur ; sa lame perpendiculaire participe à la paroi de la cavité nasale."
   },
@@ -1054,7 +1060,9 @@
       "muscle_geniohyoid_gauche",
       "muscle_stylohyoid_droit",
       "muscle_stylohyoid_gauche",
-      "larynx_epiglottis"
+      "larynx_epiglottis",
+      "tonsil_palatine_droit",
+      "tonsil_palatine_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -2096,7 +2104,9 @@
       "costal_cartilage_7_gauche",
       "muscle_transversus_thoracis_gauche",
       "muscle_diaphragm",
-      "muscle_linea_alba"
+      "muscle_linea_alba",
+      "thymus_lobe_droit",
+      "thymus_lobe_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sternum est formé d'un manubrium supérieur, d'un corps et d'un processus xiphoïde inférieur. Il reçoit en haut les clavicules. Les cartilages costaux antérieurs s'y attachent directement ou indirectement selon le niveau. Il constitue la partie antérieure de la cage thoracique."
@@ -10870,7 +10880,9 @@
       "ventricle_left",
       "lung_droit",
       "lung_gauche",
-      "ventricular_septum"
+      "ventricular_septum",
+      "thymus_lobe_droit",
+      "thymus_lobe_gauche"
     ],
     "mesh_notes": "FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités et la valve aortique restent schématiques ; les détails des valves et des vaisseaux disponibles sont accessibles par la région Cœur · détails.",
     "review_status": "introduction_non_validee",
@@ -11726,7 +11738,8 @@
     "related": [
       "stomach",
       "pancreas_tail",
-      "colon_splenic_flexure"
+      "colon_splenic_flexure",
+      "lymph_node_capsule"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La pulpe rouge participe au retrait de cellules sanguines vieillissantes. La pulpe blanche contient des cellules immunitaires organisées autour de vaisseaux.\nRapports : sous la coupole diaphragmatique gauche, à proximité de l'estomac et de la queue du pancréas."
@@ -12497,7 +12510,9 @@
     "mesh_notes": "Assemblage des lobes droit et gauche de la source.",
     "related": [
       "heart",
-      "sternum"
+      "sternum",
+      "thymus_lobe_droit",
+      "thymus_lobe_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Tissus : les lymphocytes immatures rencontrent des cellules stromales qui orientent leur maturation.\nÉvolution : la proportion de tissu fonctionnel se modifie avec l'âge. Le modèle correspond à la morphologie de référence, non à chaque âge."
@@ -20335,7 +20350,8 @@
     "related": [
       "mandible",
       "sphenoid",
-      "muscle_lateral_pterygoid_droit"
+      "muscle_lateral_pterygoid_droit",
+      "tonsil_palatine_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle profond de la mastication, en dedans de la mandibule."
@@ -20360,7 +20376,8 @@
     "related": [
       "mandible",
       "sphenoid",
-      "muscle_lateral_pterygoid_gauche"
+      "muscle_lateral_pterygoid_gauche",
+      "tonsil_palatine_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle profond de la mastication, en dedans de la mandibule."
@@ -31046,5 +31063,219 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "C'est le seul des six qui ne part pas du fond de l'orbite.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
+  },
+  {
+    "id": "thymus_lobe_droit",
+    "name": "Lobe droit du thymus",
+    "system": "lymphatic",
+    "region": "Thorax",
+    "location": "Derrière le sternum, devant le cœur et les gros vaisseaux · côté droit",
+    "function": "Participe à la maturation des lymphocytes T.",
+    "structure": "Lobe formé de nombreux petits lobules, avec un cortex et une médulla.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "thymus",
+    "color": "#b0704a",
+    "aliases": "thymique lymphocyte t immunité",
+    "mesh_notes": "Lobe du thymus de BodyParts3D, déjà séparé dans la source. Le thymus change beaucoup avec l'âge.",
+    "related": [
+      "thymus_lobe_gauche",
+      "thymus",
+      "heart",
+      "sternum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les deux lobes sont accolés, mais distincts. Ils ont rarement la même taille.\nLe thymus est très actif pendant l'enfance. Il est ensuite peu à peu remplacé par de la graisse."
+  },
+  {
+    "id": "thymus_lobe_gauche",
+    "name": "Lobe gauche du thymus",
+    "system": "lymphatic",
+    "region": "Thorax",
+    "location": "Derrière le sternum, devant le cœur et les gros vaisseaux · côté gauche",
+    "function": "Participe à la maturation des lymphocytes T.",
+    "structure": "Lobe formé de nombreux petits lobules, avec un cortex et une médulla.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "thymus",
+    "color": "#8a6699",
+    "aliases": "thymique lymphocyte t immunité",
+    "mesh_notes": "Lobe du thymus de BodyParts3D, déjà séparé dans la source. Le thymus change beaucoup avec l'âge.",
+    "related": [
+      "thymus_lobe_droit",
+      "thymus",
+      "heart",
+      "sternum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les deux lobes sont accolés, mais distincts. Ils ont rarement la même taille.\nLe thymus est très actif pendant l'enfance. Il est ensuite peu à peu remplacé par de la graisse."
+  },
+  {
+    "id": "tonsil_palatine_droit",
+    "name": "Amygdale palatine droite",
+    "system": "lymphatic",
+    "region": "Tête et cou",
+    "location": "Sur le côté de la gorge, derrière la langue et sous le palais · côté droit",
+    "function": "Repère les microbes qui entrent par la bouche et le nez.",
+    "structure": "Masse de tissu lymphoïde, creusée de petites cavités appelées cryptes.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "tonsil",
+    "color": "#a5554f",
+    "aliases": "tonsille angine gorge pharynx immunité",
+    "mesh_notes": "Pièce de l'atlas HuBMAP, réduite et placée entre l'os hyoïde et le palais de l'application. La paroi de la gorge n'est pas représentée.",
+    "related": [
+      "tonsil_palatine_gauche",
+      "hyoid",
+      "palatine_droit",
+      "muscle_medial_pterygoid_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "C'est elle qu'on voit au fond de la gorge, bouche ouverte. Elle gonfle pendant une angine.\nIl existe d'autres amygdales, au fond du nez et à la base de la langue ; elles ne sont pas représentées."
+  },
+  {
+    "id": "tonsil_palatine_gauche",
+    "name": "Amygdale palatine gauche",
+    "system": "lymphatic",
+    "region": "Tête et cou",
+    "location": "Sur le côté de la gorge, derrière la langue et sous le palais · côté gauche",
+    "function": "Repère les microbes qui entrent par la bouche et le nez.",
+    "structure": "Masse de tissu lymphoïde, creusée de petites cavités appelées cryptes.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "tonsil",
+    "color": "#a5554f",
+    "aliases": "tonsille angine gorge pharynx immunité",
+    "mesh_notes": "Pièce de l'atlas HuBMAP, réduite et placée entre l'os hyoïde et le palais de l'application. La paroi de la gorge n'est pas représentée.",
+    "related": [
+      "tonsil_palatine_droit",
+      "hyoid",
+      "palatine_gauche",
+      "muscle_medial_pterygoid_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "C'est elle qu'on voit au fond de la gorge, bouche ouverte. Elle gonfle pendant une angine.\nIl existe d'autres amygdales, au fond du nez et à la base de la langue ; elles ne sont pas représentées."
+  },
+  {
+    "id": "lymph_node_capsule",
+    "name": "Ganglion lymphatique · capsule",
+    "system": "lymphatic",
+    "region": "Abdomen",
+    "location": "Enveloppe du ganglion",
+    "function": "Entoure et protège le ganglion.",
+    "structure": "Enveloppe fibreuse, en forme de haricot.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "lymph_node",
+    "color": "#b58f6a",
+    "aliases": "nœud lymphatique ganglion lymphatique lymphe immunité",
+    "mesh_notes": "Pièce de l'atlas HuBMAP en grandeur réelle. Sa place dans l'abdomen est un choix de l'application.",
+    "opacity": 0.3,
+    "related": [
+      "spleen",
+      "lymph_node_medulla",
+      "lymph_node_afferent",
+      "lymph_node_efferent"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Des cloisons partent de la capsule vers l'intérieur.\nLe corps contient plusieurs centaines de ganglions, surtout au cou, sous les bras, à l'aine et dans l'abdomen. Un seul est représenté."
+  },
+  {
+    "id": "lymph_node_medulla",
+    "name": "Ganglion lymphatique · médulla",
+    "system": "lymphatic",
+    "region": "Abdomen",
+    "location": "Au centre du ganglion",
+    "function": "Filtre la lymphe avant sa sortie.",
+    "structure": "Cordons de cellules immunitaires, séparés par de petits canaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "lymph_node",
+    "color": "#8564a0",
+    "aliases": "moelle du ganglion plasmocyte ganglion lymphatique lymphe immunité",
+    "mesh_notes": "Pièce de l'atlas HuBMAP en grandeur réelle. Sa place dans l'abdomen est un choix de l'application.",
+    "related": [
+      "lymph_node_capsule",
+      "lymph_node_afferent",
+      "lymph_node_efferent"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle contient des macrophages et des plasmocytes, qui produisent des anticorps.\nLe cortex, où se trouvent surtout les lymphocytes, occupe l'espace entre la médulla et la capsule. Il n'est pas représenté."
+  },
+  {
+    "id": "lymph_node_afferent",
+    "name": "Vaisseaux lymphatiques afférents",
+    "system": "lymphatic",
+    "region": "Abdomen",
+    "location": "Sur la face bombée du ganglion",
+    "function": "Amènent la lymphe au ganglion.",
+    "structure": "Petits vaisseaux munis de valvules.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "lymph_node",
+    "color": "#4c918f",
+    "aliases": "vaisseau afférent lymphe ganglion lymphatique lymphe immunité",
+    "mesh_notes": "Pièce de l'atlas HuBMAP en grandeur réelle. Sa place dans l'abdomen est un choix de l'application.",
+    "related": [
+      "lymph_node_capsule",
+      "lymph_node_medulla",
+      "lymph_node_efferent"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il y en a plusieurs pour un ganglion. La lymphe y arrive des tissus voisins, avec d'éventuels microbes."
+  },
+  {
+    "id": "lymph_node_efferent",
+    "name": "Vaisseau lymphatique efférent",
+    "system": "lymphatic",
+    "region": "Abdomen",
+    "location": "Dans le creux du ganglion, le hile",
+    "function": "Emporte la lymphe filtrée.",
+    "structure": "Vaisseau plus large et moins nombreux que les vaisseaux afférents.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "lymph_node",
+    "color": "#a99a3e",
+    "aliases": "vaisseau efférent hile lymphe ganglion lymphatique lymphe immunité",
+    "mesh_notes": "Pièce de l'atlas HuBMAP en grandeur réelle. Sa place dans l'abdomen est un choix de l'application.",
+    "related": [
+      "lymph_node_capsule",
+      "lymph_node_medulla",
+      "lymph_node_afferent"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "La lymphe repart vers d'autres ganglions, puis rejoint le sang près des clavicules."
   }
 ]

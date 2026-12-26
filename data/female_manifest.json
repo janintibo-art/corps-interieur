@@ -17649,6 +17649,164 @@
     0.07820048183202744
    ],
    "asset": "models/female/eye_muscle_oblique_inferior_gauche.glb"
+  },
+  "thymus_lobe_droit": {
+   "origin": "derived",
+   "note": "Lobe du thymus de BodyParts3D, déjà séparé dans la source.",
+   "triangles": 5000,
+   "bounds_min": [
+    -0.025636982172727585,
+    1.2254184484481812,
+    0.03353056311607361
+   ],
+   "bounds_max": [
+    0.01764645241200924,
+    1.3178536891937256,
+    0.07743259519338608
+   ],
+   "asset": "models/female/thymus_lobe_droit.glb",
+   "fma": [
+    "FMA71194"
+   ],
+   "sha256_stl": {
+    "FMA71194": "ceb34fae4ffcf10f560e9285165c4a613c9e264a7d54d824ed567cffc537cd28"
+   }
+  },
+  "thymus_lobe_gauche": {
+   "origin": "derived",
+   "note": "Lobe du thymus de BodyParts3D, déjà séparé dans la source.",
+   "triangles": 5000,
+   "bounds_min": [
+    -0.0036664544604718685,
+    1.2368453741073608,
+    0.026590663939714432
+   ],
+   "bounds_max": [
+    0.06614348292350769,
+    1.3364536762237549,
+    0.07946700602769852
+   ],
+   "asset": "models/female/thymus_lobe_gauche.glb",
+   "fma": [
+    "FMA71195"
+   ],
+   "sha256_stl": {
+    "FMA71195": "0f80921398f38201517c617a086d967d611ebb6506701ac2412b5b7c7d2d0439"
+   }
+  },
+  "tonsil_palatine_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas réduite et placée entre l'os hyoïde et le palais de l'application.",
+   "source_nodes": [
+    "VH_F_palatine_tonsil_R"
+   ],
+   "triangles": 4000,
+   "bounds_min": [
+    -0.02066710591316223,
+    1.4410133361816406,
+    0.03025691583752632
+   ],
+   "bounds_max": [
+    -0.007353718392550945,
+    1.4601081609725952,
+    0.041333023458719254
+   ],
+   "asset": "models/female/tonsil_palatine_droit.glb"
+  },
+  "tonsil_palatine_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas réduite et placée entre l'os hyoïde et le palais de l'application.",
+   "source_nodes": [
+    "VH_F_palatine_tonsil_L"
+   ],
+   "triangles": 4000,
+   "bounds_min": [
+    0.00827887374907732,
+    1.4408766031265259,
+    0.02672923356294632
+   ],
+   "bounds_max": [
+    0.02068861946463585,
+    1.4594218730926514,
+    0.03888040408492088
+   ],
+   "asset": "models/female/tonsil_palatine_gauche.glb"
+  },
+  "lymph_node_capsule": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_F_Yao_capsule_of_lymph_node"
+   ],
+   "triangles": 5999,
+   "bounds_min": [
+    0.02018420211970806,
+    0.9443888664245605,
+    0.03727998957037926
+   ],
+   "bounds_max": [
+    0.0398215688765049,
+    0.9537565112113953,
+    0.048884131014347076
+   ],
+   "asset": "models/female/lymph_node_capsule.glb"
+  },
+  "lymph_node_medulla": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_F_Yao_medulla_of_lymph_node"
+   ],
+   "triangles": 19999,
+   "bounds_min": [
+    0.020763495936989784,
+    0.9454453587532043,
+    0.037750814110040665
+   ],
+   "bounds_max": [
+    0.03932621702551842,
+    0.9531184434890747,
+    0.04855774715542793
+   ],
+   "asset": "models/female/lymph_node_medulla.glb"
+  },
+  "lymph_node_afferent": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_F_Yao_afferent_lymphatic_vessel"
+   ],
+   "triangles": 2457,
+   "bounds_min": [
+    0.022975564002990723,
+    0.9429658055305481,
+    0.037983816117048264
+   ],
+   "bounds_max": [
+    0.032152578234672546,
+    0.9469910860061646,
+    0.04524778947234154
+   ],
+   "asset": "models/female/lymph_node_afferent.glb"
+  },
+  "lymph_node_efferent": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_F_Yao_efferent_lymph_node"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    0.025867300108075142,
+    0.9491816759109497,
+    0.040671419352293015
+   ],
+   "bounds_max": [
+    0.03482769802212715,
+    0.9542974233627319,
+    0.049619629979133606
+   ],
+   "asset": "models/female/lymph_node_efferent.glb"
   }
  },
  "adapted": {

@@ -2547,6 +2547,120 @@
     0.08038230985403061
    ],
    "asset": "models/male/eye_muscle_oblique_inferior_gauche.glb"
+  },
+  "tonsil_palatine_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas réduite et placée entre l'os hyoïde et le palais de l'application.",
+   "source_nodes": [
+    "VH_M_palatine_tonsil_R"
+   ],
+   "triangles": 4000,
+   "bounds_min": [
+    -0.02097291126847267,
+    1.569225788116455,
+    0.031523171812295914
+   ],
+   "bounds_max": [
+    -0.006050416734069586,
+    1.5906285047531128,
+    0.04393797367811203
+   ],
+   "asset": "models/male/tonsil_palatine_droit.glb"
+  },
+  "tonsil_palatine_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas réduite et placée entre l'os hyoïde et le palais de l'application.",
+   "source_nodes": [
+    "VH_M_palatine_tonsil_L"
+   ],
+   "triangles": 4000,
+   "bounds_min": [
+    0.007018477655947208,
+    1.5690851211547852,
+    0.02787145972251892
+   ],
+   "bounds_max": [
+    0.020945018157362938,
+    1.5898971557617188,
+    0.04150785133242607
+   ],
+   "asset": "models/male/tonsil_palatine_gauche.glb"
+  },
+  "lymph_node_capsule": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_M_Yao_capsule_of_lymph_node"
+   ],
+   "triangles": 6000,
+   "bounds_min": [
+    0.020838972181081772,
+    1.0144273042678833,
+    0.04070441797375679
+   ],
+   "bounds_max": [
+    0.03916633501648903,
+    1.0226187705993652,
+    0.0535835437476635
+   ],
+   "asset": "models/male/lymph_node_capsule.glb"
+  },
+  "lymph_node_medulla": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_M_Yao_medulla_of_lymph_node"
+   ],
+   "triangles": 19999,
+   "bounds_min": [
+    0.021526889875531197,
+    1.0153534412384033,
+    0.04097609966993332
+   ],
+   "bounds_max": [
+    0.03881262242794037,
+    1.022323727607727,
+    0.05306411534547806
+   ],
+   "asset": "models/male/lymph_node_medulla.glb"
+  },
+  "lymph_node_afferent": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_M_Yao_afferent_lymphatic_vessel"
+   ],
+   "triangles": 2458,
+   "bounds_min": [
+    0.023813553154468536,
+    1.0130614042282104,
+    0.04061092808842659
+   ],
+   "bounds_max": [
+    0.030131064355373383,
+    1.0169131755828857,
+    0.050128914415836334
+   ],
+   "asset": "models/male/lymph_node_afferent.glb"
+  },
+  "lymph_node_efferent": {
+   "origin": "native",
+   "note": "Pièce de l'atlas en grandeur réelle. Sa place dans l'abdomen est un choix de l'application : il existe des centaines de ganglions.",
+   "source_nodes": [
+    "VH_M_Yao_efferent_lymph_node"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    0.027339762076735497,
+    1.0190657377243042,
+    0.04324572533369064
+   ],
+   "bounds_max": [
+    0.03384953364729881,
+    1.0237592458724976,
+    0.05329776555299759
+   ],
+   "asset": "models/male/lymph_node_efferent.glb"
   }
  }
 }

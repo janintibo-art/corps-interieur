@@ -1,0 +1,50 @@
+{
+ "dataset": "BodyParts3D 3.0",
+ "license": "CC BY-SA 2.1 Japan",
+ "parts": {
+  "thymus_lobe_droit": {
+   "origin": "derived",
+   "note": "Lobe du thymus de BodyParts3D, déjà séparé dans la source.",
+   "triangles": 5000,
+   "bounds_min": [
+    -0.02890164405107498,
+    1.321954369544983,
+    0.041090354323387146
+   ],
+   "bounds_max": [
+    0.020155830308794975,
+    1.4290560483932495,
+    0.09165304899215698
+   ],
+   "asset": "models/male/thymus_lobe_droit.glb",
+   "fma": [
+    "FMA71194"
+   ],
+   "sha256_stl": {
+    "FMA71194": "ceb34fae4ffcf10f560e9285165c4a613c9e264a7d54d824ed567cffc537cd28"
+   }
+  },
+  "thymus_lobe_gauche": {
+   "origin": "derived",
+   "note": "Lobe du thymus de BodyParts3D, déjà séparé dans la source.",
+   "triangles": 5000,
+   "bounds_min": [
+    -0.003999271430075169,
+    1.3349545001983643,
+    0.03286561369895935
+   ],
+   "bounds_max": [
+    0.0748140960931778,
+    1.4502637386322021,
+    0.09373306483030319
+   ],
+   "asset": "models/male/thymus_lobe_gauche.glb",
+   "fma": [
+    "FMA71195"
+   ],
+   "sha256_stl": {
+    "FMA71195": "0f80921398f38201517c617a086d967d611ebb6506701ac2412b5b7c7d2d0439"
+   }
+  }
+ }
+}

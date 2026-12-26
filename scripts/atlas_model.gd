@@ -10,7 +10,10 @@ const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella_droit"], "gauche":["femur_gauche","tibia_gauche","fibula_gauche","patella_gauche"]}
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "viscera_eyemuscles_detail":"Yeux · muscles", "viscera_kidney_droit_detail":"Rein droit · intérieur", "viscera_kidney_gauche_detail":"Rein gauche · intérieur", "viscera_larynx_detail":"Larynx · cartilages et muscles", "viscera_lobes_detail":"Poumons · lobes", "viscera_bronchi_detail":"Bronches · par lobe", "viscera_lung_droit_detail":"Poumon droit · segments", "viscera_lung_gauche_detail":"Poumon gauche · segments", "viscera_liver_detail":"Foie · segments", "viscera_bile_detail":"Foie · voies biliaires et veines", "viscera_pancreas_detail":"Pancréas et duodénum · parties", "viscera_intestine_detail":"Intestins · parties", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+# Small parts that are always shown with their surroundings, and the layers these regions need.
+const STUDY_REGIONS = {"eye_muscles":"viscera_eyemuscles_detail","tonsil":"viscera_tonsil_detail","lymph_node":"viscera_node_detail"}
+const REGION_LAYERS = {"viscera_eyemuscles_detail":["muscles","nervous"],"viscera_tonsil_detail":["lymphatic","skeleton","respiratory"]}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "viscera_eyemuscles_detail":"Yeux · muscles", "viscera_kidney_droit_detail":"Rein droit · intérieur", "viscera_kidney_gauche_detail":"Rein gauche · intérieur", "viscera_larynx_detail":"Larynx · cartilages et muscles", "viscera_lobes_detail":"Poumons · lobes", "viscera_bronchi_detail":"Bronches · par lobe", "viscera_lung_droit_detail":"Poumon droit · segments", "viscera_lung_gauche_detail":"Poumon gauche · segments", "viscera_liver_detail":"Foie · segments", "viscera_bile_detail":"Foie · voies biliaires et veines", "viscera_pancreas_detail":"Pancréas et duodénum · parties", "viscera_intestine_detail":"Intestins · parties", "viscera_thymus_detail":"Thymus · lobes", "viscera_tonsil_detail":"Amygdales · gorge", "viscera_node_detail":"Ganglion lymphatique · intérieur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -93,7 +96,7 @@ func _ready():
 	var heart_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/heart_v24_manifest.json"))
 	if heart_data is Dictionary:
 		male_derived=heart_data.get("parts",{})
-	for file in ["lungs_v28","liver_v29","digestive_v30"]:
+	for file in ["lungs_v28","liver_v29","digestive_v30","lymphatic_v32"]:
 		var cut_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/"+file+"_manifest.json"))
 		if cut_data is Dictionary:
 			male_derived=male_derived.merged(cut_data.get("parts",{}))
@@ -304,6 +307,9 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="viscera_brain_surface_detail": return p.get("study_group","")=="cortex" or p.get("surface",false)
 	if key=="viscera_cord_detail": return p.get("study_group","")=="cord"
 	if key=="viscera_prostate_detail": return p.get("study_group","")=="prostate" or id in ["urethra_male","seminal_vesicle_droit","seminal_vesicle_gauche"]
+	if key=="viscera_thymus_detail": return id.begins_with("thymus_lobe_") or id in ["heart","trachea"]
+	if key=="viscera_tonsil_detail": return id.begins_with("tonsil_") or id in ["hyoid","palatine_droit","palatine_gauche","larynx_epiglottis","laryngeal_cartilage"]
+	if key=="viscera_node_detail": return id.begins_with("lymph_node_")
 	if key=="viscera_eyemuscles_detail": return p.get("study_group","")=="eye_muscles" or id.begins_with("eye_sclera_") or id.begins_with("eye_cornea_") or id.begins_with("eye_iris_") or id.begins_with("eye_lens_") or id.begins_with("optic_nerve_") or id=="optic_chiasm"
 	if key.begins_with("viscera_eye_"): return p.get("study_group","")=="eye" and id.ends_with("_droit" if key.contains("_droit_") else "_gauche")
 	if key.begins_with("viscera_kidney_"): return p.get("study_group","")=="kidney" and id.ends_with("_droit" if key.contains("_droit_") else "_gauche")
@@ -371,6 +377,7 @@ func set_region(key: String):
 	for k in LAYERS: enabled[k]=(k=="muscles") if muscles else ORGAN_LAYERS.has(k) if organs else k=="skeleton"
 	if key=="muscles_pelvicfloor": enabled.skeleton=true
 	if key=="viscera_eyemuscles_detail": enabled.muscles=true
+	if key=="viscera_tonsil_detail": enabled.skeleton=true
 	if key=="viscera_larynx_detail":
 		enabled.skeleton=true
 		enabled.muscles=true
@@ -396,6 +403,7 @@ func refresh():
 		if id=="brain" and isolated!=id and shows_brain_detail(selected): show_it=false
 		if id=="spinal" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="cord": show_it=false
 		if id=="prostate" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="prostate": show_it=false
+		if id=="thymus" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="thymus": show_it=false
 		if id=="eyeballs" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="eye": show_it=false
 		if isolated!=id and replaced_by_kidney_detail(id): show_it=false
 		if isolated!=id and (replaced_by_lung_detail(id) or replaced_by_liver_detail(id) or replaced_by_digestive_detail(id)): show_it=false
@@ -601,14 +609,14 @@ func choose(id: String, reveal: bool = true):
 		return
 	selected = id
 	if reveal:
-		# An eye muscle makes no sense without the eye, and the face muscles would cover it.
-		if index[id].get("study_group","")=="eye_muscles": region_filter="viscera_eyemuscles_detail"
+		# An eye muscle makes no sense without the eye, a tonsil without the throat.
+		region_filter=STUDY_REGIONS.get(index[id].get("study_group",""),region_filter)
 		if not matches_region(id,region_filter): region_filter=""
 		var layer: String = index[id].system
 		isolated = ""
 		hidden.erase(id)
 		for k in LAYERS:
-			enabled[k] = k == layer or (region_filter=="viscera_eyemuscles_detail" and k in ["muscles","nervous"])
+			enabled[k] = k == layer or k in REGION_LAYERS.get(region_filter,[])
 	refresh()
 
 func isolate():
