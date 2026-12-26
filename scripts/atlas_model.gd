@@ -1,5 +1,6 @@
 extends Node3D
 const CUT_SHADER = preload("res://shaders/anatomical_cut.gdshader")
+const CUT_CLEAR_SHADER = preload("res://shaders/anatomical_cut_clear.gdshader")
 const SuperHD = preload("res://scripts/super_hd.gd")
 const SLICE_LABELS = ["Sans coupe","Sagittale","Frontale","Transversale"]
 const SLICE_AXES = [Vector3.ZERO,Vector3.RIGHT,Vector3.BACK,Vector3.UP]
@@ -9,7 +10,7 @@ const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella_droit"], "gauche":["femur_gauche","tibia_gauche","fibula_gauche","patella_gauche"]}
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -165,6 +166,11 @@ func material_key(p: Dictionary) -> String:
 			var tint = StandardMaterial3D.new()
 			tint.albedo_color=Color(p.color)
 			tint.roughness=.65
+			if p.has("opacity"):
+				# Clear tissues, seen through until they are selected.
+				tint.albedo_color.a=p.opacity
+				tint.roughness=.12
+				tint.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA
 			materials[p.color]=tint
 			schematic_materials[p.color]=tint
 		return p.color
@@ -288,6 +294,7 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="viscera_brain_surface_detail": return p.get("study_group","")=="cortex" or p.get("surface",false)
 	if key=="viscera_cord_detail": return p.get("study_group","")=="cord"
 	if key=="viscera_prostate_detail": return p.get("study_group","")=="prostate" or id in ["urethra_male","seminal_vesicle_droit","seminal_vesicle_gauche"]
+	if key.begins_with("viscera_eye_"): return p.get("study_group","")=="eye" and id.ends_with("_droit" if key.contains("_droit_") else "_gauche")
 	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
 	# The pelvic floor is unreadable without the bones it hangs from.
 	if key=="muscles_pelvicfloor" and id in PELVIC_BONES: return true
@@ -364,13 +371,14 @@ func refresh():
 		if id=="brain" and isolated!=id and shows_brain_detail(selected): show_it=false
 		if id=="spinal" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="cord": show_it=false
 		if id=="prostate" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="prostate": show_it=false
+		if id=="eyeballs" and isolated!=id and index.has(selected) and index[selected].get("study_group","")=="eye": show_it=false
 		if p.get("detail_only",false) and not region_filter.ends_with("_detail") and selected!=id and isolated!=id:
 			show_it=false
 		g.visible = show_it
 		var part_mat = materials[material_key(p)] if is_source(id) else schematic_materials[material_key(p)]
 		var final_material: StandardMaterial3D = selected_mat if selected == id else part_mat
 		var render_mat: Material = cut_material(final_material) if slice_mode!=0 else final_material
-		if super_hd.active: render_mat=super_hd.material_for(final_material,p,slice_mode!=0)
+		if super_hd.active and final_material.transparency==BaseMaterial3D.TRANSPARENCY_DISABLED: render_mat=super_hd.material_for(final_material,p,slice_mode!=0)
 		if standard_nodes.has(id):
 			switch_hd_for_part(id,show_it,render_mat)
 			if super_hd.active: super_hd.sync_part(id,show_it,render_mat)
@@ -433,7 +441,7 @@ func cut_material(base: StandardMaterial3D) -> ShaderMaterial:
 	var key: int=base.get_instance_id()
 	if slice_materials.has(key): return slice_materials[key]
 	var material := ShaderMaterial.new()
-	material.shader=CUT_SHADER
+	material.shader=CUT_SHADER if base.transparency==BaseMaterial3D.TRANSPARENCY_DISABLED else CUT_CLEAR_SHADER
 	material.set_shader_parameter("base_color",base.albedo_color)
 	material.set_shader_parameter("surface_roughness",base.roughness)
 	var glow: Color=base.emission*base.emission_energy_multiplier if base.emission_enabled else Color.BLACK

@@ -1,14 +1,20 @@
-# Corps Intérieur — V24
+# Corps Intérieur — V25
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V24 est une étape vers un atlas pédagogique complet. Le catalogue contient 833 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 767 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V25 est une étape vers un atlas pédagogique complet. Le catalogue contient 855 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 789 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Le modèle masculin intègre **747 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 221 798 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 547 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Les quatre cavités du cœur et le septum sont découpés dans la paroi du cœur de la source (FMA7274) ; la valve aortique vient des atlas HuBMAP. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 810 maillages, dont 68 issus d'un atlas féminin réel et 742 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Le modèle masculin intègre **747 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 221 798 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 547 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Les quatre cavités du cœur et le septum sont découpés dans la paroi du cœur de la source (FMA7274) ; la valve aortique et l'intérieur des yeux viennent des atlas HuBMAP. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 832 maillages, dont 90 issus d'un atlas féminin réel et 742 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
 ## Super HD sur PC
 La version Windows (écran) ajoute un niveau de qualité « Super HD » : 742 maillages masculins et 737 féminins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
+## Nouveautés V25 — Intérieur de l'œil
+- Onze pièces par œil, chez l'homme et chez la femme : sclère, cornée, iris, cristallin, corps ciliaire, ligament suspenseur du cristallin, choroïde, rétine, macula, papille optique et corps vitré.
+- Nouvelles régions Œil droit · intérieur et Œil gauche · intérieur, à explorer avec la coupe sagittale. La cornée et le corps vitré y sont transparents.
+- Ces 44 maillages viennent des atlas HuBMAP masculin et féminin (CC BY 4.0), placés dans les globes de l'application par `scripts/build_eyes.py`. Ces globes sont plus grands que nature, les pièces ont donc été agrandies.
+- Les muscles qui font bouger l'œil n'existent dans aucune des deux sources. Pas de version Super HD pour ces pièces.
 
 ## Nouveautés V24 — Intérieur du cœur
 - Les deux atriums, les deux ventricules et la valve aortique ne sont plus schématiques, chez l'homme et chez la femme. Le septum interventriculaire est ajouté.
@@ -169,7 +175,7 @@ Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionne
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 747 maillages GLB standard sous licence CC BY-SA 2.1 JP. 55 autres viennent de HuBMAP sous CC BY 4.0. Les 5 pièces du cœur découpées par `scripts/build_heart.py` restent sous CC BY-SA 2.1 JP.
+- models/male/ : 747 maillages GLB standard sous licence CC BY-SA 2.1 JP. 77 autres viennent de HuBMAP sous CC BY 4.0. Les 5 pièces du cœur découpées par `scripts/build_heart.py` restent sous CC BY-SA 2.1 JP.
 - models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
 - data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.

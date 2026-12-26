@@ -1081,6 +1081,426 @@
     0.04818887636065483
    ],
    "asset": "models/male/valve_aortic.glb"
+  },
+  "eye_sclera_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_sclera_R",
+    "VH_M_corneo_scleral_junction_R"
+   ],
+   "triangles": 9000,
+   "bounds_min": [
+    -0.047413647174835205,
+    1.6251134872436523,
+    0.06175946816802025
+   ],
+   "bounds_max": [
+    -0.014116615988314152,
+    1.658347487449646,
+    0.09247487783432007
+   ],
+   "asset": "models/male/eye_sclera_droit.glb"
+  },
+  "eye_cornea_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_cornea_R"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    -0.039934128522872925,
+    1.6338582038879395,
+    0.09070922434329987
+   ],
+   "bounds_max": [
+    -0.023404719308018684,
+    1.6505787372589111,
+    0.09583139419555664
+   ],
+   "asset": "models/male/eye_cornea_droit.glb"
+  },
+  "eye_choroid_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_optic_choroid_R"
+   ],
+   "triangles": 12045,
+   "bounds_min": [
+    -0.04597058147192001,
+    1.6265097856521606,
+    0.06324037909507751
+   ],
+   "bounds_max": [
+    -0.015542182140052319,
+    1.656883955001831,
+    0.08928434550762177
+   ],
+   "asset": "models/male/eye_choroid_droit.glb"
+  },
+  "eye_retina_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_retina_R"
+   ],
+   "triangles": 10778,
+   "bounds_min": [
+    -0.04556572437286377,
+    1.6267426013946533,
+    0.06351418048143387
+   ],
+   "bounds_max": [
+    -0.015784673392772675,
+    1.6566683053970337,
+    0.08856935799121857
+   ],
+   "asset": "models/male/eye_retina_droit.glb"
+  },
+  "eye_macula_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_macula_lutea_R"
+   ],
+   "triangles": 800,
+   "bounds_min": [
+    -0.03347814828157425,
+    1.6386868953704834,
+    0.06393099576234818
+   ],
+   "bounds_max": [
+    -0.028188640251755714,
+    1.643853783607483,
+    0.06485398858785629
+   ],
+   "asset": "models/male/eye_macula_droit.glb"
+  },
+  "eye_optic_disc_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_optic_disc_R"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    -0.027495164424180984,
+    1.6399292945861816,
+    0.0639023557305336
+   ],
+   "bounds_max": [
+    -0.02421596646308899,
+    1.6435693502426147,
+    0.06560394912958145
+   ],
+   "asset": "models/male/eye_optic_disc_droit.glb"
+  },
+  "eye_vitreous_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_vitreous_humor_R"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    -0.04562092944979668,
+    1.6274449825286865,
+    0.0640244334936142
+   ],
+   "bounds_max": [
+    -0.01686836965382099,
+    1.6562162637710571,
+    0.08884038031101227
+   ],
+   "asset": "models/male/eye_vitreous_droit.glb"
+  },
+  "eye_lens_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_lens_R"
+   ],
+   "triangles": 1684,
+   "bounds_min": [
+    -0.03666654974222183,
+    1.636504888534546,
+    0.08658166229724884
+   ],
+   "bounds_max": [
+    -0.02616056799888611,
+    1.6472718715667725,
+    0.09174010157585144
+   ],
+   "asset": "models/male/eye_lens_droit.glb"
+  },
+  "eye_iris_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_iris_R"
+   ],
+   "triangles": 5810,
+   "bounds_min": [
+    -0.0385577566921711,
+    1.6347163915634155,
+    0.0898260772228241
+   ],
+   "bounds_max": [
+    -0.024269115179777145,
+    1.649035096168518,
+    0.09160002321004868
+   ],
+   "asset": "models/male/eye_iris_droit.glb"
+  },
+  "eye_ciliary_body_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_ciliary_body_R"
+   ],
+   "triangles": 5000,
+   "bounds_min": [
+    -0.04166306555271149,
+    1.6319494247436523,
+    0.08752639591693878
+   ],
+   "bounds_max": [
+    -0.021204650402069092,
+    1.6523637771606445,
+    0.09041503816843033
+   ],
+   "asset": "models/male/eye_ciliary_body_droit.glb"
+  },
+  "eye_zonule_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_suspensory_ligament_of_lens_R"
+   ],
+   "triangles": 10456,
+   "bounds_min": [
+    -0.041543785482645035,
+    1.6321566104888916,
+    0.08763989061117172
+   ],
+   "bounds_max": [
+    -0.021429603919386864,
+    1.652282476425171,
+    0.08996350318193436
+   ],
+   "asset": "models/male/eye_zonule_droit.glb"
+  },
+  "eye_sclera_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_sclera_L",
+    "VH_M_corneo_scleral_junction_L"
+   ],
+   "triangles": 9000,
+   "bounds_min": [
+    0.012712521478533745,
+    1.6251274347305298,
+    0.06175852194428444
+   ],
+   "bounds_max": [
+    0.04600473493337631,
+    1.65834641456604,
+    0.09247631579637527
+   ],
+   "asset": "models/male/eye_sclera_gauche.glb"
+  },
+  "eye_cornea_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_cornea_L"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    0.02198389731347561,
+    1.633849024772644,
+    0.09071658551692963
+   ],
+   "bounds_max": [
+    0.03855457156896591,
+    1.6505792140960693,
+    0.09582839906215668
+   ],
+   "asset": "models/male/eye_cornea_gauche.glb"
+  },
+  "eye_choroid_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_optic_choroid_L"
+   ],
+   "triangles": 12044,
+   "bounds_min": [
+    0.014134462922811508,
+    1.6265102624893188,
+    0.06323931366205215
+   ],
+   "bounds_max": [
+    0.044561728835105896,
+    1.6568833589553833,
+    0.08928229659795761
+   ],
+   "asset": "models/male/eye_choroid_gauche.glb"
+  },
+  "eye_retina_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_retina_L"
+   ],
+   "triangles": 10778,
+   "bounds_min": [
+    0.014376947656273842,
+    1.626743197441101,
+    0.06351310014724731
+   ],
+   "bounds_max": [
+    0.04415687918663025,
+    1.656667709350586,
+    0.088567353785038
+   ],
+   "asset": "models/male/eye_retina_gauche.glb"
+  },
+  "eye_macula_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_macula_lutea_L"
+   ],
+   "triangles": 800,
+   "bounds_min": [
+    0.026498327031731606,
+    1.6384062767028809,
+    0.06396857649087906
+   ],
+   "bounds_max": [
+    0.03178248181939125,
+    1.6435705423355103,
+    0.06489533185958862
+   ],
+   "asset": "models/male/eye_macula_gauche.glb"
+  },
+  "eye_optic_disc_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_optic_disc_L"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    0.02281058207154274,
+    1.6399264335632324,
+    0.06389684230089188
+   ],
+   "bounds_max": [
+    0.02609163522720337,
+    1.6435614824295044,
+    0.06560218334197998
+   ],
+   "asset": "models/male/eye_optic_disc_gauche.glb"
+  },
+  "eye_vitreous_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_vitreous_humor_L"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    0.015513741411268711,
+    1.6274760961532593,
+    0.06404762715101242
+   ],
+   "bounds_max": [
+    0.04417182877659798,
+    1.6562097072601318,
+    0.08887144923210144
+   ],
+   "asset": "models/male/eye_vitreous_gauche.glb"
+  },
+  "eye_lens_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_lens_L"
+   ],
+   "triangles": 1684,
+   "bounds_min": [
+    0.02475244738161564,
+    1.6365050077438354,
+    0.08657971024513245
+   ],
+   "bounds_max": [
+    0.035258036106824875,
+    1.6472716331481934,
+    0.09173797070980072
+   ],
+   "asset": "models/male/eye_lens_gauche.glb"
+  },
+  "eye_iris_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_iris_L"
+   ],
+   "triangles": 5815,
+   "bounds_min": [
+    0.022885475307703018,
+    1.6347519159317017,
+    0.08981095999479294
+   ],
+   "bounds_max": [
+    0.0371379591524601,
+    1.6490243673324585,
+    0.09159780293703079
+   ],
+   "asset": "models/male/eye_iris_gauche.glb"
+  },
+  "eye_ciliary_body_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_ciliary_body_L"
+   ],
+   "triangles": 5000,
+   "bounds_min": [
+    0.01981068216264248,
+    1.6319336891174316,
+    0.08752935379743576
+   ],
+   "bounds_max": [
+    0.040254902094602585,
+    1.6523634195327759,
+    0.09041986614465714
+   ],
+   "asset": "models/male/eye_ciliary_body_gauche.glb"
+  },
+  "eye_zonule_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",
+   "source_nodes": [
+    "VH_M_suspensory_ligament_of_lens_L"
+   ],
+   "triangles": 10456,
+   "bounds_min": [
+    0.02002166397869587,
+    1.6321569681167603,
+    0.08763790875673294
+   ],
+   "bounds_max": [
+    0.04013509303331375,
+    1.6522819995880127,
+    0.08996143192052841
+   ],
+   "asset": "models/male/eye_zonule_gauche.glb"
   }
  }
 }
