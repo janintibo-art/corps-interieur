@@ -29,6 +29,8 @@ def manifest(root):
 
 def build(source,root,shard,shards,only):
  import bpy, numpy as np
+ sys.path.insert(0,str(Path(__file__).resolve().parent))
+ from mesh_cut import cut
  records=json.loads((root/"data/bodyparts3d_manifest.json").read_text(encoding="utf-8"))["parts"]
  out=root/"models/super"; out.mkdir(parents=True,exist_ok=True)
  triangle=np.dtype([("n","<f4",3),("v","<f4",(3,3)),("a","<u2")])
@@ -62,6 +64,7 @@ def build(source,root,shard,shards,only):
    mesh.loops.add(tri.size); mesh.loops.foreach_set("vertex_index",tri.astype(np.int32).ravel())
    mesh.polygons.add(len(tri)); mesh.polygons.foreach_set("loop_start",np.arange(0,tri.size,3,dtype=np.int32))
    mesh.validate(); mesh.update()
+   if "cut" in record: cut(mesh,*record["cut"])
    obj=bpy.data.objects.new(fma,mesh); bpy.context.collection.objects.link(obj)
    ratio=min(1.0,budget/total)
    if ratio<.98:

@@ -131,15 +131,15 @@
    "fma": [
     "FMA16202"
    ],
-   "triangles": 3500,
+   "triangles": 3502,
    "bounds_min": [
     -0.06922231614589691,
-    0.7899857759475708,
+    0.8237577080726624,
     -0.08417503535747528
    ],
    "bounds_max": [
     0.07230591773986816,
-    0.9352645874023438,
+    0.935252845287323,
     0.010197547264397144
    ],
    "asset": "models/female/sacrum.glb"
@@ -13217,6 +13217,384 @@
     0.10240446776151657
    ],
    "asset": "models/female/muscle_diaphragm.glb"
+  },
+  "muscle_pubococcygeus_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA45854"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    -0.04263409227132797,
+    0.7766870856285095,
+    -0.06520722061395645
+   ],
+   "bounds_max": [
+    -0.00011516529048094526,
+    0.8205826878547668,
+    0.028504805639386177
+   ],
+   "asset": "models/female/muscle_pubococcygeus_droit.glb"
+  },
+  "muscle_pubococcygeus_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA45855"
+   ],
+   "triangles": 2995,
+   "bounds_min": [
+    -0.0005827079876326025,
+    0.7766863107681274,
+    -0.06520933657884598
+   ],
+   "bounds_max": [
+    0.04133492708206177,
+    0.8204883337020874,
+    0.028456062078475952
+   ],
+   "asset": "models/female/muscle_pubococcygeus_gauche.glb"
+  },
+  "muscle_puborectalis_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA45856"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    -0.04003510624170303,
+    0.772365927696228,
+    -0.05145407095551491
+   ],
+   "bounds_max": [
+    -2.1661466234945692e-05,
+    0.8011618852615356,
+    0.030091598629951477
+   ],
+   "asset": "models/female/muscle_puborectalis_droit.glb"
+  },
+  "muscle_puborectalis_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA45857"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    -0.0006155036971904337,
+    0.7723141312599182,
+    -0.05142297223210335
+   ],
+   "bounds_max": [
+    0.03853226825594902,
+    0.8011424541473389,
+    0.030031152069568634
+   ],
+   "asset": "models/female/muscle_puborectalis_gauche.glb"
+  },
+  "muscle_iliococcygeus_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA45858"
+   ],
+   "triangles": 2999,
+   "bounds_min": [
+    -0.054924726486206055,
+    0.7834767699241638,
+    -0.05848000571131706
+   ],
+   "bounds_max": [
+    -9.10915550775826e-05,
+    0.8258147239685059,
+    0.01673741079866886
+   ],
+   "asset": "models/female/muscle_iliococcygeus_droit.glb"
+  },
+  "muscle_iliococcygeus_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA45859"
+   ],
+   "triangles": 2998,
+   "bounds_min": [
+    -0.0006119108875282109,
+    0.7834509015083313,
+    -0.058426633477211
+   ],
+   "bounds_max": [
+    0.05354112759232521,
+    0.8257260322570801,
+    0.016349516808986664
+   ],
+   "asset": "models/female/muscle_iliococcygeus_gauche.glb"
+  },
+  "muscle_coccygeus_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA46443"
+   ],
+   "triangles": 2992,
+   "bounds_min": [
+    -0.056760046631097794,
+    0.7957406044006348,
+    -0.067276231944561
+   ],
+   "bounds_max": [
+    -0.003901258809491992,
+    0.8347675800323486,
+    -0.03514344245195389
+   ],
+   "asset": "models/female/muscle_coccygeus_droit.glb"
+  },
+  "muscle_coccygeus_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA46444"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    0.0025453148409724236,
+    0.7957780361175537,
+    -0.06720172613859177
+   ],
+   "bounds_max": [
+    0.05472184345126152,
+    0.834701657295227,
+    -0.03516572713851929
+   ],
+   "asset": "models/female/muscle_coccygeus_gauche.glb"
+  },
+  "muscle_tendinous_arch_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA46442"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    -0.05568529665470123,
+    0.7943699955940247,
+    -0.03370758891105652
+   ],
+   "bounds_max": [
+    -0.027024151757359505,
+    0.8261932134628296,
+    0.028560398146510124
+   ],
+   "asset": "models/female/muscle_tendinous_arch_droit.glb"
+  },
+  "muscle_tendinous_arch_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA46442"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    0.009825014509260654,
+    0.7929865121841431,
+    -0.024189256131649017
+   ],
+   "bounds_max": [
+    0.052813004702329636,
+    0.8239225149154663,
+    0.032842379063367844
+   ],
+   "asset": "models/female/muscle_tendinous_arch_gauche.glb"
+  },
+  "ligament_inguinal_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA21964"
+   ],
+   "triangles": 1968,
+   "bounds_min": [
+    -0.1275033801794052,
+    0.7989789247512817,
+    0.05776679888367653
+   ],
+   "bounds_max": [
+    -0.017549576237797737,
+    0.9062721729278564,
+    0.06658616662025452
+   ],
+   "asset": "models/female/ligament_inguinal_droit.glb"
+  },
+  "ligament_inguinal_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA21965"
+   ],
+   "triangles": 1990,
+   "bounds_min": [
+    0.016186367720365524,
+    0.7990434765815735,
+    0.057702694088220596
+   ],
+   "bounds_max": [
+    0.1259615272283554,
+    0.9062017202377319,
+    0.0665399581193924
+   ],
+   "asset": "models/female/ligament_inguinal_gauche.glb"
+  },
+  "membrane_interosseous_forearm_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA23707"
+   ],
+   "triangles": 1998,
+   "bounds_min": [
+    -0.2562633752822876,
+    0.8318617939949036,
+    -0.019820677116513252
+   ],
+   "bounds_max": [
+    -0.22614161670207977,
+    0.9823229908943176,
+    0.026314955204725266
+   ],
+   "asset": "models/female/membrane_interosseous_forearm_droit.glb"
+  },
+  "membrane_interosseous_forearm_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA23708"
+   ],
+   "triangles": 1998,
+   "bounds_min": [
+    0.22461041808128357,
+    0.8319079875946045,
+    -0.01971285045146942
+   ],
+   "bounds_max": [
+    0.25468727946281433,
+    0.9822356104850769,
+    0.026293765753507614
+   ],
+   "asset": "models/female/membrane_interosseous_forearm_gauche.glb"
+  },
+  "membrane_interosseous_leg_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA35192"
+   ],
+   "triangles": 1997,
+   "bounds_min": [
+    -0.10393272340297699,
+    0.07885222882032394,
+    -0.02861659787595272
+   ],
+   "bounds_max": [
+    -0.08264882117509842,
+    0.36947837471961975,
+    -0.008140092715620995
+   ],
+   "asset": "models/female/membrane_interosseous_leg_droit.glb"
+  },
+  "membrane_interosseous_leg_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA35193"
+   ],
+   "triangles": 1998,
+   "bounds_min": [
+    0.08121271431446075,
+    0.0792088434100151,
+    -0.028551146388053894
+   ],
+   "bounds_max": [
+    0.10247517377138138,
+    0.3689723610877991,
+    -0.008171743713319302
+   ],
+   "asset": "models/female/membrane_interosseous_leg_gauche.glb"
+  },
+  "ligament_long_plantar_droit": {
+   "origin": "adapted",
+   "fma": [
+    "FMA44249"
+   ],
+   "triangles": 1989,
+   "bounds_min": [
+    -0.10930020362138748,
+    -0.00053570163436234,
+    -0.053236398845911026
+   ],
+   "bounds_max": [
+    -0.05985941365361214,
+    0.024734288454055786,
+    0.04285183176398277
+   ],
+   "asset": "models/female/ligament_long_plantar_droit.glb"
+  },
+  "ligament_long_plantar_gauche": {
+   "origin": "adapted",
+   "fma": [
+    "FMA44250"
+   ],
+   "triangles": 1998,
+   "bounds_min": [
+    0.05841541662812233,
+    -0.0005588605999946594,
+    -0.05317499861121178
+   ],
+   "bounds_max": [
+    0.10797436535358429,
+    0.024539465084671974,
+    0.04283532872796059
+   ],
+   "asset": "models/female/ligament_long_plantar_gauche.glb"
+  },
+  "muscle_external_anal_sphincter": {
+   "origin": "adapted",
+   "fma": [
+    "FMA21930"
+   ],
+   "triangles": 3000,
+   "bounds_min": [
+    -0.02004658617079258,
+    0.7633466720581055,
+    -0.05503123253583908
+   ],
+   "bounds_max": [
+    0.018634026870131493,
+    0.7821675539016724,
+    -0.03153138980269432
+   ],
+   "asset": "models/female/muscle_external_anal_sphincter.glb"
+  },
+  "muscle_linea_alba": {
+   "origin": "adapted",
+   "fma": [
+    "FMA11336"
+   ],
+   "triangles": 2000,
+   "bounds_min": [
+    -0.00983485858887434,
+    0.7986706495285034,
+    0.05058997869491577
+   ],
+   "bounds_max": [
+    0.008470612578094006,
+    1.1836297512054443,
+    0.11513486504554749
+   ],
+   "asset": "models/female/muscle_linea_alba.glb"
+  },
+  "coccyx": {
+   "origin": "adapted",
+   "fma": [
+    "FMA16202"
+   ],
+   "triangles": 2618,
+   "bounds_min": [
+    -0.021154576912522316,
+    0.7899854779243469,
+    -0.07860632985830307
+   ],
+   "bounds_max": [
+    0.01925443857908249,
+    0.824282169342041,
+    -0.05475291982293129
+   ],
+   "asset": "models/female/coccyx.glb"
   }
  },
  "adapted": {

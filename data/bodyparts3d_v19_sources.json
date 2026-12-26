@@ -1,0 +1,247 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "muscle_pubococcygeus_droit": [
+      "FMA45854"
+    ],
+    "muscle_pubococcygeus_gauche": [
+      "FMA45855"
+    ],
+    "muscle_puborectalis_droit": [
+      "FMA45856"
+    ],
+    "muscle_puborectalis_gauche": [
+      "FMA45857"
+    ],
+    "muscle_iliococcygeus_droit": [
+      "FMA45858"
+    ],
+    "muscle_iliococcygeus_gauche": [
+      "FMA45859"
+    ],
+    "muscle_coccygeus_droit": [
+      "FMA46443"
+    ],
+    "muscle_coccygeus_gauche": [
+      "FMA46444"
+    ],
+    "muscle_tendinous_arch_droit": [
+      "FMA46442"
+    ],
+    "muscle_tendinous_arch_gauche": [
+      "FMA46442"
+    ],
+    "ligament_inguinal_droit": [
+      "FMA21964"
+    ],
+    "ligament_inguinal_gauche": [
+      "FMA21965"
+    ],
+    "membrane_interosseous_forearm_droit": [
+      "FMA23707"
+    ],
+    "membrane_interosseous_forearm_gauche": [
+      "FMA23708"
+    ],
+    "membrane_interosseous_leg_droit": [
+      "FMA35192"
+    ],
+    "membrane_interosseous_leg_gauche": [
+      "FMA35193"
+    ],
+    "ligament_long_plantar_droit": [
+      "FMA44249"
+    ],
+    "ligament_long_plantar_gauche": [
+      "FMA44250"
+    ],
+    "muscle_external_anal_sphincter": [
+      "FMA21930"
+    ],
+    "muscle_linea_alba": [
+      "FMA11336"
+    ],
+    "coccyx": [
+      "FMA16202"
+    ]
+  },
+  "zones": {
+    "muscle_pubococcygeus_droit": "pelvic_floor",
+    "muscle_pubococcygeus_gauche": "pelvic_floor",
+    "muscle_puborectalis_droit": "pelvic_floor",
+    "muscle_puborectalis_gauche": "pelvic_floor",
+    "muscle_iliococcygeus_droit": "pelvic_floor",
+    "muscle_iliococcygeus_gauche": "pelvic_floor",
+    "muscle_coccygeus_droit": "pelvic_floor",
+    "muscle_coccygeus_gauche": "pelvic_floor",
+    "muscle_tendinous_arch_droit": "ligament",
+    "muscle_tendinous_arch_gauche": "ligament",
+    "ligament_inguinal_droit": "ligament",
+    "ligament_inguinal_gauche": "ligament",
+    "membrane_interosseous_forearm_droit": "ligament",
+    "membrane_interosseous_forearm_gauche": "ligament",
+    "membrane_interosseous_leg_droit": "ligament",
+    "membrane_interosseous_leg_gauche": "ligament",
+    "ligament_long_plantar_droit": "ligament",
+    "ligament_long_plantar_gauche": "ligament",
+    "muscle_external_anal_sphincter": "pelvic_floor",
+    "muscle_linea_alba": "ligament",
+    "coccyx": "coccyx"
+  },
+  "half": {
+    "muscle_tendinous_arch_droit": "droit",
+    "muscle_tendinous_arch_gauche": "gauche"
+  },
+  "files": {
+    "FMA45854": {
+      "name": "right pubococcygeus",
+      "path": "assets/BodyParts3D_data/stl/FMA45854.stl",
+      "size_bytes": 1154084,
+      "git_blob_sha1": "5b5e9af25603eda8283e6d236f1f5a5a6bb416f1",
+      "sha256": "6aa127b4663b9efa8472abc534edd383643c15d37e2dd93204a2fbcc22983464"
+    },
+    "FMA45855": {
+      "name": "left pubococcygeus",
+      "path": "assets/BodyParts3D_data/stl/FMA45855.stl",
+      "size_bytes": 1168184,
+      "git_blob_sha1": "0090309d17fc554dee257e3517f44a6116d0adfc",
+      "sha256": "56c653bef5f824891e3838e173475654804217d04f62ceaa6493660f7f6edc3a"
+    },
+    "FMA45856": {
+      "name": "right puborectalis",
+      "path": "assets/BodyParts3D_data/stl/FMA45856.stl",
+      "size_bytes": 896284,
+      "git_blob_sha1": "e3debf34ee149f54891de83601c2bcb300a528b3",
+      "sha256": "d7f8d1798ebc92b9138630f39ec2b1bbe020bee0fc046b41708f01320178cf6a"
+    },
+    "FMA45857": {
+      "name": "left puborectalis",
+      "path": "assets/BodyParts3D_data/stl/FMA45857.stl",
+      "size_bytes": 891984,
+      "git_blob_sha1": "e0f6cc08de574702d5a8fe3f17e0d91474ed46ca",
+      "sha256": "cef71e6b48bb752038c766ba4ff52fde0b99f9ba3f776329cab08f8931d6d8bc"
+    },
+    "FMA45858": {
+      "name": "right iliococcygeus",
+      "path": "assets/BodyParts3D_data/stl/FMA45858.stl",
+      "size_bytes": 923984,
+      "git_blob_sha1": "43fe6e2fedd8516165f07fddd82e0c26063730de",
+      "sha256": "ba033bc2a24db0a0ab40e0027fdba4a2c0ab9213a3aa9183b9984a81ed307ac0"
+    },
+    "FMA45859": {
+      "name": "left iliococcygeus",
+      "path": "assets/BodyParts3D_data/stl/FMA45859.stl",
+      "size_bytes": 917184,
+      "git_blob_sha1": "282f75b97b6546fcd5820fad62108fabe1810b7c",
+      "sha256": "3cdf17ea22e821e9ea976ebaaba24800df880e88753fb67634f738e91a95fb94"
+    },
+    "FMA46443": {
+      "name": "right coccygeus",
+      "path": "assets/BodyParts3D_data/stl/FMA46443.stl",
+      "size_bytes": 486884,
+      "git_blob_sha1": "d55cd54c7f03b446e449e0f0b5db6a5a1b209cd8",
+      "sha256": "8999cf06f5ad1adbcde1f0d3db38ffd24ac378388a0c5559fba0ab95266c2dd7"
+    },
+    "FMA46444": {
+      "name": "left coccygeus",
+      "path": "assets/BodyParts3D_data/stl/FMA46444.stl",
+      "size_bytes": 485184,
+      "git_blob_sha1": "82ede6a3e577e23d4edfdbda93c4a0a713c0a677",
+      "sha256": "13f20a798a9ee4e403c1b05a2d8cbb3dea4b25fca801fc5ba7f9fdcc245b1512"
+    },
+    "FMA46442": {
+      "name": "tendinous arch of levator ani",
+      "path": "assets/BodyParts3D_data/stl/FMA46442.stl",
+      "size_bytes": 342284,
+      "git_blob_sha1": "f5f8b994b14166509395e088b1595046c492dd86",
+      "sha256": "59505a765a59d0ab78399893a219aab1582373dc91102d91cbe62b23ea8f1095"
+    },
+    "FMA21964": {
+      "name": "right inguinal ligament",
+      "path": "assets/BodyParts3D_data/stl/FMA21964.stl",
+      "size_bytes": 603484,
+      "git_blob_sha1": "7104b59f801ad94a21badf157c87fdd8917cb4f7",
+      "sha256": "0a2a0bf6bf51259995bf4b8c83c01f55215d55f9d85dfd5c094d779b30406f95"
+    },
+    "FMA21965": {
+      "name": "left inguinal ligament",
+      "path": "assets/BodyParts3D_data/stl/FMA21965.stl",
+      "size_bytes": 585284,
+      "git_blob_sha1": "21ec10ac23b03ac771e4ea49c3841ddc77a9f8be",
+      "sha256": "63102856cfe49804cbed0b2e2807d5d8243ba4ac81036b61b5348b924c84283e"
+    },
+    "FMA23707": {
+      "name": "interosseous membrane of right forearm",
+      "path": "assets/BodyParts3D_data/stl/FMA23707.stl",
+      "size_bytes": 720784,
+      "git_blob_sha1": "6353bad38f50e5dbabe4935045b9f4c163a975a3",
+      "sha256": "f9e09af4986e2e5d4bca9fb0c9c9993ef959cf70b972147374900b207225bafa"
+    },
+    "FMA23708": {
+      "name": "interosseous membrane of left forearm",
+      "path": "assets/BodyParts3D_data/stl/FMA23708.stl",
+      "size_bytes": 690484,
+      "git_blob_sha1": "45ddd77687d85906e52dfeeda5fabe95dbf48daf",
+      "sha256": "1676829ef5ccb54aebefb22488cf036717d79563801540fd721551f56dbc1cc0"
+    },
+    "FMA35192": {
+      "name": "interosseous membrane of right leg",
+      "path": "assets/BodyParts3D_data/stl/FMA35192.stl",
+      "size_bytes": 3217884,
+      "git_blob_sha1": "73bb0de244caf056de5f823b55821c8e1a7c393f",
+      "sha256": "d94cd053f476f8fcca3eab3158580e24a0a274b17c70c2b80714f1105d5cb137"
+    },
+    "FMA35193": {
+      "name": "interosseous membrane of left leg",
+      "path": "assets/BodyParts3D_data/stl/FMA35193.stl",
+      "size_bytes": 3177384,
+      "git_blob_sha1": "18b9b60c2e2c829e623f571592023c7f35a6be40",
+      "sha256": "89cfbf5fa91394d916760907afea7893556b28fe2fb32980c356e9c81a2f8356"
+    },
+    "FMA44249": {
+      "name": "right long plantar ligament",
+      "path": "assets/BodyParts3D_data/stl/FMA44249.stl",
+      "size_bytes": 1773284,
+      "git_blob_sha1": "2ff19742a7e078fc7b16546b7283767f670a7ca0",
+      "sha256": "058408add7831cbb1173f2326fba00f1b12efaf890858554fe055762bc762ad3"
+    },
+    "FMA44250": {
+      "name": "left long plantar ligament",
+      "path": "assets/BodyParts3D_data/stl/FMA44250.stl",
+      "size_bytes": 1760584,
+      "git_blob_sha1": "b7722b9a8d78bbb34dc9af26d52e8bfef15aaeb9",
+      "sha256": "1a4d06e89639adf0d42ac990df2f4222dfc74f41b1b37f765c72428e2385fcf7"
+    },
+    "FMA21930": {
+      "name": "external anal sphincter",
+      "path": "assets/BodyParts3D_data/stl/FMA21930.stl",
+      "size_bytes": 183484,
+      "git_blob_sha1": "ebc60f791d9b00154e097b728f86cbc5e2860e18",
+      "sha256": "c84a6f012fb5fe2e032ac15508e19d0bddea655f7900e8d427ad262f41e33179"
+    },
+    "FMA11336": {
+      "name": "linea alba",
+      "path": "assets/BodyParts3D_data/stl/FMA11336.stl",
+      "size_bytes": 475884,
+      "git_blob_sha1": "e9811a92e43ba3d64ce995dc4c31925411deeb94",
+      "sha256": "63b4c049762a7909241c140f2f57999c84f6eb8edd236b30e8d565e1016f392d"
+    },
+    "FMA16202": {
+      "name": "sacrum",
+      "path": "assets/BodyParts3D_data/stl/FMA16202.stl",
+      "size_bytes": 2220884,
+      "git_blob_sha1": "d19b42e8ef3402a6b9683b785f82c7f9caf44556",
+      "sha256": "d52dac1add057e05699c3c767736ab45c9c426ab0eebd438e20cd4f0768ee3d8"
+    }
+  },
+  "cut": {
+    "sacrum": [
+      "above",
+      0.888
+    ],
+    "coccyx": [
+      "below",
+      0.888
+    ]
+  }
+}

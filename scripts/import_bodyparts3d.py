@@ -7,6 +7,8 @@ identified in the pinned BodyParts3D mirror. See models/LICENSE_BODY_PARTS_3D.tx
 import bpy, bmesh, sys, json, struct, hashlib, math
 from pathlib import Path
 from array import array
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from mesh_cut import cut
 args=sys.argv[sys.argv.index("--")+1:]
 source=Path(args[0]); root=Path(args[1]).resolve()
 hd="--hd" in args[2:]
@@ -18,16 +20,18 @@ manifest_file=root/("data/bodyparts3d_hd_manifest.json" if hd else "data/bodypar
 manifest={}
 verified_sources={}
 verified_zones={}
+cuts={} # parts taken from one side of a plane: see mesh_cut.py
 halves={} # parts kept on one side only: source files that join both sides, or stray islands
 for receipt in sorted((root/"data").glob("bodyparts3d_v*_sources.json")):
  data=json.loads(receipt.read_text())
  verified_sources.update(data["files"])
  verified_zones.update(data.get("zones",{}))
  halves.update(data.get("half",{}))
+ cuts.update(data.get("cut",{}))
 if "--only-new" in args[2:] and manifest_file.exists():
  previous=json.loads(manifest_file.read_text())
  for part,record in previous["parts"].items():
-  if mapping.get(part)==record["fma"] and (root/record["asset"]).exists():
+  if mapping.get(part)==record["fma"] and record.get("cut")==cuts.get(part) and (root/record["asset"]).exists():
    manifest[part]=record
 # One uniform body-space transform, no individual repositioning:
 # (source X,Y,Z mm) -> Godot (X, Z, -Y) in normalized scene metres.
@@ -100,6 +104,7 @@ for part,ids in mapping.items():
   if hd and sha!=base_manifest["parts"][part]["sha256_stl"][fma]: raise ValueError(f"HD source mismatch {part}: {fma}")
   if part in halves: verts,faces=keep_half(verts,faces,halves[part])
   mesh=bpy.data.meshes.new(fma);mesh.from_pydata(verts,[],faces);mesh.validate();mesh.update()
+  if part in cuts: cut(mesh,*cuts[part])
   obj=bpy.data.objects.new(fma,mesh);bpy.context.collection.objects.link(obj)
   # preserve fine shapes, target a practical mesh budget for mobile.
   if hd: goal=int(hd_plan[part])
@@ -107,6 +112,8 @@ for part,ids in mapping.items():
   elif part.endswith(("_intercostal_droit","_intercostal_gauche")): goal=8960
   elif part=="muscle_diaphragm": goal=9000
   elif verified_zones.get(part)=="disc": goal=900
+  elif verified_zones.get(part)=="pelvic_floor": goal=3000
+  elif verified_zones.get(part)=="ligament": goal=2000
   elif verified_zones.get(part)=="cartilage": goal=2200 if "8_10" in part else 900
   elif part=="brain": goal=max(700,int(n*.055))
   elif part=="cerebellum": goal=16000
@@ -155,7 +162,7 @@ for part,ids in mapping.items():
  out=destination/(part+".glb")
  bpy.ops.export_scene.gltf(filepath=str(out), export_format="GLB", use_selection=True, export_yup=True, export_materials="NONE", export_normals=True)
  actual_triangles,bmin,bmax,glb_sha=glb_summary(out)
- manifest[part]={"fma":ids,**({"half":halves[part]} if part in halves else {}),"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":str(out.relative_to(root))}
+ manifest[part]={"fma":ids,**({"half":halves[part]} if part in halves else {}),**({"cut":cuts[part]} if part in cuts else {}),"source_triangles":total_input,"pre_export_triangles":triangles,"triangles":actual_triangles,"sha256_stl":hashes,"sha256_glb":glb_sha,"bounds_min":bmin,"bounds_max":bmax,"asset":str(out.relative_to(root))}
  triangles=actual_triangles
  print("ATLAS_ASSET",part,triangles,flush=True)
  for mesh in list(bpy.data.meshes):

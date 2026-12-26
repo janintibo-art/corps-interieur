@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V19
+742 maillages masculins standard (200 os), 747 féminins (10 réels, 737 adaptés), 763 fiches (696 enrichies). Pistes : organes génito-urinaires masculins présents dans la source (urètre, épididymes, vésicules séminales) ; ligaments du genou et ligaments de l'utérus présents dans l'atlas HuBMAP féminin. Manquent toujours : moelle épinière, cavités du cœur, osselets.
+
 ## État en V18
 721 maillages masculins standard (199 os, 23 disques, 16 cartilages costaux, 483 autres structures), 726 maillages féminins (10 réels, 716 adaptés), 743 fiches (676 enrichies). 318 muscles ou groupes. Manquent encore : les ligaments de la colonne, la moelle épinière (absente du miroir), les cavités du cœur, le coccyx et les osselets. Prochaine étape possible avec la source actuelle : plancher pelvien et ligaments inguinaux.
 

@@ -65,10 +65,10 @@
   "sacrum": {
    "asset": "models/super_female/sacrum.chf",
    "faces": "models/super/sacrum.chd",
-   "faces_sha256": "0c8967371070edc7cff520d07529d7dca7936c888d934010c8f1462f6140a2d1",
-   "triangles": 44416,
-   "vertices": 22194,
-   "sha256_chf": "c2797e13ceaebeb58344540adbb2351bc12aeeb75eae737bcc838b6f865978a5"
+   "faces_sha256": "ab7b484ac2e001876fcda2adde629f6338cf069e4a879ced79cf1ecb648326d1",
+   "triangles": 39368,
+   "vertices": 19670,
+   "sha256_chf": "4c7a6bb5c667c23f4074d5e21ffc641ccce23a865f1a4febcbb47c5b21e39c93"
   },
   "sternum": {
    "asset": "models/super_female/sternum.chf",
@@ -5733,6 +5733,174 @@
    "triangles": 70000,
    "vertices": 34998,
    "sha256_chf": "fa4212cf090add17ff4dd5da92d0767ce0bf94f8cc34dbb96efba9707f114021"
+  },
+  "muscle_pubococcygeus_droit": {
+   "asset": "models/super_female/muscle_pubococcygeus_droit.chf",
+   "faces": "models/super/muscle_pubococcygeus_droit.chd",
+   "faces_sha256": "4b2d2d6989c154d7113d415c2bf4d4bb62b7f2121e9339a454be92ebf44b5a96",
+   "triangles": 23080,
+   "vertices": 11534,
+   "sha256_chf": "33e507751a795a939aed1660f466522937b8f2a86251067b02e64579e677b956"
+  },
+  "muscle_pubococcygeus_gauche": {
+   "asset": "models/super_female/muscle_pubococcygeus_gauche.chf",
+   "faces": "models/super/muscle_pubococcygeus_gauche.chd",
+   "faces_sha256": "352e1d45217a96f9146be7a3761f2d3d538c0b4840268718c90e47866eecf1b5",
+   "triangles": 23360,
+   "vertices": 11697,
+   "sha256_chf": "d9b056c0a9b652e393fff52ab2fa5f6b6494cbca4264bba56eb0f0f702eaf77d"
+  },
+  "muscle_puborectalis_droit": {
+   "asset": "models/super_female/muscle_puborectalis_droit.chf",
+   "faces": "models/super/muscle_puborectalis_droit.chd",
+   "faces_sha256": "697dfffb80ba69049b0e86fd0d3977c5b60c6c845566d63a4b1e7cc629214c11",
+   "triangles": 17924,
+   "vertices": 8920,
+   "sha256_chf": "c004ae5c0e32137ce7a3f944379f1b691d944ebc00e2d761367db7dadd9a5a9d"
+  },
+  "muscle_puborectalis_gauche": {
+   "asset": "models/super_female/muscle_puborectalis_gauche.chf",
+   "faces": "models/super/muscle_puborectalis_gauche.chd",
+   "faces_sha256": "fedd1e3307e7a13797f5778ce733b23d9719d334f5b5e51732336a6453102690",
+   "triangles": 17838,
+   "vertices": 8885,
+   "sha256_chf": "2a7f3d23a80b0866416e38b8da2e557a066eea6a82f09f15357be168ef42261e"
+  },
+  "muscle_iliococcygeus_droit": {
+   "asset": "models/super_female/muscle_iliococcygeus_droit.chf",
+   "faces": "models/super/muscle_iliococcygeus_droit.chd",
+   "faces_sha256": "a54ae96cd7ffcec9925ea3c26a849c2ddf5690536070092043fbe4058b891c30",
+   "triangles": 18478,
+   "vertices": 9233,
+   "sha256_chf": "6d68e3d4588ba186253484943c953624dddc144ba132cb23fd4b7a131281199a"
+  },
+  "muscle_iliococcygeus_gauche": {
+   "asset": "models/super_female/muscle_iliococcygeus_gauche.chf",
+   "faces": "models/super/muscle_iliococcygeus_gauche.chd",
+   "faces_sha256": "4e88f045853647baecb7b83c3f3010770cc180df8a9aab91bda0c61cde128dd4",
+   "triangles": 18341,
+   "vertices": 9173,
+   "sha256_chf": "07a619a019229389ad6bc4d28e6026d36bcfc1178e7620fd4917a163e80f59d5"
+  },
+  "muscle_coccygeus_droit": {
+   "asset": "models/super_female/muscle_coccygeus_droit.chf",
+   "faces": "models/super/muscle_coccygeus_droit.chd",
+   "faces_sha256": "7661467244193952b98eeaca9315ff4bcfc9fc8dda3ec2675ef8434d0f8e7a2c",
+   "triangles": 9735,
+   "vertices": 4890,
+   "sha256_chf": "ce5d084df617e877a9e43612f4313dd2cc530b0b6ddf1ccd7d732ea40c459f2d"
+  },
+  "muscle_coccygeus_gauche": {
+   "asset": "models/super_female/muscle_coccygeus_gauche.chf",
+   "faces": "models/super/muscle_coccygeus_gauche.chd",
+   "faces_sha256": "75efa2318307114921e6edb914c164b0dbcf3debb3991bc140daff95ab64da04",
+   "triangles": 9702,
+   "vertices": 4855,
+   "sha256_chf": "ec7f2b5289e76786ad6cbabf1a5cd8da01ca02ab7a3a1f60b471a0b4d45478d4"
+  },
+  "muscle_tendinous_arch_droit": {
+   "asset": "models/super_female/muscle_tendinous_arch_droit.chf",
+   "faces": "models/super/muscle_tendinous_arch_droit.chd",
+   "faces_sha256": "568692c8514827be1563c4ac3abe598cbca88b3e29c3895bb4c22fa09e1c7c8c",
+   "triangles": 3422,
+   "vertices": 1713,
+   "sha256_chf": "52aab1da01175d098bbba8cf84c2d1b0545f3260b6e661f5f84a5ab745458cca"
+  },
+  "muscle_tendinous_arch_gauche": {
+   "asset": "models/super_female/muscle_tendinous_arch_gauche.chf",
+   "faces": "models/super/muscle_tendinous_arch_gauche.chd",
+   "faces_sha256": "ec1e77b3b9b0f04cde772bc4bcf928433d0cf10c20676e28269715face0165dc",
+   "triangles": 3422,
+   "vertices": 1713,
+   "sha256_chf": "2a20aaad7ba02ff430fb9fbbcdc14baf049d224f885acc9ca716a8ef70423946"
+  },
+  "ligament_inguinal_droit": {
+   "asset": "models/super_female/ligament_inguinal_droit.chf",
+   "faces": "models/super/ligament_inguinal_droit.chd",
+   "faces_sha256": "afdef5e0aec1b14907f24da36ef7a0b1ce3a4acffac24f3c046851b09089b4bc",
+   "triangles": 12039,
+   "vertices": 6114,
+   "sha256_chf": "b9e984093dc14b7fecb766c83ec00f3e7320f43b9e599eacc2b09c39706f7dba"
+  },
+  "ligament_inguinal_gauche": {
+   "asset": "models/super_female/ligament_inguinal_gauche.chf",
+   "faces": "models/super/ligament_inguinal_gauche.chd",
+   "faces_sha256": "81c99123404926c8550e1b419dbddeec8496f3dd3b53734184bf90af220517fb",
+   "triangles": 11688,
+   "vertices": 5894,
+   "sha256_chf": "b32f7212850a7c877f409fd1bc872d680c21ab47cdd7531c642910f20c5b6d7e"
+  },
+  "membrane_interosseous_forearm_droit": {
+   "asset": "models/super_female/membrane_interosseous_forearm_droit.chf",
+   "faces": "models/super/membrane_interosseous_forearm_droit.chd",
+   "faces_sha256": "d500753d6a02785e99a70c6edc624bda682939e4cd9f3be2867c28e14516832b",
+   "triangles": 14399,
+   "vertices": 7225,
+   "sha256_chf": "aa28ce9d22de61b009ac15362f0935623295430bbbe6b0cb0ae2e083ecc4d389"
+  },
+  "membrane_interosseous_forearm_gauche": {
+   "asset": "models/super_female/membrane_interosseous_forearm_gauche.chf",
+   "faces": "models/super/membrane_interosseous_forearm_gauche.chd",
+   "faces_sha256": "f57dd8ef9c298b535b60fcf14bedc4ea9e633d4064fd6d45e3a39ed9fff555f0",
+   "triangles": 13808,
+   "vertices": 6902,
+   "sha256_chf": "0640b905f8a95be996a67a784beaec42896a43c9ca56a822297b4f816ce1cc2f"
+  },
+  "membrane_interosseous_leg_droit": {
+   "asset": "models/super_female/membrane_interosseous_leg_droit.chf",
+   "faces": "models/super/membrane_interosseous_leg_droit.chd",
+   "faces_sha256": "50574f95d20037d3afc4b8a76ec01419a95cb26ef6cad2ee16c6d3a34c26eaef",
+   "triangles": 64355,
+   "vertices": 32166,
+   "sha256_chf": "440dd543c7f0c3923779649eb575cbf411fd52297fabb11479b01451b21df9b7"
+  },
+  "membrane_interosseous_leg_gauche": {
+   "asset": "models/super_female/membrane_interosseous_leg_gauche.chf",
+   "faces": "models/super/membrane_interosseous_leg_gauche.chd",
+   "faces_sha256": "10c940ca49889c1647cb3b2d29e6543315f76feaea447362e7e190482a9cf26c",
+   "triangles": 63540,
+   "vertices": 31785,
+   "sha256_chf": "b15065f9a34916b63c66741b85cf77cb14beff77b35d6bb01ddb3efe259d4192"
+  },
+  "ligament_long_plantar_droit": {
+   "asset": "models/super_female/ligament_long_plantar_droit.chf",
+   "faces": "models/super/ligament_long_plantar_droit.chd",
+   "faces_sha256": "7607f2bff35b196b889b8c1611b09a4a32596499b15114a03bf9ab59fc382b69",
+   "triangles": 35447,
+   "vertices": 17780,
+   "sha256_chf": "4ea2804e30cffaa4f1dc77adb91601c36f31a498ed76fcdd1ed05a5a037a7876"
+  },
+  "ligament_long_plantar_gauche": {
+   "asset": "models/super_female/ligament_long_plantar_gauche.chf",
+   "faces": "models/super/ligament_long_plantar_gauche.chd",
+   "faces_sha256": "eda40e7bd705c2f5c92d1f491d3a73530c4d6c7e275d1107abcf64a7c0bb4e2b",
+   "triangles": 35204,
+   "vertices": 17605,
+   "sha256_chf": "82faf54155cf29b38fcae48a4591639b24477f795a4f20153eda915695c5d953"
+  },
+  "muscle_external_anal_sphincter": {
+   "asset": "models/super_female/muscle_external_anal_sphincter.chf",
+   "faces": "models/super/muscle_external_anal_sphincter.chd",
+   "faces_sha256": "ee35fd00d9e10bc93aa13b53d72b5f246c9e0b79b328349f6521079a179eb5d1",
+   "triangles": 3668,
+   "vertices": 1836,
+   "sha256_chf": "2108f9cd168aca5bf65c345b85104b5e544f691a206e869aa79e0da175e875df"
+  },
+  "muscle_linea_alba": {
+   "asset": "models/super_female/muscle_linea_alba.chf",
+   "faces": "models/super/muscle_linea_alba.chd",
+   "faces_sha256": "db19d2778b0db70431f3444d13a3d9c942bd57cbbba391a67f8c1bccb8481bf1",
+   "triangles": 9516,
+   "vertices": 4760,
+   "sha256_chf": "3dd027083b0fd30f049ba5eef09538e1e52fac60ce47cbfee5b8fae2c4c7eea5"
+  },
+  "coccyx": {
+   "asset": "models/super_female/coccyx.chf",
+   "faces": "models/super/coccyx.chd",
+   "faces_sha256": "a5a390dbd01eae72072ccdf24caa83de67f6caaaf0e75c440854f70aea2b266e",
+   "triangles": 5336,
+   "vertices": 2670,
+   "sha256_chf": "c8dbca58fba64ee19cf1fe1a72054348068c31f7ed2fc2fb5838ab68da29d123"
   },
   "skin": {
    "asset": "models/super_female/skin.chd",

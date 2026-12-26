@@ -7,7 +7,8 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -269,11 +270,13 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="viscera_cardiac_detail": return p.get("study_group","")=="cardiac"
 	if key=="viscera_brain_surface_detail": return p.get("study_group","")=="cortex" or p.get("surface",false)
 	if key=="viscera_brain_detail": return p.get("study_group","")=="brain"
+	# The pelvic floor is unreadable without the bones it hangs from.
+	if key=="muscles_pelvicfloor" and id in PELVIC_BONES: return true
 	if key.begins_with("muscles_"):
 		if p.system!="muscles": return false
 		var group_key: String=key.substr(8)
 		if group_key in ["upper","trunk","lower","head"]: return p.get("muscle_region","")==group_key
-		if group_key in ["shoulder","arm","hip","back","chest","abdomen","neck","face","jaw"]: return p.get("muscle_zone","")==group_key
+		if group_key in ["shoulder","arm","hip","back","chest","abdomen","neck","face","jaw","pelvicfloor"]: return p.get("muscle_zone","")==group_key
 		if group_key=="breathing": return p.get("breathing",false)
 		var zone: String=group_key.get_slice("_",0)
 		if zone not in ["forearm","hand","thigh","leg","foot"]: return false
@@ -293,12 +296,13 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="head": return p.region=="Tête"
 	if key=="spine": return id.begins_with("disc_") or p.name.begins_with("Vertèbre") or id in ["c1","c2","sacrum","coccyx"]
 	if key=="cage": return id.begins_with("rib_") or id.begins_with("costal_cartilage_") or id=="sternum" or (p.region=="Thorax" and (id.begins_with("disc_") or p.name.begins_with("Vertèbre")))
+	if key=="pelvis": return p.region=="Bassin" or id in ["l5","disc_l5"]
 	if key=="torso": return p.region in ["Thorax","Cou","Abdomen"]
 	var side: String = "droit" if key.ends_with("droit") else "gauche"
 	if key.begins_with("hand_"):
 		return p.region=="Main" and id.contains("_"+side+"_")
 	if key.begins_with("foot_"):
-		return p.region=="Pied" and id.contains("_"+side+"_")
+		return p.region=="Pied" and (id.contains("_"+side+"_") or id.ends_with("_"+side))
 	return false
 
 func region_available(key: String) -> bool:
@@ -316,6 +320,7 @@ func set_region(key: String):
 	hidden.clear()
 	selected=""
 	for k in LAYERS: enabled[k]=(k=="muscles") if muscles else ORGAN_LAYERS.has(k) if organs else k=="skeleton"
+	if key=="muscles_pelvicfloor": enabled.skeleton=true
 	refresh()
 
 func region_bounds() -> AABB:

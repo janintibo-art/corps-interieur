@@ -2277,5 +2277,68 @@
   ],
   "muscle_diaphragm": [
     "FMA13295"
+  ],
+  "muscle_pubococcygeus_droit": [
+    "FMA45854"
+  ],
+  "muscle_pubococcygeus_gauche": [
+    "FMA45855"
+  ],
+  "muscle_puborectalis_droit": [
+    "FMA45856"
+  ],
+  "muscle_puborectalis_gauche": [
+    "FMA45857"
+  ],
+  "muscle_iliococcygeus_droit": [
+    "FMA45858"
+  ],
+  "muscle_iliococcygeus_gauche": [
+    "FMA45859"
+  ],
+  "muscle_coccygeus_droit": [
+    "FMA46443"
+  ],
+  "muscle_coccygeus_gauche": [
+    "FMA46444"
+  ],
+  "muscle_tendinous_arch_droit": [
+    "FMA46442"
+  ],
+  "muscle_tendinous_arch_gauche": [
+    "FMA46442"
+  ],
+  "ligament_inguinal_droit": [
+    "FMA21964"
+  ],
+  "ligament_inguinal_gauche": [
+    "FMA21965"
+  ],
+  "membrane_interosseous_forearm_droit": [
+    "FMA23707"
+  ],
+  "membrane_interosseous_forearm_gauche": [
+    "FMA23708"
+  ],
+  "membrane_interosseous_leg_droit": [
+    "FMA35192"
+  ],
+  "membrane_interosseous_leg_gauche": [
+    "FMA35193"
+  ],
+  "ligament_long_plantar_droit": [
+    "FMA44249"
+  ],
+  "ligament_long_plantar_gauche": [
+    "FMA44250"
+  ],
+  "muscle_external_anal_sphincter": [
+    "FMA21930"
+  ],
+  "muscle_linea_alba": [
+    "FMA11336"
+  ],
+  "coccyx": [
+    "FMA16202"
   ]
 }

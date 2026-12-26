@@ -270,6 +270,8 @@ from female_catalog_v17 import enrich_v17
 enrich_v17(parts, expansions, part)
 from thorax_catalog_v18 import enrich_v18
 enrich_v18(parts, expansions, part)
+from pelvis_catalog_v19 import enrich_v19
+enrich_v19(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

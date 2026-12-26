@@ -1971,8 +1971,12 @@
       "muscle_piriformis_gauche",
       "muscle_multifidus_droit",
       "muscle_multifidus_gauche",
-      "disc_l5"
+      "disc_l5",
+      "muscle_coccygeus_droit",
+      "muscle_coccygeus_gauche",
+      "coccyx"
     ],
+    "mesh_notes": "Dans BodyParts3D, le sacrum et le coccyx forment une seule pièce. Ils sont séparés ici à l'endroit le plus étroit ; les deux faces planes de cette coupe ne sont pas anatomiques.",
     "review_status": "introduction_non_validee",
     "detail": "Le sacrum est issu de la fusion de vertèbres sacrées. Sa base s'articule avec la cinquième vertèbre lombaire et ses surfaces latérales avec les os coxaux. Les foramens sacrés permettent le passage de structures nerveuses."
   },
@@ -1983,27 +1987,24 @@
     "region": "Bassin",
     "location": "Sous le sacrum",
     "function": "Point d'attache des tissus du plancher pelvien.",
-    "structure": "Petit os terminal du rachis.",
+    "structure": "Os terminal du rachis, formé le plus souvent de quatre petites vertèbres soudées.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          0,
-          0.885,
-          -0.044
-        ],
-        "size": [
-          0.025,
-          0.045,
-          0.021
-        ]
-      }
-    ],
-    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
     "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Dans BodyParts3D, le sacrum et le coccyx forment une seule pièce. Ils sont séparés ici à l'endroit le plus étroit ; les deux faces planes de cette coupe ne sont pas anatomiques.",
+    "related": [
+      "muscle_pubococcygeus_droit",
+      "muscle_iliococcygeus_droit",
+      "muscle_coccygeus_droit",
+      "muscle_pubococcygeus_gauche",
+      "muscle_iliococcygeus_gauche",
+      "muscle_coccygeus_gauche",
+      "sacrum"
+    ],
     "review_status": "introduction_non_validee",
-    "detail": ""
+    "detail": "Il s'articule avec la pointe du sacrum. L'élévateur de l'anus et le muscle coccygien s'y attachent en partie."
   },
   {
     "id": "sternum",
@@ -2061,7 +2062,8 @@
       "costal_cartilage_6_gauche",
       "costal_cartilage_7_gauche",
       "muscle_transversus_thoracis_gauche",
-      "muscle_diaphragm"
+      "muscle_diaphragm",
+      "muscle_linea_alba"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le sternum est formé d'un manubrium supérieur, d'un corps et d'un processus xiphoïde inférieur. Il reçoit en haut les clavicules. Les cartilages costaux antérieurs s'y attachent directement ou indirectement selon le niveau. Il constitue la partie antérieure de la cage thoracique."
@@ -5367,7 +5369,8 @@
       "muscle_extensor_carpi_radialis_brevis_droit",
       "muscle_supinator_droit",
       "muscle_abductor_pollicis_longus_droit",
-      "muscle_extensor_pollicis_brevis_droit"
+      "muscle_extensor_pollicis_brevis_droit",
+      "membrane_interosseous_forearm_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La tête proximale du radius s'articule avec l'humérus et l'ulna. Sa tubérosité reçoit le tendon du biceps.\nLe radius est situé du côté du pouce en position anatomique ; il tourne autour de l'ulna lors de la pronation et de la supination.\nSon extrémité distale contribue à l'articulation du poignet."
@@ -5411,7 +5414,8 @@
       "muscle_extensor_carpi_radialis_brevis_gauche",
       "muscle_supinator_gauche",
       "muscle_abductor_pollicis_longus_gauche",
-      "muscle_extensor_pollicis_brevis_gauche"
+      "muscle_extensor_pollicis_brevis_gauche",
+      "membrane_interosseous_forearm_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La tête proximale du radius s'articule avec l'humérus et l'ulna. Sa tubérosité reçoit le tendon du biceps.\nLe radius est situé du côté du pouce en position anatomique ; il tourne autour de l'ulna lors de la pronation et de la supination.\nSon extrémité distale contribue à l'articulation du poignet."
@@ -5456,7 +5460,8 @@
       "muscle_supinator_droit",
       "muscle_abductor_pollicis_longus_droit",
       "muscle_extensor_pollicis_longus_droit",
-      "muscle_extensor_indicis_droit"
+      "muscle_extensor_indicis_droit",
+      "membrane_interosseous_forearm_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'olécrâne forme la pointe du coude. L'incisure trochléaire accueille la trochlée de l'humérus ; l'incisure radiale participe à l'articulation radio-ulnaire proximale.\nDans la région distale, l'ulna s'articule avec le radius et participe à la stabilité de l'avant-bras."
@@ -5501,7 +5506,8 @@
       "muscle_supinator_gauche",
       "muscle_abductor_pollicis_longus_gauche",
       "muscle_extensor_pollicis_longus_gauche",
-      "muscle_extensor_indicis_gauche"
+      "muscle_extensor_indicis_gauche",
+      "membrane_interosseous_forearm_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'olécrâne forme la pointe du coude. L'incisure trochléaire accueille la trochlée de l'humérus ; l'incisure radiale participe à l'articulation radio-ulnaire proximale.\nDans la région distale, l'ulna s'articule avec le radius et participe à la stabilité de l'avant-bras."
@@ -5654,7 +5660,8 @@
       "muscle_soleus_droit",
       "muscle_popliteus_droit",
       "muscle_flexor_digitorum_longus_droit",
-      "muscle_tibialis_posterior_droit"
+      "muscle_tibialis_posterior_droit",
+      "membrane_interosseous_leg_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le plateau tibial s'articule avec les condyles fémoraux. La tubérosité tibiale reçoit le ligament patellaire.\nLe corps du tibia est une composante majeure de l'appui pendant la marche. Son extrémité distale forme la malléole médiale et contribue à l'articulation de la cheville."
@@ -5697,7 +5704,8 @@
       "muscle_soleus_gauche",
       "muscle_popliteus_gauche",
       "muscle_flexor_digitorum_longus_gauche",
-      "muscle_tibialis_posterior_gauche"
+      "muscle_tibialis_posterior_gauche",
+      "membrane_interosseous_leg_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le plateau tibial s'articule avec les condyles fémoraux. La tubérosité tibiale reçoit le ligament patellaire.\nLe corps du tibia est une composante majeure de l'appui pendant la marche. Son extrémité distale forme la malléole médiale et contribue à l'articulation de la cheville."
@@ -5739,7 +5747,8 @@
       "muscle_fibularis_brevis_droit",
       "muscle_soleus_droit",
       "muscle_flexor_hallucis_longus_droit",
-      "muscle_tibialis_posterior_droit"
+      "muscle_tibialis_posterior_droit",
+      "membrane_interosseous_leg_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La tête de la fibula s'articule avec le tibia au voisinage du genou. Le corps offre des surfaces d'insertions musculaires.\nL'extrémité inférieure forme la malléole latérale et aide à stabiliser la cheville. La fibula n'est pas l'os principal de transmission du poids de la jambe."
@@ -5781,7 +5790,8 @@
       "muscle_fibularis_brevis_gauche",
       "muscle_soleus_gauche",
       "muscle_flexor_hallucis_longus_gauche",
-      "muscle_tibialis_posterior_gauche"
+      "muscle_tibialis_posterior_gauche",
+      "membrane_interosseous_leg_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La tête de la fibula s'articule avec le tibia au voisinage du genou. Le corps offre des surfaces d'insertions musculaires.\nL'extrémité inférieure forme la malléole latérale et aide à stabiliser la cheville. La fibula n'est pas l'os principal de transmission du poids de la jambe."
@@ -5852,7 +5862,12 @@
       "muscle_internal_oblique_droit",
       "muscle_transversus_abdominis_droit",
       "muscle_quadratus_lumborum_droit",
-      "muscle_iliocostalis_lumborum_droit"
+      "muscle_iliocostalis_lumborum_droit",
+      "muscle_pubococcygeus_droit",
+      "muscle_puborectalis_droit",
+      "muscle_coccygeus_droit",
+      "muscle_tendinous_arch_droit",
+      "ligament_inguinal_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'os coxal comprend l'ilion, l'ischion et le pubis ; ils fusionnent autour de l'acétabulum, qui reçoit la tête fémorale.\nIl s'articule en arrière avec le sacrum et en avant avec son homologue au niveau de la symphyse pubienne. Le bassin protège et soutient les viscères pelviens."
@@ -5923,7 +5938,12 @@
       "muscle_internal_oblique_gauche",
       "muscle_transversus_abdominis_gauche",
       "muscle_quadratus_lumborum_gauche",
-      "muscle_iliocostalis_lumborum_gauche"
+      "muscle_iliocostalis_lumborum_gauche",
+      "muscle_pubococcygeus_gauche",
+      "muscle_puborectalis_gauche",
+      "muscle_coccygeus_gauche",
+      "muscle_tendinous_arch_gauche",
+      "ligament_inguinal_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'os coxal comprend l'ilion, l'ischion et le pubis ; ils fusionnent autour de l'acétabulum, qui reçoit la tête fémorale.\nIl s'articule en arrière avec le sacrum et en avant avec son homologue au niveau de la symphyse pubienne. Le bassin protège et soutient les viscères pelviens."
@@ -6302,7 +6322,8 @@
       "muscle_abductor_digiti_minimi_foot_droit",
       "muscle_extensor_digitorum_brevis_droit",
       "muscle_extensor_hallucis_brevis_droit",
-      "muscle_quadratus_plantae_droit"
+      "muscle_quadratus_plantae_droit",
+      "ligament_long_plantar_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Morphologie et rapports : Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde.\nRôle : cet os participe aux appuis et aux articulations du pied."
@@ -6368,7 +6389,8 @@
     "sex": "both",
     "aliases": "Cuboïde",
     "related": [
-      "muscle_fibularis_longus_droit"
+      "muscle_fibularis_longus_droit",
+      "ligament_long_plantar_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Morphologie et rapports : Interposé entre le calcanéus et les métatarsiens latéraux, il contribue au soutien du bord externe du pied. Une gouttière plantaire guide le tendon du long fibulaire.\nRôle : cet os participe aux appuis et aux articulations du pied."
@@ -8066,7 +8088,8 @@
       "muscle_abductor_digiti_minimi_foot_gauche",
       "muscle_extensor_digitorum_brevis_gauche",
       "muscle_extensor_hallucis_brevis_gauche",
-      "muscle_quadratus_plantae_gauche"
+      "muscle_quadratus_plantae_gauche",
+      "ligament_long_plantar_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Morphologie et rapports : Il constitue l'ossature du talon. La tubérosité postérieure reçoit le tendon calcanéen ; sa partie antérieure rencontre le cuboïde.\nRôle : cet os participe aux appuis et aux articulations du pied."
@@ -8132,7 +8155,8 @@
     "sex": "both",
     "aliases": "Cuboïde",
     "related": [
-      "muscle_fibularis_longus_gauche"
+      "muscle_fibularis_longus_gauche",
+      "ligament_long_plantar_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Morphologie et rapports : Interposé entre le calcanéus et les métatarsiens latéraux, il contribue au soutien du bord externe du pied. Une gouttière plantaire guide le tendon du long fibulaire.\nRôle : cet os participe aux appuis et aux articulations du pied."
@@ -10134,7 +10158,8 @@
       "pelvis_droit",
       "sternum",
       "muscle_external_oblique_droit",
-      "muscle_transversus_abdominis_droit"
+      "muscle_transversus_abdominis_droit",
+      "muscle_linea_alba"
     ],
     "muscle_zone": "abdomen",
     "review_status": "introduction_non_validee",
@@ -10174,7 +10199,8 @@
       "pelvis_gauche",
       "sternum",
       "muscle_external_oblique_gauche",
-      "muscle_transversus_abdominis_gauche"
+      "muscle_transversus_abdominis_gauche",
+      "muscle_linea_alba"
     ],
     "muscle_zone": "abdomen",
     "review_status": "introduction_non_validee",
@@ -11500,7 +11526,9 @@
       "uterus",
       "ureter_droit",
       "ureter_gauche",
-      "vagina"
+      "vagina",
+      "muscle_pubococcygeus_droit",
+      "muscle_pubococcygeus_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : la paroi comporte notamment le détrusor, muscle lisse participant à la vidange. Les deux uretères débouchent dans la région du trigone.\nFonction : la vessie se distend pendant le remplissage ; des circuits nerveux coordonnent stockage et miction."
@@ -11875,7 +11903,10 @@
       "bladder",
       "uterus",
       "prostate",
-      "vagina"
+      "vagina",
+      "muscle_puborectalis_droit",
+      "muscle_puborectalis_gauche",
+      "muscle_external_anal_sphincter"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
@@ -15917,7 +15948,8 @@
     "related": [
       "pelvis_droit",
       "femur_droit",
-      "muscle_psoas_major_droit"
+      "muscle_psoas_major_droit",
+      "ligament_inguinal_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les fibres rejoignent le tendon de l'ilio-psoas vers le petit trochanter du fémur."
@@ -15942,7 +15974,8 @@
     "related": [
       "pelvis_gauche",
       "femur_gauche",
-      "muscle_psoas_major_gauche"
+      "muscle_psoas_major_gauche",
+      "ligament_inguinal_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les fibres rejoignent le tendon de l'ilio-psoas vers le petit trochanter du fémur."
@@ -15972,7 +16005,8 @@
       "l4",
       "l5",
       "femur_droit",
-      "muscle_quadratus_lumborum_droit"
+      "muscle_quadratus_lumborum_droit",
+      "ligament_inguinal_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle long s'étendant des vertèbres lombaires vers le petit trochanter ; associé à l'iliaque."
@@ -16002,7 +16036,8 @@
       "l4",
       "l5",
       "femur_gauche",
-      "muscle_quadratus_lumborum_gauche"
+      "muscle_quadratus_lumborum_gauche",
+      "ligament_inguinal_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Muscle long s'étendant des vertèbres lombaires vers le petit trochanter ; associé à l'iliaque."
@@ -16134,7 +16169,8 @@
       "muscle_gemellus_superior_droit",
       "muscle_gemellus_inferior_droit",
       "muscle_obturator_externus_droit",
-      "muscle_piriformis_droit"
+      "muscle_piriformis_droit",
+      "muscle_tendinous_arch_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Son trajet se réfléchit vers la région trochantérique, entre les jumeaux."
@@ -16162,7 +16198,8 @@
       "muscle_gemellus_superior_gauche",
       "muscle_gemellus_inferior_gauche",
       "muscle_obturator_externus_gauche",
-      "muscle_piriformis_gauche"
+      "muscle_piriformis_gauche",
+      "muscle_tendinous_arch_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Son trajet se réfléchit vers la région trochantérique, entre les jumeaux."
@@ -16398,7 +16435,8 @@
       "sacrum",
       "pelvis_droit",
       "femur_droit",
-      "muscle_obturator_internus_droit"
+      "muscle_obturator_internus_droit",
+      "muscle_coccygeus_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Repère profond qui traverse la grande ouverture sciatique en direction du grand trochanter."
@@ -16424,7 +16462,8 @@
       "sacrum",
       "pelvis_gauche",
       "femur_gauche",
-      "muscle_obturator_internus_gauche"
+      "muscle_obturator_internus_gauche",
+      "muscle_coccygeus_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Repère profond qui traverse la grande ouverture sciatique en direction du grand trochanter."
@@ -16810,7 +16849,8 @@
       "tibia_droit",
       "tars_droit_4",
       "meta_foot_droit_1",
-      "muscle_tibialis_posterior_droit"
+      "muscle_tibialis_posterior_droit",
+      "membrane_interosseous_leg_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Son tendon rejoint la région médiale du tarse et la base du premier métatarsien."
@@ -16836,7 +16876,8 @@
       "tibia_gauche",
       "tars_gauche_4",
       "meta_foot_gauche_1",
-      "muscle_tibialis_posterior_gauche"
+      "muscle_tibialis_posterior_gauche",
+      "membrane_interosseous_leg_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Son tendon rejoint la région médiale du tarse et la base du premier métatarsien."
@@ -17388,7 +17429,8 @@
       "muscle_tibialis_anterior_droit",
       "tibia_droit",
       "fibula_droit",
-      "tars_droit_2"
+      "tars_droit_2",
+      "membrane_interosseous_leg_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le tendon passe derrière la malléole médiale et rejoint plusieurs os du tarse."
@@ -17414,7 +17456,8 @@
       "muscle_tibialis_anterior_gauche",
       "tibia_gauche",
       "fibula_gauche",
-      "tars_gauche_2"
+      "tars_gauche_2",
+      "membrane_interosseous_leg_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le tendon passe derrière la malléole médiale et rejoint plusieurs os du tarse."
@@ -18607,7 +18650,8 @@
     "related": [
       "pelvis_droit",
       "rectus_droit",
-      "muscle_internal_oblique_droit"
+      "muscle_internal_oblique_droit",
+      "ligament_inguinal_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les fibres descendent obliquement vers la partie médiale de la paroi."
@@ -18632,7 +18676,8 @@
     "related": [
       "pelvis_gauche",
       "rectus_gauche",
-      "muscle_internal_oblique_gauche"
+      "muscle_internal_oblique_gauche",
+      "ligament_inguinal_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les fibres descendent obliquement vers la partie médiale de la paroi."
@@ -25067,5 +25112,520 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "En se contractant il s'abaisse et agrandit le thorax : l'air entre dans les poumons. Il laisse passer l'œsophage, l'aorte et la veine cave inférieure."
+  },
+  {
+    "id": "muscle_pubococcygeus_droit",
+    "name": "Pubo-coccygien · droit",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Plancher du bassin, du pubis vers le coccyx · côté droit",
+    "function": "Soutient les organes du bassin et participe à la continence.",
+    "structure": "Partie du muscle élévateur de l'anus.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence right pubococcygeus",
+    "related": [
+      "muscle_puborectalis_droit",
+      "muscle_iliococcygeus_droit",
+      "pelvis_droit",
+      "coccyx",
+      "bladder"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il part de la face interne du pubis et passe de chaque côté des conduits qui traversent le plancher pelvien. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_puborectalis_droit",
+    "name": "Pubo-rectal · droit",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Du pubis à l'arrière de la jonction du rectum et du canal anal · côté droit",
+    "function": "Maintient un angle entre le rectum et le canal anal, ce qui aide à retenir les selles.",
+    "structure": "Partie du muscle élévateur de l'anus, en forme de fronde avec le côté opposé.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence right puborectalis",
+    "related": [
+      "muscle_pubococcygeus_droit",
+      "muscle_external_anal_sphincter",
+      "rectum_organ",
+      "pelvis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il se relâche pendant la défécation : l'angle s'ouvre et le passage devient plus direct. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_iliococcygeus_droit",
+    "name": "Ilio-coccygien · droit",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Partie latérale et postérieure du plancher du bassin · côté droit",
+    "function": "Soutient les organes du bassin.",
+    "structure": "Partie mince du muscle élévateur de l'anus.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence right iliococcygeus",
+    "related": [
+      "muscle_pubococcygeus_droit",
+      "muscle_tendinous_arch_droit",
+      "muscle_coccygeus_droit",
+      "coccyx"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'attache sur l'arc tendineux, un épaississement du fascia de l'obturateur interne. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_coccygeus_droit",
+    "name": "Coccygien · droit",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "De l'épine ischiatique au coccyx et au bas du sacrum · côté droit",
+    "function": "Complète en arrière le plancher du bassin.",
+    "structure": "Muscle triangulaire, distinct de l'élévateur de l'anus.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence right coccygeus",
+    "related": [
+      "muscle_iliococcygeus_droit",
+      "sacrum",
+      "coccyx",
+      "pelvis_droit",
+      "muscle_piriformis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Avec l'élévateur de l'anus, il forme le diaphragme pelvien. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_tendinous_arch_droit",
+    "name": "Arc tendineux de l'élévateur de l'anus · droit",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Paroi latérale du bassin, du pubis vers l'épine ischiatique · côté droit",
+    "function": "Donne attache à une partie de l'élévateur de l'anus.",
+    "structure": "Épaississement fibreux du fascia de l'obturateur interne.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "color": "#cdb98f",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence tendinous arch of levator ani",
+    "related": [
+      "muscle_iliococcygeus_droit",
+      "muscle_obturator_internus_droit",
+      "pelvis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ce n'est pas un muscle : il est rangé ici avec le plancher pelvien qu'il soutient. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "ligament_inguinal_droit",
+    "name": "Ligament inguinal · droit",
+    "system": "skeleton",
+    "region": "Bassin",
+    "location": "Pli de l'aine, de l'épine iliaque antéro-supérieure au tubercule du pubis · côté droit",
+    "function": "Marque la limite entre l'abdomen et la cuisse.",
+    "structure": "Bord inférieur épaissi de l'aponévrose de l'oblique externe.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament aine arcade crurale right inguinal ligament",
+    "related": [
+      "pelvis_droit",
+      "muscle_external_oblique_droit",
+      "muscle_psoas_major_droit",
+      "muscle_iliacus_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les vaisseaux fémoraux, le nerf fémoral et le muscle ilio-psoas passent sous lui pour gagner la cuisse."
+  },
+  {
+    "id": "membrane_interosseous_forearm_droit",
+    "name": "Membrane interosseuse de l'avant-bras · droit",
+    "system": "skeleton",
+    "region": "Avant-bras",
+    "location": "Entre le radius et l'ulna · côté droit",
+    "function": "Unit les deux os tout en laissant l'avant-bras pivoter, et donne attache à des muscles.",
+    "structure": "Lame fibreuse mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament syndesmose avant-bras interosseous membrane of right forearm",
+    "related": [
+      "radius_droit",
+      "ulna_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle répartit aussi vers l'ulna une partie des forces reçues par le radius."
+  },
+  {
+    "id": "membrane_interosseous_leg_droit",
+    "name": "Membrane interosseuse de la jambe · droit",
+    "system": "skeleton",
+    "region": "Jambe",
+    "location": "Entre le tibia et la fibula · côté droit",
+    "function": "Unit les deux os et sépare les muscles de l'avant et de l'arrière de la jambe.",
+    "structure": "Lame fibreuse mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament syndesmose jambe interosseous membrane of right leg",
+    "related": [
+      "tibia_droit",
+      "fibula_droit",
+      "muscle_tibialis_anterior_droit",
+      "muscle_tibialis_posterior_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Contrairement à celle de l'avant-bras, elle relie deux os qui bougent très peu l'un par rapport à l'autre."
+  },
+  {
+    "id": "ligament_long_plantar_droit",
+    "name": "Long ligament plantaire · droit",
+    "system": "skeleton",
+    "region": "Pied",
+    "location": "Plante du pied, du calcanéus vers le cuboïde et la base des métatarsiens · côté droit",
+    "function": "Soutient la voûte plantaire.",
+    "structure": "Bande fibreuse longue et résistante.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament voûte plantaire calcanéo-cuboïdien right long plantar ligament",
+    "related": [
+      "tars_droit_1",
+      "tars_droit_3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il se distingue de l'aponévrose plantaire, plus superficielle."
+  },
+  {
+    "id": "muscle_pubococcygeus_gauche",
+    "name": "Pubo-coccygien · gauche",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Plancher du bassin, du pubis vers le coccyx · côté gauche",
+    "function": "Soutient les organes du bassin et participe à la continence.",
+    "structure": "Partie du muscle élévateur de l'anus.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence left pubococcygeus",
+    "related": [
+      "muscle_puborectalis_gauche",
+      "muscle_iliococcygeus_gauche",
+      "pelvis_gauche",
+      "coccyx",
+      "bladder"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il part de la face interne du pubis et passe de chaque côté des conduits qui traversent le plancher pelvien. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_puborectalis_gauche",
+    "name": "Pubo-rectal · gauche",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Du pubis à l'arrière de la jonction du rectum et du canal anal · côté gauche",
+    "function": "Maintient un angle entre le rectum et le canal anal, ce qui aide à retenir les selles.",
+    "structure": "Partie du muscle élévateur de l'anus, en forme de fronde avec le côté opposé.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence left puborectalis",
+    "related": [
+      "muscle_pubococcygeus_gauche",
+      "muscle_external_anal_sphincter",
+      "rectum_organ",
+      "pelvis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il se relâche pendant la défécation : l'angle s'ouvre et le passage devient plus direct. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_iliococcygeus_gauche",
+    "name": "Ilio-coccygien · gauche",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Partie latérale et postérieure du plancher du bassin · côté gauche",
+    "function": "Soutient les organes du bassin.",
+    "structure": "Partie mince du muscle élévateur de l'anus.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence left iliococcygeus",
+    "related": [
+      "muscle_pubococcygeus_gauche",
+      "muscle_tendinous_arch_gauche",
+      "muscle_coccygeus_gauche",
+      "coccyx"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'attache sur l'arc tendineux, un épaississement du fascia de l'obturateur interne. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_coccygeus_gauche",
+    "name": "Coccygien · gauche",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "De l'épine ischiatique au coccyx et au bas du sacrum · côté gauche",
+    "function": "Complète en arrière le plancher du bassin.",
+    "structure": "Muscle triangulaire, distinct de l'élévateur de l'anus.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence left coccygeus",
+    "related": [
+      "muscle_iliococcygeus_gauche",
+      "sacrum",
+      "coccyx",
+      "pelvis_gauche",
+      "muscle_piriformis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Avec l'élévateur de l'anus, il forme le diaphragme pelvien. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "muscle_tendinous_arch_gauche",
+    "name": "Arc tendineux de l'élévateur de l'anus · gauche",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Paroi latérale du bassin, du pubis vers l'épine ischiatique · côté gauche",
+    "function": "Donne attache à une partie de l'élévateur de l'anus.",
+    "structure": "Épaississement fibreux du fascia de l'obturateur interne.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "color": "#cdb98f",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence tendinous arch of levator ani",
+    "related": [
+      "muscle_iliococcygeus_gauche",
+      "muscle_obturator_internus_gauche",
+      "pelvis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ce n'est pas un muscle : il est rangé ici avec le plancher pelvien qu'il soutient. Chez la femme, l'ouverture centrale est plus large et laisse aussi passer le vagin ; la pièce du corps féminin est adaptée du modèle masculin, ce n'est pas un plancher pelvien féminin réel."
+  },
+  {
+    "id": "ligament_inguinal_gauche",
+    "name": "Ligament inguinal · gauche",
+    "system": "skeleton",
+    "region": "Bassin",
+    "location": "Pli de l'aine, de l'épine iliaque antéro-supérieure au tubercule du pubis · côté gauche",
+    "function": "Marque la limite entre l'abdomen et la cuisse.",
+    "structure": "Bord inférieur épaissi de l'aponévrose de l'oblique externe.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament aine arcade crurale left inguinal ligament",
+    "related": [
+      "pelvis_gauche",
+      "muscle_external_oblique_gauche",
+      "muscle_psoas_major_gauche",
+      "muscle_iliacus_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les vaisseaux fémoraux, le nerf fémoral et le muscle ilio-psoas passent sous lui pour gagner la cuisse."
+  },
+  {
+    "id": "membrane_interosseous_forearm_gauche",
+    "name": "Membrane interosseuse de l'avant-bras · gauche",
+    "system": "skeleton",
+    "region": "Avant-bras",
+    "location": "Entre le radius et l'ulna · côté gauche",
+    "function": "Unit les deux os tout en laissant l'avant-bras pivoter, et donne attache à des muscles.",
+    "structure": "Lame fibreuse mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament syndesmose avant-bras interosseous membrane of left forearm",
+    "related": [
+      "radius_gauche",
+      "ulna_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle répartit aussi vers l'ulna une partie des forces reçues par le radius."
+  },
+  {
+    "id": "membrane_interosseous_leg_gauche",
+    "name": "Membrane interosseuse de la jambe · gauche",
+    "system": "skeleton",
+    "region": "Jambe",
+    "location": "Entre le tibia et la fibula · côté gauche",
+    "function": "Unit les deux os et sépare les muscles de l'avant et de l'arrière de la jambe.",
+    "structure": "Lame fibreuse mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament syndesmose jambe interosseous membrane of left leg",
+    "related": [
+      "tibia_gauche",
+      "fibula_gauche",
+      "muscle_tibialis_anterior_gauche",
+      "muscle_tibialis_posterior_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Contrairement à celle de l'avant-bras, elle relie deux os qui bougent très peu l'un par rapport à l'autre."
+  },
+  {
+    "id": "ligament_long_plantar_gauche",
+    "name": "Long ligament plantaire · gauche",
+    "system": "skeleton",
+    "region": "Pied",
+    "location": "Plante du pied, du calcanéus vers le cuboïde et la base des métatarsiens · côté gauche",
+    "function": "Soutient la voûte plantaire.",
+    "structure": "Bande fibreuse longue et résistante.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "ligament": true,
+    "color": "#cdb98f",
+    "aliases": "ligament voûte plantaire calcanéo-cuboïdien left long plantar ligament",
+    "related": [
+      "tars_gauche_1",
+      "tars_gauche_3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il se distingue de l'aponévrose plantaire, plus superficielle."
+  },
+  {
+    "id": "muscle_external_anal_sphincter",
+    "name": "Sphincter externe de l'anus",
+    "system": "muscles",
+    "region": "Bassin / plancher pelvien",
+    "location": "Autour de la fin du canal anal",
+    "function": "Ferme le canal anal ; on peut le contracter volontairement.",
+    "structure": "Anneau de muscle strié.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "pelvicfloor",
+    "aliases": "plancher pelvien périnée releveur de l'anus levator ani continence external anal sphincter",
+    "related": [
+      "muscle_puborectalis_droit",
+      "muscle_puborectalis_gauche",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il entoure le sphincter interne, un muscle lisse involontaire qui n'est pas représenté ici."
+  },
+  {
+    "id": "muscle_linea_alba",
+    "name": "Ligne blanche",
+    "system": "muscles",
+    "region": "Abdomen musculaire",
+    "location": "Milieu de l'abdomen, du sternum au pubis",
+    "function": "Réunit les parois musculaires droite et gauche de l'abdomen.",
+    "structure": "Bande fibreuse formée par l'entrecroisement des aponévroses.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "sex": "both",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "muscle_region": "trunk",
+    "muscle_zone": "abdomen",
+    "color": "#cdb98f",
+    "aliases": "linea alba diastasis linea alba",
+    "related": [
+      "rectus_droit",
+      "rectus_gauche",
+      "sternum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Ce n'est pas un muscle. Elle sépare les deux muscles droits de l'abdomen et peut s'élargir pendant la grossesse."
   }
 ]
