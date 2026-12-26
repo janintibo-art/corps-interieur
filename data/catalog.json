@@ -1100,7 +1100,9 @@
       "muscle_rectus_capitis_anterior_droit",
       "muscle_rectus_capitis_anterior_gauche",
       "muscle_rectus_capitis_lateralis_droit",
-      "muscle_rectus_capitis_lateralis_gauche"
+      "muscle_rectus_capitis_lateralis_gauche",
+      "cord_c1",
+      "cord_c2"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'atlas, première vertèbre cervicale, porte le crâne. Il possède des arcs antérieur et postérieur et des masses latérales. Il participe aux mouvements entre la tête et le rachis."
@@ -1138,7 +1140,8 @@
       "muscle_rectus_capitis_posterior_major_gauche",
       "muscle_obliquus_capitis_inferior_droit",
       "muscle_obliquus_capitis_inferior_gauche",
-      "disc_c2"
+      "disc_c2",
+      "cord_c3"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'axis porte un processus odontoïde, autour duquel l'atlas peut tourner. Cette disposition contribue à la rotation de la tête."
@@ -1175,7 +1178,8 @@
       "muscle_scalenus_anterior_droit",
       "muscle_scalenus_anterior_gauche",
       "disc_c2",
-      "disc_c3"
+      "disc_c3",
+      "cord_c4"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1212,7 +1216,8 @@
       "muscle_scalenus_medius_droit",
       "muscle_scalenus_medius_gauche",
       "disc_c3",
-      "disc_c4"
+      "disc_c4",
+      "cord_c5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1247,7 +1252,8 @@
       "muscle_scalenus_posterior_droit",
       "muscle_scalenus_posterior_gauche",
       "disc_c4",
-      "disc_c5"
+      "disc_c5",
+      "cord_c6"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1288,7 +1294,9 @@
       "muscle_scalenus_anterior_droit",
       "muscle_scalenus_anterior_gauche",
       "disc_c5",
-      "disc_c6"
+      "disc_c6",
+      "cord_c7",
+      "cord_c8"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1333,7 +1341,8 @@
       "disc_c6",
       "disc_c7",
       "muscle_levatores_costarum_droit",
-      "muscle_levatores_costarum_gauche"
+      "muscle_levatores_costarum_gauche",
+      "cord_t1"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1368,7 +1377,8 @@
       "muscle_rhomboid_minor_droit",
       "muscle_rhomboid_minor_gauche",
       "disc_c7",
-      "disc_t1"
+      "disc_t1",
+      "cord_t2"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1401,7 +1411,8 @@
     "sex": "both",
     "related": [
       "disc_t1",
-      "disc_t2"
+      "disc_t2",
+      "cord_t3"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1436,7 +1447,8 @@
       "muscle_longus_colli_droit",
       "muscle_longus_colli_gauche",
       "disc_t2",
-      "disc_t3"
+      "disc_t3",
+      "cord_t4"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1469,7 +1481,8 @@
     "sex": "both",
     "related": [
       "disc_t3",
-      "disc_t4"
+      "disc_t4",
+      "cord_t5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1508,7 +1521,8 @@
       "muscle_splenius_cervicis_droit",
       "muscle_splenius_cervicis_gauche",
       "disc_t4",
-      "disc_t5"
+      "disc_t5",
+      "cord_t6"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1543,7 +1557,8 @@
       "disc_t5",
       "disc_t6",
       "muscle_levatores_costarum_droit",
-      "muscle_levatores_costarum_gauche"
+      "muscle_levatores_costarum_gauche",
+      "cord_t7"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1576,7 +1591,8 @@
     "sex": "both",
     "related": [
       "disc_t6",
-      "disc_t7"
+      "disc_t7",
+      "cord_t8"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1609,7 +1625,8 @@
     "sex": "both",
     "related": [
       "disc_t7",
-      "disc_t8"
+      "disc_t8",
+      "cord_t9"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1642,7 +1659,8 @@
     "sex": "both",
     "related": [
       "disc_t8",
-      "disc_t9"
+      "disc_t9",
+      "cord_t10"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1675,7 +1693,9 @@
     "sex": "both",
     "related": [
       "disc_t9",
-      "disc_t10"
+      "disc_t10",
+      "cord_t11",
+      "cord_t12"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1708,7 +1728,9 @@
     "sex": "both",
     "related": [
       "disc_t10",
-      "disc_t11"
+      "disc_t11",
+      "cord_l1",
+      "cord_l2"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1747,7 +1769,10 @@
       "muscle_multifidus_droit",
       "muscle_multifidus_gauche",
       "disc_t11",
-      "disc_t12"
+      "disc_t12",
+      "cord_l3",
+      "cord_l4",
+      "cord_l5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1789,7 +1814,11 @@
       "muscle_longissimus_thoracis_gauche",
       "disc_t12",
       "disc_l1",
-      "muscle_diaphragm"
+      "muscle_diaphragm",
+      "cord_s1",
+      "cord_s2",
+      "cord_s3",
+      "cord_s4"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -1824,7 +1853,8 @@
       "muscle_psoas_major_droit",
       "muscle_psoas_major_gauche",
       "disc_l1",
-      "disc_l2"
+      "disc_l2",
+      "cord_s5"
     ],
     "review_status": "introduction_non_validee",
     "detail": ""
@@ -10745,34 +10775,50 @@
     "name": "Moelle épinière",
     "system": "nervous",
     "region": "Rachis",
-    "location": "Canal vertébral",
+    "location": "Canal vertébral, du bas du crâne à la première ou deuxième vertèbre lombaire",
     "function": "Transmet les signaux et participe aux réflexes.",
     "structure": "Tissu nerveux central protégé par des méninges.",
     "clinical": "",
-    "shapes": [
-      {
-        "type": "segment",
-        "a": [
-          0,
-          1.51,
-          -0.04
-        ],
-        "b": [
-          0,
-          1.12,
-          -0.04
-        ],
-        "radius": 0.012
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
-    "aliases": "moelle spinale moelle épinière",
+    "aliases": "moelle spinale moelle épinière segments cône terminal médullaire",
     "related": [
-      "medulla"
+      "medulla",
+      "cord_c1",
+      "cord_c2",
+      "cord_c3",
+      "cord_c4",
+      "cord_c5",
+      "cord_c6",
+      "cord_c7",
+      "cord_c8",
+      "cord_t1",
+      "cord_t2",
+      "cord_t3",
+      "cord_t4",
+      "cord_t5",
+      "cord_t6",
+      "cord_t7",
+      "cord_t8",
+      "cord_t9",
+      "cord_t10",
+      "cord_t11",
+      "cord_t12",
+      "cord_l1",
+      "cord_l2",
+      "cord_l3",
+      "cord_l4",
+      "cord_l5",
+      "cord_s1",
+      "cord_s2",
+      "cord_s3",
+      "cord_s4",
+      "cord_s5"
     ],
+    "source_required": true,
     "review_status": "introduction_non_validee",
-    "detail": "Architecture : la substance grise centrale est entourée de substance blanche organisée en voies ascendantes et descendantes.\nFonction : transmet les informations entre encéphale et corps et participe aux réflexes. Les racines dorsales et ventrales rejoignent les nerfs spinaux."
+    "detail": "Architecture : la substance grise centrale est entourée de substance blanche organisée en voies ascendantes et descendantes.\nFonction : transmet les informations entre encéphale et corps et participe aux réflexes. Les racines dorsales et ventrales rejoignent les nerfs spinaux.\nLongueur : chez l'adulte, elle est plus courte que la colonne et s'arrête le plus souvent en face de L1 ou L2. Plus bas, le canal contient les racines nerveuses, qui ne sont pas représentées ici.\nSegments : la région Moelle épinière · segments les montre un par un."
   },
   {
     "id": "heart",
@@ -25167,7 +25213,8 @@
       "lung_gauche",
       "liver",
       "sternum",
-      "l1"
+      "l1",
+      "cord_c4"
     ],
     "review_status": "introduction_non_validee",
     "detail": "En se contractant il s'abaisse et agrandit le thorax : l'air entre dans les poumons. Il laisse passer l'œsophage, l'aorte et la veine cave inférieure."
@@ -25658,7 +25705,8 @@
     "related": [
       "muscle_puborectalis_droit",
       "muscle_puborectalis_gauche",
-      "rectum_organ"
+      "rectum_organ",
+      "cord_s4"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Il entoure le sphincter interne, un muscle lisse involontaire qui n'est pas représenté ici."
@@ -26334,5 +26382,785 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Il enveloppe l'utérus et les trompes : il n'apparaît donc que lorsqu'il est choisi dans le catalogue, pour ne pas les cacher."
+  },
+  {
+    "id": "cord_c1",
+    "name": "Segment cervical C1 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C1 sur ce modèle",
+    "function": "Commande surtout de petits muscles entre le crâne et les premières vertèbres.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#e0b972",
+    "aliases": "moelle épinière spinale segment c1 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c1",
+      "cord_c2"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il n'a le plus souvent pas de zone de peau propre. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent."
+  },
+  {
+    "id": "cord_c2",
+    "name": "Segment cervical C2 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C1 sur ce modèle",
+    "function": "Participe aux mouvements de la tête.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#c9994a",
+    "aliases": "moelle épinière spinale segment c2 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c1",
+      "cord_c1",
+      "cord_c3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : l'arrière de la tête. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_c3",
+    "name": "Segment cervical C3 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C2 sur ce modèle",
+    "function": "Participe aux mouvements du cou et, avec C4 et C5, au diaphragme.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#e0b972",
+    "aliases": "moelle épinière spinale segment c3 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c2",
+      "cord_c2",
+      "cord_c4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le côté du cou et le creux au-dessus de la clavicule. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_c4",
+    "name": "Segment cervical C4 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C3 sur ce modèle",
+    "function": "Principal niveau du nerf phrénique, qui commande le diaphragme.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#c9994a",
+    "aliases": "moelle épinière spinale segment c4 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c3",
+      "cord_c3",
+      "muscle_diaphragm",
+      "cord_c5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le haut de l'épaule. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_c5",
+    "name": "Segment cervical C5 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C4 sur ce modèle",
+    "function": "Commande notamment la flexion du coude et l'écartement du bras.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#e0b972",
+    "aliases": "moelle épinière spinale segment c5 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c4",
+      "cord_c4",
+      "cord_c6"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la face externe du bras. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_c6",
+    "name": "Segment cervical C6 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C5 sur ce modèle",
+    "function": "Commande notamment l'extension du poignet.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#c9994a",
+    "aliases": "moelle épinière spinale segment c6 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c5",
+      "cord_c5",
+      "cord_c7"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le pouce. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_c7",
+    "name": "Segment cervical C7 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C6 sur ce modèle",
+    "function": "Commande notamment l'extension du coude.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#e0b972",
+    "aliases": "moelle épinière spinale segment c7 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c6",
+      "cord_c6",
+      "cord_c8"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le majeur. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_c8",
+    "name": "Segment cervical C8 de la moelle",
+    "system": "nervous",
+    "region": "Cou",
+    "location": "Canal vertébral, en face de la vertèbre C6 sur ce modèle",
+    "function": "Commande notamment la flexion des doigts.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#c9994a",
+    "aliases": "moelle épinière spinale segment c8 nerf spinal dermatome myotome cervicaux",
+    "related": [
+      "spinal",
+      "c6",
+      "cord_c7",
+      "cord_t1"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le petit doigt. Il y a huit segments cervicaux pour sept vertèbres cervicales. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent."
+  },
+  {
+    "id": "cord_t1",
+    "name": "Segment thoracique T1 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre C7 sur ce modèle",
+    "function": "Commande notamment l'écartement des doigts.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fc1a9",
+    "aliases": "moelle épinière spinale segment t1 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "c7",
+      "cord_c8",
+      "cord_t2"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la face interne du coude. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t2",
+    "name": "Segment thoracique T2 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T1 sur ce modèle",
+    "function": "Commande des muscles entre les côtes.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6aa58a",
+    "aliases": "moelle épinière spinale segment t2 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t1",
+      "cord_t1",
+      "cord_t3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le creux de l'aisselle. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t3",
+    "name": "Segment thoracique T3 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T2 sur ce modèle",
+    "function": "Commande des muscles entre les côtes.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fc1a9",
+    "aliases": "moelle épinière spinale segment t3 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t2",
+      "cord_t2",
+      "cord_t4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : une bande autour du haut de la poitrine. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t4",
+    "name": "Segment thoracique T4 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T3 sur ce modèle",
+    "function": "Commande des muscles entre les côtes.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6aa58a",
+    "aliases": "moelle épinière spinale segment t4 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t3",
+      "cord_t3",
+      "cord_t5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la hauteur des mamelons. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t5",
+    "name": "Segment thoracique T5 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T4 sur ce modèle",
+    "function": "Commande des muscles entre les côtes.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fc1a9",
+    "aliases": "moelle épinière spinale segment t5 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t4",
+      "cord_t4",
+      "cord_t6"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : une bande entre les mamelons et la pointe du sternum. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t6",
+    "name": "Segment thoracique T6 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T5 sur ce modèle",
+    "function": "Commande des muscles entre les côtes.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6aa58a",
+    "aliases": "moelle épinière spinale segment t6 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t5",
+      "cord_t5",
+      "cord_t7"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la hauteur de la pointe du sternum. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t7",
+    "name": "Segment thoracique T7 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T6 sur ce modèle",
+    "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fc1a9",
+    "aliases": "moelle épinière spinale segment t7 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t6",
+      "cord_t6",
+      "cord_t8"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : une bande sous la pointe du sternum. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t8",
+    "name": "Segment thoracique T8 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T7 sur ce modèle",
+    "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6aa58a",
+    "aliases": "moelle épinière spinale segment t8 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t7",
+      "cord_t7",
+      "cord_t9"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : une bande entre la pointe du sternum et le nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t9",
+    "name": "Segment thoracique T9 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T8 sur ce modèle",
+    "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fc1a9",
+    "aliases": "moelle épinière spinale segment t9 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t8",
+      "cord_t8",
+      "cord_t10"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : une bande juste au-dessus du nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t10",
+    "name": "Segment thoracique T10 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T9 sur ce modèle",
+    "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6aa58a",
+    "aliases": "moelle épinière spinale segment t10 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t9",
+      "cord_t9",
+      "cord_t11"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la hauteur du nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t11",
+    "name": "Segment thoracique T11 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T10 sur ce modèle",
+    "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fc1a9",
+    "aliases": "moelle épinière spinale segment t11 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t10",
+      "cord_t10",
+      "cord_t12"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : une bande sous le nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_t12",
+    "name": "Segment thoracique T12 de la moelle",
+    "system": "nervous",
+    "region": "Thorax",
+    "location": "Canal vertébral, en face de la vertèbre T10 sur ce modèle",
+    "function": "Commande des muscles de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6aa58a",
+    "aliases": "moelle épinière spinale segment t12 nerf spinal dermatome myotome thoraciques",
+    "related": [
+      "spinal",
+      "t10",
+      "cord_t11",
+      "cord_l1"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le pli de l'aine, en son milieu. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_l1",
+    "name": "Segment lombaire L1 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre T11 sur ce modèle",
+    "function": "Participe à la commande du bas de la paroi abdominale.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fb3dd",
+    "aliases": "moelle épinière spinale segment l1 nerf spinal dermatome myotome lombaires",
+    "related": [
+      "spinal",
+      "t11",
+      "cord_t12",
+      "cord_l2"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le haut de la cuisse, sous l'aine. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_l2",
+    "name": "Segment lombaire L2 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre T11 sur ce modèle",
+    "function": "Commande notamment la flexion de la hanche.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6b93c4",
+    "aliases": "moelle épinière spinale segment l2 nerf spinal dermatome myotome lombaires",
+    "related": [
+      "spinal",
+      "t11",
+      "cord_l1",
+      "cord_l3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le milieu de l'avant de la cuisse. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_l3",
+    "name": "Segment lombaire L3 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre T12 sur ce modèle",
+    "function": "Commande notamment l'extension du genou.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fb3dd",
+    "aliases": "moelle épinière spinale segment l3 nerf spinal dermatome myotome lombaires",
+    "related": [
+      "spinal",
+      "t12",
+      "cord_l2",
+      "cord_l4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la face interne du genou. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_l4",
+    "name": "Segment lombaire L4 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre T12 sur ce modèle",
+    "function": "Commande notamment le relèvement du pied et participe au réflexe du genou.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#6b93c4",
+    "aliases": "moelle épinière spinale segment l4 nerf spinal dermatome myotome lombaires",
+    "related": [
+      "spinal",
+      "t12",
+      "cord_l3",
+      "cord_l5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : la cheville, côté interne. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_l5",
+    "name": "Segment lombaire L5 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre T12 sur ce modèle",
+    "function": "Commande notamment l'extension du gros orteil.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#8fb3dd",
+    "aliases": "moelle épinière spinale segment l5 nerf spinal dermatome myotome lombaires",
+    "related": [
+      "spinal",
+      "t12",
+      "cord_l4",
+      "cord_s1"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le dessus du pied. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_s1",
+    "name": "Segment sacré S1 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
+    "function": "Commande notamment l'abaissement du pied et participe au réflexe de la cheville.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#bb7998",
+    "aliases": "moelle épinière spinale segment s1 nerf spinal dermatome myotome sacrés",
+    "related": [
+      "spinal",
+      "l1",
+      "cord_l5",
+      "cord_s2"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le bord externe du talon. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_s2",
+    "name": "Segment sacré S2 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
+    "function": "Participe à la flexion des orteils et, avec S3 et S4, à la commande de la vessie et du rectum.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#d59ab5",
+    "aliases": "moelle épinière spinale segment s2 nerf spinal dermatome myotome sacrés",
+    "related": [
+      "spinal",
+      "l1",
+      "cord_s1",
+      "cord_s3"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le creux derrière le genou. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_s3",
+    "name": "Segment sacré S3 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
+    "function": "Participe à la commande de la vessie, du rectum et des organes génitaux.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#bb7998",
+    "aliases": "moelle épinière spinale segment s3 nerf spinal dermatome myotome sacrés",
+    "related": [
+      "spinal",
+      "l1",
+      "cord_s2",
+      "cord_s4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le bas de la fesse, sur l'ischion. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_s4",
+    "name": "Segment sacré S4 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
+    "function": "Participe à la commande du plancher pelvien et du sphincter externe de l'anus.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#d59ab5",
+    "aliases": "moelle épinière spinale segment s4 nerf spinal dermatome myotome sacrés",
+    "related": [
+      "spinal",
+      "l1",
+      "cord_s3",
+      "muscle_external_anal_sphincter",
+      "cord_s5"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le pourtour de l'anus, avec S5. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
+  },
+  {
+    "id": "cord_s5",
+    "name": "Segment sacré S5 de la moelle",
+    "system": "nervous",
+    "region": "Abdomen",
+    "location": "Canal vertébral, en face de la vertèbre L2 sur ce modèle",
+    "function": "Dernier segment sacré, tout en bas de la moelle.",
+    "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "cord",
+    "color": "#bb7998",
+    "aliases": "moelle épinière spinale segment s5 nerf spinal dermatome myotome sacrés",
+    "related": [
+      "spinal",
+      "l2",
+      "cord_s4"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Zone de peau repère : le pourtour de l'anus, avec S4. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle. L'atlas féminin ne fournit pas ce segment : il n'est affiché que chez l'homme."
   }
 ]

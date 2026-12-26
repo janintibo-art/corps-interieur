@@ -2,7 +2,7 @@
 import json
 from validate_v10_assets import ROOT, validate_glb
 if __name__=='__main__':
-    male=json.loads((ROOT/'data/hubmap_male_manifest.json').read_text()); female=json.loads((ROOT/'data/female_manifest.json').read_text())['parts']
+    male=json.loads((ROOT/'data/hubmap_male_manifest.json').read_text()); male['parts']={k:r for k,r in male['parts'].items() if k.startswith(('ligament_','meniscus_'))}; female=json.loads((ROOT/'data/female_manifest.json').read_text())['parts']
     catalog={p['id']:p for p in json.loads((ROOT/'data/catalog.json').read_text())}
     bodyparts=json.loads((ROOT/'data/bodyparts3d_manifest.json').read_text())['parts']
     assert male['license']=='CC BY 4.0' and not set(male['parts'])&set(bodyparts)

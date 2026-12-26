@@ -308,6 +308,624 @@
     0.0027286591939628124
    ],
    "asset": "models/male/meniscus_lateral_gauche.glb"
+  },
+  "cord_c1": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C1_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 752,
+   "bounds_min": [
+    -0.00743277370929718,
+    1.5822399854660034,
+    -0.021739542484283447
+   ],
+   "bounds_max": [
+    0.005621796473860741,
+    1.5908231735229492,
+    -0.011152923107147217
+   ],
+   "asset": "models/male/cord_c1.glb"
+  },
+  "cord_c2": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C2_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 278,
+   "bounds_min": [
+    -0.006281111389398575,
+    1.5785225629806519,
+    -0.02018936723470688
+   ],
+   "bounds_max": [
+    0.00536862388253212,
+    1.5886262655258179,
+    -0.008040460757911205
+   ],
+   "asset": "models/male/cord_c2.glb"
+  },
+  "cord_c3": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C3_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 596,
+   "bounds_min": [
+    -0.0066732787527143955,
+    1.5662388801574707,
+    -0.01748490519821644
+   ],
+   "bounds_max": [
+    0.0052649653516709805,
+    1.5843623876571655,
+    -0.004854131489992142
+   ],
+   "asset": "models/male/cord_c3.glb"
+  },
+  "cord_c4": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C4_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 518,
+   "bounds_min": [
+    -0.007116495631635189,
+    1.551198124885559,
+    -0.014491124078631401
+   ],
+   "bounds_max": [
+    0.004472415428608656,
+    1.5680522918701172,
+    -0.005307518877089024
+   ],
+   "asset": "models/male/cord_c4.glb"
+  },
+  "cord_c5": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C5_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 644,
+   "bounds_min": [
+    -0.008516194298863411,
+    1.5364571809768677,
+    -0.01541062630712986
+   ],
+   "bounds_max": [
+    0.004154035355895758,
+    1.554624319076538,
+    -0.0048887962475419044
+   ],
+   "asset": "models/male/cord_c5.glb"
+  },
+  "cord_c6": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C6_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 570,
+   "bounds_min": [
+    -0.008927394635975361,
+    1.5232658386230469,
+    -0.014607634395360947
+   ],
+   "bounds_max": [
+    0.003938242793083191,
+    1.5380113124847412,
+    -0.0047577619552612305
+   ],
+   "asset": "models/male/cord_c6.glb"
+  },
+  "cord_c7": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C7_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 468,
+   "bounds_min": [
+    -0.009230231866240501,
+    1.511133074760437,
+    -0.01560793537646532
+   ],
+   "bounds_max": [
+    0.0032685536425560713,
+    1.524027943611145,
+    -0.005142549518495798
+   ],
+   "asset": "models/male/cord_c7.glb"
+  },
+  "cord_c8": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C8_segment_of_cervical_spinal_cord"
+   ],
+   "triangles": 572,
+   "bounds_min": [
+    -0.009673927910625935,
+    1.4971506595611572,
+    -0.019997963681817055
+   ],
+   "bounds_max": [
+    0.002439295407384634,
+    1.513271450996399,
+    -0.007309732958674431
+   ],
+   "asset": "models/male/cord_c8.glb"
+  },
+  "cord_t1": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_first_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 578,
+   "bounds_min": [
+    -0.009526345878839493,
+    1.4848768711090088,
+    -0.025459960103034973
+   ],
+   "bounds_max": [
+    0.002359710866585374,
+    1.5008994340896606,
+    -0.012615482322871685
+   ],
+   "asset": "models/male/cord_t1.glb"
+  },
+  "cord_t2": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_second_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 882,
+   "bounds_min": [
+    -0.007322506047785282,
+    1.4650858640670776,
+    -0.03367706015706062
+   ],
+   "bounds_max": [
+    0.0023954131174832582,
+    1.4884213209152222,
+    -0.018717696890234947
+   ],
+   "asset": "models/male/cord_t2.glb"
+  },
+  "cord_t3": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_third_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 676,
+   "bounds_min": [
+    -0.006093128584325314,
+    1.4480082988739014,
+    -0.04034489393234253
+   ],
+   "bounds_max": [
+    0.0032793902792036533,
+    1.4676240682601929,
+    -0.02710755541920662
+   ],
+   "asset": "models/male/cord_t3.glb"
+  },
+  "cord_t4": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_fourth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 988,
+   "bounds_min": [
+    -0.005490149836987257,
+    1.4208590984344482,
+    -0.05008811876177788
+   ],
+   "bounds_max": [
+    0.0032261519227176905,
+    1.4504804611206055,
+    -0.03423699736595154
+   ],
+   "asset": "models/male/cord_t4.glb"
+  },
+  "cord_t5": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_fifth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 762,
+   "bounds_min": [
+    -0.00570264458656311,
+    1.397627353668213,
+    -0.055285241454839706
+   ],
+   "bounds_max": [
+    0.0028931053820997477,
+    1.4239174127578735,
+    -0.044235024601221085
+   ],
+   "asset": "models/male/cord_t5.glb"
+  },
+  "cord_t6": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_sixth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 980,
+   "bounds_min": [
+    -0.004976512864232063,
+    1.3655508756637573,
+    -0.05965138226747513
+   ],
+   "bounds_max": [
+    0.003477200400084257,
+    1.3997178077697754,
+    -0.04866752028465271
+   ],
+   "asset": "models/male/cord_t6.glb"
+  },
+  "cord_t7": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_seventh_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 936,
+   "bounds_min": [
+    -0.005019300151616335,
+    1.3344664573669434,
+    -0.0612843818962574
+   ],
+   "bounds_max": [
+    0.0030194134451448917,
+    1.369084358215332,
+    -0.05335932597517967
+   ],
+   "asset": "models/male/cord_t7.glb"
+  },
+  "cord_t8": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_eighth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 882,
+   "bounds_min": [
+    -0.005413602106273174,
+    1.307339072227478,
+    -0.06126297637820244
+   ],
+   "bounds_max": [
+    0.0026880805380642414,
+    1.3363856077194214,
+    -0.05341528356075287
+   ],
+   "asset": "models/male/cord_t8.glb"
+  },
+  "cord_t9": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_ninth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 680,
+   "bounds_min": [
+    -0.005041068885475397,
+    1.2856637239456177,
+    -0.05969749763607979
+   ],
+   "bounds_max": [
+    0.003540473524481058,
+    1.3098689317703247,
+    -0.05112053453922272
+   ],
+   "asset": "models/male/cord_t9.glb"
+  },
+  "cord_t10": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_tenth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 888,
+   "bounds_min": [
+    -0.004754628986120224,
+    1.255232572555542,
+    -0.05739225819706917
+   ],
+   "bounds_max": [
+    0.0033519479911774397,
+    1.2882928848266602,
+    -0.04591377452015877
+   ],
+   "asset": "models/male/cord_t10.glb"
+  },
+  "cord_t11": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_eleventh_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 576,
+   "bounds_min": [
+    -0.004615030717104673,
+    1.2355839014053345,
+    -0.052151475101709366
+   ],
+   "bounds_max": [
+    0.003219396574422717,
+    1.2576531171798706,
+    -0.042225126177072525
+   ],
+   "asset": "models/male/cord_t11.glb"
+  },
+  "cord_t12": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_twelfth_thoracic_spinal_cord_segment"
+   ],
+   "triangles": 572,
+   "bounds_min": [
+    -0.004878018982708454,
+    1.217003345489502,
+    -0.04863991215825081
+   ],
+   "bounds_max": [
+    0.0029436254408210516,
+    1.2369499206542969,
+    -0.03766756132245064
+   ],
+   "asset": "models/male/cord_t12.glb"
+  },
+  "cord_l1": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_first_lumbar_spinal_cord_segment"
+   ],
+   "triangles": 578,
+   "bounds_min": [
+    -0.005360750015825033,
+    1.1997090578079224,
+    -0.0440952330827713
+   ],
+   "bounds_max": [
+    0.0029862055089324713,
+    1.2185906171798706,
+    -0.032785773277282715
+   ],
+   "asset": "models/male/cord_l1.glb"
+  },
+  "cord_l2": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_second_lumbar_spinal_cord_segment"
+   ],
+   "triangles": 560,
+   "bounds_min": [
+    -0.005637594498693943,
+    1.1836762428283691,
+    -0.039380449801683426
+   ],
+   "bounds_max": [
+    0.003332992782816291,
+    1.20154869556427,
+    -0.02838142402470112
+   ],
+   "asset": "models/male/cord_l2.glb"
+  },
+  "cord_l3": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_third_lumbar_spinal_cord_segment"
+   ],
+   "triangles": 382,
+   "bounds_min": [
+    -0.005635452456772327,
+    1.1742959022521973,
+    -0.03552250191569328
+   ],
+   "bounds_max": [
+    0.003274786053225398,
+    1.1871414184570312,
+    -0.025500403717160225
+   ],
+   "asset": "models/male/cord_l3.glb"
+  },
+  "cord_l4": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_fourth_lumbar_spinal_cord_segment"
+   ],
+   "triangles": 368,
+   "bounds_min": [
+    -0.005791326053440571,
+    1.1649047136306763,
+    -0.03235356882214546
+   ],
+   "bounds_max": [
+    0.0027985116466879845,
+    1.1775565147399902,
+    -0.02262589894235134
+   ],
+   "asset": "models/male/cord_l4.glb"
+  },
+  "cord_l5": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_fifth_lumbar_spinal_cord_segment"
+   ],
+   "triangles": 374,
+   "bounds_min": [
+    -0.005623128730803728,
+    1.1540504693984985,
+    -0.029653340578079224
+   ],
+   "bounds_max": [
+    0.0030495014507323503,
+    1.1672394275665283,
+    -0.020108545199036598
+   ],
+   "asset": "models/male/cord_l5.glb"
+  },
+  "cord_s1": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_first_sacral_spinal_cord_segment"
+   ],
+   "triangles": 258,
+   "bounds_min": [
+    -0.005516585893929005,
+    1.1495717763900757,
+    -0.02722543105483055
+   ],
+   "bounds_max": [
+    0.0030140504240989685,
+    1.1576263904571533,
+    -0.018696654587984085
+   ],
+   "asset": "models/male/cord_s1.glb"
+  },
+  "cord_s2": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_second_sacral_spinal_cord_segment"
+   ],
+   "triangles": 364,
+   "bounds_min": [
+    -0.005246893502771854,
+    1.14106023311615,
+    -0.025359347462654114
+   ],
+   "bounds_max": [
+    0.0027941546868532896,
+    1.1514419317245483,
+    -0.01722625643014908
+   ],
+   "asset": "models/male/cord_s2.glb"
+  },
+  "cord_s3": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_third_sacral_spinal_cord_segment"
+   ],
+   "triangles": 368,
+   "bounds_min": [
+    -0.00436767004430294,
+    1.132652997970581,
+    -0.021853823214769363
+   ],
+   "bounds_max": [
+    0.0018819349352270365,
+    1.1432838439941406,
+    -0.01507474947720766
+   ],
+   "asset": "models/male/cord_s3.glb"
+  },
+  "cord_s4": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_fourth_sacral_spinal_cord_segment"
+   ],
+   "triangles": 364,
+   "bounds_min": [
+    -0.0033660074695944786,
+    1.1244359016418457,
+    -0.018575506284832954
+   ],
+   "bounds_max": [
+    0.000884818029589951,
+    1.1337342262268066,
+    -0.012627656571567059
+   ],
+   "asset": "models/male/cord_s4.glb"
+  },
+  "cord_s5": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_fifth_sacral_spinal_cord_segment"
+   ],
+   "triangles": 568,
+   "bounds_min": [
+    -0.002406355692073703,
+    1.11441171169281,
+    -0.014965084381401539
+   ],
+   "bounds_max": [
+    0.0003863866440951824,
+    1.1253327131271362,
+    -0.009335584938526154
+   ],
+   "asset": "models/male/cord_s5.glb"
+  },
+  "spinal": {
+   "origin": "native",
+   "note": "Placée dans le canal des vertèbres de l'application. Les racines et les nerfs ne sont pas représentés.",
+   "source_nodes": [
+    "VH_M_C1_segment_of_cervical_spinal_cord",
+    "VH_M_C2_segment_of_cervical_spinal_cord",
+    "VH_M_C3_segment_of_cervical_spinal_cord",
+    "VH_M_C4_segment_of_cervical_spinal_cord",
+    "VH_M_C5_segment_of_cervical_spinal_cord",
+    "VH_M_C6_segment_of_cervical_spinal_cord",
+    "VH_M_C7_segment_of_cervical_spinal_cord",
+    "VH_M_C8_segment_of_cervical_spinal_cord",
+    "VH_M_first_thoracic_spinal_cord_segment",
+    "VH_M_second_thoracic_spinal_cord_segment",
+    "VH_M_third_thoracic_spinal_cord_segment",
+    "VH_M_fourth_thoracic_spinal_cord_segment",
+    "VH_M_fifth_thoracic_spinal_cord_segment",
+    "VH_M_sixth_thoracic_spinal_cord_segment",
+    "VH_M_seventh_thoracic_spinal_cord_segment",
+    "VH_M_eighth_thoracic_spinal_cord_segment",
+    "VH_M_ninth_thoracic_spinal_cord_segment",
+    "VH_M_tenth_thoracic_spinal_cord_segment",
+    "VH_M_eleventh_thoracic_spinal_cord_segment",
+    "VH_M_twelfth_thoracic_spinal_cord_segment",
+    "VH_M_first_lumbar_spinal_cord_segment",
+    "VH_M_second_lumbar_spinal_cord_segment",
+    "VH_M_third_lumbar_spinal_cord_segment",
+    "VH_M_fourth_lumbar_spinal_cord_segment",
+    "VH_M_fifth_lumbar_spinal_cord_segment",
+    "VH_M_first_sacral_spinal_cord_segment",
+    "VH_M_second_sacral_spinal_cord_segment",
+    "VH_M_third_sacral_spinal_cord_segment",
+    "VH_M_fourth_sacral_spinal_cord_segment",
+    "VH_M_fifth_sacral_spinal_cord_segment"
+   ],
+   "triangles": 16000,
+   "bounds_min": [
+    -0.009673927910625935,
+    1.11441171169281,
+    -0.0612843818962574
+   ],
+   "bounds_max": [
+    0.00562858022749424,
+    1.5908231735229492,
+    -0.0047577619552612305
+   ],
+   "asset": "models/male/spinal.glb"
   }
  }
 }

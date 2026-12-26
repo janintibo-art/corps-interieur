@@ -1,8 +1,10 @@
-# Maillages anatomiques — V20
+# Maillages anatomiques — V21
 
 Le moteur propose un point d'intégration : un fichier `models/<identifiant>.glb` (par exemple `models/heart.glb`) remplace les primitives de la fiche associée. Un fichier `models/male/<identifiant>.glb` ou `models/female/<identifiant>.glb` a priorité pour cette morphologie.
 
 Contrat : glTF 2.0 binaire, géométrie dans le repère du corps (mètres, Y vers le haut, Z antérieur, X positif vers la gauche du sujet vu de face), origine du modèle à la plante des pieds, corps de référence d'environ 1,8 m. Un maillage distinct par structure, avec un identifiant persistant. Les sous-maillages récupèrent la couleur de leur système et une collision de sélection triangulée. Le cadrage V7 utilise les limites 3D des maillages importés.
+
+La V21 ajoute la moelle épinière et ses segments : 31 GLB masculins et 30 féminins issus des atlas HuBMAP.
 
 La V20 ajoute 16 GLB masculins et 27 féminins issus des atlas HuBMAP (`data/hubmap_male_manifest.json`, `data/female_manifest.json`).
 
@@ -22,7 +24,7 @@ La V10 contenait 292 GLB de BodyParts3D 3.0, placés uniquement dans `models/mal
 
 Les modèles musculaires composites réunissent uniquement les portions recensées dans le manifeste. La peau source contient des surfaces internes et n'est pas étanche. La réduction conserve le repère commun et la morphologie générale mais ne garantit ni la topologie médicale ni une fidélité clinique. Le contrôle GLB ne détecte pas les auto-intersections ni les défauts anatomiques. Les fichiers dérivés du miroir restent sous CC BY-SA 2.1 Japan. Voir `LICENSE_BODY_PARTS_3D.txt` et les sources.
 
-Les autres structures sont encore des approximations inventées. Le dossier `female` contient 774 maillages décrits dans `data/female_manifest.json`, réels ou adaptés. Le filtre « Maillages anatomiques seuls » permet d'écarter les formes schématiques. Les limites des maillages importés ont été vérifiées par rapport au manifeste, mais la fidélité morphologique n'a pas été validée par un professionnel. Les maillages importés sont normalisés ensemble, sans garantir une échelle clinique individuelle.
+Les autres structures sont encore des approximations inventées. Le dossier `female` contient 804 maillages décrits dans `data/female_manifest.json`, réels ou adaptés. Le filtre « Maillages anatomiques seuls » permet d'écarter les formes schématiques. Les limites des maillages importés ont été vérifiées par rapport au manifeste, mais la fidélité morphologique n'a pas été validée par un professionnel. Les maillages importés sont normalisés ensemble, sans garantir une échelle clinique individuelle.
 
 Ne pas importer de modèles sans vérifier la licence, la qualité, les côtés, l'échelle et les droits de redistribution. Voir docs/ROADMAP.md.
 

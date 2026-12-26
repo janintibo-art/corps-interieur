@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==790,"790 entrées")
+	check(atlas.catalog.size()==820,"820 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,14 +32,14 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==742 and atlas.source_parts.size()==758 and atlas.male_native.size()==16,"742 structures BodyParts3D et 16 HuBMAP")
+	check(atlas.source_manifest.size()==742 and atlas.source_parts.size()==789 and atlas.male_native.size()==47,"742 structures BodyParts3D et 47 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
 		var lower: Vector3=atlas.vec(record.bounds_min)
 		var upper: Vector3=atlas.vec(record.bounds_max)
 		check(b.position.distance_to(lower)<.002 and b.end.distance_to(upper)<.002,"limites réelles "+id)
-	check(atlas.is_source("femur_gauche") and not atlas.is_source("spinal"),"statut source / schéma")
+	check(atlas.is_source("femur_gauche") and not atlas.is_source("malleus_droit"),"statut source / schéma")
 	flat.toggle_mesh_only(true)
 	check(atlas.groups.skin.visible and atlas.is_source("skin"),"peau source conservée par le filtre")
 	check(atlas.bounds_of("skin").size.y>1.7 and atlas.source_description("skin").contains("surfaces internes"),"surface cutanée et limites documentées")
@@ -137,6 +137,15 @@ func run_test():
 	check(flat.details.text.contains("atlas:papillary_gauche"),"liens cardiaques adaptés au filtre")
 	flat.on_detail_link("atlas:papillary_gauche")
 	check(atlas.selected=="papillary_gauche" and atlas.isolated=="papillary_gauche","navigation cardiaque")
+	flat.choose_region("viscera_cord_detail")
+	check(flat.rows.size()==30 and atlas.groups.cord_c1.visible and atlas.groups.cord_s5.visible and not atlas.groups.spinal.visible,"trente segments de la moelle")
+	flat.choose_region("")
+	atlas.show_preset(["nervous"])
+	check(atlas.groups.spinal.visible and not atlas.groups.cord_t6.visible,"moelle entière dans le système nerveux")
+	flat.select_part("cord_t6",true)
+	check(atlas.groups.cord_t6.visible and not atlas.groups.spinal.visible,"le segment choisi remplace la moelle entière")
+	var canal: AABB=atlas.bounds_of("spinal")
+	check(canal.position.y>atlas.bounds_of("l2").position.y and canal.position.y<atlas.bounds_of("t12").end.y and absf(canal.end.y-atlas.bounds_of("medulla").position.y)<.006,"moelle de la moelle allongée à L1-L2")
 	flat.choose_region("viscera_brain_detail")
 	check(atlas.groups.hippocampus_droit.visible and atlas.groups.caudate_gauche.visible and not atlas.groups.gyrus_precentral_droit.visible and not atlas.groups.brain.visible and not atlas.groups.valve_mitral.visible,"détails cérébraux")
 	flat.select_part("cerebral_aqueduct",true)
@@ -501,7 +510,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==774,"774 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==804,"804 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -538,7 +547,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==790 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==820 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -601,6 +610,8 @@ func run_test():
 	vr.command("slice_clear")
 	check(vr.atlas.slice_mode==0 and vr.slice_info.text=="Sans coupe","commande VR annuler la coupe")
 	vr.atlas.set_region("viscera_brain_detail")
+	vr.command("region")
+	check(vr.atlas.region_filter=="viscera_cord_detail" and vr.atlas.groups.cord_l1.visible,"VR segments de la moelle")
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
 	vr.command("region")

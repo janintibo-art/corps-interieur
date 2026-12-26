@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V21
+789 maillages masculins (742 BodyParts3D, 47 HuBMAP), 804 féminins (67 réels, 737 adaptés), 820 fiches (754 enrichies). Pistes : urètre, épididymes et vésicules séminales (BodyParts3D). Manquent toujours : racines et nerfs spinaux, cavités du cœur, osselets.
+
 ## État en V20
 758 maillages masculins (742 BodyParts3D, 16 HuBMAP), 774 féminins (37 réels, 737 adaptés), 790 fiches (724 enrichies). Prochaine étape conseillée : la moelle épinière, présente segment par segment dans les deux atlas HuBMAP. Autres pistes : urètre, épididymes et vésicules séminales (BodyParts3D). Manquent toujours : cavités du cœur, osselets.
 

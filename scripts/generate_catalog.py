@@ -274,6 +274,8 @@ from pelvis_catalog_v19 import enrich_v19
 enrich_v19(parts, expansions, part)
 from ligament_catalog_v20 import enrich_v20
 enrich_v20(parts, expansions, part)
+from cord_catalog_v21 import enrich_v21
+enrich_v21(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""
