@@ -288,6 +288,8 @@ from kidney_catalog_v26 import enrich_v26
 enrich_v26(parts, expansions, part)
 from larynx_catalog_v27 import enrich_v27
 enrich_v27(parts, expansions, part)
+from lung_catalog_v28 import enrich_v28
+enrich_v28(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

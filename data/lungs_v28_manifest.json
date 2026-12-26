@@ -1,0 +1,771 @@
+{
+ "dataset": "BodyParts3D 3.0",
+ "license": "CC BY-SA 2.1 Japan",
+ "segments": "HuBMAP 3D Reference Organ Set v1.5, CC BY 4.0",
+ "parts": {
+  "lung_lobe_lower_droit": {
+   "origin": "derived",
+   "note": "Lobe séparé de la source.",
+   "triangles": 4792,
+   "bounds_min": [
+    -0.13759692013263702,
+    1.2018495798110962,
+    -0.07356996089220047
+   ],
+   "bounds_max": [
+    -0.0015205868985503912,
+    1.3945060968399048,
+    0.11363113671541214
+   ],
+   "asset": "models/male/lung_lobe_lower_droit.glb",
+   "fma": [
+    "FMA7337"
+   ],
+   "sha256_stl": {
+    "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+   }
+  },
+  "bronchi_lower_droit": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 2407,
+   "bounds_min": [
+    -0.12959620356559753,
+    1.2126630544662476,
+    -0.06506893038749695
+   ],
+   "bounds_max": [
+    -0.026997530832886696,
+    1.3834161758422852,
+    0.018789080902934074
+   ],
+   "asset": "models/male/bronchi_lower_droit.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  },
+  "lung_segment_superior_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.12841935455799103,
+    1.277769923210144,
+    -0.07346674054861069
+   ],
+   "bounds_max": [
+    -0.013142664916813374,
+    1.3939749002456665,
+    -0.00510399928316474
+   ],
+   "asset": "models/male/lung_segment_superior_droit.glb",
+   "fma": [
+    "FMA7337"
+   ],
+   "sha256_stl": {
+    "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+   },
+   "source_nodes": [
+    "VH_M_right_superior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_medial_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.06485296785831451,
+    1.2522485256195068,
+    -0.017459578812122345
+   ],
+   "bounds_max": [
+    -0.0017086458392441273,
+    1.3424268960952759,
+    0.058201782405376434
+   ],
+   "asset": "models/male/lung_segment_basal_medial_droit.glb",
+   "fma": [
+    "FMA7337"
+   ],
+   "sha256_stl": {
+    "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+   },
+   "source_nodes": [
+    "VH_M_right_medial_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_anterior_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.13697196543216705,
+    1.2115449905395508,
+    -0.015812918543815613
+   ],
+   "bounds_max": [
+    -0.04397377371788025,
+    1.340175747871399,
+    0.11155729740858078
+   ],
+   "asset": "models/male/lung_segment_basal_anterior_droit.glb",
+   "fma": [
+    "FMA7337"
+   ],
+   "sha256_stl": {
+    "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+   },
+   "source_nodes": [
+    "VH_M_right_anterior_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_lateral_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.1375230848789215,
+    1.2046430110931396,
+    -0.051181573420763016
+   ],
+   "bounds_max": [
+    -0.029624447226524353,
+    1.3345426321029663,
+    0.042110685259103775
+   ],
+   "asset": "models/male/lung_segment_basal_lateral_droit.glb",
+   "fma": [
+    "FMA7337"
+   ],
+   "sha256_stl": {
+    "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+   },
+   "source_nodes": [
+    "VH_M_right_lateral_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_posterior_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.12564845383167267,
+    1.2016299962997437,
+    -0.07356378436088562
+   ],
+   "bounds_max": [
+    -0.0036518555134534836,
+    1.3398051261901855,
+    0.0029464131221175194
+   ],
+   "asset": "models/male/lung_segment_basal_posterior_droit.glb",
+   "fma": [
+    "FMA7337"
+   ],
+   "sha256_stl": {
+    "FMA7337": "cfb1641ad8443abd6da3919d3f7565f7d119dc740b7cf91d51d17ae9f2f67eda"
+   },
+   "source_nodes": [
+    "VH_M_right_posterior_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_lobe_middle_droit": {
+   "origin": "derived",
+   "note": "Lobe séparé de la source.",
+   "triangles": 4800,
+   "bounds_min": [
+    -0.13051457703113556,
+    1.2479344606399536,
+    -0.036225590854883194
+   ],
+   "bounds_max": [
+    -0.006036439910531044,
+    1.3612526655197144,
+    0.12089184671640396
+   ],
+   "asset": "models/male/lung_lobe_middle_droit.glb",
+   "fma": [
+    "FMA7383"
+   ],
+   "sha256_stl": {
+    "FMA7383": "a12839911dd06f97d21f716d717a207ad0237dc602ce2ad2ad53fbcd402d4673"
+   }
+  },
+  "bronchi_middle_droit": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 1047,
+   "bounds_min": [
+    -0.1257418692111969,
+    1.2956234216690063,
+    -0.02609582617878914
+   ],
+   "bounds_max": [
+    -0.02778020314872265,
+    1.354635238647461,
+    0.09372403472661972
+   ],
+   "asset": "models/male/bronchi_middle_droit.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  },
+  "lung_segment_lateral_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.1304887980222702,
+    1.277572512626648,
+    -0.0341927744448185
+   ],
+   "bounds_max": [
+    -0.017853567376732826,
+    1.3596233129501343,
+    0.08200287073850632
+   ],
+   "asset": "models/male/lung_segment_lateral_droit.glb",
+   "fma": [
+    "FMA7383"
+   ],
+   "sha256_stl": {
+    "FMA7383": "a12839911dd06f97d21f716d717a207ad0237dc602ce2ad2ad53fbcd402d4673"
+   },
+   "source_nodes": [
+    "VH_M_right_lateral_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_medial_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.11805392056703568,
+    1.247868537902832,
+    0.00025375100085511804
+   ],
+   "bounds_max": [
+    -0.005797792691737413,
+    1.347289800643921,
+    0.12100851535797119
+   ],
+   "asset": "models/male/lung_segment_medial_droit.glb",
+   "fma": [
+    "FMA7383"
+   ],
+   "sha256_stl": {
+    "FMA7383": "a12839911dd06f97d21f716d717a207ad0237dc602ce2ad2ad53fbcd402d4673"
+   },
+   "source_nodes": [
+    "VH_M_right_medial_bronchopulmonary_segment"
+   ]
+  },
+  "lung_lobe_upper_droit": {
+   "origin": "derived",
+   "note": "Lobe séparé de la source.",
+   "triangles": 4800,
+   "bounds_min": [
+    -0.12459011375904083,
+    1.3299801349639893,
+    -0.06212221086025238
+   ],
+   "bounds_max": [
+    -0.007635965012013912,
+    1.4753327369689941,
+    0.10325456410646439
+   ],
+   "asset": "models/male/lung_lobe_upper_droit.glb",
+   "fma": [
+    "FMA7333"
+   ],
+   "sha256_stl": {
+    "FMA7333": "cd168d6c22d10dcb5e8be3ec88e9a97b33a261fc3e8195001daaac32d964a177"
+   }
+  },
+  "bronchi_upper_droit": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 2353,
+   "bounds_min": [
+    -0.10618438571691513,
+    1.3364429473876953,
+    -0.06221289560198784
+   ],
+   "bounds_max": [
+    -0.01568211056292057,
+    1.472653865814209,
+    0.07614204287528992
+   ],
+   "asset": "models/male/bronchi_upper_droit.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  },
+  "lung_segment_apical_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.07002834975719452,
+    1.3737661838531494,
+    -0.02512234076857567
+   ],
+   "bounds_max": [
+    -0.015259066596627235,
+    1.4755604267120361,
+    0.05167589336633682
+   ],
+   "asset": "models/male/lung_segment_apical_droit.glb",
+   "fma": [
+    "FMA7333"
+   ],
+   "sha256_stl": {
+    "FMA7333": "cd168d6c22d10dcb5e8be3ec88e9a97b33a261fc3e8195001daaac32d964a177"
+   },
+   "source_nodes": [
+    "VH_M_right_apical_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_posterior_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.12380409240722656,
+    1.3436282873153687,
+    -0.06193631514906883
+   ],
+   "bounds_max": [
+    -0.01525055430829525,
+    1.4621812105178833,
+    0.023136833682656288
+   ],
+   "asset": "models/male/lung_segment_posterior_droit.glb",
+   "fma": [
+    "FMA7333"
+   ],
+   "sha256_stl": {
+    "FMA7333": "cd168d6c22d10dcb5e8be3ec88e9a97b33a261fc3e8195001daaac32d964a177"
+   },
+   "source_nodes": [
+    "VH_M_right_posterior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_anterior_droit": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    -0.12455760687589645,
+    1.3300230503082275,
+    -0.00872182846069336
+   ],
+   "bounds_max": [
+    -0.006707798223942518,
+    1.4515531063079834,
+    0.10348160564899445
+   ],
+   "asset": "models/male/lung_segment_anterior_droit.glb",
+   "fma": [
+    "FMA7333"
+   ],
+   "sha256_stl": {
+    "FMA7333": "cd168d6c22d10dcb5e8be3ec88e9a97b33a261fc3e8195001daaac32d964a177"
+   },
+   "source_nodes": [
+    "VH_M_right_anterior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_lobe_lower_gauche": {
+   "origin": "derived",
+   "note": "Lobe séparé de la source.",
+   "triangles": 4800,
+   "bounds_min": [
+    0.017359906807541847,
+    1.1983529329299927,
+    -0.07286763936281204
+   ],
+   "bounds_max": [
+    0.1346275955438614,
+    1.405894160270691,
+    0.11869214475154877
+   ],
+   "asset": "models/male/lung_lobe_lower_gauche.glb",
+   "fma": [
+    "FMA7371"
+   ],
+   "sha256_stl": {
+    "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+   }
+  },
+  "bronchi_lower_gauche": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 2552,
+   "bounds_min": [
+    0.024663813412189484,
+    1.2094826698303223,
+    -0.06464775651693344
+   ],
+   "bounds_max": [
+    0.13260884582996368,
+    1.3850486278533936,
+    0.07199075818061829
+   ],
+   "asset": "models/male/bronchi_lower_gauche.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  },
+  "lung_segment_superior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.018924685195088387,
+    1.2864505052566528,
+    -0.07303184270858765
+   ],
+   "bounds_max": [
+    0.1265513151884079,
+    1.40440034866333,
+    -0.004237255081534386
+   ],
+   "asset": "models/male/lung_segment_superior_gauche.glb",
+   "fma": [
+    "FMA7371"
+   ],
+   "sha256_stl": {
+    "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+   },
+   "source_nodes": [
+    "VH_M_left_superior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_medial_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.020143583416938782,
+    1.2332816123962402,
+    -0.03672774136066437
+   ],
+   "bounds_max": [
+    0.12764714658260345,
+    1.3581043481826782,
+    0.11857352405786514
+   ],
+   "asset": "models/male/lung_segment_basal_medial_gauche.glb",
+   "fma": [
+    "FMA7371"
+   ],
+   "sha256_stl": {
+    "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+   },
+   "source_nodes": [
+    "VH_M_left_medial_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_anterior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.02801869437098503,
+    1.1996771097183228,
+    -0.025427909567952156
+   ],
+   "bounds_max": [
+    0.1338624805212021,
+    1.3405916690826416,
+    0.10983750224113464
+   ],
+   "asset": "models/male/lung_segment_basal_anterior_gauche.glb",
+   "fma": [
+    "FMA7371"
+   ],
+   "sha256_stl": {
+    "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+   },
+   "source_nodes": [
+    "VH_M_left_anterior_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_lateral_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.054199233651161194,
+    1.1976388692855835,
+    -0.05096567049622536
+   ],
+   "bounds_max": [
+    0.13453185558319092,
+    1.354309320449829,
+    0.050763312727212906
+   ],
+   "asset": "models/male/lung_segment_basal_lateral_gauche.glb",
+   "fma": [
+    "FMA7371"
+   ],
+   "sha256_stl": {
+    "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+   },
+   "source_nodes": [
+    "VH_M_left_lateral_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_basal_posterior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.017207249999046326,
+    1.198638677597046,
+    -0.07188817113637924
+   ],
+   "bounds_max": [
+    0.13035251200199127,
+    1.354448914527893,
+    0.0011752655263990164
+   ],
+   "asset": "models/male/lung_segment_basal_posterior_gauche.glb",
+   "fma": [
+    "FMA7371"
+   ],
+   "sha256_stl": {
+    "FMA7371": "17419dd2f9d837e162286b8545308893a9377e1f410c6e3c6385b45f1a6e90a3"
+   },
+   "source_nodes": [
+    "VH_M_left_posetrior_basal_bronchopulmonary_segment"
+   ]
+  },
+  "lung_lobe_upper_gauche": {
+   "origin": "derived",
+   "note": "Lobe séparé de la source.",
+   "triangles": 4794,
+   "bounds_min": [
+    0.005723539274185896,
+    1.2528717517852783,
+    -0.060000307857990265
+   ],
+   "bounds_max": [
+    0.12794820964336395,
+    1.4765905141830444,
+    0.1201823428273201
+   ],
+   "asset": "models/male/lung_lobe_upper_gauche.glb",
+   "fma": [
+    "FMA7370"
+   ],
+   "sha256_stl": {
+    "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24"
+   }
+  },
+  "bronchi_upper_gauche": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 2256,
+   "bounds_min": [
+    0.03131099417805672,
+    1.281754970550537,
+    -0.0502445288002491
+   ],
+   "bounds_max": [
+    0.11360014975070953,
+    1.4684133529663086,
+    0.10288731008768082
+   ],
+   "asset": "models/male/bronchi_upper_gauche.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  },
+  "lung_segment_apical_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.016869306564331055,
+    1.3842803239822388,
+    -0.03555597364902496
+   ],
+   "bounds_max": [
+    0.10312995314598083,
+    1.4767149686813354,
+    0.03821408748626709
+   ],
+   "asset": "models/male/lung_segment_apical_gauche.glb",
+   "fma": [
+    "FMA7370"
+   ],
+   "sha256_stl": {
+    "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24"
+   },
+   "source_nodes": [
+    "VH_M_left_apical_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_posterior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.019929660484194756,
+    1.3586140871047974,
+    -0.06032370775938034
+   ],
+   "bounds_max": [
+    0.11288132518529892,
+    1.4511831998825073,
+    0.006570087280124426
+   ],
+   "asset": "models/male/lung_segment_posterior_gauche.glb",
+   "fma": [
+    "FMA7370"
+   ],
+   "sha256_stl": {
+    "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24"
+   },
+   "source_nodes": [
+    "VH_M_left_posterior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_anterior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.011592189781367779,
+    1.3442118167877197,
+    -0.034646518528461456
+   ],
+   "bounds_max": [
+    0.1232219934463501,
+    1.44452702999115,
+    0.08527526259422302
+   ],
+   "asset": "models/male/lung_segment_anterior_gauche.glb",
+   "fma": [
+    "FMA7370"
+   ],
+   "sha256_stl": {
+    "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24"
+   },
+   "source_nodes": [
+    "VH_M_left_anterior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_lingular_superior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.005599201191216707,
+    1.2910914421081543,
+    -0.03169134631752968
+   ],
+   "bounds_max": [
+    0.12781310081481934,
+    1.4007033109664917,
+    0.11576629430055618
+   ],
+   "asset": "models/male/lung_segment_lingular_superior_gauche.glb",
+   "fma": [
+    "FMA7370"
+   ],
+   "sha256_stl": {
+    "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24"
+   },
+   "source_nodes": [
+    "VH_M_left_lingula_superior_bronchopulmonary_segment"
+   ]
+  },
+  "lung_segment_lingular_inferior_gauche": {
+   "origin": "derived",
+   "note": "Lobe de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "triangles": 4000,
+   "bounds_min": [
+    0.03161593899130821,
+    1.2532401084899902,
+    -0.016911130398511887
+   ],
+   "bounds_max": [
+    0.12729887664318085,
+    1.3781468868255615,
+    0.12023817002773285
+   ],
+   "asset": "models/male/lung_segment_lingular_inferior_gauche.glb",
+   "fma": [
+    "FMA7370"
+   ],
+   "sha256_stl": {
+    "FMA7370": "d5e0401182d8af9e9b05f4cac7eb4f728598650645370a15eec83ea1598b7e24"
+   },
+   "source_nodes": [
+    "VH_M_left_lingula_inferior_bronchopulmonary_segment"
+   ]
+  },
+  "bronchi_main_droit": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 215,
+   "bounds_min": [
+    -0.12609046697616577,
+    1.2239863872528076,
+    -0.06130436062812805
+   ],
+   "bounds_max": [
+    -0.0006594425649382174,
+    1.4169704914093018,
+    0.07040905952453613
+   ],
+   "asset": "models/male/bronchi_main_droit.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  },
+  "bronchi_main_gauche": {
+   "origin": "derived",
+   "note": "Partie de l'arbre bronchique de BodyParts3D, découpée selon les lobes.",
+   "triangles": 160,
+   "bounds_min": [
+    0.00039076959365047514,
+    1.34384024143219,
+    -0.05449541285634041
+   ],
+   "bounds_max": [
+    0.10182590037584305,
+    1.4069777727127075,
+    0.07707573473453522
+   ],
+   "asset": "models/male/bronchi_main_gauche.glb",
+   "fma": [
+    "FMA7409"
+   ],
+   "sha256_stl": {
+    "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
+   }
+  }
+ }
+}
