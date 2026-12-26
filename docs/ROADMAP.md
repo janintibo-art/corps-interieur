@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V29
+909 maillages masculins (747 BodyParts3D, 45 découpés dans BodyParts3D, 117 HuBMAP), 912 féminins (119 réels, 793 adaptés), 935 fiches (869 enrichies). Pistes présentes dans les atlas HuBMAP : artères du foie, parties du pancréas, du côlon et du duodénum, thymus, amygdales. Manquent toujours : muscles de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
+
 ## État en V28
 890 maillages masculins (747 BodyParts3D, 37 découpés dans BodyParts3D, 106 HuBMAP), 893 féminins (108 réels, 785 adaptés), 916 fiches (850 enrichies). Pistes présentes dans les atlas HuBMAP : segments du foie et voies biliaires, parties du pancréas, du côlon et du duodénum, thymus, amygdales. Manquent toujours : muscles de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
 

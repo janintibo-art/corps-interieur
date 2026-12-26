@@ -16633,6 +16633,420 @@
    "sha256_stl": {
     "FMA7409": "05f5c75914a9aaba435d7f28e5de60ba9853665db5b02dcd309cf6fbbea132ac"
    }
+  },
+  "liver_segment_1": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_caudate_lobe"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.04901078715920448,
+    1.1064928770065308,
+    -0.005704126786440611
+   ],
+   "bounds_max": [
+    0.01442757435142994,
+    1.198220133781433,
+    0.05614594742655754
+   ],
+   "asset": "models/female/liver_segment_1.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_2": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_left_superomedial_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.030322635546326637,
+    1.128156304359436,
+    0.02668575569987297
+   ],
+   "bounds_max": [
+    0.07755407691001892,
+    1.1915123462677002,
+    0.09926209598779678
+   ],
+   "asset": "models/female/liver_segment_2.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_3": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_left_anterolateral_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.054670050740242004,
+    1.0692740678787231,
+    0.045508746057748795
+   ],
+   "bounds_max": [
+    0.05735291168093681,
+    1.1409097909927368,
+    0.09747342020273209
+   ],
+   "asset": "models/female/liver_segment_3.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_4": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_left_superomedial_segment1",
+    "VH_F_left_inferomedial_segment",
+    "VH_F_quadrate_lobe"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.09290128946304321,
+    1.0486059188842773,
+    0.030703924596309662
+   ],
+   "bounds_max": [
+    -0.002979619661346078,
+    1.2003703117370605,
+    0.09855513274669647
+   ],
+   "asset": "models/female/liver_segment_4.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_5": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_right_anteroinferior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.11263078451156616,
+    1.034062385559082,
+    -0.004225485492497683
+   ],
+   "bounds_max": [
+    -0.04606747254729271,
+    1.1205435991287231,
+    0.07435116171836853
+   ],
+   "asset": "models/female/liver_segment_5.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_6": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_right_posteroinferior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.1109883189201355,
+    1.0521408319473267,
+    -0.041934702545404434
+   ],
+   "bounds_max": [
+    -0.027967335656285286,
+    1.1330524682998657,
+    0.03019247017800808
+   ],
+   "asset": "models/female/liver_segment_6.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_7": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_right_posterosuperior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.11195280402898788,
+    1.1186537742614746,
+    -0.041473813354969025
+   ],
+   "bounds_max": [
+    -0.023039434105157852,
+    1.1999949216842651,
+    0.037602271884679794
+   ],
+   "asset": "models/female/liver_segment_7.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_8": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, femme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_F_right_anterosuperior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.11333879083395004,
+    1.1148171424865723,
+    0.008414587937295437
+   ],
+   "bounds_max": [
+    -0.034001946449279785,
+    1.2015531063079834,
+    0.08087196201086044
+   ],
+   "asset": "models/female/liver_segment_8.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "bile_duct_hepatic_right": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_right_hepatic_duct"
+   ],
+   "triangles": 400,
+   "bounds_min": [
+    -0.0531795434653759,
+    1.1251782178878784,
+    0.02790573239326477
+   ],
+   "bounds_max": [
+    -0.04294254258275032,
+    1.1297767162322998,
+    0.03815329447388649
+   ],
+   "asset": "models/female/bile_duct_hepatic_right.glb"
+  },
+  "bile_duct_hepatic_left": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_left_hepatic_duct"
+   ],
+   "triangles": 720,
+   "bounds_min": [
+    -0.04241912066936493,
+    1.1265968084335327,
+    0.038995467126369476
+   ],
+   "bounds_max": [
+    -0.02915429323911667,
+    1.1464468240737915,
+    0.05990956723690033
+   ],
+   "asset": "models/female/bile_duct_hepatic_left.glb"
+  },
+  "bile_duct_hepatic_common": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_common_hepatic_duct"
+   ],
+   "triangles": 432,
+   "bounds_min": [
+    -0.0437520332634449,
+    1.120962142944336,
+    0.03480636328458786
+   ],
+   "bounds_max": [
+    -0.03668084368109703,
+    1.1272562742233276,
+    0.04004332795739174
+   ],
+   "asset": "models/female/bile_duct_hepatic_common.glb"
+  },
+  "bile_duct_cystic": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_cystic_duct"
+   ],
+   "triangles": 1080,
+   "bounds_min": [
+    -0.04400784149765968,
+    1.1041274070739746,
+    0.030241210013628006
+   ],
+   "bounds_max": [
+    -0.038561683148145676,
+    1.1228619813919067,
+    0.04103921726346016
+   ],
+   "asset": "models/female/bile_duct_cystic.glb"
+  },
+  "bile_duct_common": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_common_bile_duct",
+    "VH_F_hepatopancreatic_ampulla"
+   ],
+   "triangles": 2160,
+   "bounds_min": [
+    -0.05623341351747513,
+    1.0333671569824219,
+    0.03520023450255394
+   ],
+   "bounds_max": [
+    -0.016862021759152412,
+    1.1218461990356445,
+    0.04888558015227318
+   ],
+   "asset": "models/female/bile_duct_common.glb"
+  },
+  "pancreatic_duct_main": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_ventral_pancreatic_duct"
+   ],
+   "triangles": 4000,
+   "bounds_min": [
+    -0.05213845148682594,
+    1.038756251335144,
+    0.025142980739474297
+   ],
+   "bounds_max": [
+    0.05629422888159752,
+    1.0954692363739014,
+    0.05590113252401352
+   ],
+   "asset": "models/female/pancreatic_duct_main.glb"
+  },
+  "pancreatic_duct_accessory": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_dorsal_pancreatic_duct"
+   ],
+   "triangles": 920,
+   "bounds_min": [
+    -0.03983171284198761,
+    1.0474977493286133,
+    0.04124093055725098
+   ],
+   "bounds_max": [
+    -0.0362040251493454,
+    1.0767712593078613,
+    0.04681144282221794
+   ],
+   "asset": "models/female/pancreatic_duct_accessory.glb"
+  },
+  "portal_vein": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_hepatic_portal_vein",
+    "VH_F_left_branch_of_portal_vein",
+    "VH_F_right_branch_of_portal_vein"
+   ],
+   "triangles": 3999,
+   "bounds_min": [
+    -0.06101639196276665,
+    1.0567471981048584,
+    0.01640089973807335
+   ],
+   "bounds_max": [
+    -0.005590464454144239,
+    1.1474846601486206,
+    0.062025561928749084
+   ],
+   "asset": "models/female/portal_vein.glb"
+  },
+  "hepatic_vein_right": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_right_hepatic_vein"
+   ],
+   "triangles": 1044,
+   "bounds_min": [
+    -0.07810238748788834,
+    1.1653187274932861,
+    0.00424756808206439
+   ],
+   "bounds_max": [
+    -0.017104361206293106,
+    1.188995122909546,
+    0.02487831749022007
+   ],
+   "asset": "models/female/hepatic_vein_right.glb"
+  },
+  "hepatic_vein_middle": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_middle_hepatic_vein"
+   ],
+   "triangles": 824,
+   "bounds_min": [
+    -0.05319266766309738,
+    1.1454752683639526,
+    0.028143160045146942
+   ],
+   "bounds_max": [
+    -0.0060234395787119865,
+    1.1834065914154053,
+    0.05333986133337021
+   ],
+   "asset": "models/female/hepatic_vein_middle.glb"
+  },
+  "hepatic_vein_left": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_F_left_hepatic_vein"
+   ],
+   "triangles": 650,
+   "bounds_min": [
+    -0.011799522675573826,
+    1.160682201385498,
+    0.03173651546239853
+   ],
+   "bounds_max": [
+    0.00016711169155314565,
+    1.1871212720870972,
+    0.06615036725997925
+   ],
+   "asset": "models/female/hepatic_vein_left.glb"
   }
  },
  "adapted": {

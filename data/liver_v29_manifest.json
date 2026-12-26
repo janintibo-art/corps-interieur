@@ -1,0 +1,209 @@
+{
+ "dataset": "BodyParts3D 3.0",
+ "license": "CC BY-SA 2.1 Japan",
+ "segments": "HuBMAP 3D Reference Organ Set v1.5, CC BY 4.0",
+ "parts": {
+  "liver_segment_1": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_caudate_lobe_of_liver"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.039640285074710846,
+    1.199230432510376,
+    0.004038706887513399
+   ],
+   "bounds_max": [
+    0.028698688372969627,
+    1.2911567687988281,
+    0.07216745615005493
+   ],
+   "asset": "models/male/liver_segment_1.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_2": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_left_posterolateral_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.012782575562596321,
+    1.2190486192703247,
+    0.040202558040618896
+   ],
+   "bounds_max": [
+    0.08720051497220993,
+    1.2770905494689941,
+    0.11473888158798218
+   ],
+   "asset": "models/male/liver_segment_2.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_3": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_left_anterolateral_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.00802114512771368,
+    1.1760121583938599,
+    0.05197049677371979
+   ],
+   "bounds_max": [
+    0.07049879431724548,
+    1.2339006662368774,
+    0.11416804790496826
+   ],
+   "asset": "models/male/liver_segment_3.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_4": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_left_superiomedial_segment",
+    "VH_M_left_inferomedial_segment",
+    "VH_M_quadrate_lobe_of_liver"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.07134545594453812,
+    1.1453683376312256,
+    0.04284576699137688
+   ],
+   "bounds_max": [
+    0.014669199474155903,
+    1.2914296388626099,
+    0.11573716253042221
+   ],
+   "asset": "models/male/liver_segment_4.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_5": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_right_anteroinferior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.12657508254051208,
+    1.1071679592132568,
+    0.0006041870219632983
+   ],
+   "bounds_max": [
+    -0.02852240577340126,
+    1.221897006034851,
+    0.10554144531488419
+   ],
+   "asset": "models/male/liver_segment_5.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_6": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_right_posteroinferior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.12651123106479645,
+    1.1194647550582886,
+    -0.04595651477575302
+   ],
+   "bounds_max": [
+    -0.02673111855983734,
+    1.2251261472702026,
+    0.03877841681241989
+   ],
+   "asset": "models/male/liver_segment_6.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_7": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_right_posterosuperior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.1267639696598053,
+    1.2104110717773438,
+    -0.0437670536339283
+   ],
+   "bounds_max": [
+    -0.02504984848201275,
+    1.2945947647094727,
+    0.04996490105986595
+   ],
+   "asset": "models/male/liver_segment_7.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  },
+  "liver_segment_8": {
+   "origin": "derived",
+   "note": "Foie de BodyParts3D divisé d'après le dessin des segments de l'atlas HuBMAP, homme ; les limites internes sont approchées.",
+   "source_nodes": [
+    "VH_M_right_anterosuperior_segment"
+   ],
+   "triangles": 4500,
+   "bounds_min": [
+    -0.12672758102416992,
+    1.2114908695220947,
+    0.03894023597240448
+   ],
+   "bounds_max": [
+    -0.03172984719276428,
+    1.294581651687622,
+    0.10831887274980545
+   ],
+   "asset": "models/male/liver_segment_8.glb",
+   "fma": [
+    "FMA7197"
+   ],
+   "sha256_stl": {
+    "FMA7197": "cbd634ccfbb532b33c01b6a1361dd706e95955de67aa729169d7d68752b6a98d"
+   }
+  }
+ }
+}

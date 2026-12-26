@@ -2107,6 +2107,218 @@
     0.043516628444194794
    ],
    "asset": "models/male/larynx_thyroepiglottic.glb"
+  },
+  "bile_duct_hepatic_right": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_right_hepatic_duct"
+   ],
+   "triangles": 2832,
+   "bounds_min": [
+    -0.04881434887647629,
+    1.2069815397262573,
+    0.04002397134900093
+   ],
+   "bounds_max": [
+    -0.03067149966955185,
+    1.2190015316009521,
+    0.046028632670640945
+   ],
+   "asset": "models/male/bile_duct_hepatic_right.glb"
+  },
+  "bile_duct_hepatic_left": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_left_hepatic_duct"
+   ],
+   "triangles": 3866,
+   "bounds_min": [
+    -0.027739891782402992,
+    1.2024035453796387,
+    0.04565540328621864
+   ],
+   "bounds_max": [
+    0.005572397727519274,
+    1.2394698858261108,
+    0.07427539676427841
+   ],
+   "asset": "models/male/bile_duct_hepatic_left.glb"
+  },
+  "bile_duct_hepatic_common": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_common_hepatic_duct"
+   ],
+   "triangles": 1336,
+   "bounds_min": [
+    -0.03448893874883652,
+    1.1887296438217163,
+    0.04123768210411072
+   ],
+   "bounds_max": [
+    -0.026808401569724083,
+    1.2110248804092407,
+    0.04736677184700966
+   ],
+   "asset": "models/male/bile_duct_hepatic_common.glb"
+  },
+  "bile_duct_cystic": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_cystic_duct"
+   ],
+   "triangles": 2144,
+   "bounds_min": [
+    -0.04496502876281738,
+    1.1811437606811523,
+    0.03973092883825302
+   ],
+   "bounds_max": [
+    -0.03433722257614136,
+    1.191402792930603,
+    0.04591403901576996
+   ],
+   "asset": "models/male/bile_duct_cystic.glb"
+  },
+  "bile_duct_common": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_common_bile_duct",
+    "VH_M_hepatopancreatic_ampulla"
+   ],
+   "triangles": 3999,
+   "bounds_min": [
+    -0.05049269646406174,
+    1.1032474040985107,
+    0.038747791200876236
+   ],
+   "bounds_max": [
+    -0.03051888942718506,
+    1.1935397386550903,
+    0.054490890353918076
+   ],
+   "asset": "models/male/bile_duct_common.glb"
+  },
+  "pancreatic_duct_main": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_ventral_pancreatic_duct"
+   ],
+   "triangles": 3999,
+   "bounds_min": [
+    -0.04663270339369774,
+    1.1016591787338257,
+    0.033257875591516495
+   ],
+   "bounds_max": [
+    0.06363409757614136,
+    1.1627898216247559,
+    0.05841592326760292
+   ],
+   "asset": "models/male/pancreatic_duct_main.glb"
+  },
+  "pancreatic_duct_accessory": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_dorsal_pancreatic_duct"
+   ],
+   "triangles": 1352,
+   "bounds_min": [
+    -0.0475495420396328,
+    1.1219619512557983,
+    0.04480770230293274
+   ],
+   "bounds_max": [
+    -0.0415579155087471,
+    1.1364341974258423,
+    0.05424315854907036
+   ],
+   "asset": "models/male/pancreatic_duct_accessory.glb"
+  },
+  "portal_vein": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_portal_vein",
+    "VH_M_left_branch_of_portal_vein",
+    "VH_M_right_branch_of_portal_vein"
+   ],
+   "triangles": 3476,
+   "bounds_min": [
+    -0.06662340462207794,
+    1.1221615076065063,
+    0.02035529352724552
+   ],
+   "bounds_max": [
+    0.007653512060642242,
+    1.2377641201019287,
+    0.07073671370744705
+   ],
+   "asset": "models/male/portal_vein.glb"
+  },
+  "hepatic_vein_right": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_right_hepatic_vein"
+   ],
+   "triangles": 2486,
+   "bounds_min": [
+    -0.1016097217798233,
+    1.1570065021514893,
+    0.015508280135691166
+   ],
+   "bounds_max": [
+    -0.02333938330411911,
+    1.2836683988571167,
+    0.04097576439380646
+   ],
+   "asset": "models/male/hepatic_vein_right.glb"
+  },
+  "hepatic_vein_middle": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_middle_hepatic_vein"
+   ],
+   "triangles": 1928,
+   "bounds_min": [
+    -0.07545365393161774,
+    1.1663475036621094,
+    0.039812121540308
+   ],
+   "bounds_max": [
+    -0.010667474940419197,
+    1.2747623920440674,
+    0.07892406731843948
+   ],
+   "asset": "models/male/hepatic_vein_middle.glb"
+  },
+  "hepatic_vein_left": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
+   "source_nodes": [
+    "VH_M_left_hepatic_vein"
+   ],
+   "triangles": 2144,
+   "bounds_min": [
+    -0.0020042522810399532,
+    1.1929066181182861,
+    0.048291560262441635
+   ],
+   "bounds_max": [
+    0.02089794911444187,
+    1.279218077659607,
+    0.10187222063541412
+   ],
+   "asset": "models/male/hepatic_vein_left.glb"
   }
  }
 }
