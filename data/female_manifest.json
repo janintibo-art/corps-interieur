@@ -17421,6 +17421,234 @@
    "sha256_stl": {
     "FMA7198nsn": "884948a0b7f2b274dd67ede43fd1d0aaacc6657451ff0de7eeb0063d261fa4ca"
    }
+  },
+  "eye_muscle_rectus_superior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_superior_rectus_extraocular_muscle_R"
+   ],
+   "triangles": 1390,
+   "bounds_min": [
+    -0.03459097817540169,
+    1.517132043838501,
+    0.04797417297959328
+   ],
+   "bounds_max": [
+    -0.016308456659317017,
+    1.528680682182312,
+    0.08429798483848572
+   ],
+   "asset": "models/female/eye_muscle_rectus_superior_droit.glb"
+  },
+  "eye_muscle_rectus_inferior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_inferior_rectus_extraocular_muscle_R"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    -0.034249115735292435,
+    1.4912559986114502,
+    0.047561027109622955
+   ],
+   "bounds_max": [
+    -0.013214443810284138,
+    1.5155965089797974,
+    0.08356816321611404
+   ],
+   "asset": "models/female/eye_muscle_rectus_inferior_droit.glb"
+  },
+  "eye_muscle_rectus_medial_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_medial_rectus_extraocular_muscle_R"
+   ],
+   "triangles": 1238,
+   "bounds_min": [
+    -0.01598769798874855,
+    1.5026659965515137,
+    0.04780218377709389
+   ],
+   "bounds_max": [
+    -0.009889301843941212,
+    1.5188415050506592,
+    0.08341158181428909
+   ],
+   "asset": "models/female/eye_muscle_rectus_medial_droit.glb"
+  },
+  "eye_muscle_rectus_lateral_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_lateral_rectus_extraocular_muscle_R"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    -0.04727791249752045,
+    1.5017632246017456,
+    0.04667393118143082
+   ],
+   "bounds_max": [
+    -0.019646110013127327,
+    1.5207000970840454,
+    0.08360984921455383
+   ],
+   "asset": "models/female/eye_muscle_rectus_lateral_droit.glb"
+  },
+  "eye_muscle_oblique_superior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_superior_oblique_extraocular_muscle_R"
+   ],
+   "triangles": 1668,
+   "bounds_min": [
+    -0.027859870344400406,
+    1.5158809423446655,
+    0.04739445447921753
+   ],
+   "bounds_max": [
+    -0.006090840324759483,
+    1.5251356363296509,
+    0.0832253247499466
+   ],
+   "asset": "models/female/eye_muscle_oblique_superior_droit.glb"
+  },
+  "eye_muscle_oblique_inferior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_inferior_oblique_extraocular_muscle_R"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    -0.04523667320609093,
+    1.4899909496307373,
+    0.0603565089404583
+   ],
+   "bounds_max": [
+    -0.007581013720482588,
+    1.5058258771896362,
+    0.07696998119354248
+   ],
+   "asset": "models/female/eye_muscle_oblique_inferior_droit.glb"
+  },
+  "eye_muscle_rectus_superior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_superior_rectus_extraocular_muscle_L"
+   ],
+   "triangles": 1390,
+   "bounds_min": [
+    0.014127547852694988,
+    1.5172535181045532,
+    0.04804148152470589
+   ],
+   "bounds_max": [
+    0.03351417928934097,
+    1.5286140441894531,
+    0.0849410742521286
+   ],
+   "asset": "models/female/eye_muscle_rectus_superior_gauche.glb"
+  },
+  "eye_muscle_rectus_inferior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_inferior_rectus_extraocular_muscle_L"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    0.01157679595053196,
+    1.4916234016418457,
+    0.0476253516972065
+   ],
+   "bounds_max": [
+    0.033713456243276596,
+    1.5156983137130737,
+    0.08422813564538956
+   ],
+   "asset": "models/female/eye_muscle_rectus_inferior_gauche.glb"
+  },
+  "eye_muscle_rectus_medial_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_medial_rectus_extraocular_muscle_L"
+   ],
+   "triangles": 1238,
+   "bounds_min": [
+    0.008276979438960552,
+    1.502997875213623,
+    0.04789738729596138
+   ],
+   "bounds_max": [
+    0.014951588585972786,
+    1.5188300609588623,
+    0.08459153771400452
+   ],
+   "asset": "models/female/eye_muscle_rectus_medial_gauche.glb"
+  },
+  "eye_muscle_rectus_lateral_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_lateral_rectus_extraocular_muscle_L"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    0.017529362812638283,
+    1.5027140378952026,
+    0.04667876660823822
+   ],
+   "bounds_max": [
+    0.04607372358441353,
+    1.5211952924728394,
+    0.08364827185869217
+   ],
+   "asset": "models/female/eye_muscle_rectus_lateral_gauche.glb"
+  },
+  "eye_muscle_oblique_superior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_superior_oblique_extraocular_muscle_L"
+   ],
+   "triangles": 1668,
+   "bounds_min": [
+    0.00456789368763566,
+    1.5160071849822998,
+    0.04748876020312309
+   ],
+   "bounds_max": [
+    0.02681722119450569,
+    1.5254714488983154,
+    0.08444759249687195
+   ],
+   "asset": "models/female/eye_muscle_oblique_superior_gauche.glb"
+  },
+  "eye_muscle_oblique_inferior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas ajustée au globe oculaire et au nerf optique de l'application. Le globe est plus grand que nature, le muscle a donc été raccourci derrière lui.",
+   "source_nodes": [
+    "VH_F_inferior_oblique_extraocular_muscle_L"
+   ],
+   "triangles": 2500,
+   "bounds_min": [
+    0.006422492675483227,
+    1.4901927709579468,
+    0.06045764684677124
+   ],
+   "bounds_max": [
+    0.044165316969156265,
+    1.5060514211654663,
+    0.07820048183202744
+   ],
+   "asset": "models/female/eye_muscle_oblique_inferior_gauche.glb"
   }
  },
  "adapted": {

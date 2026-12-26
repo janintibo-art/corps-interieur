@@ -294,6 +294,8 @@ from liver_catalog_v29 import enrich_v29
 enrich_v29(parts, expansions, part)
 from digestive_catalog_v30 import enrich_v30
 enrich_v30(parts, expansions, part)
+from eye_muscle_catalog_v31 import enrich_v31
+enrich_v31(parts, expansions, part)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

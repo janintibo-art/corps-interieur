@@ -5,7 +5,7 @@ PIECES=['sclera','cornea','choroid','retina','macula','optic_disc','vitreous','l
 if __name__=='__main__':
     read=lambda n:json.loads((ROOT/'data'/n).read_text())['parts']; total=0
     for sex,records,globes in (('male',read('hubmap_male_manifest.json'),read('bodyparts3d_manifest.json')['eyeballs']),('female',read('female_manifest.json'),read('female_manifest.json')['eyeballs'])):
-        assert {k for k in records if k.startswith('eye_')}=={f'eye_{p}_{s}' for p in PIECES for s in ('droit','gauche')},sex
+        assert {k for k in records if k.startswith('eye_') and not k.startswith('eye_muscle_')}=={f'eye_{p}_{s}' for p in PIECES for s in ('droit','gauche')},sex
         for side,sign in (('droit',-1),('gauche',1)):
             box=lambda p:(records[f'eye_{p}_{side}']['bounds_min'],records[f'eye_{p}_{side}']['bounds_max'])
             middle=lambda p:[(a+b)/2 for a,b in zip(*box(p))]
