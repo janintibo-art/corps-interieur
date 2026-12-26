@@ -5736,9 +5736,9 @@
   },
   "skin": {
    "asset": "models/super_female/skin.chd",
-   "triangles": 234080,
-   "vertices": 117268,
-   "sha256_chd": "7e13f66828f7cc31e60d644e3701f569b98dd2eb89360b047cb02d23209e3071"
+   "triangles": 296740,
+   "vertices": 148373,
+   "sha256_chd": "37b23ac9d562a380cb0df06c3d395a26097c94149e7e9415f803429d25183113"
   }
  }
 }

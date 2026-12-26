@@ -196,6 +196,8 @@ func source_description(id: String) -> String:
 	var color: String = color_note(id)
 	var suffix: String = "\n"+color if color!="" else ""
 	if is_source(id):
+		if is_real_female(id) and id=="skin":
+			return "Peau composée • HuBMAP, Visible Human Female (CC BY 4.0) et BodyParts3D 3.0 adapté (CC BY-SA 2.1 JP) • "+str(source_parts[id].get("note",""))+suffix
 		if is_real_female(id):
 			return "Maillage féminin réel • HuBMAP, atlas de référence humain (Visible Human Female) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))

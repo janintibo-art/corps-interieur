@@ -12126,19 +12126,19 @@
   },
   "skin": {
    "origin": "native",
-   "note": "Ajustée au corps adapté : silhouette affinée. Les mains, les avant-bras, les chevilles et les pieds viennent de la peau adaptée du modèle masculin.",
+   "note": "Ajustée au corps adapté : silhouette affinée. La tête, le cou, les mains, les avant-bras, les chevilles et les pieds viennent de la peau adaptée du modèle masculin ; traits du visage adoucis par choix de dessin, oreilles de l'atlas féminin.",
    "source_nodes": [
     "VH_F_skin"
    ],
-   "triangles": 95999,
+   "triangles": 96000,
    "bounds_min": [
     -0.3410438895225525,
     -0.018787890672683716,
-    -0.1353597640991211
+    -0.13532496988773346
    ],
    "bounds_max": [
     0.3396202325820923,
-    1.630872368812561,
+    1.626931071281433,
     0.154737189412117
    ],
    "asset": "models/female/skin.glb"
