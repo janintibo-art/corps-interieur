@@ -1,0 +1,313 @@
+{
+ "dataset": "3D Reference Organ Set for Male v1.5, HuBMAP (Visible Human Male)",
+ "authors": "Kristen Browne, Heidi Schlehlein",
+ "license": "CC BY 4.0",
+ "doi": "https://doi.org/10.48539/HBM646.RKKC.257",
+ "sha256_source": "34c45c90aa4acd36be19edf8b878a8e7137db9e8cb90e8e6332c2abd49d7cf9d",
+ "parts": {
+  "ligament_cruciate_anterior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_anterior_cruciate_ligament_of_knee_joint_R"
+   ],
+   "triangles": 1024,
+   "bounds_min": [
+    -0.08703245222568512,
+    0.43293818831443787,
+    -0.038331251591444016
+   ],
+   "bounds_max": [
+    -0.06467974931001663,
+    0.44504109025001526,
+    -0.0018536399584263563
+   ],
+   "asset": "models/male/ligament_cruciate_anterior_droit.glb"
+  },
+  "ligament_cruciate_posterior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_posterior_cruciate_ligament_of_knee_joint_R"
+   ],
+   "triangles": 366,
+   "bounds_min": [
+    -0.09011594206094742,
+    0.41777321696281433,
+    -0.04496698081493378
+   ],
+   "bounds_max": [
+    -0.07121266424655914,
+    0.4601920545101166,
+    -0.02984836883842945
+   ],
+   "asset": "models/male/ligament_cruciate_posterior_droit.glb"
+  },
+  "ligament_collateral_tibial_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_right_tibial_collaterial_ligament"
+   ],
+   "triangles": 916,
+   "bounds_min": [
+    -0.0680539682507515,
+    0.3640899062156677,
+    -0.03244011476635933
+   ],
+   "bounds_max": [
+    -0.03347263112664223,
+    0.47028371691703796,
+    -0.009511484764516354
+   ],
+   "asset": "models/male/ligament_collateral_tibial_droit.glb"
+  },
+  "ligament_collateral_fibular_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_fibular_collateral_ligament_R"
+   ],
+   "triangles": 790,
+   "bounds_min": [
+    -0.13374681770801544,
+    0.40507686138153076,
+    -0.03574325889348984
+   ],
+   "bounds_max": [
+    -0.12042482942342758,
+    0.4718475937843323,
+    -0.014540848322212696
+   ],
+   "asset": "models/male/ligament_collateral_fibular_droit.glb"
+  },
+  "ligament_anterolateral_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_anterolateral_ligament_of_knee_R"
+   ],
+   "triangles": 790,
+   "bounds_min": [
+    -0.12483202666044235,
+    0.4215032160282135,
+    -0.03064744919538498
+   ],
+   "bounds_max": [
+    -0.11701328307390213,
+    0.47059276700019836,
+    -0.001000237767584622
+   ],
+   "asset": "models/male/ligament_anterolateral_droit.glb"
+  },
+  "ligament_patellar_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_patellar_ligament_R"
+   ],
+   "triangles": 1088,
+   "bounds_min": [
+    -0.10408857464790344,
+    0.38051116466522217,
+    0.015498843975365162
+   ],
+   "bounds_max": [
+    -0.08368565887212753,
+    0.4361496865749359,
+    0.025462063029408455
+   ],
+   "asset": "models/male/ligament_patellar_droit.glb"
+  },
+  "meniscus_medial_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_meniscus_R"
+   ],
+   "triangles": 692,
+   "bounds_min": [
+    -0.07389531284570694,
+    0.42124131321907043,
+    -0.04594043269753456
+   ],
+   "bounds_max": [
+    -0.04247543215751648,
+    0.43743160367012024,
+    -0.0016613921616226435
+   ],
+   "asset": "models/male/meniscus_medial_droit.glb"
+  },
+  "meniscus_lateral_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_meniscus_R"
+   ],
+   "triangles": 796,
+   "bounds_min": [
+    -0.11905108392238617,
+    0.4274177849292755,
+    -0.04106265679001808
+   ],
+   "bounds_max": [
+    -0.08505328744649887,
+    0.43945279717445374,
+    0.0032115222420543432
+   ],
+   "asset": "models/male/meniscus_lateral_droit.glb"
+  },
+  "ligament_cruciate_anterior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_anterior_cruciate_ligament_of_knee_joint_L"
+   ],
+   "triangles": 1024,
+   "bounds_min": [
+    0.06401614844799042,
+    0.43299931287765503,
+    -0.0388166643679142
+   ],
+   "bounds_max": [
+    0.08598560839891434,
+    0.44542327523231506,
+    -0.002393040107563138
+   ],
+   "asset": "models/male/ligament_cruciate_anterior_gauche.glb"
+  },
+  "ligament_cruciate_posterior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_posterior_cruciate_ligament_of_knee_joint_L"
+   ],
+   "triangles": 366,
+   "bounds_min": [
+    0.06993022561073303,
+    0.41767698526382446,
+    -0.04534912109375
+   ],
+   "bounds_max": [
+    0.08868367969989777,
+    0.46050533652305603,
+    -0.02997691184282303
+   ],
+   "asset": "models/male/ligament_cruciate_posterior_gauche.glb"
+  },
+  "ligament_collateral_tibial_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_left_tibial_collateral_ligament"
+   ],
+   "triangles": 916,
+   "bounds_min": [
+    0.031968142837285995,
+    0.364734023809433,
+    -0.03234431892633438
+   ],
+   "bounds_max": [
+    0.06600552797317505,
+    0.4702565371990204,
+    -0.00925335381180048
+   ],
+   "asset": "models/male/ligament_collateral_tibial_gauche.glb"
+  },
+  "ligament_collateral_fibular_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_fibular_collateral_ligament_L"
+   ],
+   "triangles": 790,
+   "bounds_min": [
+    0.11927337944507599,
+    0.4043034613132477,
+    -0.035703763365745544
+   ],
+   "bounds_max": [
+    0.13261021673679352,
+    0.4724021255970001,
+    -0.014492473565042019
+   ],
+   "asset": "models/male/ligament_collateral_fibular_gauche.glb"
+  },
+  "ligament_anterolateral_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_anterolateral_ligament_of_knee_L"
+   ],
+   "triangles": 790,
+   "bounds_min": [
+    0.11597495526075363,
+    0.42099931836128235,
+    -0.030710820108652115
+   ],
+   "bounds_max": [
+    0.12343912571668625,
+    0.471112459897995,
+    -0.0016633861232548952
+   ],
+   "asset": "models/male/ligament_anterolateral_gauche.glb"
+  },
+  "ligament_patellar_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_patellar_ligament_L"
+   ],
+   "triangles": 1088,
+   "bounds_min": [
+    0.0820883959531784,
+    0.380582332611084,
+    0.015334952622652054
+   ],
+   "bounds_max": [
+    0.1026649996638298,
+    0.43601128458976746,
+    0.025419890880584717
+   ],
+   "asset": "models/male/ligament_patellar_gauche.glb"
+  },
+  "meniscus_medial_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_meniscus_L"
+   ],
+   "triangles": 692,
+   "bounds_min": [
+    0.04106641188263893,
+    0.4211958050727844,
+    -0.04621933028101921
+   ],
+   "bounds_max": [
+    0.07264026999473572,
+    0.43746066093444824,
+    -0.0018564221682026982
+   ],
+   "asset": "models/male/meniscus_medial_gauche.glb"
+  },
+  "meniscus_lateral_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_M_meniscus_L"
+   ],
+   "triangles": 796,
+   "bounds_min": [
+    0.08431607484817505,
+    0.42691490054130554,
+    -0.0415874607861042
+   ],
+   "bounds_max": [
+    0.11823692917823792,
+    0.4393634498119354,
+    0.0027286591939628124
+   ],
+   "asset": "models/male/meniscus_lateral_gauche.glb"
+  }
+ }
+}

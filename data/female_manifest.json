@@ -13595,6 +13595,519 @@
     -0.05475291982293129
    ],
    "asset": "models/female/coccyx.glb"
+  },
+  "ligament_cruciate_anterior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_anterior_cruciate_ligament_of_knee_R"
+   ],
+   "triangles": 988,
+   "bounds_min": [
+    -0.08286727964878082,
+    0.4014102816581726,
+    -0.03688541427254677
+   ],
+   "bounds_max": [
+    -0.05196230858564377,
+    0.42340758442878723,
+    -0.0028858620207756758
+   ],
+   "asset": "models/female/ligament_cruciate_anterior_droit.glb"
+  },
+  "ligament_cruciate_posterior_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_posterior_cruciate_ligament_of_knee_R"
+   ],
+   "triangles": 988,
+   "bounds_min": [
+    -0.0913461297750473,
+    0.39302289485931396,
+    -0.039331842213869095
+   ],
+   "bounds_max": [
+    -0.06402798742055893,
+    0.4289282262325287,
+    -0.026549063622951508
+   ],
+   "asset": "models/female/ligament_cruciate_posterior_droit.glb"
+  },
+  "ligament_collateral_tibial_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_right_tibial_collateral_ligament"
+   ],
+   "triangles": 1680,
+   "bounds_min": [
+    -0.062126293778419495,
+    0.3328271806240082,
+    -0.030571939423680305
+   ],
+   "bounds_max": [
+    -0.030710099264979362,
+    0.4345397353172302,
+    -0.009445209987461567
+   ],
+   "asset": "models/female/ligament_collateral_tibial_droit.glb"
+  },
+  "ligament_collateral_fibular_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_fibular_collateral_ligament_R"
+   ],
+   "triangles": 1680,
+   "bounds_min": [
+    -0.12261619418859482,
+    0.37697309255599976,
+    -0.03625012934207916
+   ],
+   "bounds_max": [
+    -0.10968098789453506,
+    0.43678730726242065,
+    -0.01706847734749317
+   ],
+   "asset": "models/female/ligament_collateral_fibular_droit.glb"
+  },
+  "ligament_anterolateral_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_anterolateral_ligament_of_knee_R"
+   ],
+   "triangles": 1680,
+   "bounds_min": [
+    -0.11415073275566101,
+    0.3845842182636261,
+    -0.02805369533598423
+   ],
+   "bounds_max": [
+    -0.10258375108242035,
+    0.4352959394454956,
+    0.0037091318517923355
+   ],
+   "asset": "models/female/ligament_anterolateral_droit.glb"
+  },
+  "ligament_patellar_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_patellar_ligament_R"
+   ],
+   "triangles": 1104,
+   "bounds_min": [
+    -0.09434343874454498,
+    0.3471231162548065,
+    0.011031044647097588
+   ],
+   "bounds_max": [
+    -0.07347317785024643,
+    0.4020264744758606,
+    0.022934721782803535
+   ],
+   "asset": "models/female/ligament_patellar_droit.glb"
+  },
+  "meniscus_medial_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_meniscus_R"
+   ],
+   "triangles": 1236,
+   "bounds_min": [
+    -0.07368260622024536,
+    0.3909980356693268,
+    -0.04636777937412262
+   ],
+   "bounds_max": [
+    -0.039386898279190063,
+    0.4063435196876526,
+    -0.0016654673963785172
+   ],
+   "asset": "models/female/meniscus_medial_droit.glb"
+  },
+  "meniscus_lateral_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_meniscus_R"
+   ],
+   "triangles": 1148,
+   "bounds_min": [
+    -0.10990054905414581,
+    0.3957796096801758,
+    -0.03820085525512695
+   ],
+   "bounds_max": [
+    -0.07224736362695694,
+    0.40779566764831543,
+    0.004826575517654419
+   ],
+   "asset": "models/female/meniscus_lateral_droit.glb"
+  },
+  "ligament_cruciate_anterior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_anterior_cruciate_ligament_of_knee_L"
+   ],
+   "triangles": 988,
+   "bounds_min": [
+    0.05110146105289459,
+    0.40133023262023926,
+    -0.03678276762366295
+   ],
+   "bounds_max": [
+    0.08171554654836655,
+    0.4229515790939331,
+    -0.0027148956432938576
+   ],
+   "asset": "models/female/ligament_cruciate_anterior_gauche.glb"
+  },
+  "ligament_cruciate_posterior_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_posterior_cruciate_ligament_of_knee_L"
+   ],
+   "triangles": 988,
+   "bounds_min": [
+    0.06288494914770126,
+    0.39313334226608276,
+    -0.03928996995091438
+   ],
+   "bounds_max": [
+    0.09055391699075699,
+    0.4285128116607666,
+    -0.026421355083584785
+   ],
+   "asset": "models/female/ligament_cruciate_posterior_gauche.glb"
+  },
+  "ligament_collateral_tibial_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_left_tibial_collateral_ligament"
+   ],
+   "triangles": 1680,
+   "bounds_min": [
+    0.02910253033041954,
+    0.3326309025287628,
+    -0.030837446451187134
+   ],
+   "bounds_max": [
+    0.06117925047874451,
+    0.4343832731246948,
+    -0.009159696288406849
+   ],
+   "asset": "models/female/ligament_collateral_tibial_gauche.glb"
+  },
+  "ligament_collateral_fibular_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_fibular_collateral_ligament_L"
+   ],
+   "triangles": 1680,
+   "bounds_min": [
+    0.10799689590930939,
+    0.37712928652763367,
+    -0.03600221872329712
+   ],
+   "bounds_max": [
+    0.12116730958223343,
+    0.4363099932670593,
+    -0.016057316213846207
+   ],
+   "asset": "models/female/ligament_collateral_fibular_gauche.glb"
+  },
+  "ligament_anterolateral_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_anterolateral_ligament_of_knee_L"
+   ],
+   "triangles": 1680,
+   "bounds_min": [
+    0.10177827626466751,
+    0.38446131348609924,
+    -0.027131928130984306
+   ],
+   "bounds_max": [
+    0.1126016229391098,
+    0.4346844255924225,
+    0.0037086063530296087
+   ],
+   "asset": "models/female/ligament_anterolateral_gauche.glb"
+  },
+  "ligament_patellar_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_patellar_ligament_L"
+   ],
+   "triangles": 1104,
+   "bounds_min": [
+    0.07240340858697891,
+    0.3470423221588135,
+    0.010990550741553307
+   ],
+   "bounds_max": [
+    0.09294406324625015,
+    0.40162813663482666,
+    0.022650402039289474
+   ],
+   "asset": "models/female/ligament_patellar_gauche.glb"
+  },
+  "meniscus_medial_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_meniscus_L"
+   ],
+   "triangles": 1236,
+   "bounds_min": [
+    0.038825854659080505,
+    0.3909015953540802,
+    -0.04668619856238365
+   ],
+   "bounds_max": [
+    0.07281668484210968,
+    0.4065607488155365,
+    -0.0016361474990844727
+   ],
+   "asset": "models/female/meniscus_medial_gauche.glb"
+  },
+  "meniscus_lateral_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas recalée sur les os du genou de l'application.",
+   "source_nodes": [
+    "VH_F_meniscus_L"
+   ],
+   "triangles": 1148,
+   "bounds_min": [
+    0.0712013840675354,
+    0.39557722210884094,
+    -0.03802887350320816
+   ],
+   "bounds_max": [
+    0.10876475274562836,
+    0.407839298248291,
+    0.005286462139338255
+   ],
+   "asset": "models/female/meniscus_lateral_gauche.glb"
+  },
+  "ligament_uterus_round_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_right_round_ligament_of_uterus"
+   ],
+   "triangles": 902,
+   "bounds_min": [
+    0.015740228816866875,
+    0.7896648049354553,
+    0.016690930351614952
+   ],
+   "bounds_max": [
+    0.06029830500483513,
+    0.845183789730072,
+    0.0527801513671875
+   ],
+   "asset": "models/female/ligament_uterus_round_gauche.glb"
+  },
+  "ligament_uterus_round_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_left_round_ligament_of_uterus"
+   ],
+   "triangles": 1024,
+   "bounds_min": [
+    -0.07308050990104675,
+    0.788433313369751,
+    0.015296977013349533
+   ],
+   "bounds_max": [
+    -0.01529372576624155,
+    0.8485139608383179,
+    0.04867750406265259
+   ],
+   "asset": "models/female/ligament_uterus_round_droit.glb"
+  },
+  "ligament_uterosacral_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_right_uterosacral_ligament"
+   ],
+   "triangles": 1990,
+   "bounds_min": [
+    -0.01996912620961666,
+    0.8216323256492615,
+    -0.07280340045690536
+   ],
+   "bounds_max": [
+    -0.00680586276575923,
+    0.8713210821151733,
+    -0.013884952291846275
+   ],
+   "asset": "models/female/ligament_uterosacral_droit.glb"
+  },
+  "ligament_uterosacral_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_left_uterosacral_ligament"
+   ],
+   "triangles": 1948,
+   "bounds_min": [
+    0.01423759013414383,
+    0.8228659629821777,
+    -0.07345864176750183
+   ],
+   "bounds_max": [
+    0.020284904167056084,
+    0.8695909380912781,
+    -0.012638090178370476
+   ],
+   "asset": "models/female/ligament_uterosacral_gauche.glb"
+  },
+  "ligament_uterus_cardinal_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_right_cardinal_ligament_of_uterus"
+   ],
+   "triangles": 4056,
+   "bounds_min": [
+    -0.06587277352809906,
+    0.8196010589599609,
+    -0.03999175876379013
+   ],
+   "bounds_max": [
+    -0.0025023084599524736,
+    0.8424410223960876,
+    -0.0005092920619063079
+   ],
+   "asset": "models/female/ligament_uterus_cardinal_droit.glb"
+  },
+  "ligament_uterus_cardinal_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_left_cardinal_ligament_of_uterus"
+   ],
+   "triangles": 4056,
+   "bounds_min": [
+    0.007068822160363197,
+    0.821316123008728,
+    -0.03601731359958649
+   ],
+   "bounds_max": [
+    0.06643910706043243,
+    0.8381956219673157,
+    0.0014431787421926856
+   ],
+   "asset": "models/female/ligament_uterus_cardinal_gauche.glb"
+  },
+  "ligament_ovary_suspensory_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_suspensory_ligament_of_ovary_R"
+   ],
+   "triangles": 880,
+   "bounds_min": [
+    -0.061383042484521866,
+    0.8672304749488831,
+    0.0003494824923109263
+   ],
+   "bounds_max": [
+    -0.053852956742048264,
+    0.8949607014656067,
+    0.010368828661739826
+   ],
+   "asset": "models/female/ligament_ovary_suspensory_droit.glb"
+  },
+  "ligament_ovary_suspensory_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_suspensory_ligament_of_ovary_L"
+   ],
+   "triangles": 1270,
+   "bounds_min": [
+    0.049073316156864166,
+    0.8671490550041199,
+    -0.005605032667517662
+   ],
+   "bounds_max": [
+    0.05935618281364441,
+    0.8994560241699219,
+    0.009914149530231953
+   ],
+   "asset": "models/female/ligament_ovary_suspensory_gauche.glb"
+  },
+  "ligament_ovary_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_ovarian_ligament_R"
+   ],
+   "triangles": 198,
+   "bounds_min": [
+    -0.048993516713380814,
+    0.8371015787124634,
+    0.010957878082990646
+   ],
+   "bounds_max": [
+    -0.01735503599047661,
+    0.8491346836090088,
+    0.014026007615029812
+   ],
+   "asset": "models/female/ligament_ovary_droit.glb"
+  },
+  "ligament_ovary_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_ovarian_ligament_L"
+   ],
+   "triangles": 208,
+   "bounds_min": [
+    0.02078280970454216,
+    0.8377630114555359,
+    0.012372395023703575
+   ],
+   "bounds_max": [
+    0.051661569625139236,
+    0.8480827808380127,
+    0.014984768815338612
+   ],
+   "asset": "models/female/ligament_ovary_gauche.glb"
+  },
+  "ligament_uterus_broad": {
+   "origin": "native",
+   "note": "Pièce de l'atlas placée avec l'utérus, profondeur réduite pour tenir dans le bassin adapté.",
+   "source_nodes": [
+    "VH_F_broad_ligament"
+   ],
+   "triangles": 9000,
+   "bounds_min": [
+    -0.06593653559684753,
+    0.8187697529792786,
+    -0.05429379269480705
+   ],
+   "bounds_max": [
+    0.06667119264602661,
+    0.8750607371330261,
+    0.03915470838546753
+   ],
+   "asset": "models/female/ligament_uterus_broad.glb"
   }
  },
  "adapted": {

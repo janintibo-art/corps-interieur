@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==763,"763 entrées")
+	check(atlas.catalog.size()==790,"790 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==742 and atlas.source_parts.size()==742,"742 structures importées")
+	check(atlas.source_manifest.size()==742 and atlas.source_parts.size()==758 and atlas.male_native.size()==16,"742 structures BodyParts3D et 16 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -68,6 +68,14 @@ func run_test():
 	check(flat.rows.size()==8 and atlas.groups.ligament_inguinal_droit.visible and atlas.groups.sacrum.visible and not atlas.groups.femur_droit.visible,"bassin : os, L5, disque et ligaments inguinaux")
 	flat.choose_region("muscles_pelvicfloor")
 	check(flat.rows.size()==15 and atlas.groups.muscle_puborectalis_droit.visible and atlas.groups.pelvis_droit.visible and not atlas.groups.muscle_piriformis_droit.visible and not atlas.groups.femur_droit.visible,"plancher pelvien : onze pièces dans leur cadre osseux")
+	for side in ["droit","gauche"]:
+		flat.choose_region("knee_"+side)
+		check(flat.rows.size()==12 and atlas.groups["meniscus_medial_"+side].visible and atlas.groups["femur_"+side].visible and atlas.region_bounds().size.y<.16,"genou "+side+" : quatre os, six ligaments, deux ménisques, cadrés sur l'articulation")
+	check(atlas.source_url("ligament_patellar_droit").contains("HBM646") and atlas.source_description("ligament_patellar_droit").contains("Visible Human Male"),"source du genou masculin")
+	flat.select_part("ligament_patellar_droit",false)
+	check(not flat.details.text.contains("DBCLS"),"pas d'attribution BodyParts3D sur une pièce HuBMAP")
+	flat.select_part("femur_droit",false)
+	check(flat.details.text.contains("DBCLS"),"attribution BodyParts3D conservée")
 	flat.choose_region("muscles_breathing")
 	check(flat.rows.size()==11 and atlas.groups.muscle_diaphragm.visible and not atlas.groups.sternum.visible,"onze muscles de la respiration")
 	for id in atlas.groups:
@@ -493,7 +501,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==747,"747 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==774,"774 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -507,6 +515,10 @@ func run_test():
 	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
 	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
 	flat.choose_region("viscera_pelvis")
+	check(atlas.groups.ligament_uterus_round_droit.visible and not atlas.groups.ligament_uterus_broad.visible,"ligaments de l'utérus visibles, ligament large sur demande")
+	flat.select_part("ligament_uterus_broad",false)
+	check(atlas.groups.ligament_uterus_broad.visible and atlas.source_url("ligament_uterus_broad").contains("HBM352"),"ligament large affiché une fois choisi")
+	flat.choose_region("viscera_pelvis")
 	check(atlas.groups.uterine_tube_droit.visible and atlas.groups.vagina.visible and atlas.groups.bladder.visible,"bassin féminin")
 	atlas.set_source_only(true)
 	check(atlas.source_only and not atlas.groups.thyroid.visible,"filtre maillages sur la femme")
@@ -515,7 +527,7 @@ func run_test():
 	check(atlas.available_related("bladder").has("uterus") and not atlas.available_related("bladder").has("prostate"),"liens adaptés au sexe")
 	flat.query="femur"
 	flat.populate()
-	check(flat.rows.size()==2,"recherche sans accents")
+	check(flat.rows.slice(0,2)==["femur_droit","femur_gauche"] and flat.rows.size()==12,"recherche sans accents, noms avant mentions")
 	flat.select_part("femur_gauche",true)
 	flat.focus_selected()
 	check(flat.distance<1.5,"zoom")
@@ -526,7 +538,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==763 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==790 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")

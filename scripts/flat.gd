@@ -178,7 +178,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V19",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V20",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -505,7 +505,9 @@ func populate():
 		if not atlas.matches_region(p.id,atlas.region_filter): continue
 		if not matches_query(p,words): continue
 		candidates.append(p)
-	candidates.sort_custom(func(a,b): return simplified(a.name)<simplified(b.name))
+	# Parts named like the search come before those that only mention it.
+	var in_name: Callable=func(p): return Array(words).all(func(word): return simplified(p.name).contains(word))
+	candidates.sort_custom(func(a,b): return in_name.call(a) if in_name.call(a)!=in_name.call(b) else simplified(a.name)<simplified(b.name))
 	for p in candidates:
 		rows.append(p.id)
 		list.add_item(("★ " if study.favorites.has(p.id) else "")+list_name(p)+("  ·  3D" if atlas.is_source(p.id) else "  ·  Schéma" if p.get("detail_only",false) else ""))
@@ -522,7 +524,7 @@ func select_part(id: String, reveal: bool):
 	for target in atlas.available_related(id):
 		linked_text+="\n[url=atlas:"+target+"]"+atlas.index[target].name+"[/url]"
 	if linked_text!="": linked_text="\n\n[b]Structures associées[/b]"+linked_text
-	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+linked_text+"\n\n[color=#e8b37e][b]Modèle 3D[/b]\n"+atlas.source_description(id)+"[/color]"+("\nBodyParts3D © DBCLS · dérivé CC BY-SA 2.1 JP." if atlas.is_source(id) else "")+"\n\n[color=#96b9bf]Texte pédagogique, non validé médicalement.[/color]"
+	details.text = "[color=#64ddce][font_size=21][b]"+p.name+"[/b][/font_size][/color]\n[color=#96b9bf]"+Model.LABELS[p.system]+"  ·  "+p.region+"[/color]\n\n[b]Localisation[/b]\n"+p.location+"\n\n[b]Fonction[/b]\n"+p.function+"\n\n[b]Structure[/b]\n"+p.structure+("\n\n[b]Anatomie et relations[/b]\n"+p.detail if p.detail!="" else "")+linked_text+"\n\n[color=#e8b37e][b]Modèle 3D[/b]\n"+atlas.source_description(id)+"[/color]"+("\nBodyParts3D © DBCLS · dérivé CC BY-SA 2.1 JP." if atlas.is_source(id) and (not atlas.is_hubmap(id) or id=="skin") else "")+"\n\n[color=#96b9bf]Texte pédagogique, non validé médicalement.[/color]"
 	current_source = p.source
 	source_button.disabled=false
 	mesh_source_button.disabled=not atlas.is_source(id)

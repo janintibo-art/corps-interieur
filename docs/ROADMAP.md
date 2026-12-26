@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V20
+758 maillages masculins (742 BodyParts3D, 16 HuBMAP), 774 féminins (37 réels, 737 adaptés), 790 fiches (724 enrichies). Prochaine étape conseillée : la moelle épinière, présente segment par segment dans les deux atlas HuBMAP. Autres pistes : urètre, épididymes et vésicules séminales (BodyParts3D). Manquent toujours : cavités du cœur, osselets.
+
 ## État en V19
 742 maillages masculins standard (200 os), 747 féminins (10 réels, 737 adaptés), 763 fiches (696 enrichies). Pistes : organes génito-urinaires masculins présents dans la source (urètre, épididymes, vésicules séminales) ; ligaments du genou et ligaments de l'utérus présents dans l'atlas HuBMAP féminin. Manquent toujours : moelle épinière, cavités du cœur, osselets.
 

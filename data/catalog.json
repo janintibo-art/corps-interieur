@@ -1974,7 +1974,9 @@
       "disc_l5",
       "muscle_coccygeus_droit",
       "muscle_coccygeus_gauche",
-      "coccyx"
+      "coccyx",
+      "ligament_uterosacral_droit",
+      "ligament_uterosacral_gauche"
     ],
     "mesh_notes": "Dans BodyParts3D, le sacrum et le coccyx forment une seule pièce. Ils sont séparés ici à l'endroit le plus étroit ; les deux faces planes de cette coupe ne sont pas anatomiques.",
     "review_status": "introduction_non_validee",
@@ -5562,7 +5564,14 @@
       "muscle_adductor_magnus_droit",
       "muscle_gracilis_droit",
       "muscle_plantaris_droit",
-      "muscle_popliteus_droit"
+      "muscle_popliteus_droit",
+      "ligament_cruciate_anterior_droit",
+      "ligament_cruciate_posterior_droit",
+      "ligament_collateral_tibial_droit",
+      "ligament_collateral_fibular_droit",
+      "ligament_anterolateral_droit",
+      "meniscus_medial_droit",
+      "meniscus_lateral_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Extrémité proximale : la tête s'articule avec l'acétabulum de l'os coxal et se prolonge par le col. Les trochanters servent d'insertions musculaires.\nDiaphyse : le corps du fémur est l'axe porteur principal de la cuisse.\nExtrémité distale : les condyles participent à l'articulation du genou avec le tibia ; la surface patellaire reçoit la patella."
@@ -5617,7 +5626,14 @@
       "muscle_adductor_magnus_gauche",
       "muscle_gracilis_gauche",
       "muscle_plantaris_gauche",
-      "muscle_popliteus_gauche"
+      "muscle_popliteus_gauche",
+      "ligament_cruciate_anterior_gauche",
+      "ligament_cruciate_posterior_gauche",
+      "ligament_collateral_tibial_gauche",
+      "ligament_collateral_fibular_gauche",
+      "ligament_anterolateral_gauche",
+      "meniscus_medial_gauche",
+      "meniscus_lateral_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Extrémité proximale : la tête s'articule avec l'acétabulum de l'os coxal et se prolonge par le col. Les trochanters servent d'insertions musculaires.\nDiaphyse : le corps du fémur est l'axe porteur principal de la cuisse.\nExtrémité distale : les condyles participent à l'articulation du genou avec le tibia ; la surface patellaire reçoit la patella."
@@ -5661,7 +5677,14 @@
       "muscle_popliteus_droit",
       "muscle_flexor_digitorum_longus_droit",
       "muscle_tibialis_posterior_droit",
-      "membrane_interosseous_leg_droit"
+      "membrane_interosseous_leg_droit",
+      "ligament_cruciate_anterior_droit",
+      "ligament_cruciate_posterior_droit",
+      "ligament_collateral_tibial_droit",
+      "ligament_anterolateral_droit",
+      "ligament_patellar_droit",
+      "meniscus_medial_droit",
+      "meniscus_lateral_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le plateau tibial s'articule avec les condyles fémoraux. La tubérosité tibiale reçoit le ligament patellaire.\nLe corps du tibia est une composante majeure de l'appui pendant la marche. Son extrémité distale forme la malléole médiale et contribue à l'articulation de la cheville."
@@ -5705,7 +5728,14 @@
       "muscle_popliteus_gauche",
       "muscle_flexor_digitorum_longus_gauche",
       "muscle_tibialis_posterior_gauche",
-      "membrane_interosseous_leg_gauche"
+      "membrane_interosseous_leg_gauche",
+      "ligament_cruciate_anterior_gauche",
+      "ligament_cruciate_posterior_gauche",
+      "ligament_collateral_tibial_gauche",
+      "ligament_anterolateral_gauche",
+      "ligament_patellar_gauche",
+      "meniscus_medial_gauche",
+      "meniscus_lateral_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le plateau tibial s'articule avec les condyles fémoraux. La tubérosité tibiale reçoit le ligament patellaire.\nLe corps du tibia est une composante majeure de l'appui pendant la marche. Son extrémité distale forme la malléole médiale et contribue à l'articulation de la cheville."
@@ -5748,7 +5778,8 @@
       "muscle_soleus_droit",
       "muscle_flexor_hallucis_longus_droit",
       "muscle_tibialis_posterior_droit",
-      "membrane_interosseous_leg_droit"
+      "membrane_interosseous_leg_droit",
+      "ligament_collateral_fibular_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La tête de la fibula s'articule avec le tibia au voisinage du genou. Le corps offre des surfaces d'insertions musculaires.\nL'extrémité inférieure forme la malléole latérale et aide à stabiliser la cheville. La fibula n'est pas l'os principal de transmission du poids de la jambe."
@@ -5791,7 +5822,8 @@
       "muscle_soleus_gauche",
       "muscle_flexor_hallucis_longus_gauche",
       "muscle_tibialis_posterior_gauche",
-      "membrane_interosseous_leg_gauche"
+      "membrane_interosseous_leg_gauche",
+      "ligament_collateral_fibular_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La tête de la fibula s'articule avec le tibia au voisinage du genou. Le corps offre des surfaces d'insertions musculaires.\nL'extrémité inférieure forme la malléole latérale et aide à stabiliser la cheville. La fibula n'est pas l'os principal de transmission du poids de la jambe."
@@ -5975,7 +6007,8 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
     "related": [
-      "quadriceps_droit"
+      "quadriceps_droit",
+      "ligament_patellar_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Os sésamoïde situé dans le tendon du quadriceps, la patella glisse sur la surface antérieure du fémur. La face postérieure est articulaire.\nSa position améliore l'efficacité mécanique de l'extension du genou."
@@ -6007,7 +6040,8 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
     "sex": "both",
     "related": [
-      "quadriceps_gauche"
+      "quadriceps_gauche",
+      "ligament_patellar_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Os sésamoïde situé dans le tendon du quadriceps, la patella glisse sur la surface antérieure du fémur. La face postérieure est articulaire.\nSa position améliore l'efficacité mécanique de l'extension du genou."
@@ -10241,7 +10275,8 @@
       "patella_droit",
       "tibia_droit",
       "pelvis_droit",
-      "hamstrings_droit"
+      "hamstrings_droit",
+      "ligament_patellar_droit"
     ],
     "muscle_zone": "thigh",
     "review_status": "introduction_non_validee",
@@ -10282,7 +10317,8 @@
       "patella_gauche",
       "tibia_gauche",
       "pelvis_gauche",
-      "hamstrings_gauche"
+      "hamstrings_gauche",
+      "ligament_patellar_gauche"
     ],
     "muscle_zone": "thigh",
     "review_status": "introduction_non_validee",
@@ -11631,7 +11667,16 @@
       "ovary_gauche",
       "uterine_tube_droit",
       "uterine_tube_gauche",
-      "vagina"
+      "vagina",
+      "ligament_uterus_round_droit",
+      "ligament_uterosacral_droit",
+      "ligament_uterus_cardinal_droit",
+      "ligament_ovary_droit",
+      "ligament_uterus_round_gauche",
+      "ligament_uterosacral_gauche",
+      "ligament_uterus_cardinal_gauche",
+      "ligament_ovary_gauche",
+      "ligament_uterus_broad"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : fond, corps et col utérin. La muqueuse endométriale évolue au cours du cycle ; le myomètre forme une couche musculaire épaisse.\nRapports : situé habituellement entre la vessie en avant et le rectum en arrière."
@@ -11665,7 +11710,10 @@
     "related": [
       "pituitary",
       "uterus",
-      "uterine_tube_droit"
+      "uterine_tube_droit",
+      "ligament_ovary_suspensory_droit",
+      "ligament_ovary_droit",
+      "ligament_uterus_broad"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
@@ -11732,7 +11780,10 @@
     "related": [
       "pituitary",
       "uterus",
-      "uterine_tube_gauche"
+      "uterine_tube_gauche",
+      "ligament_ovary_suspensory_gauche",
+      "ligament_ovary_gauche",
+      "ligament_uterus_broad"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
@@ -11906,7 +11957,9 @@
       "vagina",
       "muscle_puborectalis_droit",
       "muscle_puborectalis_gauche",
-      "muscle_external_anal_sphincter"
+      "muscle_external_anal_sphincter",
+      "ligament_uterosacral_droit",
+      "ligament_uterosacral_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
@@ -23800,7 +23853,9 @@
     "aliases": "trompe de Fallope fécondation",
     "related": [
       "uterus",
-      "ovary_droit"
+      "ovary_droit",
+      "ligament_ovary_droit",
+      "ligament_uterus_broad"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les franges recueillent l'ovocyte libéré par l'ovaire. Les cils de la muqueuse et les contractions de la paroi le font avancer vers l'utérus."
@@ -23841,7 +23896,9 @@
     "aliases": "trompe de Fallope fécondation",
     "related": [
       "uterus",
-      "ovary_gauche"
+      "ovary_gauche",
+      "ligament_ovary_gauche",
+      "ligament_uterus_broad"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les franges recueillent l'ovocyte libéré par l'ovaire. Les cils de la muqueuse et les contractions de la paroi le font avancer vers l'utérus."
@@ -23863,7 +23920,9 @@
     "related": [
       "uterus",
       "bladder",
-      "rectum_organ"
+      "rectum_organ",
+      "ligament_uterus_cardinal_droit",
+      "ligament_uterus_cardinal_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Sa paroi s'étire puis reprend sa forme. Le col de l'utérus fait saillie dans sa partie haute."
@@ -25266,7 +25325,8 @@
       "pelvis_droit",
       "muscle_external_oblique_droit",
       "muscle_psoas_major_droit",
-      "muscle_iliacus_droit"
+      "muscle_iliacus_droit",
+      "ligament_uterus_round_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les vaisseaux fémoraux, le nerf fémoral et le muscle ilio-psoas passent sous lui pour gagner la cuisse."
@@ -25498,7 +25558,8 @@
       "pelvis_gauche",
       "muscle_external_oblique_gauche",
       "muscle_psoas_major_gauche",
-      "muscle_iliacus_gauche"
+      "muscle_iliacus_gauche",
+      "ligament_uterus_round_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les vaisseaux fémoraux, le nerf fémoral et le muscle ilio-psoas passent sous lui pour gagner la cuisse."
@@ -25627,5 +25688,651 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Ce n'est pas un muscle. Elle sépare les deux muscles droits de l'abdomen et peut s'élargir pendant la grossesse."
+  },
+  {
+    "id": "ligament_cruciate_anterior_droit",
+    "name": "Ligament croisé antérieur · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Au centre du genou, du fémur à l'avant du plateau tibial · genou droit",
+    "function": "Empêche le tibia de glisser vers l'avant et limite sa rotation.",
+    "structure": "Bande fibreuse tendue entre le condyle latéral du fémur et le tibia.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LCA ACL croisés genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_droit",
+      "tibia_droit",
+      "ligament_cruciate_posterior_droit",
+      "ligament_anterolateral_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il croise le ligament croisé postérieur, d'où leur nom. Il peut se rompre lors d'un pivot ou d'une réception de saut."
+  },
+  {
+    "id": "ligament_cruciate_posterior_droit",
+    "name": "Ligament croisé postérieur · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Au centre du genou, du fémur à l'arrière du plateau tibial · genou droit",
+    "function": "Empêche le tibia de glisser vers l'arrière.",
+    "structure": "Bande fibreuse tendue entre le condyle médial du fémur et le tibia.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LCP PCL croisés genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "ligament_cruciate_anterior_droit",
+      "femur_droit",
+      "tibia_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il est plus épais que le ligament croisé antérieur et se rompt moins souvent."
+  },
+  {
+    "id": "ligament_collateral_tibial_droit",
+    "name": "Ligament collatéral tibial · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Côté interne du genou, du fémur au tibia · genou droit",
+    "function": "Empêche le genou de s'ouvrir vers l'intérieur.",
+    "structure": "Bande fibreuse large et plate.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LLI collatéral médial MCL entorse genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_droit",
+      "tibia_droit",
+      "meniscus_medial_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Aussi appelé ligament latéral interne. Il adhère au ménisque médial, qui est donc moins mobile que le latéral."
+  },
+  {
+    "id": "ligament_collateral_fibular_droit",
+    "name": "Ligament collatéral fibulaire · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Côté externe du genou, du fémur à la tête de la fibula · genou droit",
+    "function": "Empêche le genou de s'ouvrir vers l'extérieur.",
+    "structure": "Cordon fibreux étroit.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LLE collatéral latéral LCL entorse genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_droit",
+      "fibula_droit",
+      "ligament_anterolateral_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Aussi appelé ligament latéral externe. Il reste séparé du ménisque latéral."
+  },
+  {
+    "id": "ligament_anterolateral_droit",
+    "name": "Ligament antérolatéral du genou · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Côté externe du genou, du fémur au bord du tibia · genou droit",
+    "function": "Participe à limiter la rotation interne du tibia.",
+    "structure": "Bande fibreuse mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LAL ALL genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_droit",
+      "tibia_droit",
+      "ligament_collateral_fibular_droit",
+      "ligament_cruciate_anterior_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Son aspect varie beaucoup d'une personne à l'autre et son rôle exact est encore discuté."
+  },
+  {
+    "id": "ligament_patellar_droit",
+    "name": "Ligament patellaire · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "De la pointe de la patella à la tubérosité du tibia · genou droit",
+    "function": "Transmet au tibia la force du quadriceps pour étendre le genou.",
+    "structure": "Bande fibreuse épaisse, prolongement du tendon du quadriceps.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament tendon rotulien rotule genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "patella_droit",
+      "tibia_droit",
+      "quadriceps_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "On l'appelle aussi tendon rotulien. C'est lui que l'on percute pour tester le réflexe du genou."
+  },
+  {
+    "id": "meniscus_medial_droit",
+    "name": "Ménisque médial · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Sur le plateau tibial, côté interne · genou droit",
+    "function": "Répartit les charges et stabilise le fémur sur le tibia.",
+    "structure": "Anneau ouvert de fibrocartilage, en forme de C.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament ménisque interne fibrocartilage genou",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "related": [
+      "ligament_collateral_tibial_droit",
+      "tibia_droit",
+      "femur_droit",
+      "meniscus_lateral_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il est attaché au ligament collatéral tibial. Seule sa partie périphérique est bien vascularisée."
+  },
+  {
+    "id": "meniscus_lateral_droit",
+    "name": "Ménisque latéral · droit",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Sur le plateau tibial, côté externe · genou droit",
+    "function": "Répartit les charges et stabilise le fémur sur le tibia.",
+    "structure": "Anneau de fibrocartilage presque fermé.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament ménisque externe fibrocartilage genou",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "related": [
+      "meniscus_medial_droit",
+      "tibia_droit",
+      "femur_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Plus mobile que le ménisque médial, il recule quand le genou se plie."
+  },
+  {
+    "id": "ligament_uterus_round_droit",
+    "name": "Ligament rond de l'utérus · droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'angle de l'utérus vers le canal inguinal · côté droit",
+    "function": "Aide à garder l'utérus incliné vers l'avant.",
+    "structure": "Cordon fibreux et musculaire lisse.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament ligament rond grossesse",
+    "color": "#cdb98f",
+    "related": [
+      "uterus",
+      "ligament_uterus_broad",
+      "ligament_inguinal_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il traverse le canal inguinal et se termine dans la grande lèvre. Il s'étire pendant la grossesse."
+  },
+  {
+    "id": "ligament_uterosacral_droit",
+    "name": "Ligament utéro-sacré · droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Du col de l'utérus au sacrum · côté droit",
+    "function": "Retient le col de l'utérus en arrière.",
+    "structure": "Bande de tissu conjonctif et de muscle lisse.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament ligament utérosacré endométriose",
+    "color": "#cdb98f",
+    "related": [
+      "uterus",
+      "sacrum",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il passe à côté du rectum."
+  },
+  {
+    "id": "ligament_uterus_cardinal_droit",
+    "name": "Ligament cardinal de l'utérus · droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Du col de l'utérus vers la paroi latérale du bassin · côté droit",
+    "function": "Soutient le col de l'utérus et le haut du vagin.",
+    "structure": "Épaississement du tissu conjonctif, à la base du ligament large.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament Mackenrodt cervical transverse",
+    "color": "#cdb98f",
+    "related": [
+      "uterus",
+      "vagina",
+      "ligament_uterus_broad"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'artère utérine y chemine en passant au-dessus de l'uretère."
+  },
+  {
+    "id": "ligament_ovary_suspensory_droit",
+    "name": "Ligament suspenseur de l'ovaire · droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'ovaire à la paroi du bassin · côté droit",
+    "function": "Relie l'ovaire à la paroi et conduit ses vaisseaux.",
+    "structure": "Repli du péritoine.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament lombo-ovarien infundibulopelvien",
+    "color": "#cdb98f",
+    "related": [
+      "ovary_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il contient l'artère, la veine et les nerfs de l'ovaire. On le nomme aussi ligament infundibulo-pelvien."
+  },
+  {
+    "id": "ligament_ovary_droit",
+    "name": "Ligament propre de l'ovaire · droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'ovaire à l'angle de l'utérus · côté droit",
+    "function": "Relie l'ovaire à l'utérus.",
+    "structure": "Cordon fibreux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament utéro-ovarien",
+    "color": "#cdb98f",
+    "related": [
+      "ovary_droit",
+      "uterus",
+      "uterine_tube_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il se situe dans le ligament large, sous la trompe utérine."
+  },
+  {
+    "id": "ligament_cruciate_anterior_gauche",
+    "name": "Ligament croisé antérieur · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Au centre du genou, du fémur à l'avant du plateau tibial · genou gauche",
+    "function": "Empêche le tibia de glisser vers l'avant et limite sa rotation.",
+    "structure": "Bande fibreuse tendue entre le condyle latéral du fémur et le tibia.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LCA ACL croisés genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_gauche",
+      "tibia_gauche",
+      "ligament_cruciate_posterior_gauche",
+      "ligament_anterolateral_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il croise le ligament croisé postérieur, d'où leur nom. Il peut se rompre lors d'un pivot ou d'une réception de saut."
+  },
+  {
+    "id": "ligament_cruciate_posterior_gauche",
+    "name": "Ligament croisé postérieur · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Au centre du genou, du fémur à l'arrière du plateau tibial · genou gauche",
+    "function": "Empêche le tibia de glisser vers l'arrière.",
+    "structure": "Bande fibreuse tendue entre le condyle médial du fémur et le tibia.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LCP PCL croisés genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "ligament_cruciate_anterior_gauche",
+      "femur_gauche",
+      "tibia_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il est plus épais que le ligament croisé antérieur et se rompt moins souvent."
+  },
+  {
+    "id": "ligament_collateral_tibial_gauche",
+    "name": "Ligament collatéral tibial · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Côté interne du genou, du fémur au tibia · genou gauche",
+    "function": "Empêche le genou de s'ouvrir vers l'intérieur.",
+    "structure": "Bande fibreuse large et plate.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LLI collatéral médial MCL entorse genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_gauche",
+      "tibia_gauche",
+      "meniscus_medial_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Aussi appelé ligament latéral interne. Il adhère au ménisque médial, qui est donc moins mobile que le latéral."
+  },
+  {
+    "id": "ligament_collateral_fibular_gauche",
+    "name": "Ligament collatéral fibulaire · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Côté externe du genou, du fémur à la tête de la fibula · genou gauche",
+    "function": "Empêche le genou de s'ouvrir vers l'extérieur.",
+    "structure": "Cordon fibreux étroit.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LLE collatéral latéral LCL entorse genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_gauche",
+      "fibula_gauche",
+      "ligament_anterolateral_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Aussi appelé ligament latéral externe. Il reste séparé du ménisque latéral."
+  },
+  {
+    "id": "ligament_anterolateral_gauche",
+    "name": "Ligament antérolatéral du genou · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Côté externe du genou, du fémur au bord du tibia · genou gauche",
+    "function": "Participe à limiter la rotation interne du tibia.",
+    "structure": "Bande fibreuse mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament LAL ALL genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "femur_gauche",
+      "tibia_gauche",
+      "ligament_collateral_fibular_gauche",
+      "ligament_cruciate_anterior_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Son aspect varie beaucoup d'une personne à l'autre et son rôle exact est encore discuté."
+  },
+  {
+    "id": "ligament_patellar_gauche",
+    "name": "Ligament patellaire · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "De la pointe de la patella à la tubérosité du tibia · genou gauche",
+    "function": "Transmet au tibia la force du quadriceps pour étendre le genou.",
+    "structure": "Bande fibreuse épaisse, prolongement du tendon du quadriceps.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament tendon rotulien rotule genou",
+    "ligament": true,
+    "color": "#cdb98f",
+    "related": [
+      "patella_gauche",
+      "tibia_gauche",
+      "quadriceps_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "On l'appelle aussi tendon rotulien. C'est lui que l'on percute pour tester le réflexe du genou."
+  },
+  {
+    "id": "meniscus_medial_gauche",
+    "name": "Ménisque médial · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Sur le plateau tibial, côté interne · genou gauche",
+    "function": "Répartit les charges et stabilise le fémur sur le tibia.",
+    "structure": "Anneau ouvert de fibrocartilage, en forme de C.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament ménisque interne fibrocartilage genou",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "related": [
+      "ligament_collateral_tibial_gauche",
+      "tibia_gauche",
+      "femur_gauche",
+      "meniscus_lateral_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il est attaché au ligament collatéral tibial. Seule sa partie périphérique est bien vascularisée."
+  },
+  {
+    "id": "meniscus_lateral_gauche",
+    "name": "Ménisque latéral · gauche",
+    "system": "skeleton",
+    "region": "Genou",
+    "location": "Sur le plateau tibial, côté externe · genou gauche",
+    "function": "Répartit les charges et stabilise le fémur sur le tibia.",
+    "structure": "Anneau de fibrocartilage presque fermé.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+    "sex": "both",
+    "source_required": true,
+    "aliases": "ligament ménisque externe fibrocartilage genou",
+    "cartilage": true,
+    "color": "#6aa9bd",
+    "related": [
+      "meniscus_medial_gauche",
+      "tibia_gauche",
+      "femur_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Plus mobile que le ménisque médial, il recule quand le genou se plie."
+  },
+  {
+    "id": "ligament_uterus_round_gauche",
+    "name": "Ligament rond de l'utérus · gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'angle de l'utérus vers le canal inguinal · côté gauche",
+    "function": "Aide à garder l'utérus incliné vers l'avant.",
+    "structure": "Cordon fibreux et musculaire lisse.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament ligament rond grossesse",
+    "color": "#cdb98f",
+    "related": [
+      "uterus",
+      "ligament_uterus_broad",
+      "ligament_inguinal_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il traverse le canal inguinal et se termine dans la grande lèvre. Il s'étire pendant la grossesse."
+  },
+  {
+    "id": "ligament_uterosacral_gauche",
+    "name": "Ligament utéro-sacré · gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Du col de l'utérus au sacrum · côté gauche",
+    "function": "Retient le col de l'utérus en arrière.",
+    "structure": "Bande de tissu conjonctif et de muscle lisse.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament ligament utérosacré endométriose",
+    "color": "#cdb98f",
+    "related": [
+      "uterus",
+      "sacrum",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il passe à côté du rectum."
+  },
+  {
+    "id": "ligament_uterus_cardinal_gauche",
+    "name": "Ligament cardinal de l'utérus · gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Du col de l'utérus vers la paroi latérale du bassin · côté gauche",
+    "function": "Soutient le col de l'utérus et le haut du vagin.",
+    "structure": "Épaississement du tissu conjonctif, à la base du ligament large.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament Mackenrodt cervical transverse",
+    "color": "#cdb98f",
+    "related": [
+      "uterus",
+      "vagina",
+      "ligament_uterus_broad"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "L'artère utérine y chemine en passant au-dessus de l'uretère."
+  },
+  {
+    "id": "ligament_ovary_suspensory_gauche",
+    "name": "Ligament suspenseur de l'ovaire · gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'ovaire à la paroi du bassin · côté gauche",
+    "function": "Relie l'ovaire à la paroi et conduit ses vaisseaux.",
+    "structure": "Repli du péritoine.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament lombo-ovarien infundibulopelvien",
+    "color": "#cdb98f",
+    "related": [
+      "ovary_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il contient l'artère, la veine et les nerfs de l'ovaire. On le nomme aussi ligament infundibulo-pelvien."
+  },
+  {
+    "id": "ligament_ovary_gauche",
+    "name": "Ligament propre de l'ovaire · gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'ovaire à l'angle de l'utérus · côté gauche",
+    "function": "Relie l'ovaire à l'utérus.",
+    "structure": "Cordon fibreux.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament utéro-ovarien",
+    "color": "#cdb98f",
+    "related": [
+      "ovary_gauche",
+      "uterus",
+      "uterine_tube_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il se situe dans le ligament large, sous la trompe utérine."
+  },
+  {
+    "id": "ligament_uterus_broad",
+    "name": "Ligament large de l'utérus",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De chaque côté de l'utérus, jusqu'aux parois du bassin",
+    "function": "Relie l'utérus, les trompes et les ovaires aux parois du bassin.",
+    "structure": "Double repli du péritoine, tendu comme un drap.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "sex": "female",
+    "source_required": true,
+    "aliases": "ligament péritoine mésosalpinx mésovarium",
+    "color": "#cdb98f",
+    "detail_only": true,
+    "related": [
+      "ligament_uterus_round_droit",
+      "ligament_uterus_cardinal_droit",
+      "ligament_uterus_round_gauche",
+      "ligament_uterus_cardinal_gauche",
+      "uterus",
+      "uterine_tube_droit",
+      "uterine_tube_gauche",
+      "ovary_droit",
+      "ovary_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il enveloppe l'utérus et les trompes : il n'apparaît donc que lorsqu'il est choisi dans le catalogue, pour ne pas les cacher."
   }
 ]

@@ -7,8 +7,9 @@ const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "car
 const COLORS = {"skin":"c39076","muscles":"a34a4e","skeleton":"f4e3bf","cardio":"c54755","respiratory":"c6a9a9","digestive":"ba8065","urinary":"916765","nervous":"e0b972","lymphatic":"88c7a2","endocrine":"9d80bf","reproductive":"d887a8"}
 const LAYERS = ["skin","muscles","skeleton","cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
 const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","lymphatic","endocrine","reproductive"]
+const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella_droit"], "gauche":["femur_gauche","tibia_gauche","fibula_gauche","patella_gauche"]}
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -23,6 +24,8 @@ var schematic_materials: Dictionary = {}
 var source_manifest: Dictionary = {}
 # Female meshes: reshaped from the male ones, or taken from a real female atlas.
 var female_manifest: Dictionary = {}
+# Male parts from the HuBMAP atlas, absent from BodyParts3D.
+var male_native: Dictionary = {}
 const FEMALE_SCHEMATIC_SCALE: float = .93
 var source_parts: Dictionary = {}
 # HD scenes are instantiated only while their anatomical part is visible.
@@ -82,6 +85,9 @@ func _ready():
 	var female_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/female_manifest.json"))
 	if female_data is Dictionary:
 		female_manifest=female_data.get("parts",{})
+	var native_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/hubmap_male_manifest.json"))
+	if native_data is Dictionary:
+		male_native=native_data.get("parts",{})
 	var hd_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/bodyparts3d_hd_manifest.json"))
 	if hd_data is Dictionary:
 		hd_manifest=hd_data.get("parts",{})
@@ -106,7 +112,7 @@ func rebuild():
 	standard_nodes.clear()
 	standard_bounds.clear()
 	hd_nodes.clear()
-	var records: Dictionary=source_manifest if sex=="male" else female_manifest
+	var records: Dictionary=source_manifest.merged(male_native) if sex=="male" else female_manifest
 	for p in catalog:
 		if p.sex != "both" and p.sex != sex:
 			continue
@@ -184,14 +190,18 @@ func register_imported(node: Node, p: Dictionary, group: Node3D):
 func is_source(id: String) -> bool:
 	return source_parts.has(id)
 
+func is_hubmap(id: String) -> bool:
+	return source_parts.has(id) and source_parts[id].get("origin","")=="native"
+
 func is_real_female(id: String) -> bool:
-	return sex=="female" and source_parts.has(id) and source_parts[id].get("origin","")=="native"
+	return sex=="female" and is_hubmap(id)
 
 func source_url(id: String) -> String:
+	if sex=="male" and is_hubmap(id): return "https://doi.org/10.48539/HBM646.RKKC.257"
 	return "https://doi.org/10.48539/HBM352.BTSQ.586" if is_real_female(id) else "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"
 
 func source_credit() -> String:
-	return "BodyParts3D / DBCLS · CC BY-SA 2.1 JP" if sex=="male" else "BodyParts3D adapté (CC BY-SA 2.1 JP) et HuBMAP (CC BY 4.0)"
+	return "BodyParts3D / DBCLS (CC BY-SA 2.1 JP) et HuBMAP (CC BY 4.0)" if sex=="male" else "BodyParts3D adapté (CC BY-SA 2.1 JP) et HuBMAP (CC BY 4.0)"
 
 func source_description(id: String) -> String:
 	var color: String = color_note(id)
@@ -201,6 +211,8 @@ func source_description(id: String) -> String:
 			return "Peau composée • HuBMAP, Visible Human Female (CC BY 4.0) et BodyParts3D 3.0 adapté (CC BY-SA 2.1 JP) • "+str(source_parts[id].get("note",""))+suffix
 		if is_real_female(id):
 			return "Maillage féminin réel • HuBMAP, atlas de référence humain (Visible Human Female) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
+		if is_hubmap(id):
+			return "HuBMAP, atlas de référence humain (Visible Human Male) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
 		var fma = ", ".join(PackedStringArray(source_parts[id].get("fma",[])))
 		var note: String = index[id].get("mesh_notes","")
 		if sex=="female":
@@ -301,6 +313,8 @@ func matches_region(id: String, key: String) -> bool:
 	var side: String = "droit" if key.ends_with("droit") else "gauche"
 	if key.begins_with("hand_"):
 		return p.region=="Main" and id.contains("_"+side+"_")
+	if key.begins_with("knee_"):
+		return id in KNEE_BONES[side] or (p.region=="Genou" and id.ends_with("_"+side))
 	if key.begins_with("foot_"):
 		return p.region=="Pied" and (id.contains("_"+side+"_") or id.ends_with("_"+side))
 	return false
@@ -328,6 +342,8 @@ func region_bounds() -> AABB:
 	var first := true
 	for id in groups:
 		if not matches_region(id,region_filter) or (source_only and not is_source(id)): continue
+		# Frame the joint, not the whole length of the bones that meet there.
+		if region_filter.begins_with("knee_") and index[id].region!="Genou": continue
 		var b: AABB = bounds_of(id)
 		box=b if first else box.merge(b)
 		first=false

@@ -36,4 +36,12 @@ MODÈLE FÉMININ (V17)
 Peau, glandes mammaires, vessie, utérus, trompes, ovaires et vagin : Kristen Browne, Heidi Schlehlein, 2023, 3D Reference Organ Set for Female, v1.5, HuBMAP, d'après le Visible Human Female de la National Library of Medicine. DOI https://doi.org/10.48539/HBM352.BTSQ.586. Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
 Modifications : pièces réunies, triangles réduits, posture et silhouette ajustées au corps adapté. Les mains, avant-bras et pieds de la peau viennent de la peau BodyParts3D adaptée ; la peau féminine est donc redistribuée sous CC BY-SA 2.1 Japan, avec les deux attributions.
 
-Les 666 autres maillages féminins sont dérivés des maillages BodyParts3D ci-dessus et restent sous CC BY-SA 2.1 Japan. Leur déformation vient de human-muscle-rig 1.1.1 : human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). Source : https://github.com/robin38n/human-muscle-rig
+LIGAMENTS HUBMAP (V20)
+
+Ligaments et ménisques du genou masculin : Kristen Browne, Heidi Schlehlein, 2023, 3D Reference Organ Set for Male, v1.5, HuBMAP, d'après le Visible Human Male de la National Library of Medicine. DOI https://doi.org/10.48539/HBM646.RKKC.257. Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
+Ligaments et ménisques du genou féminin, ligaments de l'utérus et de l'ovaire : 3D Reference Organ Set for Female, v1.5, mêmes auteurs, même licence, DOI ci-dessus.
+Modifications : pièces déplacées, mises à l'échelle et légèrement déformées pour suivre les os et les organes du modèle ; ménisques séparés.
+
+AUTRES MAILLAGES FÉMININS
+
+Les autres maillages féminins sont dérivés des maillages BodyParts3D ci-dessus et restent sous CC BY-SA 2.1 Japan. Leur déformation vient de human-muscle-rig 1.1.1 : human-muscle-rig © 2026 Robin Neubauer, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). Source : https://github.com/robin38n/human-muscle-rig
