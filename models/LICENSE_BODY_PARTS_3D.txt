@@ -43,6 +43,7 @@ Ligaments et ménisques du genou féminin, ligaments de l'utérus et de l'ovaire
 Modifications : pièces déplacées, mises à l'échelle et légèrement déformées pour suivre les os et les organes du modèle ; ménisques séparés ; trous de la moelle rebouchés ; zones de la prostate étirées, conduits déférents épaissis ; yeux agrandis à la taille des globes du modèle, triangles réduits, limbe joint à la sclère ; reins ajustés à la forme de ceux du modèle, pyramides et colonnes amincies de 0,5 mm ; larynx réduit et ajusté à celui du modèle.
 Les cavités du cœur et le septum interventriculaire (V24) ne viennent pas de HuBMAP : ils sont découpés dans FMA7274 de BodyParts3D et restent sous CC BY-SA 2.1 Japan.
 Les lobes, les segments et les bronches (V28) sont découpés dans FMA7333, FMA7383, FMA7337, FMA7370, FMA7371 et FMA7409 de BodyParts3D et restent sous CC BY-SA 2.1 Japan. Le tracé des segments est adapté des atlas HuBMAP masculin et féminin cités ci-dessus (CC BY 4.0).
+Les parties du pancréas, de l'intestin grêle et du côlon (V30) sont découpées dans FMA7198nsn, FMA7206, FMA7207, FMA7208 et FMA14543nsn de BodyParts3D, sous la licence CC BY-SA 2.1 JP.
 Les segments du foie (V29) sont découpés de la même façon dans FMA7197 de BodyParts3D, sous les mêmes licences.
 
 AUTRES MAILLAGES FÉMININS

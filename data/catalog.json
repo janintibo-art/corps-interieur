@@ -10949,7 +10949,9 @@
       "valve_aortic",
       "coronary_right",
       "coronary_left",
-      "muscle_diaphragm"
+      "muscle_diaphragm",
+      "pancreas_body",
+      "duodenum_horizontal"
     ],
     "study_group": "cardiac",
     "review_status": "introduction_non_validee",
@@ -11167,7 +11169,8 @@
       "portal_vein",
       "hepatic_vein_right",
       "hepatic_vein_middle",
-      "hepatic_vein_left"
+      "hepatic_vein_left",
+      "colon_hepatic_flexure"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : le foie comporte des lobes et un tissu organisé en unités microscopiques traversées par des vaisseaux et des canalicules biliaires.\nCirculation : il reçoit du sang de l'artère hépatique et de la veine porte ; les veines hépatiques rejoignent la veine cave inférieure.\nFonctions : production de bile, stockage et traitement de nutriments, synthèse de protéines plasmatiques et transformation de certaines substances."
@@ -11203,7 +11206,10 @@
       "liver",
       "pancreas",
       "small_intestine",
-      "spleen"
+      "spleen",
+      "pancreas_body",
+      "duodenum_superior",
+      "colon_transverse"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : cardia, fundus, corps et région pylorique. La paroi comporte des couches musculaires qui brassent le contenu.\nMuqueuse : sécrète notamment du mucus, de l'acide et des précurseurs enzymatiques.\nLe pylore régule le passage du contenu vers le duodénum."
@@ -11243,7 +11249,11 @@
       "bile_duct_common",
       "pancreatic_duct_main",
       "pancreatic_duct_accessory",
-      "portal_vein"
+      "portal_vein",
+      "pancreas_head",
+      "pancreas_neck",
+      "pancreas_body",
+      "pancreas_tail"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : tête dans la courbure du duodénum, corps transversal et queue tournée vers la rate.\nFonction exocrine : les acini sécrètent des enzymes, acheminées par des canaux jusqu'au duodénum.\nFonction endocrine : les îlots produisent notamment insuline et glucagon, qui participent à la régulation de la glycémie."
@@ -11279,7 +11289,8 @@
       "small_intestine",
       "bile_duct_cystic",
       "liver_segment_4",
-      "liver_segment_5"
+      "liver_segment_5",
+      "duodenum_superior"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : fond, corps et col qui se prolonge par le conduit cystique.\nFonction : concentre la bile produite par le foie. Lors de la digestion, sa contraction contribue à l'arrivée de bile dans le duodénum."
@@ -11389,7 +11400,13 @@
       "colon",
       "mesenteric_superior",
       "bile_duct_common",
-      "portal_vein"
+      "portal_vein",
+      "duodenum_superior",
+      "duodenum_descending",
+      "duodenum_horizontal",
+      "duodenum_ascending",
+      "jejunum",
+      "ileum"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Divisions : le duodénum reçoit le contenu gastrique et les sécrétions biliaires et pancréatiques. Le jéjunum puis l'iléon constituent les anses mobiles.\nTissus : les replis, villosités et microvillosités augmentent la surface d'échange avec le contenu intestinal.\nFonction : digestion finale, absorption des nutriments et transport vers le gros intestin."
@@ -11470,7 +11487,14 @@
       "appendix",
       "rectum_organ",
       "mesenteric_inferior",
-      "mesenteric_superior"
+      "mesenteric_superior",
+      "colon_caecum",
+      "colon_ascending",
+      "colon_hepatic_flexure",
+      "colon_transverse",
+      "colon_splenic_flexure",
+      "colon_descending",
+      "colon_sigmoid"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Trajet : l'ascendant monte à droite, le transverse traverse l'abdomen, le descendant descend à gauche et le sigmoïde rejoint le rectum.\nStructure : les bandelettes musculaires et les haustrations contribuent à sa morphologie.\nFonction : absorbe de l'eau et des électrolytes ; son microbiote transforme une partie des substances non digérées."
@@ -11511,7 +11535,8 @@
       "kidney_pyramids_droit",
       "kidney_minor_calyces_droit",
       "kidney_major_calyces_droit",
-      "kidney_pelvis_droit"
+      "kidney_pelvis_droit",
+      "colon_hepatic_flexure"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La capsule fibreuse entoure le rein. Le cortex est périphérique ; la médulla contient notamment les pyramides rénales. L'urine gagne les calices, puis le pelvis rénal et l'uretère.\nLes néphrons comprennent un corpuscule rénal et un système tubulaire qui modifie le filtrat.\nLe hile permet notamment le passage des vaisseaux et des voies excrétrices."
@@ -11587,7 +11612,8 @@
       "kidney_pyramids_gauche",
       "kidney_minor_calyces_gauche",
       "kidney_major_calyces_gauche",
-      "kidney_pelvis_gauche"
+      "kidney_pelvis_gauche",
+      "colon_splenic_flexure"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La capsule fibreuse entoure le rein. Le cortex est périphérique ; la médulla contient notamment les pyramides rénales. L'urine gagne les calices, puis le pelvis rénal et l'uretère.\nLes néphrons comprennent un corpuscule rénal et un système tubulaire qui modifie le filtrat.\nLe hile permet notamment le passage des vaisseaux et des voies excrétrices."
@@ -11698,7 +11724,9 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
     "related": [
-      "stomach"
+      "stomach",
+      "pancreas_tail",
+      "colon_splenic_flexure"
     ],
     "review_status": "introduction_non_validee",
     "detail": "La pulpe rouge participe au retrait de cellules sanguines vieillissantes. La pulpe blanche contient des cellules immunitaires organisées autour de vaisseaux.\nRapports : sous la coupole diaphragmatique gauche, à proximité de l'estomac et de la queue du pancréas."
@@ -12030,7 +12058,8 @@
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
     "related": [
-      "colon"
+      "colon",
+      "colon_caecum"
     ],
     "review_status": "introduction_non_validee",
     "detail": "L'appendice s'attache au cæcum. Sa forme et son orientation sont variables. La paroi comporte des éléments du tissu lymphoïde associé à l'intestin."
@@ -12074,7 +12103,8 @@
       "ligament_uterosacral_gauche",
       "seminal_vesicle_droit",
       "seminal_vesicle_gauche",
-      "prostate_peripheral_zone"
+      "prostate_peripheral_zone",
+      "colon_sigmoid"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
@@ -30049,7 +30079,9 @@
       "bile_duct_cystic",
       "pancreatic_duct_main",
       "pancreas",
-      "small_intestine"
+      "small_intestine",
+      "pancreas_head",
+      "duodenum_descending"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Il rejoint le conduit pancréatique juste avant le duodénum, dans l'ampoule hépato-pancréatique, comprise dans cette pièce.\nS'il est bouché, la bile s'accumule et la peau peut devenir jaune : c'est une cause d'ictère."
@@ -30075,7 +30107,8 @@
     "related": [
       "bile_duct_common",
       "pancreas",
-      "pancreatic_duct_accessory"
+      "pancreatic_duct_accessory",
+      "duodenum_descending"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le suc pancréatique contient des enzymes qui digèrent les graisses, les protéines et les sucres complexes."
@@ -30100,7 +30133,8 @@
     "mesh_notes": "Pièce de l'atlas HuBMAP placée d'après le foie, la vésicule biliaire et le pancréas de l'application.",
     "related": [
       "pancreatic_duct_main",
-      "pancreas"
+      "pancreas",
+      "pancreas_head"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Quand il s'ouvre dans le duodénum, c'est un peu au-dessus du conduit principal."
@@ -30126,7 +30160,8 @@
     "related": [
       "liver",
       "small_intestine",
-      "pancreas"
+      "pancreas",
+      "pancreas_neck"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Elle apporte environ les trois quarts du sang du foie. Le reste vient de l'artère hépatique.\nLe foie traite ainsi les nutriments avant qu'ils ne gagnent le reste du corps."
@@ -30205,5 +30240,463 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Elle reçoit surtout le sang des segments 2 et 3."
+  },
+  {
+    "id": "pancreas_head",
+    "name": "Tête du pancréas",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "Dans la courbe du duodénum, à droite",
+    "function": "Sécrète du suc pancréatique et des hormones.",
+    "structure": "Partie la plus large du pancréas. Le processus unciné, son prolongement vers la gauche, est compris dans cette pièce.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#a98a3e",
+    "aliases": "processus unciné crochet pancréas",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "pancreas",
+      "pancreas_neck",
+      "duodenum_descending",
+      "bile_duct_common",
+      "pancreatic_duct_accessory"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Le conduit cholédoque la traverse avant d'atteindre le duodénum.\nUne tumeur à cet endroit peut comprimer ce conduit et provoquer un ictère."
+  },
+  {
+    "id": "pancreas_neck",
+    "name": "Col du pancréas",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "Entre la tête et le corps, devant la veine porte",
+    "function": "Relie la tête au corps du pancréas.",
+    "structure": "Portion courte et mince.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#6c8f52",
+    "aliases": "isthme du pancréas pancréas",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "pancreas_head",
+      "pancreas",
+      "pancreas_body",
+      "portal_vein"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "La veine porte se forme juste derrière lui, par la réunion de la veine splénique et de la veine mésentérique supérieure."
+  },
+  {
+    "id": "pancreas_body",
+    "name": "Corps du pancréas",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "Derrière l'estomac, en travers de la colonne vertébrale",
+    "function": "Sécrète du suc pancréatique et des hormones.",
+    "structure": "Portion allongée, entre le col et la queue.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#b0704a",
+    "aliases": "pancréas",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "pancreas_neck",
+      "pancreas",
+      "pancreas_tail",
+      "stomach",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il passe devant l'aorte, à la hauteur des premières vertèbres lombaires."
+  },
+  {
+    "id": "pancreas_tail",
+    "name": "Queue du pancréas",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "À gauche, près de la rate",
+    "function": "Sécrète du suc pancréatique et des hormones.",
+    "structure": "Extrémité fine du pancréas.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#8a6699",
+    "aliases": "îlots de langerhans insuline pancréas",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "pancreas_body",
+      "pancreas",
+      "spleen"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "C'est la partie la plus riche en îlots pancréatiques, qui produisent notamment l'insuline et le glucagon."
+  },
+  {
+    "id": "duodenum_superior",
+    "name": "Duodénum · partie supérieure",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "À la sortie de l'estomac",
+    "function": "Reçoit le contenu acide de l'estomac.",
+    "structure": "Première partie du duodénum. Son début, élargi, s'appelle le bulbe.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#a3803f",
+    "aliases": "bulbe duodénal ulcère d1 intestin grêle",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "small_intestine",
+      "duodenum_descending",
+      "stomach",
+      "gallbladder"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "C'est l'endroit le plus fréquent des ulcères du duodénum."
+  },
+  {
+    "id": "duodenum_descending",
+    "name": "Duodénum · partie descendante",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "À droite, le long de la tête du pancréas",
+    "function": "Reçoit la bile et le suc pancréatique.",
+    "structure": "Deuxième partie du duodénum, verticale.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#5b7fa8",
+    "aliases": "papille ampoule de vater d2 intestin grêle",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "pancreas_head",
+      "duodenum_superior",
+      "small_intestine",
+      "duodenum_horizontal",
+      "bile_duct_common",
+      "pancreatic_duct_main"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Les conduits cholédoque et pancréatique s'y ouvrent au niveau de la papille duodénale majeure."
+  },
+  {
+    "id": "duodenum_horizontal",
+    "name": "Duodénum · partie horizontale",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "Sous la tête du pancréas, en travers de la colonne vertébrale",
+    "function": "Poursuit la digestion et l'absorption.",
+    "structure": "Troisième partie du duodénum.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#5f9468",
+    "aliases": "partie inférieure d3 intestin grêle",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "duodenum_descending",
+      "small_intestine",
+      "duodenum_ascending",
+      "aorta"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle passe entre l'aorte, en arrière, et l'artère mésentérique supérieure, en avant."
+  },
+  {
+    "id": "duodenum_ascending",
+    "name": "Duodénum · partie ascendante",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "À gauche de la colonne vertébrale",
+    "function": "Conduit le contenu digestif vers le jéjunum.",
+    "structure": "Quatrième et dernière partie du duodénum, courte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#a5554f",
+    "aliases": "angle duodéno-jéjunal ligament de treitz d4 intestin grêle",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "duodenum_horizontal",
+      "small_intestine",
+      "jejunum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle se termine par un angle, la jonction avec le jéjunum, retenu par un petit ligament suspenseur."
+  },
+  {
+    "id": "jejunum",
+    "name": "Jéjunum",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "En haut et à gauche des anses de l'intestin grêle",
+    "function": "Absorbe la plus grande partie des nutriments.",
+    "structure": "Anses mobiles. La paroi est épaisse, avec de nombreux replis.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#b0705f",
+    "aliases": "anses grêles intestin grêle",
+    "mesh_notes": "Pièce de BodyParts3D, déjà séparée dans la source. Les anses sont simplifiées.",
+    "related": [
+      "duodenum_ascending",
+      "small_intestine",
+      "ileum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il représente environ les deux cinquièmes de l'intestin grêle après le duodénum.\nIl n'y a pas de frontière nette avec l'iléon : le passage est progressif."
+  },
+  {
+    "id": "ileum",
+    "name": "Iléon",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "En bas et à droite des anses de l'intestin grêle",
+    "function": "Absorbe surtout la vitamine B12 et les sels biliaires.",
+    "structure": "Dernière et plus longue partie de l'intestin grêle.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#8d6fa0",
+    "aliases": "anses grêles plaques de peyer vitamine b12 intestin grêle",
+    "mesh_notes": "Pièce de BodyParts3D, déjà séparée dans la source. Les anses sont simplifiées.",
+    "related": [
+      "jejunum",
+      "small_intestine",
+      "colon_caecum"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il s'ouvre dans le cæcum. Un repli à cet endroit limite le reflux du contenu du gros intestin.\nSa paroi contient des amas de tissu lymphoïde, les plaques de Peyer."
+  },
+  {
+    "id": "colon_caecum",
+    "name": "Cæcum",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "En bas à droite de l'abdomen",
+    "function": "Reçoit le contenu venu de l'iléon.",
+    "structure": "Poche au début du gros intestin. L'appendice s'y rattache.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#5b7fa8",
+    "aliases": "caecum valvule iléo-cæcale gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "ileum",
+      "colon",
+      "appendix",
+      "colon_ascending"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Sa limite avec le côlon ascendant se trouve à la hauteur de l'arrivée de l'iléon."
+  },
+  {
+    "id": "colon_ascending",
+    "name": "Côlon ascendant",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "À droite de l'abdomen",
+    "function": "Absorbe de l'eau et des sels minéraux.",
+    "structure": "Portion verticale, qui monte jusque sous le foie.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#a5554f",
+    "aliases": "côlon droit colon gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "colon_caecum",
+      "colon",
+      "colon_hepatic_flexure"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il est fixé à la paroi arrière de l'abdomen, contrairement au côlon transverse."
+  },
+  {
+    "id": "colon_hepatic_flexure",
+    "name": "Angle droit du côlon",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "Sous le foie, devant le rein droit",
+    "function": "Relie le côlon ascendant au côlon transverse.",
+    "structure": "Coude du côlon.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#a99a3e",
+    "aliases": "angle hépatique courbure colique droite gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "colon_ascending",
+      "colon",
+      "colon_transverse",
+      "liver",
+      "kidney_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "On l'appelle aussi angle colique droit ou angle hépatique."
+  },
+  {
+    "id": "colon_transverse",
+    "name": "Côlon transverse",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "En travers de l'abdomen, sous l'estomac",
+    "function": "Absorbe de l'eau et fait avancer les matières.",
+    "structure": "Portion mobile, suspendue par un repli du péritoine.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#b27f4d",
+    "aliases": "colon transverse mésocôlon gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "colon_hepatic_flexure",
+      "colon",
+      "colon_splenic_flexure",
+      "stomach"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Sa position change beaucoup selon les personnes : son milieu peut descendre très bas."
+  },
+  {
+    "id": "colon_splenic_flexure",
+    "name": "Angle gauche du côlon",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "En haut à gauche, sous la rate",
+    "function": "Relie le côlon transverse au côlon descendant.",
+    "structure": "Coude du côlon, plus haut et plus fermé que l'angle droit.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#4c918f",
+    "aliases": "angle splénique courbure colique gauche gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "colon_transverse",
+      "colon",
+      "colon_descending",
+      "spleen",
+      "kidney_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "On l'appelle aussi angle colique gauche ou angle splénique."
+  },
+  {
+    "id": "colon_descending",
+    "name": "Côlon descendant",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "À gauche de l'abdomen",
+    "function": "Conduit et stocke les matières.",
+    "structure": "Portion verticale, plus étroite que le côlon ascendant.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#5f9468",
+    "aliases": "côlon gauche colon gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "colon_splenic_flexure",
+      "colon",
+      "colon_sigmoid"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il est fixé à la paroi arrière de l'abdomen, jusqu'à la fosse iliaque gauche."
+  },
+  {
+    "id": "colon_sigmoid",
+    "name": "Côlon sigmoïde",
+    "system": "digestive",
+    "region": "Abdomen",
+    "location": "En bas à gauche, jusqu'au bassin",
+    "function": "Stocke les matières avant leur passage dans le rectum.",
+    "structure": "Portion mobile, en forme de S.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+    "sex": "both",
+    "source_required": true,
+    "detail_only": true,
+    "study_group": "digestive_tract",
+    "color": "#8564a0",
+    "aliases": "sigmoide anse sigmoïde diverticule gros intestin côlon",
+    "mesh_notes": "Pièce de BodyParts3D coupée en travers à des repères anatomiques. L'emplacement exact des limites est approché.",
+    "related": [
+      "colon_descending",
+      "colon",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Sa longueur varie beaucoup. Il est court et peu courbé dans ce modèle.\nC'est l'endroit le plus fréquent des diverticules, de petites poches de la paroi."
   }
 ]

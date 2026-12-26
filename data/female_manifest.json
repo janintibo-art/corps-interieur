@@ -17047,6 +17047,380 @@
     0.06615036725997925
    ],
    "asset": "models/female/hepatic_vein_left.glb"
+  },
+  "jejunum": {
+   "origin": "derived",
+   "note": "Jéjunum de BodyParts3D, déjà séparé dans la source.",
+   "triangles": 4800,
+   "bounds_min": [
+    -0.08673432469367981,
+    0.919609785079956,
+    0.01754206046462059
+   ],
+   "bounds_max": [
+    0.11217399686574936,
+    1.0602012872695923,
+    0.09917701780796051
+   ],
+   "asset": "models/female/jejunum.glb",
+   "fma": [
+    "FMA7207"
+   ],
+   "sha256_stl": {
+    "FMA7207": "e75d35ad175976104bc7757605930c0e7715c72830dd86a482950dd9e516e2c8"
+   }
+  },
+  "ileum": {
+   "origin": "derived",
+   "note": "Iléon de BodyParts3D, déjà séparé dans la source.",
+   "triangles": 4800,
+   "bounds_min": [
+    -0.10656226426362991,
+    0.8233850002288818,
+    0.026874639093875885
+   ],
+   "bounds_max": [
+    0.11163594573736191,
+    0.9678972363471985,
+    0.08082986623048782
+   ],
+   "asset": "models/female/ileum.glb",
+   "fma": [
+    "FMA7208"
+   ],
+   "sha256_stl": {
+    "FMA7208": "47d26fb1bbc906d1b0743255cc049ef8bec28f17b6e00f47976e059c46f2f457"
+   }
+  },
+  "duodenum_superior": {
+   "origin": "derived",
+   "note": "Duodénum de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1218,
+   "bounds_min": [
+    -0.054350998252630234,
+    1.0769590139389038,
+    0.018170999363064766
+   ],
+   "bounds_max": [
+    -0.010081999935209751,
+    1.1044689416885376,
+    0.0683239996433258
+   ],
+   "asset": "models/female/duodenum_superior.glb",
+   "fma": [
+    "FMA7206"
+   ],
+   "sha256_stl": {
+    "FMA7206": "d0917ad9499253cbc836ab418d63c12e6b785b24dd55127ce4d98fe0469e6732"
+   }
+  },
+  "duodenum_descending": {
+   "origin": "derived",
+   "note": "Duodénum de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1696,
+   "bounds_min": [
+    -0.0629659965634346,
+    1.0057040452957153,
+    0.017503000795841217
+   ],
+   "bounds_max": [
+    -0.03083699941635132,
+    1.094202995300293,
+    0.06491100043058395
+   ],
+   "asset": "models/female/duodenum_descending.glb",
+   "fma": [
+    "FMA7206"
+   ],
+   "sha256_stl": {
+    "FMA7206": "d0917ad9499253cbc836ab418d63c12e6b785b24dd55127ce4d98fe0469e6732"
+   }
+  },
+  "duodenum_horizontal": {
+   "origin": "derived",
+   "note": "Duodénum de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1176,
+   "bounds_min": [
+    -0.046185001730918884,
+    1.0052859783172607,
+    0.04048699885606766
+   ],
+   "bounds_max": [
+    0.017761999741196632,
+    1.0404269695281982,
+    0.07430800050497055
+   ],
+   "asset": "models/female/duodenum_horizontal.glb",
+   "fma": [
+    "FMA7206"
+   ],
+   "sha256_stl": {
+    "FMA7206": "d0917ad9499253cbc836ab418d63c12e6b785b24dd55127ce4d98fe0469e6732"
+   }
+  },
+  "duodenum_ascending": {
+   "origin": "derived",
+   "note": "Duodénum de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1652,
+   "bounds_min": [
+    0.00585199985653162,
+    1.0200649499893188,
+    0.0336650013923645
+   ],
+   "bounds_max": [
+    0.05427100136876106,
+    1.0615969896316528,
+    0.07126300036907196
+   ],
+   "asset": "models/female/duodenum_ascending.glb",
+   "fma": [
+    "FMA7206"
+   ],
+   "sha256_stl": {
+    "FMA7206": "d0917ad9499253cbc836ab418d63c12e6b785b24dd55127ce4d98fe0469e6732"
+   }
+  },
+  "colon_caecum": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 464,
+   "bounds_min": [
+    -0.11663100123405457,
+    0.8972600102424622,
+    0.00903400033712387
+   ],
+   "bounds_max": [
+    -0.06332699954509735,
+    0.9537370204925537,
+    0.06283500045537949
+   ],
+   "asset": "models/female/colon_caecum.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "colon_ascending": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 852,
+   "bounds_min": [
+    -0.11502999812364578,
+    0.9432139992713928,
+    0.0037040000315755606
+   ],
+   "bounds_max": [
+    -0.06308499723672867,
+    1.0526410341262817,
+    0.0507269985973835
+   ],
+   "asset": "models/female/colon_ascending.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "colon_hepatic_flexure": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 550,
+   "bounds_min": [
+    -0.09300299733877182,
+    1.0287799835205078,
+    0.011358999647200108
+   ],
+   "bounds_max": [
+    -0.048836998641490936,
+    1.0722789764404297,
+    0.07682599872350693
+   ],
+   "asset": "models/female/colon_hepatic_flexure.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "colon_transverse": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1194,
+   "bounds_min": [
+    -0.06620600074529648,
+    1.0260109901428223,
+    0.05263499915599823
+   ],
+   "bounds_max": [
+    0.08167199790477753,
+    1.0795999765396118,
+    0.09737499803304672
+   ],
+   "asset": "models/female/colon_transverse.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "colon_splenic_flexure": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 728,
+   "bounds_min": [
+    0.05870300158858299,
+    1.0362880229949951,
+    0.0059449998661875725
+   ],
+   "bounds_max": [
+    0.10554300248622894,
+    1.0906729698181152,
+    0.06754399836063385
+   ],
+   "asset": "models/female/colon_splenic_flexure.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "colon_descending": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1042,
+   "bounds_min": [
+    0.05187299847602844,
+    0.9043970108032227,
+    -0.008977999910712242
+   ],
+   "bounds_max": [
+    0.10584300011396408,
+    1.0463629961013794,
+    0.046202000230550766
+   ],
+   "asset": "models/female/colon_descending.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "colon_sigmoid": {
+   "origin": "derived",
+   "note": "Côlon de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1018,
+   "bounds_min": [
+    -0.01739099994301796,
+    0.8438439965248108,
+    -0.024366000667214394
+   ],
+   "bounds_max": [
+    0.0919089987874031,
+    0.9207320213317871,
+    0.052250999957323074
+   ],
+   "asset": "models/female/colon_sigmoid.glb",
+   "fma": [
+    "FMA14543nsn"
+   ],
+   "sha256_stl": {
+    "FMA14543nsn": "ab970c4d688cf48b30d1c4f88634a0fca9233fc8e0cf3e7570edf0403448377f"
+   }
+  },
+  "pancreas_tail": {
+   "origin": "derived",
+   "note": "Pancréas de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1609,
+   "bounds_min": [
+    0.014518000185489655,
+    1.0662180185317993,
+    0.022888999432325363
+   ],
+   "bounds_max": [
+    0.05925700068473816,
+    1.0974479913711548,
+    0.05256300047039986
+   ],
+   "asset": "models/female/pancreas_tail.glb",
+   "fma": [
+    "FMA7198nsn"
+   ],
+   "sha256_stl": {
+    "FMA7198nsn": "884948a0b7f2b274dd67ede43fd1d0aaacc6657451ff0de7eeb0063d261fa4ca"
+   }
+  },
+  "pancreas_body": {
+   "origin": "derived",
+   "note": "Pancréas de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 1426,
+   "bounds_min": [
+    -0.027228999882936478,
+    1.0573270320892334,
+    0.03849399834871292
+   ],
+   "bounds_max": [
+    0.024932999163866043,
+    1.090906023979187,
+    0.058458998799324036
+   ],
+   "asset": "models/female/pancreas_body.glb",
+   "fma": [
+    "FMA7198nsn"
+   ],
+   "sha256_stl": {
+    "FMA7198nsn": "884948a0b7f2b274dd67ede43fd1d0aaacc6657451ff0de7eeb0063d261fa4ca"
+   }
+  },
+  "pancreas_neck": {
+   "origin": "derived",
+   "note": "Pancréas de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 552,
+   "bounds_min": [
+    -0.03781900182366371,
+    1.0520190000534058,
+    0.033785998821258545
+   ],
+   "bounds_max": [
+    -0.005218000151216984,
+    1.0844600200653076,
+    0.05713000148534775
+   ],
+   "asset": "models/female/pancreas_neck.glb",
+   "fma": [
+    "FMA7198nsn"
+   ],
+   "sha256_stl": {
+    "FMA7198nsn": "884948a0b7f2b274dd67ede43fd1d0aaacc6657451ff0de7eeb0063d261fa4ca"
+   }
+  },
+  "pancreas_head": {
+   "origin": "derived",
+   "note": "Pancréas de BodyParts3D, coupé en travers à des repères anatomiques ; l'emplacement exact des limites est approché.",
+   "triangles": 2366,
+   "bounds_min": [
+    -0.051683999598026276,
+    1.0244020223617554,
+    0.0325470007956028
+   ],
+   "bounds_max": [
+    0.005563000217080116,
+    1.080502986907959,
+    0.06289000064134598
+   ],
+   "asset": "models/female/pancreas_head.glb",
+   "fma": [
+    "FMA7198nsn"
+   ],
+   "sha256_stl": {
+    "FMA7198nsn": "884948a0b7f2b274dd67ede43fd1d0aaacc6657451ff0de7eeb0063d261fa4ca"
+   }
   }
  },
  "adapted": {

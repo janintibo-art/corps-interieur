@@ -6,5 +6,5 @@ Godot 4.4.1 sous Linux, la version utilisée par la compilation GitHub.
 - `scripts/validate_v25_assets.py` : 44 GLB, 248 314 triangles, aucun de surface nulle ; couches emboîtées, ordre d'avant en arrière, papille du côté du nez.
 - Échelle : 1,36 chez l'homme et 1,31 chez la femme, pour rejoindre les globes de l'application (rayon 16,6 et 16,0 mm, contre environ 12 mm dans la réalité).
 
-Limites : la papille optique est environ 5 mm plus bas que l'entrée du nerf optique de BodyParts3D. Les atlas utilisent le même modèle d'œil pour l'homme et la femme. Muscles oculomoteurs absents des sources. Pas de validation médicale.
+Limites : la papille optique est environ 5 mm plus bas que l'entrée du nerf optique de BodyParts3D. Les atlas utilisent le même modèle d'œil pour l'homme et la femme. Muscles oculomoteurs non représentés (corrigé en V30 : les quatre muscles droits existent dans les atlas HuBMAP). Pas de validation médicale.
 À contrôler sur matériel : fluidité et transparence sur téléphone et Quest.

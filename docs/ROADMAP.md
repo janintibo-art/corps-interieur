@@ -3,20 +3,24 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V30
+926 maillages masculins (747 BodyParts3D, 62 découpés dans BodyParts3D, 117 HuBMAP), 929 féminins (119 réels, 810 adaptés), 952 fiches (886 enrichies). Pistes présentes dans les atlas HuBMAP : les quatre muscles droits de chaque œil, artères du foie, thymus, amygdales. Manquent toujours : muscles obliques et releveur de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
+Correction : les versions V25 à V29 indiquaient à tort que tous les muscles de l'œil manquaient dans les sources. Les muscles droits s'y trouvent, rangés hors du groupe de l'œil.
+
 ## État en V29
-909 maillages masculins (747 BodyParts3D, 45 découpés dans BodyParts3D, 117 HuBMAP), 912 féminins (119 réels, 793 adaptés), 935 fiches (869 enrichies). Pistes présentes dans les atlas HuBMAP : artères du foie, parties du pancréas, du côlon et du duodénum, thymus, amygdales. Manquent toujours : muscles de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
+909 maillages masculins (747 BodyParts3D, 45 découpés dans BodyParts3D, 117 HuBMAP), 912 féminins (119 réels, 793 adaptés), 935 fiches (869 enrichies). Pistes présentes dans les atlas HuBMAP : artères du foie, parties du pancréas, du côlon et du duodénum, thymus, amygdales. Manquent toujours : muscles obliques et releveur de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
 
 ## État en V28
-890 maillages masculins (747 BodyParts3D, 37 découpés dans BodyParts3D, 106 HuBMAP), 893 féminins (108 réels, 785 adaptés), 916 fiches (850 enrichies). Pistes présentes dans les atlas HuBMAP : segments du foie et voies biliaires, parties du pancréas, du côlon et du duodénum, thymus, amygdales. Manquent toujours : muscles de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
+890 maillages masculins (747 BodyParts3D, 37 découpés dans BodyParts3D, 106 HuBMAP), 893 féminins (108 réels, 785 adaptés), 916 fiches (850 enrichies). Pistes présentes dans les atlas HuBMAP : segments du foie et voies biliaires, parties du pancréas, du côlon et du duodénum, thymus, amygdales. Manquent toujours : muscles obliques et releveur de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
 
 ## État en V27
-858 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 106 HuBMAP), 861 féminins (108 réels, 753 adaptés, dont 11 muscles du larynx venus de l'atlas masculin HuBMAP), 884 fiches (818 enrichies). Manquent toujours : muscles de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
+858 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 106 HuBMAP), 861 féminins (108 réels, 753 adaptés, dont 11 muscles du larynx venus de l'atlas masculin HuBMAP), 884 fiches (818 enrichies). Manquent toujours : muscles obliques et releveur de l'œil, muqueuse et ligaments du larynx, urètre féminin, racines et nerfs spinaux, osselets.
 
 ## État en V26
-841 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 89 HuBMAP), 844 féminins (102 réels, 742 adaptés), 867 fiches (801 enrichies). Piste présente dans les atlas HuBMAP : cartilages du larynx. Manquent toujours : muscles de l'œil, urètre féminin, racines et nerfs spinaux, osselets.
+841 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 89 HuBMAP), 844 féminins (102 réels, 742 adaptés), 867 fiches (801 enrichies). Piste présente dans les atlas HuBMAP : cartilages du larynx. Manquent toujours : muscles obliques et releveur de l'œil, urètre féminin, racines et nerfs spinaux, osselets.
 
 ## État en V25
-829 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 77 HuBMAP), 832 féminins (90 réels, 742 adaptés), 855 fiches (789 enrichies). Pistes présentes dans les atlas HuBMAP : intérieur du rein, cartilages du larynx. Manquent toujours : muscles de l'œil, urètre féminin, racines et nerfs spinaux, osselets.
+829 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 77 HuBMAP), 832 féminins (90 réels, 742 adaptés), 855 fiches (789 enrichies). Pistes présentes dans les atlas HuBMAP : intérieur du rein, cartilages du larynx. Manquent toujours : muscles obliques et releveur de l'œil, urètre féminin, racines et nerfs spinaux, osselets.
 
 ## État en V24
 807 maillages masculins (747 BodyParts3D, 5 découpés dans le cœur de BodyParts3D, 55 HuBMAP), 810 féminins (68 réels, 742 adaptés), 833 fiches (767 enrichies). Correction : les versions précédentes disaient que les cavités du cœur manquaient dans les sources ; elles y étaient. Pistes présentes dans les atlas HuBMAP : intérieur du rein, œil (rétine, cristallin, iris), cartilages du larynx. Manquent toujours : urètre féminin, racines et nerfs spinaux, osselets.

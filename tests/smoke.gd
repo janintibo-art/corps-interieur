@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==935,"935 entrées")
+	check(atlas.catalog.size()==952,"952 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==909 and atlas.male_native.size()==117 and atlas.male_derived.size()==45,"747 structures BodyParts3D et 117 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==926 and atlas.male_native.size()==117 and atlas.male_derived.size()==62,"747 structures BodyParts3D et 117 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -153,6 +153,20 @@ func run_test():
 	check(flat.rows.size()==12 and atlas.groups.liver_segment_8.visible and atlas.groups.portal_vein.visible and not atlas.groups.liver.visible,"région des segments du foie")
 	flat.choose_region("viscera_bile_detail")
 	check(flat.rows.size()==12 and atlas.groups.bile_duct_common.visible and atlas.groups.gallbladder.visible and not atlas.groups.liver_segment_8.visible,"région des voies biliaires")
+	# V30: parts of the pancreas, small intestine and colon.
+	flat.choose_region("viscera_abdomen")
+	check(atlas.groups.colon.visible and not atlas.groups.colon_sigmoid.visible and not atlas.groups.jejunum.visible,"parties des intestins sur demande")
+	flat.select_part("colon_transverse",true)
+	check(atlas.groups.colon_transverse.visible and not atlas.groups.colon.visible and atlas.groups.small_intestine.visible,"la partie choisie remplace le côlon")
+	flat.select_part("duodenum_descending",true)
+	check(atlas.groups.duodenum_descending.visible and not atlas.groups.small_intestine.visible and atlas.groups.colon.visible,"le duodénum remplace l'intestin grêle")
+	flat.select_part("pancreas_neck",true)
+	check(atlas.groups.pancreas_neck.visible and not atlas.groups.pancreas.visible,"la partie choisie remplace le pancréas")
+	check(atlas.source_url("ileum").contains("BodyParts3D") and atlas.available_related("colon").has("colon_caecum"),"source et liens des intestins")
+	flat.choose_region("viscera_pancreas_detail")
+	check(flat.rows.size()==11 and atlas.groups.pancreas_tail.visible and atlas.groups.duodenum_superior.visible and not atlas.groups.pancreas.visible,"région du pancréas et du duodénum")
+	flat.choose_region("viscera_intestine_detail")
+	check(flat.rows.size()==11 and atlas.groups.colon_caecum.visible and atlas.groups.jejunum.visible and atlas.groups.appendix.visible and not atlas.groups.colon.visible,"région des intestins")
 	# V28: lobes, segments and bronchi.
 	flat.choose_region("viscera_thorax")
 	check(atlas.groups.lung_droit.visible and atlas.groups.bronchi.visible and not atlas.groups.lung_segment_apical_droit.visible,"segments du poumon sur demande")
@@ -301,7 +315,7 @@ func run_test():
 			var center: Vector3=atlas.center_of(p.id)
 			if p.id.ends_with("_droit") or p.id.ends_with("_gauche"):
 				check((center.x<0.0 if p.id.ends_with("_droit") else center.x>0.0),"latéralité détaillée "+p.id)
-			elif p.get("study_group","") not in ["teeth","cardiac","liver"]: # the liver lies on the right, the heart leans to the left
+			elif p.get("study_group","") not in ["teeth","cardiac","liver","digestive_tract"]: # the liver lies on the right, the heart leans to the left
 				check(absf(center.x)<.015,"structure médiane "+p.id)
 	flat.choose_region("muscles_shoulder")
 	check(flat.rows.size()==12 and atlas.groups.muscle_subscapularis_droit.visible and not atlas.groups.muscle_pronator_teres_droit.visible,"région coiffe des rotateurs")
@@ -588,7 +602,7 @@ func run_test():
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
 	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit") and not atlas.groups.has("urethra_male") and not atlas.groups.has("epididymis_droit"),"organes propres à chaque sexe")
-	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==912,"912 maillages féminins chargés")
+	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==929,"929 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
 		check(box.position.distance_to(atlas.vec(atlas.source_parts[id].bounds_min))<.002 and box.end.distance_to(atlas.vec(atlas.source_parts[id].bounds_max))<.002,"limites féminines "+id)
@@ -605,6 +619,7 @@ func run_test():
 	check(atlas.is_real_female("larynx_cricoid") and not atlas.is_real_female("larynx_vocalis") and atlas.source_description("larynx_vocalis").contains("Adapté du modèle masculin") and atlas.source_url("larynx_vocalis").contains("HBM646"),"origine des pièces du larynx féminin")
 	check(atlas.source_description("lung_segment_apical_droit").contains("Adapté du modèle masculin") and atlas.region_available("viscera_lung_droit_detail"),"poumon féminin détaillé")
 	check(atlas.is_real_female("portal_vein") and not atlas.is_real_female("liver_segment_1") and atlas.region_available("viscera_bile_detail"),"foie féminin détaillé")
+	check(not atlas.is_real_female("colon_sigmoid") and atlas.region_available("viscera_pancreas_detail") and atlas.region_available("viscera_intestine_detail"),"intestins féminins détaillés")
 	check(not atlas.region_available("viscera_prostate_detail"),"région de la prostate absente chez la femme")
 	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
 	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
@@ -632,7 +647,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==935 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==952 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -713,6 +728,9 @@ func run_test():
 	for item in [["liver","liver_segment_1"],["bile","bile_duct_cystic"]]:
 		vr.command("region")
 		check(vr.atlas.region_filter=="viscera_"+item[0]+"_detail" and vr.atlas.groups[item[1]].visible,"VR foie "+item[0])
+	for item in [["pancreas","pancreas_neck"],["intestine","colon_sigmoid"]]:
+		vr.command("region")
+		check(vr.atlas.region_filter=="viscera_"+item[0]+"_detail" and vr.atlas.groups[item[1]].visible,"VR digestif "+item[0])
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
 	vr.command("region")
