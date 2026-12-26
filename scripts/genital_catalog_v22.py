@@ -19,10 +19,10 @@ def enrich_v22(parts,expansions,part):
     for side in ("droit","gauche"):
         fem="droite" if side=="droit" else "gauche"
         add(f"epididymis_{side}",f"Épididyme {side}","reproductive",f"En arrière du testicule, côté {side}","Les spermatozoïdes y finissent leur maturation et y sont stockés.","Long tube très replié, coiffant le testicule.",
-            "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate et n'est pas représenté ici.",
+            "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate.",
             REPRO,[f"testis_{side}"],"epididyme spermatozoides testicule")
         add(f"seminal_vesicle_{side}",f"Vésicule séminale {fem}","reproductive",f"Derrière la vessie et au-dessus de la prostate, côté {side}","Produit une grande partie du liquide séminal.","Glande allongée, de forme bosselée.",
-            "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate ; ces conduits ne sont pas représentés ici.",
+            "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate.",
             REPRO,["prostate","bladder","rectum_organ"],"vesicule seminale glande sperme")
     assert set(links)==set(receipt["structures"])
     for ident,targets in links.items():

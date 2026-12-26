@@ -11613,7 +11613,9 @@
       "muscle_pubococcygeus_gauche",
       "urethra_male",
       "seminal_vesicle_droit",
-      "seminal_vesicle_gauche"
+      "seminal_vesicle_gauche",
+      "vas_deferens_droit",
+      "vas_deferens_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : la paroi comporte notamment le détrusor, muscle lisse participant à la vidange. Les deux uretères débouchent dans la région du trigone.\nFonction : la vessie se distend pendant le remplissage ; des circuits nerveux coordonnent stockage et miction."
@@ -11905,7 +11907,12 @@
       "testis_gauche",
       "urethra_male",
       "seminal_vesicle_droit",
-      "seminal_vesicle_gauche"
+      "seminal_vesicle_gauche",
+      "ejaculatory_duct_droit",
+      "ejaculatory_duct_gauche",
+      "prostate_peripheral_zone",
+      "prostate_central_zone",
+      "prostate_transition_zone"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : glande entourant le début de l'urètre, sous la vessie. Elle comporte du tissu glandulaire et fibromusculaire.\nFonction : sécrète une partie du liquide séminal ; les conduits prostatiques débouchent dans l'urètre."
@@ -12015,7 +12022,8 @@
       "ligament_uterosacral_droit",
       "ligament_uterosacral_gauche",
       "seminal_vesicle_droit",
-      "seminal_vesicle_gauche"
+      "seminal_vesicle_gauche",
+      "prostate_peripheral_zone"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
@@ -25383,7 +25391,8 @@
       "muscle_external_oblique_droit",
       "muscle_psoas_major_droit",
       "muscle_iliacus_droit",
-      "ligament_uterus_round_droit"
+      "ligament_uterus_round_droit",
+      "vas_deferens_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les vaisseaux fémoraux, le nerf fémoral et le muscle ilio-psoas passent sous lui pour gagner la cuisse."
@@ -25616,7 +25625,8 @@
       "muscle_external_oblique_gauche",
       "muscle_psoas_major_gauche",
       "muscle_iliacus_gauche",
-      "ligament_uterus_round_gauche"
+      "ligament_uterus_round_gauche",
+      "vas_deferens_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Les vaisseaux fémoraux, le nerf fémoral et le muscle ilio-psoas passent sous lui pour gagner la cuisse."
@@ -27192,7 +27202,10 @@
       "bladder",
       "prostate",
       "seminal_vesicle_droit",
-      "seminal_vesicle_gauche"
+      "seminal_vesicle_gauche",
+      "ejaculatory_duct_droit",
+      "ejaculatory_duct_gauche",
+      "prostate_transition_zone"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Trajet : il traverse la prostate, puis le plancher du bassin, et parcourt enfin le pénis.\nContinence : un sphincter volontaire l'entoure sous la prostate.\nChez la femme, l'urètre est plus court, environ 4 cm, et ne conduit que l'urine. Il n'est pas représenté sur le modèle féminin, car la source ne le contient pas."
@@ -27213,10 +27226,11 @@
     "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
     "aliases": "epididyme spermatozoides testicule right epididymis",
     "related": [
-      "testis_droit"
+      "testis_droit",
+      "vas_deferens_droit"
     ],
     "review_status": "introduction_non_validee",
-    "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate et n'est pas représenté ici."
+    "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate."
   },
   {
     "id": "seminal_vesicle_droit",
@@ -27237,10 +27251,12 @@
       "urethra_male",
       "prostate",
       "bladder",
-      "rectum_organ"
+      "rectum_organ",
+      "vas_deferens_droit",
+      "ejaculatory_duct_droit"
     ],
     "review_status": "introduction_non_validee",
-    "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate ; ces conduits ne sont pas représentés ici."
+    "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate."
   },
   {
     "id": "epididymis_gauche",
@@ -27258,10 +27274,11 @@
     "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
     "aliases": "epididyme spermatozoides testicule left epididymis",
     "related": [
-      "testis_gauche"
+      "testis_gauche",
+      "vas_deferens_gauche"
     ],
     "review_status": "introduction_non_validee",
-    "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate et n'est pas représenté ici."
+    "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate."
   },
   {
     "id": "seminal_vesicle_gauche",
@@ -27282,9 +27299,186 @@
       "urethra_male",
       "prostate",
       "bladder",
+      "rectum_organ",
+      "vas_deferens_gauche",
+      "ejaculatory_duct_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate."
+  },
+  {
+    "id": "vas_deferens_droit",
+    "name": "Conduit déférent droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'épididyme à l'arrière de la vessie, côté droit",
+    "function": "Transporte les spermatozoïdes de l'épididyme vers la prostate.",
+    "structure": "Tube musculaire étroit, d'une trentaine de centimètres de long et de 2 à 3 mm de diamètre.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "canal déférent vas deferens vasectomie spermatozoides",
+    "related": [
+      "epididymis_droit",
+      "seminal_vesicle_droit",
+      "ejaculatory_duct_droit",
+      "ligament_inguinal_droit",
+      "bladder"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Trajet : il monte depuis le testicule, passe par le canal inguinal au niveau de l'aine, contourne la vessie, puis s'élargit en ampoule près de la vésicule séminale.\nC'est ce conduit que l'on coupe ou que l'on ferme lors d'une vasectomie."
+  },
+  {
+    "id": "ejaculatory_duct_droit",
+    "name": "Canal éjaculateur droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Dans la prostate, côté droit, jusqu'à l'urètre",
+    "function": "Conduit les spermatozoïdes et le liquide de la vésicule séminale vers l'urètre.",
+    "structure": "Conduit court, d'environ 2 cm.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "conduit éjaculateur ejaculatory duct",
+    "detail_only": true,
+    "study_group": "prostate",
+    "color": "#88c7a2",
+    "related": [
+      "vas_deferens_droit",
+      "seminal_vesicle_droit",
+      "prostate",
+      "urethra_male",
+      "prostate_central_zone"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il naît de la réunion du conduit déférent et du conduit de la vésicule séminale, puis traverse la zone centrale de la prostate."
+  },
+  {
+    "id": "vas_deferens_gauche",
+    "name": "Conduit déférent gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De l'épididyme à l'arrière de la vessie, côté gauche",
+    "function": "Transporte les spermatozoïdes de l'épididyme vers la prostate.",
+    "structure": "Tube musculaire étroit, d'une trentaine de centimètres de long et de 2 à 3 mm de diamètre.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "canal déférent vas deferens vasectomie spermatozoides",
+    "related": [
+      "epididymis_gauche",
+      "seminal_vesicle_gauche",
+      "ejaculatory_duct_gauche",
+      "ligament_inguinal_gauche",
+      "bladder"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Trajet : il monte depuis le testicule, passe par le canal inguinal au niveau de l'aine, contourne la vessie, puis s'élargit en ampoule près de la vésicule séminale.\nC'est ce conduit que l'on coupe ou que l'on ferme lors d'une vasectomie."
+  },
+  {
+    "id": "ejaculatory_duct_gauche",
+    "name": "Canal éjaculateur gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Dans la prostate, côté gauche, jusqu'à l'urètre",
+    "function": "Conduit les spermatozoïdes et le liquide de la vésicule séminale vers l'urètre.",
+    "structure": "Conduit court, d'environ 2 cm.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "conduit éjaculateur ejaculatory duct",
+    "detail_only": true,
+    "study_group": "prostate",
+    "color": "#88c7a2",
+    "related": [
+      "vas_deferens_gauche",
+      "seminal_vesicle_gauche",
+      "prostate",
+      "urethra_male",
+      "prostate_central_zone"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Il naît de la réunion du conduit déférent et du conduit de la vésicule séminale, puis traverse la zone centrale de la prostate."
+  },
+  {
+    "id": "prostate_peripheral_zone",
+    "name": "Zone périphérique de la prostate",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Arrière, côtés et bas de la prostate",
+    "function": "Produit une partie du liquide séminal.",
+    "structure": "La plus grande zone : environ 70 % du tissu glandulaire chez le jeune adulte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "zone prostatique mcneal peripheral",
+    "detail_only": true,
+    "study_group": "prostate",
+    "color": "#d887a8",
+    "related": [
+      "prostate",
       "rectum_organ"
     ],
     "review_status": "introduction_non_validee",
-    "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate ; ces conduits ne sont pas représentés ici."
+    "detail": "Proche du rectum, c'est la zone que l'on palpe au toucher rectal. La plupart des cancers de la prostate y commencent. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
+  },
+  {
+    "id": "prostate_central_zone",
+    "name": "Zone centrale de la prostate",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Base de la prostate, autour des canaux éjaculateurs",
+    "function": "Produit une partie du liquide séminal.",
+    "structure": "Environ un quart du tissu glandulaire chez le jeune adulte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "zone prostatique mcneal central",
+    "detail_only": true,
+    "study_group": "prostate",
+    "color": "#8fb3dd",
+    "related": [
+      "prostate",
+      "ejaculatory_duct_droit",
+      "ejaculatory_duct_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle entoure les canaux éjaculateurs, entre la vessie et la zone périphérique. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
+  },
+  {
+    "id": "prostate_transition_zone",
+    "name": "Zone de transition de la prostate",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "De chaque côté de l'urètre, au cœur de la prostate",
+    "function": "Produit une partie du liquide séminal.",
+    "structure": "Petite chez le jeune adulte : environ 5 % du tissu glandulaire.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "aliases": "zone prostatique mcneal transition",
+    "detail_only": true,
+    "study_group": "prostate",
+    "color": "#e0b972",
+    "related": [
+      "prostate",
+      "urethra_male"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Elle grossit souvent avec l'âge. Cette augmentation bénigne peut serrer l'urètre et gêner la miction. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
   }
 ]

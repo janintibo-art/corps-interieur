@@ -1,8 +1,10 @@
-# Maillages anatomiques — V22
+# Maillages anatomiques — V23
 
 Le moteur propose un point d'intégration : un fichier `models/<identifiant>.glb` (par exemple `models/heart.glb`) remplace les primitives de la fiche associée. Un fichier `models/male/<identifiant>.glb` ou `models/female/<identifiant>.glb` a priorité pour cette morphologie.
 
 Contrat : glTF 2.0 binaire, géométrie dans le repère du corps (mètres, Y vers le haut, Z antérieur, X positif vers la gauche du sujet vu de face), origine du modèle à la plante des pieds, corps de référence d'environ 1,8 m. Un maillage distinct par structure, avec un identifiant persistant. Les sous-maillages récupèrent la couleur de leur système et une collision de sélection triangulée. Le cadrage V7 utilise les limites 3D des maillages importés.
+
+La V23 ajoute 7 GLB masculins de l'atlas HuBMAP : conduits déférents et éjaculateurs, zones de la prostate.
 
 La V22 ajoute 5 GLB masculins de BodyParts3D : urètre, épididymes et vésicules séminales (`data/bodyparts3d_v22_sources.json`).
 

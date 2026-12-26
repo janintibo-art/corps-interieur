@@ -926,6 +926,142 @@
     -0.0047577619552612305
    ],
    "asset": "models/male/spinal.glb"
+  },
+  "prostate_peripheral_zone": {
+   "origin": "native",
+   "note": "Pièce de l'atlas étirée pour remplir la prostate de l'application.",
+   "source_nodes": [
+    "VH_M_peripheral_zone_of_prostate_R",
+    "VH_M_peripheral_zone_of_prostate_L"
+   ],
+   "triangles": 5990,
+   "bounds_min": [
+    -0.01899423822760582,
+    0.8281835317611694,
+    -0.018746579065918922
+   ],
+   "bounds_max": [
+    0.017550967633724213,
+    0.8489317893981934,
+    0.0018165759975090623
+   ],
+   "asset": "models/male/prostate_peripheral_zone.glb"
+  },
+  "prostate_central_zone": {
+   "origin": "native",
+   "note": "Pièce de l'atlas étirée pour remplir la prostate de l'application.",
+   "source_nodes": [
+    "VH_M_central_zone_of_prostate_R",
+    "VH_M_central_zone_of_prostate_L"
+   ],
+   "triangles": 2974,
+   "bounds_min": [
+    -0.012184065766632557,
+    0.8394755125045776,
+    -0.01888757012784481
+   ],
+   "bounds_max": [
+    0.01147761382162571,
+    0.8510847687721252,
+    -0.008333818055689335
+   ],
+   "asset": "models/male/prostate_central_zone.glb"
+  },
+  "prostate_transition_zone": {
+   "origin": "native",
+   "note": "Pièce de l'atlas étirée pour remplir la prostate de l'application.",
+   "source_nodes": [
+    "VH_M_transition_zone_of_prostate_R",
+    "VH_M_transition_zone__of_prostate_L"
+   ],
+   "triangles": 1572,
+   "bounds_min": [
+    -0.011821845546364784,
+    0.8361196517944336,
+    -0.012720759958028793
+   ],
+   "bounds_max": [
+    0.010938200168311596,
+    0.8452939987182617,
+    -0.00456362497061491
+   ],
+   "asset": "models/male/prostate_transition_zone.glb"
+  },
+  "ejaculatory_duct_droit": {
+   "origin": "native",
+   "note": "Pièce de l'atlas étirée pour remplir la prostate de l'application.",
+   "source_nodes": [
+    "VH_M_ejaculatory_duct"
+   ],
+   "triangles": 1500,
+   "bounds_min": [
+    -0.005790384951978922,
+    0.836861252784729,
+    -0.013996769674122334
+   ],
+   "bounds_max": [
+    -5.52021519979462e-05,
+    0.8488738536834717,
+    -0.005468950141221285
+   ],
+   "asset": "models/male/ejaculatory_duct_droit.glb"
+  },
+  "ejaculatory_duct_gauche": {
+   "origin": "native",
+   "note": "Pièce de l'atlas étirée pour remplir la prostate de l'application.",
+   "source_nodes": [
+    "VH_M_ejaculatory_duct"
+   ],
+   "triangles": 1500,
+   "bounds_min": [
+    -0.0009370726183988154,
+    0.8367424011230469,
+    -0.013914771378040314
+   ],
+   "bounds_max": [
+    0.004782431293278933,
+    0.8486630916595459,
+    -0.005435386206954718
+   ],
+   "asset": "models/male/ejaculatory_duct_gauche.glb"
+  },
+  "vas_deferens_droit": {
+   "origin": "native",
+   "note": "Trajet de l'atlas ajusté à l'épididyme, au bassin et à la vésicule séminale de l'application ; épaisseur ramenée à celle d'un adulte.",
+   "source_nodes": [
+    "VH_M_vas_deferens_L"
+   ],
+   "triangles": 4400,
+   "bounds_min": [
+    -0.05192599818110466,
+    0.7537990212440491,
+    -0.020963000133633614
+   ],
+   "bounds_max": [
+    -0.005336000118404627,
+    0.9183599948883057,
+    0.08083699643611908
+   ],
+   "asset": "models/male/vas_deferens_droit.glb"
+  },
+  "vas_deferens_gauche": {
+   "origin": "native",
+   "note": "Trajet de l'atlas ajusté à l'épididyme, au bassin et à la vésicule séminale de l'application ; épaisseur ramenée à celle d'un adulte.",
+   "source_nodes": [
+    "VH_M_vas_deferens_R"
+   ],
+   "triangles": 3408,
+   "bounds_min": [
+    0.004182999953627586,
+    0.7549759745597839,
+    -0.02018900029361248
+   ],
+   "bounds_max": [
+    0.05256099998950958,
+    0.9061740040779114,
+    0.07652299851179123
+   ],
+   "asset": "models/male/vas_deferens_gauche.glb"
   }
  }
 }

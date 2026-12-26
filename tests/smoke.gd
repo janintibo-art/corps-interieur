@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==825,"825 entrées")
+	check(atlas.catalog.size()==832,"832 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==794 and atlas.male_native.size()==47,"747 structures BodyParts3D et 47 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==801 and atlas.male_native.size()==54,"747 structures BodyParts3D et 54 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -128,6 +128,17 @@ func run_test():
 	for id in ["urethra_male","epididymis_droit","epididymis_gauche","seminal_vesicle_droit","seminal_vesicle_gauche"]:
 		check(atlas.is_source(id) and atlas.groups[id].visible,"V22 visible dans le bassin : "+id)
 		check(atlas.bounds_of("skin").grow(.004).encloses(atlas.bounds_of(id)),"V22 dans la silhouette : "+id)
+	# V23: deferent ducts, prostate zones.
+	for id in ["vas_deferens_droit","vas_deferens_gauche"]:
+		check(atlas.is_source(id) and atlas.groups[id].visible and atlas.bounds_of("skin").grow(.004).encloses(atlas.bounds_of(id)),"V23 conduit déférent : "+id)
+	check(not atlas.groups.prostate_peripheral_zone.visible,"zones de la prostate sur demande")
+	flat.choose_region("viscera_prostate_detail")
+	check(flat.rows.size()==8 and atlas.groups.prostate_central_zone.visible and atlas.groups.ejaculatory_duct_droit.visible and not atlas.groups.prostate.visible,"région des zones de la prostate")
+	flat.choose_region("viscera_pelvis")
+	flat.select_part("prostate_transition_zone",true)
+	check(atlas.groups.prostate_transition_zone.visible and not atlas.groups.prostate.visible,"la zone choisie remplace la prostate entière")
+	check(atlas.source_url("prostate_transition_zone").contains("HBM646"),"source HuBMAP de la zone")
+	flat.choose_region("viscera_pelvis")
 	check(atlas.available_related("prostate").has("urethra_male") and atlas.available_related("testis_droit").has("epididymis_droit"),"V22 liens")
 	flat.choose_region("viscera_head")
 	check(atlas.groups.pituitary.visible and atlas.groups.pons.visible and not atlas.groups.prostate.visible,"région tête et cou")
@@ -526,6 +537,7 @@ func run_test():
 		if (id.ends_with("_droit") or id.ends_with("_gauche")) and not id.begins_with("papillary"): check((atlas.center_of(id).x<0.0)==id.ends_with("_droit"),"latéralité féminine "+id)
 	check(atlas.source_description("uterus").contains("Maillage féminin réel") and atlas.source_description("femur_droit").contains("Adapté du modèle masculin"),"origine de chaque pièce indiquée")
 	check(atlas.source_url("skin").contains("HBM352") and atlas.source_url("femur_droit").contains("BodyParts3D"),"lien vers la bonne source")
+	check(not atlas.region_available("viscera_prostate_detail"),"région de la prostate absente chez la femme")
 	check(atlas.region_available("muscles_foot_droit") and atlas.region_available("muscles_hand_droit") and atlas.region_available("viscera_brain_surface_detail"),"régions détaillées disponibles sur la femme")
 	check(not flat.region_menu.is_item_disabled(preload("res://scripts/atlas_model.gd").REGIONS.keys().find("muscles_hand_droit")),"région active dans le menu")
 	flat.choose_region("viscera_pelvis")
@@ -552,7 +564,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==825 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==832 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")
@@ -617,6 +629,8 @@ func run_test():
 	vr.atlas.set_region("viscera_brain_detail")
 	vr.command("region")
 	check(vr.atlas.region_filter=="viscera_cord_detail" and vr.atlas.groups.cord_l1.visible,"VR segments de la moelle")
+	vr.command("region")
+	check(vr.atlas.region_filter=="viscera_prostate_detail" and vr.atlas.groups.prostate_central_zone.visible,"VR zones de la prostate")
 	vr.command("region")
 	check(vr.atlas.region_filter=="muscles_upper" and vr.atlas.groups.biceps_droit.visible,"VR région musculaire membres supérieurs")
 	vr.command("region")
