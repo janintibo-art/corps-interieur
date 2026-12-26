@@ -1,14 +1,19 @@
-# Corps Intérieur — V21
+# Corps Intérieur — V22
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V21 est une étape vers un atlas pédagogique complet. Le catalogue contient 820 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 754 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V22 est une étape vers un atlas pédagogique complet. Le catalogue contient 825 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 759 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Le modèle masculin intègre **742 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 217 844 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 542 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 804 maillages, dont 67 issus d'un atlas féminin réel et 737 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Le modèle masculin intègre **747 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 221 798 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 547 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Le cœur n'est pas encore complet : la géométrie principale est une paroi (FMA7274), les quatre cavités et la valve aortique restent schématiques. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 804 maillages, dont 67 issus d'un atlas féminin réel et 737 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
 ## Super HD sur PC
 La version Windows (écran) ajoute un niveau de qualité « Super HD » : 742 maillages masculins et 737 féminins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
+## Nouveautés V22 — Urètre, épididymes et vésicules séminales
+- Cinq nouveaux maillages chez l'homme, dans la région Bassin · organes : urètre, épididymes droit et gauche, vésicules séminales droite et gauche. Ils viennent de BodyParts3D et gardent leur position d'origine.
+- L'urètre féminin n'est pas représenté : aucune des sources utilisées ne le contient. Sa fiche le dit.
+- Les conduits déférents et éjaculateurs manquent encore. Ces pièces sont peu détaillées dans la source, même en Super HD.
 
 ## Nouveautés V21 — Moelle épinière
 - La moelle épinière schématique est remplacée par un vrai maillage, chez l'homme et chez la femme. Elle part de la moelle allongée, suit le canal des vertèbres et s'arrête en face de L2 chez l'homme et de L1 chez la femme.
@@ -152,7 +157,7 @@ Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionne
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 742 maillages GLB standard sous licence CC BY-SA 2.1 JP. 47 autres viennent de HuBMAP sous CC BY 4.0.
+- models/male/ : 747 maillages GLB standard sous licence CC BY-SA 2.1 JP. 47 autres viennent de HuBMAP sous CC BY 4.0.
 - models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
 - data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.

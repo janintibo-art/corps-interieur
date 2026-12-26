@@ -178,7 +178,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V21",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V22",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")

@@ -18,7 +18,7 @@ from scipy.spatial import cKDTree
 ROOT = Path(__file__).resolve().parent.parent
 SCALE = .001 / .001075  # repère de l'application -> mètres du mannequin
 SHIFT = np.array([.00099, -.02964, .09013])  # recalage (écart médian 5 mm, réduction comprise)
-EXCLUDED = {"skin", "bladder", "testis_droit", "testis_gauche", "prostate"}
+EXCLUDED = {"skin", "bladder", "testis_droit", "testis_gauche", "prostate", "urethra_male", "epididymis_droit", "epididymis_gauche", "seminal_vesicle_droit", "seminal_vesicle_gauche"}
 TYPES = {5126: np.float32, 5123: np.uint16, 5125: np.uint32}
 SIZES = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4}
 

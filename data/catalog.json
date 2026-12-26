@@ -11610,7 +11610,10 @@
       "ureter_gauche",
       "vagina",
       "muscle_pubococcygeus_droit",
-      "muscle_pubococcygeus_gauche"
+      "muscle_pubococcygeus_gauche",
+      "urethra_male",
+      "seminal_vesicle_droit",
+      "seminal_vesicle_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : la paroi comporte notamment le détrusor, muscle lisse participant à la vidange. Les deux uretères débouchent dans la région du trigone.\nFonction : la vessie se distend pendant le remplissage ; des circuits nerveux coordonnent stockage et miction."
@@ -11792,7 +11795,8 @@
     "sex": "male",
     "related": [
       "pituitary",
-      "prostate"
+      "prostate",
+      "epididymis_droit"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les tubes séminifères participent à la production des spermatozoïdes ; les cellules interstitielles produisent la testostérone.\nRapports : les conduits se prolongent vers l'épididyme, où les spermatozoïdes poursuivent leur maturation."
@@ -11862,7 +11866,8 @@
     "sex": "male",
     "related": [
       "pituitary",
-      "prostate"
+      "prostate",
+      "epididymis_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les tubes séminifères participent à la production des spermatozoïdes ; les cellules interstitielles produisent la testostérone.\nRapports : les conduits se prolongent vers l'épididyme, où les spermatozoïdes poursuivent leur maturation."
@@ -11897,7 +11902,10 @@
       "rectum_organ",
       "bladder",
       "testis_droit",
-      "testis_gauche"
+      "testis_gauche",
+      "urethra_male",
+      "seminal_vesicle_droit",
+      "seminal_vesicle_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Architecture : glande entourant le début de l'urètre, sous la vessie. Elle comporte du tissu glandulaire et fibromusculaire.\nFonction : sécrète une partie du liquide séminal ; les conduits prostatiques débouchent dans l'urètre."
@@ -12005,7 +12013,9 @@
       "muscle_puborectalis_gauche",
       "muscle_external_anal_sphincter",
       "ligament_uterosacral_droit",
-      "ligament_uterosacral_gauche"
+      "ligament_uterosacral_gauche",
+      "seminal_vesicle_droit",
+      "seminal_vesicle_gauche"
     ],
     "review_status": "introduction_non_validee",
     "detail": "Le rectum prolonge le côlon sigmoïde et se termine au canal anal. Il contribue au stockage des selles et à la coordination de la défécation."
@@ -27162,5 +27172,119 @@
     ],
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le pourtour de l'anus, avec S4. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle. L'atlas féminin ne fournit pas ce segment : il n'est affiché que chez l'homme."
+  },
+  {
+    "id": "urethra_male",
+    "name": "Urètre masculin",
+    "system": "urinary",
+    "region": "Bassin",
+    "location": "De la vessie à l'extrémité du pénis, à travers la prostate",
+    "function": "Évacue l'urine ; chez l'homme, il conduit aussi le sperme.",
+    "structure": "Conduit unique, d'environ 20 cm chez l'homme adulte.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+    "sex": "male",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "aliases": "uretre canal urinaire miction urine urethra",
+    "related": [
+      "bladder",
+      "prostate",
+      "seminal_vesicle_droit",
+      "seminal_vesicle_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Trajet : il traverse la prostate, puis le plancher du bassin, et parcourt enfin le pénis.\nContinence : un sphincter volontaire l'entoure sous la prostate.\nChez la femme, l'urètre est plus court, environ 4 cm, et ne conduit que l'urine. Il n'est pas représenté sur le modèle féminin, car la source ne le contient pas."
+  },
+  {
+    "id": "epididymis_droit",
+    "name": "Épididyme droit",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "En arrière du testicule, côté droit",
+    "function": "Les spermatozoïdes y finissent leur maturation et y sont stockés.",
+    "structure": "Long tube très replié, coiffant le testicule.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "aliases": "epididyme spermatozoides testicule right epididymis",
+    "related": [
+      "testis_droit"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate et n'est pas représenté ici."
+  },
+  {
+    "id": "seminal_vesicle_droit",
+    "name": "Vésicule séminale droite",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Derrière la vessie et au-dessus de la prostate, côté droit",
+    "function": "Produit une grande partie du liquide séminal.",
+    "structure": "Glande allongée, de forme bosselée.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "aliases": "vesicule seminale glande sperme right seminal vesicle",
+    "related": [
+      "urethra_male",
+      "prostate",
+      "bladder",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate ; ces conduits ne sont pas représentés ici."
+  },
+  {
+    "id": "epididymis_gauche",
+    "name": "Épididyme gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "En arrière du testicule, côté gauche",
+    "function": "Les spermatozoïdes y finissent leur maturation et y sont stockés.",
+    "structure": "Long tube très replié, coiffant le testicule.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "aliases": "epididyme spermatozoides testicule left epididymis",
+    "related": [
+      "testis_gauche"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate et n'est pas représenté ici."
+  },
+  {
+    "id": "seminal_vesicle_gauche",
+    "name": "Vésicule séminale gauche",
+    "system": "reproductive",
+    "region": "Bassin",
+    "location": "Derrière la vessie et au-dessus de la prostate, côté gauche",
+    "function": "Produit une grande partie du liquide séminal.",
+    "structure": "Glande allongée, de forme bosselée.",
+    "clinical": "",
+    "shapes": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "sex": "male",
+    "source_required": true,
+    "mesh_notes": "Maillage indépendant de la structure identifiée dans BodyParts3D.",
+    "aliases": "vesicule seminale glande sperme left seminal vesicle",
+    "related": [
+      "urethra_male",
+      "prostate",
+      "bladder",
+      "rectum_organ"
+    ],
+    "review_status": "introduction_non_validee",
+    "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate ; ces conduits ne sont pas représentés ici."
   }
 ]

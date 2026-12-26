@@ -16806,6 +16806,121 @@
         -0.05554192140698433
       ],
       "asset": "models/male/coccyx.glb"
+    },
+    "urethra_male": {
+      "fma": [
+        "FMA19667"
+      ],
+      "source_triangles": 1186,
+      "pre_export_triangles": 1186,
+      "triangles": 1186,
+      "sha256_stl": {
+        "FMA19667": "d92aaac6e29d06e0044c817fdc487b339fcbe371f93517fd33f5131542f45330"
+      },
+      "sha256_glb": "d764d152aba1d20038503a0d5b2311ca0caa148ce8f66f20ba2d7cd30ee2134f",
+      "bounds_min": [
+        -0.009491593576967716,
+        0.7493900060653687,
+        -0.02408193238079548
+      ],
+      "bounds_max": [
+        0.008223287761211395,
+        0.8715035915374756,
+        0.10753440111875534
+      ],
+      "asset": "models/male/urethra_male.glb"
+    },
+    "epididymis_droit": {
+      "fma": [
+        "FMA18256"
+      ],
+      "source_triangles": 120,
+      "pre_export_triangles": 120,
+      "triangles": 120,
+      "sha256_stl": {
+        "FMA18256": "cf6d172c6544cc277bbdbf2a9f9c948aae4ee803d7168367542efefc234f01b0"
+      },
+      "sha256_glb": "1e9ecb59d400ad67a8bdc41bcf0d95098a5b94be8df4f21aa408fa5066aa0fdf",
+      "bounds_min": [
+        -0.02899705059826374,
+        0.7532353401184082,
+        0.05843270197510719
+      ],
+      "bounds_max": [
+        -0.017340073361992836,
+        0.7795760631561279,
+        0.07996601611375809
+      ],
+      "asset": "models/male/epididymis_droit.glb"
+    },
+    "epididymis_gauche": {
+      "fma": [
+        "FMA18257"
+      ],
+      "source_triangles": 484,
+      "pre_export_triangles": 484,
+      "triangles": 484,
+      "sha256_stl": {
+        "FMA18257": "fd9e19925b5981624a84fe777b59f6062a0c1876196abeebdd51d033831a3058"
+      },
+      "sha256_glb": "093459442741ed6a91761058c463e39c5877d45ad433ca6f95a9b48165f91cca",
+      "bounds_min": [
+        0.013970914296805859,
+        0.7517130970954895,
+        0.05840475112199783
+      ],
+      "bounds_max": [
+        0.025804299861192703,
+        0.7795835137367249,
+        0.08017349988222122
+      ],
+      "asset": "models/male/epididymis_gauche.glb"
+    },
+    "seminal_vesicle_droit": {
+      "fma": [
+        "FMA19387"
+      ],
+      "source_triangles": 1084,
+      "pre_export_triangles": 1084,
+      "triangles": 1084,
+      "sha256_stl": {
+        "FMA19387": "d19b487dc15d6d73bd4b1bb1e8941e682524c89748ada8db0cfcf27be380aa41"
+      },
+      "sha256_glb": "4a5d11cb21f4d1b082a9235cf4963b7e1c19c35e3745f9e628be306ad91cecb7",
+      "bounds_min": [
+        -0.038078758865594864,
+        0.8479729294776917,
+        -0.03251692280173302
+      ],
+      "bounds_max": [
+        -0.003855982096865773,
+        0.8799111247062683,
+        -0.010693991556763649
+      ],
+      "asset": "models/male/seminal_vesicle_droit.glb"
+    },
+    "seminal_vesicle_gauche": {
+      "fma": [
+        "FMA19388"
+      ],
+      "source_triangles": 1080,
+      "pre_export_triangles": 1080,
+      "triangles": 1080,
+      "sha256_stl": {
+        "FMA19388": "47b561edb6354b5d71ef91526625972422b4124f7bbbb0a16b5e0b2b65ea27f8"
+      },
+      "sha256_glb": "029e402d04e83d16ddb8d5bda59dbd524523b20022525cf3d09eeefc21773e78",
+      "bounds_min": [
+        0.0024474633391946554,
+        0.8479729294776917,
+        -0.032474029809236526
+      ],
+      "bounds_max": [
+        0.03670598194003105,
+        0.8799541592597961,
+        -0.010729684494435787
+      ],
+      "asset": "models/male/seminal_vesicle_gauche.glb"
     }
   },
   "geometry_tier": "standard"

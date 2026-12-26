@@ -7545,6 +7545,56 @@
    "sha256_stl": {
     "FMA16202": "d52dac1add057e05699c3c767736ab45c9c426ab0eebd438e20cd4f0768ee3d8"
    }
+  },
+  "urethra_male": {
+   "asset": "models/super/urethra_male.chd",
+   "triangles": 1186,
+   "vertices": 595,
+   "source_triangles": 1186,
+   "sha256_chd": "7990dffdba321614a2e9065e538e12efa283bc252c88bc4a4ae592e48ebba8fb",
+   "sha256_stl": {
+    "FMA19667": "d92aaac6e29d06e0044c817fdc487b339fcbe371f93517fd33f5131542f45330"
+   }
+  },
+  "epididymis_droit": {
+   "asset": "models/super/epididymis_droit.chd",
+   "triangles": 120,
+   "vertices": 60,
+   "source_triangles": 120,
+   "sha256_chd": "e1cdc62b72dda8c06b11a33e35de77939a04ad14f3c0cd22f904ec4c43fb90dc",
+   "sha256_stl": {
+    "FMA18256": "cf6d172c6544cc277bbdbf2a9f9c948aae4ee803d7168367542efefc234f01b0"
+   }
+  },
+  "epididymis_gauche": {
+   "asset": "models/super/epididymis_gauche.chd",
+   "triangles": 484,
+   "vertices": 244,
+   "source_triangles": 484,
+   "sha256_chd": "83d4014602da7d39cb8448c4cbe870e56e5679f08ec421c0d91302f7a6a1c3ac",
+   "sha256_stl": {
+    "FMA18257": "fd9e19925b5981624a84fe777b59f6062a0c1876196abeebdd51d033831a3058"
+   }
+  },
+  "seminal_vesicle_droit": {
+   "asset": "models/super/seminal_vesicle_droit.chd",
+   "triangles": 1084,
+   "vertices": 544,
+   "source_triangles": 1084,
+   "sha256_chd": "548559c902b62769e213f01ab7ddfde16fddc6ea80138498c28120c3de941da6",
+   "sha256_stl": {
+    "FMA19387": "d19b487dc15d6d73bd4b1bb1e8941e682524c89748ada8db0cfcf27be380aa41"
+   }
+  },
+  "seminal_vesicle_gauche": {
+   "asset": "models/super/seminal_vesicle_gauche.chd",
+   "triangles": 1080,
+   "vertices": 542,
+   "source_triangles": 1080,
+   "sha256_chd": "c91866b025a87644cbbb5b9369363f12767955956416c6d75b65a0aa9d75ef84",
+   "sha256_stl": {
+    "FMA19388": "47b561edb6354b5d71ef91526625972422b4124f7bbbb0a16b5e0b2b65ea27f8"
+   }
   }
  }
 }

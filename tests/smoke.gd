@@ -20,7 +20,7 @@ func run_test():
 	var atlas = flat.atlas
 	flat.quality_device="pc"
 	flat.set_quality(2)
-	check(atlas.catalog.size()==820,"820 entrées")
+	check(atlas.catalog.size()==825,"825 entrées")
 	var bones=0
 	var seen={}
 	for p in atlas.catalog:
@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==742 and atlas.source_parts.size()==789 and atlas.male_native.size()==47,"742 structures BodyParts3D et 47 HuBMAP")
+	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==794 and atlas.male_native.size()==47,"747 structures BodyParts3D et 47 HuBMAP")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -124,6 +124,11 @@ func run_test():
 	check(atlas.selected=="renal_artery_droit" and atlas.isolated=="renal_artery_droit","lien entre systèmes")
 	flat.choose_region("viscera_pelvis")
 	check(atlas.groups.prostate.visible and not atlas.groups.pancreas.visible,"région pelvienne")
+	# V22: male urethra, epididymides and seminal vesicles.
+	for id in ["urethra_male","epididymis_droit","epididymis_gauche","seminal_vesicle_droit","seminal_vesicle_gauche"]:
+		check(atlas.is_source(id) and atlas.groups[id].visible,"V22 visible dans le bassin : "+id)
+		check(atlas.bounds_of("skin").grow(.004).encloses(atlas.bounds_of(id)),"V22 dans la silhouette : "+id)
+	check(atlas.available_related("prostate").has("urethra_male") and atlas.available_related("testis_droit").has("epididymis_droit"),"V22 liens")
 	flat.choose_region("viscera_head")
 	check(atlas.groups.pituitary.visible and atlas.groups.pons.visible and not atlas.groups.prostate.visible,"région tête et cou")
 	# V7: dedicated non-overlapping study groups, provenanced subsets.
@@ -509,7 +514,7 @@ func run_test():
 	flat.switch_sex("female")
 	check(atlas.hd_nodes.is_empty(),"aucune géométrie HD masculine utilisée sur femme")
 	check(atlas.region_filter=="","changement de sexe réinitialise la région")
-	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit"),"organes propres à chaque sexe")
+	check(atlas.groups.has("uterus") and not atlas.groups.has("prostate") and not atlas.groups.has("testis_droit") and not atlas.groups.has("urethra_male") and not atlas.groups.has("epididymis_droit"),"organes propres à chaque sexe")
 	check(atlas.source_parts.size()==atlas.female_manifest.size() and atlas.source_parts.size()==804,"804 maillages féminins chargés")
 	for id in atlas.source_parts:
 		var box: AABB=atlas.bounds_of(id)
@@ -547,7 +552,7 @@ func run_test():
 	var vr = preload("res://scripts/vr.gd").new()
 	root.add_child(vr)
 	await process_frame
-	check(vr.atlas.catalog.size()==820 and vr.right is XRController3D,"scène VR créée sans casque")
+	check(vr.atlas.catalog.size()==825 and vr.right is XRController3D,"scène VR créée sans casque")
 	vr.command("bones")
 	check(vr.atlas.groups.femur_droit.visible,"commande VR squelette")
 	vr.command("source_only")

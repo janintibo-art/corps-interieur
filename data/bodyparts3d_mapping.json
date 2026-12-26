@@ -2340,5 +2340,20 @@
   ],
   "coccyx": [
     "FMA16202"
+  ],
+  "urethra_male": [
+    "FMA19667"
+  ],
+  "epididymis_droit": [
+    "FMA18256"
+  ],
+  "epididymis_gauche": [
+    "FMA18257"
+  ],
+  "seminal_vesicle_droit": [
+    "FMA19387"
+  ],
+  "seminal_vesicle_gauche": [
+    "FMA19388"
   ]
 }

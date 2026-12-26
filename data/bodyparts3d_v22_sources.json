@@ -1,0 +1,64 @@
+{
+  "mirror_commit": "2c83c698788cff57f6317bddcf712e7acfbea7d8",
+  "structures": {
+    "urethra_male": [
+      "FMA19667"
+    ],
+    "epididymis_droit": [
+      "FMA18256"
+    ],
+    "epididymis_gauche": [
+      "FMA18257"
+    ],
+    "seminal_vesicle_droit": [
+      "FMA19387"
+    ],
+    "seminal_vesicle_gauche": [
+      "FMA19388"
+    ]
+  },
+  "zones": {
+    "urethra_male": "genital_tract",
+    "epididymis_droit": "genital_tract",
+    "epididymis_gauche": "genital_tract",
+    "seminal_vesicle_droit": "genital_tract",
+    "seminal_vesicle_gauche": "genital_tract"
+  },
+  "files": {
+    "FMA19667": {
+      "name": "urethra",
+      "path": "assets/BodyParts3D_data/stl/FMA19667.stl",
+      "size_bytes": 59384,
+      "git_blob_sha1": "abeb5a823bfef91542837be81257617f46b1da49",
+      "sha256": "d92aaac6e29d06e0044c817fdc487b339fcbe371f93517fd33f5131542f45330"
+    },
+    "FMA18256": {
+      "name": "right epididymis",
+      "path": "assets/BodyParts3D_data/stl/FMA18256.stl",
+      "size_bytes": 6084,
+      "git_blob_sha1": "f65d86172e3f9fa19484aacd73a0920a1f343fd3",
+      "sha256": "cf6d172c6544cc277bbdbf2a9f9c948aae4ee803d7168367542efefc234f01b0"
+    },
+    "FMA18257": {
+      "name": "left epididymis",
+      "path": "assets/BodyParts3D_data/stl/FMA18257.stl",
+      "size_bytes": 24284,
+      "git_blob_sha1": "d0d5264022e41a3f2ebb4099d5606418b30649da",
+      "sha256": "fd9e19925b5981624a84fe777b59f6062a0c1876196abeebdd51d033831a3058"
+    },
+    "FMA19387": {
+      "name": "right seminal vesicle",
+      "path": "assets/BodyParts3D_data/stl/FMA19387.stl",
+      "size_bytes": 54284,
+      "git_blob_sha1": "f268d205f8f6819e8e484681be93fcc792b3ed35",
+      "sha256": "d19b487dc15d6d73bd4b1bb1e8941e682524c89748ada8db0cfcf27be380aa41"
+    },
+    "FMA19388": {
+      "name": "left seminal vesicle",
+      "path": "assets/BodyParts3D_data/stl/FMA19388.stl",
+      "size_bytes": 54084,
+      "git_blob_sha1": "bca4295c5f4fb403321a8baf1df4910e43699582",
+      "sha256": "47b561edb6354b5d71ef91526625972422b4124f7bbbb0a16b5e0b2b65ea27f8"
+    }
+  }
+}

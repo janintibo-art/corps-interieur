@@ -2,7 +2,7 @@
 
 Cinquième niveau de « Qualité 3D », réservé à l'export *Windows Desktop*. Il est choisi par défaut avec une carte graphique dédiée ; les quatre autres niveaux restent disponibles. Téléphone, Quest et Windows VR ne changent pas : ni moteur de rendu, ni maillages supplémentaires.
 
-- **Maillages** : 742 pièces, 16,7 millions de triangles (2,2 millions en standard), 149 Mo dans `models/super/*.chd`. Mêmes STL sources vérifiés par SHA-256, réduits seulement au-delà d'environ 70 000 triangles par pièce. Chargement en arrière-plan ; le maillage standard reste affiché en attendant et sert toujours aux clics.
+- **Maillages** : 747 pièces, 16,7 millions de triangles (2,2 millions en standard), 149 Mo dans `models/super/*.chd`. Mêmes STL sources vérifiés par SHA-256, réduits seulement au-delà d'environ 70 000 triangles par pièce. Chargement en arrière-plan ; le maillage standard reste affiché en attendant et sert toujours aux clics.
 - **Rendu** : Forward+ (feature `hd`), vue 3D à la résolution réelle de l'écran avec suréchantillonnage, ombres douces, ombrage de contact, lumière de studio qui suit la caméra.
 - **Matières** : une par type de tissu. Le fin grain de surface est un bruit décoratif, pas un détail anatomique ; les stries des muscles viennent de la source.
 - **Corps féminin** : 737 pièces adaptées, 16,1 millions de triangles, 87 Mo dans `models/super_female/*.chf`. Chaque sommet dense reprend le déplacement homme → femme de la V17 au point le plus proche ; les faces sont celles des fichiers masculins.

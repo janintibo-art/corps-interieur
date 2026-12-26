@@ -7,7 +7,7 @@ if __name__=='__main__':
     parts=F['parts']; total=0; degenerates=0
     adapted={k for k,r in parts.items() if r['origin']=='adapted'}; native=set(parts)-adapted
     assert native=={'skin','bladder','uterus','vagina'}|{f'{n}_{s}' for n in ('mammary_gland','uterine_tube','ovary') for s in ('droit','gauche')}|{k for k in native if k.startswith(('ligament_','meniscus_','cord_')) or k=='spinal'}  # validate_v20_assets.py, validate_v21_assets.py
-    assert adapted==set(M)-{'skin','bladder','prostate','testis_droit','testis_gauche'}
+    assert adapted==set(M)-{'skin','bladder','prostate','testis_droit','testis_gauche','urethra_male','epididymis_droit','epididymis_gauche','seminal_vesicle_droit','seminal_vesicle_gauche'}
     assert {p.stem for p in (ROOT/'models/female').glob('*.glb')}==set(parts)
     for id,r in parts.items():
         assert CATALOG[id]['sex']!='male',id
