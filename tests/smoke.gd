@@ -32,7 +32,7 @@ func run_test():
 	check(bones==206,"206 os")
 	check(atlas.groups.has("prostate") and not atlas.groups.has("uterus"),"modèle masculin")
 	check(atlas.groups.skin.visible and not atlas.groups.heart.visible,"peau initiale")
-	check(atlas.source_manifest.size()==747 and atlas.source_parts.size()==946 and atlas.male_native.size()==135 and atlas.male_derived.size()==64,"747 structures BodyParts3D et 135 HuBMAP")
+	check(atlas.source_manifest.size()==744 and atlas.source_parts.size()==946 and atlas.male_native.size()==134 and atlas.male_derived.size()==68,"744 structures BodyParts3D, 134 HuBMAP et 4 valves reconstruites")
 	for id in atlas.source_parts:
 		var record=atlas.source_parts[id]
 		var b: AABB=atlas.bounds_of(id)
@@ -193,6 +193,12 @@ func run_test():
 	check(moving_heart.shader==atlas.Living.SOLID and moving_heart.get_shader_parameter("living_role")==Vector2(1,1),"le cœur bat")
 	check(atlas.living.role_of("lung_droit")==Vector2(1,0) and atlas.living.role_of("sternum")==Vector2(0,0) and atlas.living.role_of("t8").x<0 and atlas.living.role_of("femur_droit").x<0 and atlas.living.role_of("muscle_diaphragm").x==3,"rôles du mouvement")
 	check(atlas.Living.ventricles(.0)==0.0 and atlas.Living.ventricles(.44)==1.0 and atlas.Living.atria(.10)==1.0 and atlas.Living.ventricles(.10)==0.0,"les oreillettes se contractent avant les ventricules")
+	# V36: the valves open and close, never the inlet and the outlet ones together.
+	check(atlas.living.role_of("valve_mitral")==Vector2(1,2) and atlas.living.role_of("valve_aortic")==Vector2(1,3) and atlas.living.role_of("papillary_gauche")==Vector2(1,1),"rôles des valves")
+	check(range(1001).all(func(k): return minf(atlas.Living.inlets(k/1000.0),atlas.Living.outlets(k/1000.0))==0.0) and atlas.Living.inlets(.68)>.99 and atlas.Living.outlets(.40)==1.0 and is_equal_approx(atlas.Living.inlets(.0),atlas.Living.inlets(1.0)),"les valves d'entrée et de sortie ne s'ouvrent jamais ensemble")
+	var valve_mesh: MeshInstance3D=atlas.groups.valve_mitral.find_children("*","MeshInstance3D",true,false)[0]
+	var valve_arrays: Array=valve_mesh.mesh.surface_get_arrays(0)
+	check(valve_mesh.lod_bias>100.0 and valve_arrays[Mesh.ARRAY_TEX_UV].size()==valve_arrays[Mesh.ARRAY_VERTEX].size() and valve_arrays[Mesh.ARRAY_TEX_UV2].size()==valve_arrays[Mesh.ARRAY_VERTEX].size() and valve_arrays[Mesh.ARRAY_COLOR].size()==valve_arrays[Mesh.ARRAY_VERTEX].size(),"chemin d'ouverture conservé à l'import")
 	atlas.living.advance(60.0/70.0*10.25)
 	check(is_equal_approx(snappedf(atlas.living.heart_phase,.001),.25),"70 battements par minute")
 	flat.set_slice_mode(2)
@@ -266,8 +272,8 @@ func run_test():
 	check(atlas.is_source("valve_mitral") and atlas.is_source("valve_tricuspid") and atlas.is_source("coronary_left") and atlas.is_source("ventricle_right") and atlas.is_source("ventricular_septum") and atlas.is_source("valve_aortic"),"cavités, septum et valves sourcés")
 	flat.toggle_mesh_only(true)
 	check(atlas.groups.ventricle_right.visible and atlas.groups.valve_pulmonary.visible,"cavités conservées par le filtre source")
-	# V24: chambers cut from the heart wall, aortic valve from HuBMAP.
-	check(atlas.source_url("ventricle_left").contains("BodyParts3D") and atlas.source_url("valve_aortic").contains("HBM646"),"origine des cavités et de la valve aortique")
+	# V24: chambers cut from the heart wall. V36: the four valves are rebuilt.
+	check(atlas.source_url("ventricle_left").contains("BodyParts3D") and ["valve_mitral","valve_tricuspid","valve_pulmonary","valve_aortic"].all(func(k): return atlas.is_rebuilt(k) and atlas.source_description(k).contains("reconstituée") and atlas.source_url(k).contains("SOURCES.md")),"cavités découpées, valves annoncées comme reconstituées")
 	check(atlas.source_description("ventricle_left").contains("découpée dans la paroi"),"découpe signalée")
 	for id in ["ventricle_left","ventricle_right","atrium_left","atrium_right","ventricular_septum"]:
 		check(atlas.bounds_of("heart").grow(.002).encloses(atlas.bounds_of(id)),"cavité dans le cœur : "+id)
@@ -662,7 +668,7 @@ func run_test():
 		if (id.ends_with("_droit") or id.ends_with("_gauche")) and not id.begins_with("papillary"): check((atlas.center_of(id).x<0.0)==id.ends_with("_droit"),"latéralité féminine "+id)
 	check(atlas.source_description("uterus").contains("Maillage féminin réel") and atlas.source_description("femur_droit").contains("Adapté du modèle masculin"),"origine de chaque pièce indiquée")
 	check(atlas.source_url("skin").contains("HBM352") and atlas.source_url("femur_droit").contains("BodyParts3D"),"lien vers la bonne source")
-	check(atlas.is_real_female("valve_aortic") and atlas.source_description("ventricle_left").contains("Adapté du modèle masculin") and atlas.region_available("viscera_valves_detail"),"cœur féminin détaillé")
+	check(atlas.is_rebuilt("valve_aortic") and not atlas.is_real_female("valve_aortic") and atlas.source_description("ventricle_left").contains("Adapté du modèle masculin") and atlas.region_available("viscera_valves_detail"),"cœur féminin détaillé")
 	check(atlas.is_real_female("eye_retina_droit") and atlas.region_available("viscera_eye_gauche_detail"),"œil féminin détaillé")
 	check(atlas.is_real_female("eye_muscle_rectus_medial_droit") and atlas.region_available("viscera_eyemuscles_detail"),"muscles de l'œil féminins")
 	check(atlas.is_real_female("tonsil_palatine_droit") and not atlas.is_real_female("thymus_lobe_droit") and atlas.region_available("viscera_node_detail"),"lymphatique féminin")

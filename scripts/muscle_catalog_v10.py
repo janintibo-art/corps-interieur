@@ -40,7 +40,7 @@ def enrich_v10(parts, expansions):
             p["related"]=list(dict.fromkeys(p["related"]+ids))
     idx["skin"]["mesh_notes"]="Surface cutanée BodyParts3D adulte masculin, réduite. La source contient aussi des surfaces internes ; il ne s'agit pas d'une enveloppe étanche ni d'une représentation histologique."
     expansions["skin"]=("5-chapter-review","La surface 3D permet de repérer les contours du corps. Les couches de la peau, ses annexes et les tissus sous-cutanés ne sont pas représentés séparément dans ce maillage.")
-    idx["heart"]["mesh_notes"]="FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités et la valve aortique restent schématiques ; les détails des valves et des vaisseaux disponibles sont accessibles par la région Cœur · détails."
+    idx["heart"]["mesh_notes"]="FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités, les valves et les vaisseaux sont accessibles par la région Cœur · détails."
     # Adjacent thoracic structures are now both represented by source models.
     for lung in ("lung_droit","lung_gauche"):
         if "heart" not in idx[lung]["related"]: idx[lung]["related"].append("heart")

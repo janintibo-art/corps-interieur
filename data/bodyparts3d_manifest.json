@@ -5356,69 +5356,6 @@
       ],
       "asset": "models/male/cardiac_vein_great.glb"
     },
-    "valve_mitral": {
-      "fma": [
-        "FMA7235"
-      ],
-      "source_triangles": 19102,
-      "triangles": 2600,
-      "sha256_stl": {
-        "FMA7235": "e434d63f98d789acff6943ae244713d524d2abf6aa6020445a46bd24bc03d70c"
-      },
-      "bounds_min": [
-        0.01449622493237257,
-        1.3004499673843384,
-        0.0004556084459181875
-      ],
-      "bounds_max": [
-        0.06763748079538345,
-        1.3349769115447998,
-        0.04114383086562157
-      ],
-      "asset": "models/male/valve_mitral.glb"
-    },
-    "valve_tricuspid": {
-      "fma": [
-        "FMA7234"
-      ],
-      "source_triangles": 47268,
-      "triangles": 2600,
-      "sha256_stl": {
-        "FMA7234": "96e2470c9ddd5fa0970014235abe2686d4c6084b1ed514edfec37677a7ae377e"
-      },
-      "bounds_min": [
-        -0.020386952906847,
-        1.2887563705444336,
-        0.03069314733147621
-      ],
-      "bounds_max": [
-        0.03176140785217285,
-        1.3401427268981934,
-        0.06479322910308838
-      ],
-      "asset": "models/male/valve_tricuspid.glb"
-    },
-    "valve_pulmonary": {
-      "fma": [
-        "FMA7246"
-      ],
-      "source_triangles": 18202,
-      "triangles": 2600,
-      "sha256_stl": {
-        "FMA7246": "b1436a72cf5727be01c02fe08bda7eaefd667af6cfbbcd6261f915a61e7f48dc"
-      },
-      "bounds_min": [
-        0.009413415566086769,
-        1.3490937948226929,
-        0.04574694111943245
-      ],
-      "bounds_max": [
-        0.0440935380756855,
-        1.371119737625122,
-        0.08025740087032318
-      ],
-      "asset": "models/male/valve_pulmonary.glb"
-    },
     "papillary_droit": {
       "fma": [
         "FMA7260",

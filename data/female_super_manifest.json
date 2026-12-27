@@ -2006,30 +2006,6 @@
    "vertices": 3740,
    "sha256_chf": "56724e3d96e2fda1ca6731dcfbf98f9c7eba692e1e67918045b5e04790d2a30a"
   },
-  "valve_mitral": {
-   "asset": "models/super_female/valve_mitral.chf",
-   "faces": "models/super/valve_mitral.chd",
-   "faces_sha256": "ddd6936f89c66d97dc58699ccec8a1c81d14f670c9756278344244cd208eeb11",
-   "triangles": 19102,
-   "vertices": 9529,
-   "sha256_chf": "e4ffa31fff2b2f117a04092b99c4d6d20b50c58da1800e41feb0ad0ebaa7c847"
-  },
-  "valve_tricuspid": {
-   "asset": "models/super_female/valve_tricuspid.chf",
-   "faces": "models/super/valve_tricuspid.chd",
-   "faces_sha256": "9e69066f0f2a67bd85d38247805920f3f189d775ae83e2cbc8120e2ec8d00922",
-   "triangles": 47268,
-   "vertices": 23608,
-   "sha256_chf": "2a433183b404652c45ff92dca2fa04b8efdb0fe2608c951df3f88717c0d2e574"
-  },
-  "valve_pulmonary": {
-   "asset": "models/super_female/valve_pulmonary.chf",
-   "faces": "models/super/valve_pulmonary.chd",
-   "faces_sha256": "0e70436b11df6f356cce58bf295f64e4da8b18877a930732ae86a01c0f64ef8a",
-   "triangles": 18201,
-   "vertices": 9109,
-   "sha256_chf": "d6d2038bf6af2c5223342ce096e4b29382ece24943b377b7c64d9706404751fa"
-  },
   "papillary_droit": {
    "asset": "models/super_female/papillary_droit.chf",
    "faces": "models/super/papillary_droit.chd",

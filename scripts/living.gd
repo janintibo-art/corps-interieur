@@ -7,6 +7,7 @@ const SOLID = preload("res://shaders/living.gdshader")
 const RHYTHMS = [
 	{"name":"Au repos","heart":70.0,"breath":14.0,"depth":1.0},
 	{"name":"À l’effort","heart":140.0,"breath":30.0,"depth":1.6},
+	{"name":"Au ralenti","heart":12.0,"breath":3.0,"depth":1.0},
 ]
 # A phone redraws only when something changes: 30 images per second are enough here.
 const PHONE_STEP = 1.0/30.0
@@ -65,6 +66,16 @@ static func ventricles(phase: float) -> float:
 static func atria(phase: float) -> float:
 	return smoothstep(.0,.09,phase)*(1.0-smoothstep(.11,.22,phase))
 
+static func inlets(phase: float) -> float:
+	# Mitral and tricuspid: wide open as the ventricles relax, half closed during the pause,
+	# pushed again by the atria, shut as soon as the ventricles squeeze.
+	if phase<.4: return lerpf(.6,1.0,smoothstep(.0,.09,phase))*(1.0-smoothstep(.13,.21,phase))
+	return smoothstep(.55,.66,phase)*lerpf(1.0,.6,smoothstep(.70,.90,phase))
+
+static func outlets(phase: float) -> float:
+	# Aortic and pulmonary: open only while the ventricles push. All four are shut just before and just after.
+	return smoothstep(.23,.30,phase)*(1.0-smoothstep(.45,.53,phase))
+
 static func inspiration(phase: float) -> float:
 	# Breathing in is active and shorter; breathing out is slower, then a short pause.
 	return smoothstep(.0,.40,phase)*(1.0-smoothstep(.42,.90,phase))
@@ -72,6 +83,7 @@ static func inspiration(phase: float) -> float:
 func send_motion():
 	var beat := Vector2(ventricles(heart_phase),atria(heart_phase)) if playing else Vector2.ZERO
 	RenderingServer.global_shader_parameter_set("living_beat",beat)
+	RenderingServer.global_shader_parameter_set("living_valves",Vector2(inlets(heart_phase),outlets(heart_phase)) if playing else Vector2.ZERO)
 	RenderingServer.global_shader_parameter_set("living_breath",inspiration(breath_phase)*RHYTHMS[rhythm].depth if playing else 0.0)
 
 func send_landmarks():
@@ -94,6 +106,7 @@ func role_of(id: String) -> Vector2:
 	if id=="muscle_diaphragm": return Vector2(3,0)
 	if p.system in ["skin","skeleton","muscles","nervous"] or id.begins_with("mammary_gland_"): return Vector2(0,0)
 	var beats: float=1.0 if id=="heart" or group=="cardiac" else 0.0
+	if atlas.is_rebuilt(id): beats=2.0 if id in ["valve_mitral","valve_tricuspid"] else 3.0
 	var held: bool=id in ["aorta","vena_cava","celiac_trunk","mesenteric_superior","mesenteric_inferior"] or id.begins_with("renal_") or id.begins_with("iliac_") or id.begins_with("subclavian_") or id.begins_with("carotid_")
 	return Vector2(2.0 if held else 1.0,beats)
 

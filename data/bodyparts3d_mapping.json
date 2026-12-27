@@ -778,15 +778,6 @@
   "cardiac_vein_great": [
     "FMA4707"
   ],
-  "valve_mitral": [
-    "FMA7235"
-  ],
-  "valve_tricuspid": [
-    "FMA7234"
-  ],
-  "valve_pulmonary": [
-    "FMA7246"
-  ],
   "papillary_droit": [
     "FMA7260",
     "FMA7261",

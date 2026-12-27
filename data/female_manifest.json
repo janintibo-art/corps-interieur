@@ -4540,56 +4540,50 @@
    "asset": "models/female/cardiac_vein_great.glb"
   },
   "valve_mitral": {
-   "origin": "adapted",
-   "fma": [
-    "FMA7235"
-   ],
-   "triangles": 2600,
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique. Les cordages sont eux aussi reconstitués, jusqu'aux muscles papillaires de BodyParts3D.",
+   "triangles": 4324,
    "bounds_min": [
-    0.013460032641887665,
-    1.2070279121398926,
-    0.00043940203613601625
+    0.0086200637742877,
+    1.2114002704620361,
+    -0.0006911696400493383
    ],
    "bounds_max": [
-    0.0601918026804924,
-    1.236253261566162,
-    0.03403210639953613
+    0.047146063297986984,
+    1.2406851053237915,
+    0.037890054285526276
    ],
    "asset": "models/female/valve_mitral.glb"
   },
   "valve_tricuspid": {
-   "origin": "adapted",
-   "fma": [
-    "FMA7234"
-   ],
-   "triangles": 2599,
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique. Les cordages sont eux aussi reconstitués, jusqu'aux muscles papillaires de BodyParts3D.",
+   "triangles": 6486,
    "bounds_min": [
-    -0.018155338242650032,
-    1.1970852613449097,
-    0.02458675019443035
+    -0.019170425832271576,
+    1.1976381540298462,
+    0.023758744820952415
    ],
    "bounds_max": [
-    0.027951190248131752,
-    1.2411977052688599,
-    0.05504719913005829
+    0.016333987936377525,
+    1.2418915033340454,
+    0.06300882995128632
    ],
    "asset": "models/female/valve_tricuspid.glb"
   },
   "valve_pulmonary": {
-   "origin": "adapted",
-   "fma": [
-    "FMA7246"
-   ],
-   "triangles": 2600,
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique.",
+   "triangles": 4704,
    "bounds_min": [
-    0.008123124949634075,
-    1.248746633529663,
-    0.03708594664931297
+    0.008776226080954075,
+    1.2478052377700806,
+    0.03812981769442558
    ],
    "bounds_max": [
-    0.0387951098382473,
-    1.2675656080245972,
-    0.06773871183395386
+    0.039667677134275436,
+    1.2678825855255127,
+    0.06700142472982407
    ],
    "asset": "models/female/valve_pulmonary.glb"
   },
@@ -14818,21 +14812,18 @@
    }
   },
   "valve_aortic": {
-   "origin": "native",
-   "note": "Valve de l'atlas placée à la racine de l'aorte de l'application.",
-   "source_nodes": [
-    "VH_F_aortic_valve"
-   ],
-   "triangles": 4136,
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique.",
+   "triangles": 4704,
    "bounds_min": [
-    0.005110640544444323,
-    1.2334880828857422,
-    0.017424656078219414
+    0.006654098629951477,
+    1.2344145774841309,
+    0.017156044021248817
    ],
    "bounds_max": [
-    0.0313938669860363,
-    1.2591350078582764,
-    0.04195142909884453
+    0.03363198786973953,
+    1.2522492408752441,
+    0.04121970012784004
    ],
    "asset": "models/female/valve_aortic.glb"
   },

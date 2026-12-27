@@ -7,7 +7,8 @@ global uniform vec4 living_heart_base; // middle of the two inlet valves, distan
 global uniform vec4 living_heart_axis; // direction of the apex, distance to the roof of the atria
 global uniform vec4 living_trunk;      // heights: top of the lungs, dome, foot of the diaphragm, belly
 global uniform vec4 living_chest;      // front of the spine, front and side of the chest, heart radius
-// x: 0 wall of the trunk, 1 organ, 2 vessel held by the spine, 3 diaphragm. y: 1 if it beats.
+global uniform vec2 living_valves;     // V36, opening of the inlet valves, of the outlet valves
+// x: 0 wall of the trunk, 1 organ, 2 vessel held by the spine, 3 diaphragm. y: 1 if it beats, 2 inlet valve, 3 outlet valve.
 uniform vec2 living_role = vec2(-1.0, 0.0);
 
 vec3 heartbeat(vec3 p) {
@@ -38,6 +39,21 @@ vec3 breathing(vec3 p) {
 	else if (living_role.x > 2.5) down = smoothstep(mix(living_trunk.z, dome, 0.3), dome, p.y);
 	else if (living_role.x > 1.5) down *= smoothstep(living_chest.x + 0.02, living_chest.x + 0.07, p.z);
 	return p + living_breath * (wall * vec3(sign(p.x) * 0.009 * side, 0.007 * front, 0.013 * front) - vec3(0.0, 0.018 * down, 0.0));
+}
+
+float valve_opening() {
+	return living_role.y > 2.5 ? living_valves.y : (living_role.y > 1.5 ? living_valves.x : 0.0);
+}
+
+// The valves are modelled closed. scripts/build_valves.py stores the way to the open position
+// in the two texture coordinates (metres x 20), and the normal of the open valve in the colour.
+vec3 open_valve(vec3 p, vec2 uv, vec2 uv2) {
+	return p + vec3(uv, uv2.x) * valve_opening() / 20.0;
+}
+
+vec3 open_normal(vec3 normal, vec4 color) {
+	float opening = valve_opening();
+	return opening > 0.0 ? normalize(mix(normal, color.rgb * 2.0 - 1.0, opening)) : normal;
 }
 
 vec3 living(vec3 p) {

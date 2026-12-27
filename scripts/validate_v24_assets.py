@@ -6,11 +6,11 @@ if __name__=='__main__':
     read=lambda n:json.loads((ROOT/'data'/n).read_text())['parts']
     derived=read('heart_v24_manifest.json'); female=read('female_manifest.json'); body=read('bodyparts3d_manifest.json'); total=0
     assert set(derived)==set(PIECES)
-    for sex,records,organs in (('male',{**derived,'valve_aortic':read('hubmap_male_manifest.json')['valve_aortic']},body),('female',female,female)):
+    for sex,records,organs in (('male',{**derived,**read('valves_v36_manifest.json')},body),('female',female,female)):
         middle=lambda id,r=records,o=organs:[(a+b)/2 for a,b in zip((r.get(id) or o[id])['bounds_min'],(r.get(id) or o[id])['bounds_max'])]
         heart=organs['heart']
         for id in PIECES+['valve_aortic']:
-            r=records[id]; assert r['origin']==('native' if id=='valve_aortic' else 'derived'),id
+            r=records[id]; assert r['origin']==('rebuilt' if id=='valve_aortic' else 'derived'),id
             if id!='valve_aortic':
                 assert r['fma']==['FMA7274'] and r['sha256_stl']['FMA7274']==body['heart']['sha256_stl']['FMA7274'],id
                 assert all(r['bounds_min'][k]>heart['bounds_min'][k]-.002 and r['bounds_max'][k]<heart['bounds_max'][k]+.002 for k in range(3)),(sex,id)

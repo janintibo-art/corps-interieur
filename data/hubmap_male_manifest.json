@@ -1063,25 +1063,6 @@
    ],
    "asset": "models/male/vas_deferens_gauche.glb"
   },
-  "valve_aortic": {
-   "origin": "native",
-   "note": "Valve de l'atlas placée à la racine de l'aorte de l'application.",
-   "source_nodes": [
-    "VH_M_aortic_valve"
-   ],
-   "triangles": 2680,
-   "bounds_min": [
-    0.005869966931641102,
-    1.3285577297210693,
-    0.02234720252454281
-   ],
-   "bounds_max": [
-    0.03893231227993965,
-    1.3608133792877197,
-    0.04818887636065483
-   ],
-   "asset": "models/male/valve_aortic.glb"
-  },
   "eye_sclera_droit": {
    "origin": "native",
    "note": "Pièce de l'atlas mise à l'échelle du globe oculaire de l'application, qui est plus grand que nature.",

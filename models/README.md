@@ -1,4 +1,4 @@
-# Maillages anatomiques — V35
+# Maillages anatomiques — V36
 
 Le moteur propose un point d'intégration : un fichier `models/<identifiant>.glb` (par exemple `models/heart.glb`) remplace les primitives de la fiche associée. Un fichier `models/male/<identifiant>.glb` ou `models/female/<identifiant>.glb` a priorité pour cette morphologie.
 
@@ -20,7 +20,9 @@ La V26 ajoute 12 GLB par corps pour l'intérieur des reins (`scripts/build_kidne
 
 La V25 ajoute 22 GLB par corps pour l'intérieur des yeux (`scripts/build_eyes.py`), tirés des atlas HuBMAP masculin et féminin.
 
-La V24 ajoute les quatre cavités du cœur et le septum, découpés dans FMA7274 (`data/heart_v24_manifest.json`), et la valve aortique de HuBMAP, pour les deux corps.
+La V24 ajoute les quatre cavités du cœur et le septum, découpés dans FMA7274 (`data/heart_v24_manifest.json`), pour les deux corps.
+
+La V36 remplace les quatre valves du cœur par des valves reconstituées (`scripts/build_valves.py`, `data/valves_v36_manifest.json`). Le maillage est fermé ; TEXCOORD_0 et TEXCOORD_1 contiennent le chemin de chaque sommet vers la position ouverte (mètres x 20), COLOR_0 la normale ouverte.
 
 La V23 ajoute 7 GLB masculins de l'atlas HuBMAP : conduits déférents et éjaculateurs, zones de la prostate.
 

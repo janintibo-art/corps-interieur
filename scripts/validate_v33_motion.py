@@ -11,5 +11,5 @@ if __name__=='__main__':
         lungs=max(box('lung_droit')[1][1],box('lung_gauche')[1][1]); assert abs(m['lung_top']-lungs)<1e-3 and m['belly_low']<m['diaphragm_low']<m['dome']<m['lung_top'] and m['spine_front']<m['chest_front'],sex
         assert .04<m['heart_radius']<.08 and .04<m['heart_apex']<.1 and .08<m['chest_side']<.16,sex
     globals_=(ROOT/'project.godot').read_text(); shader=(ROOT/'shaders/living.gdshaderinc').read_text()
-    names=[l.split()[3].rstrip(';') for l in shader.splitlines() if l.startswith('global uniform')]; assert len(names)==6 and all(n+'={' in globals_ for n in names),names
-    print('V33_MOTION_OK 2 corps, 6 réglages partagés')
+    names=[l.split()[3].rstrip(';') for l in shader.splitlines() if l.startswith('global uniform')]; assert len(names)==7 and all(n+'={' in globals_ for n in names),names
+    print('V33_MOTION_OK 2 corps, 7 réglages partagés')

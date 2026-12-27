@@ -1,0 +1,70 @@
+{
+ "dataset": "Reconstruction de l'application, d'après BodyParts3D 3.0 et les atlas HuBMAP v1.5",
+ "license": "CC BY-SA 2.1 Japan",
+ "parts": {
+  "valve_mitral": {
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique. Les cordages sont eux aussi reconstitués, jusqu'aux muscles papillaires de BodyParts3D.",
+   "triangles": 4324,
+   "bounds_min": [
+    0.009684011340141296,
+    1.3051260709762573,
+    -0.0009517871658317745
+   ],
+   "bounds_max": [
+    0.05294300243258476,
+    1.340247631072998,
+    0.04551972821354866
+   ],
+   "asset": "models/male/valve_mitral.glb"
+  },
+  "valve_tricuspid": {
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique. Les cordages sont eux aussi reconstitués, jusqu'aux muscles papillaires de BodyParts3D.",
+   "triangles": 6486,
+   "bounds_min": [
+    -0.023271972313523293,
+    1.2899001836776733,
+    0.02949640154838562
+   ],
+   "bounds_max": [
+    0.018663913011550903,
+    1.3416521549224854,
+    0.07564110308885574
+   ],
+   "asset": "models/male/valve_tricuspid.glb"
+  },
+  "valve_pulmonary": {
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique.",
+   "triangles": 4704,
+   "bounds_min": [
+    0.010154001414775848,
+    1.3477588891983032,
+    0.04678483307361603
+   ],
+   "bounds_max": [
+    0.04436331242322922,
+    1.3713040351867676,
+    0.07936476916074753
+   ],
+   "asset": "models/male/valve_pulmonary.glb"
+  },
+  "valve_aortic": {
+   "origin": "rebuilt",
+   "note": "Valve reconstituée à la taille du cœur de l'application : la forme des feuillets, ouverts ou fermés, est un dessin pédagogique.",
+   "triangles": 4704,
+   "bounds_min": [
+    0.012540072202682495,
+    1.3294613361358643,
+    0.02245236374437809
+   ],
+   "bounds_max": [
+    0.04016604274511337,
+    1.3487424850463867,
+    0.047271762043237686
+   ],
+   "asset": "models/male/valve_aortic.glb"
+  }
+ }
+}

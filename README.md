@@ -1,14 +1,20 @@
-# Corps Intérieur — V35
+# Corps Intérieur — V36
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V35 est une étape vers un atlas pédagogique complet. Le catalogue contient 972 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 906 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V36 est une étape vers un atlas pédagogique complet. Le catalogue contient 972 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 906 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
-Le modèle masculin intègre **747 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 221 798 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 547 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Les quatre cavités du cœur et le septum sont découpés dans la paroi du cœur de la source (FMA7274) ; la valve aortique et l'intérieur des yeux et des reins et les pièces du larynx viennent des atlas HuBMAP. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 912 maillages, dont 119 issus d'un atlas féminin réel et 793 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
+Le modèle masculin intègre **744 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 213 998 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 544 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Les quatre cavités du cœur et le septum sont découpés dans la paroi du cœur de la source (FMA7274) ; les quatre valves sont reconstituées par l'application ; l'intérieur des yeux et des reins et les pièces du larynx viennent des atlas HuBMAP. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 949 maillages, dont 136 issus d'un atlas féminin réel, 809 adaptés du modèle masculin et 4 valves reconstituées. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
 ## Super HD sur PC
-La version Windows (écran) ajoute un niveau de qualité « Super HD » : 742 maillages masculins et 737 féminins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+La version Windows (écran) ajoute un niveau de qualité « Super HD » : 744 maillages masculins et 735 féminins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
+## Nouveautés V36 — Les valves du cœur s'ouvrent et se ferment
+- Avec Animer, les quatre valves suivent le battement, chez l'homme et chez la femme : mitrale et tricuspide s'ouvrent quand les ventricules se remplissent, aortique et pulmonaire quand ils se contractent. Sans animation, elles sont fermées.
+- Nouveau rythme Au ralenti (12 battements par minute), sur l'écran et en VR. À voir dans la région Cœur · valves et septum, ou dans Cœur · détails avec une coupe.
+- **Ces valves sont reconstituées.** Dans BodyParts3D, il manquait un feuillet à la mitrale et un à la tricuspide ; dans les atlas HuBMAP, les valves sont figées à moitié ouvertes. Sont mesurés : le contour des passages, la place des valves de sortie, les pointes des muscles papillaires. Sont dessinés par l'application : la forme des feuillets, leur épaisseur et les cordages (`scripts/build_valves.py`).
+- Pas de version Super HD des valves : elles gardent leur maillage standard dans ce mode.
 
 ## Nouveautés V35 — Fiches du cerveau, de la moelle et des organes génitaux
 - 133 fiches complétées de plus : utérus, ovaires, trompes, vagin, seins et ligaments, testicules et prostate, cerveau, nerfs optiques et 30 segments de la moelle. Total : 295.
@@ -25,7 +31,7 @@ La version Windows (écran) ajoute un niveau de qualité « Super HD » : 742 ma
 - Deux rythmes : au repos (70 battements et 14 respirations par minute) et à l'effort (140 et 30).
 - Nouvelle région Cœur et respiration. L'animation fonctionne aussi dans les autres régions, avec les couches et avec la coupe.
 - Les maillages ne changent pas : la carte graphique déplace leurs sommets (`shaders/living.gdshaderinc`, `scripts/living.gd`), d'après des repères mesurés sur chaque corps (`scripts/build_motion.py`). Sur téléphone, le mouvement est calculé 30 fois par seconde et tout s'arrête quand l'animation est coupée.
-- C'est un mouvement simplifié et un peu amplifié, à but pédagogique. Les valves suivent le cœur, mais ne s'ouvrent pas encore.
+- C'est un mouvement simplifié et un peu amplifié, à but pédagogique. Les valves s'ouvrent et se ferment depuis la V36.
 
 ## Nouveautés V32 — Thymus, amygdales et ganglion
 - Les deux lobes du thymus, les deux amygdales palatines et un ganglion lymphatique ouvert en 4 pièces, chez l'homme et chez la femme.
@@ -234,7 +240,7 @@ Résultats attendus : TESTS_OK et PHONE_OK. Ce test n'établit pas le fonctionne
 - scripts/flat.gd : interface écran.
 - scripts/vr.gd : expérience immersive.
 - export_presets.cfg / .github/workflows/build.yml : export Windows, Android, Windows VR et Meta Quest.
-- models/male/ : 747 maillages GLB standard sous licence CC BY-SA 2.1 JP. 135 autres viennent de HuBMAP sous CC BY 4.0. Les 5 pièces du cœur découpées par `scripts/build_heart.py`, les 32 pièces des poumons découpées par `scripts/build_lungs.py`, les 8 segments du foie découpés par `scripts/build_liver.py`, et les 17 pièces du pancréas et des intestins découpées par `scripts/build_digestive.py`, et les 2 lobes du thymus (`scripts/build_lymphatic.py`), restent sous CC BY-SA 2.1 JP.
+- models/male/ : 744 maillages GLB standard sous licence CC BY-SA 2.1 JP. 134 autres viennent de HuBMAP sous CC BY 4.0. Les 5 pièces du cœur découpées par `scripts/build_heart.py`, les 32 pièces des poumons découpées par `scripts/build_lungs.py`, les 8 segments du foie découpés par `scripts/build_liver.py`, et les 17 pièces du pancréas et des intestins découpées par `scripts/build_digestive.py`, et les 2 lobes du thymus (`scripts/build_lymphatic.py`), restent sous CC BY-SA 2.1 JP.
 - models/hd/ : 22 variantes HD issues des mêmes STL, avec plan et manifeste HD dans data/ ; contrôle par scripts/validate_hd_assets.py.
 - data/bodyparts3d_manifest.json et data/bodyparts3d_v10_sources.json / data/bodyparts3d_v11_sources.json / data/bodyparts3d_v12_sources.json / data/bodyparts3d_v13_sources.json / data/bodyparts3d_v14_sources.json : identifiants FMA, provenance, empreintes et limites.
 - scripts/validate_v10_assets.py, scripts/validate_v11_assets.py, scripts/validate_v12_assets.py, scripts/validate_v13_assets.py et scripts/validate_v14_assets.py : contrôle du contenu des GLB V10 à V14 et de leur SHA-256.

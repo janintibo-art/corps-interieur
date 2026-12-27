@@ -105,7 +105,7 @@ func _ready():
 	var heart_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/heart_v24_manifest.json"))
 	if heart_data is Dictionary:
 		male_derived=heart_data.get("parts",{})
-	for file in ["lungs_v28","liver_v29","digestive_v30","lymphatic_v32"]:
+	for file in ["lungs_v28","liver_v29","digestive_v30","lymphatic_v32","valves_v36"]:
 		var cut_data=JSON.parse_string(FileAccess.get_file_as_string("res://data/"+file+"_manifest.json"))
 		if cut_data is Dictionary:
 			male_derived=male_derived.merged(cut_data.get("parts",{}))
@@ -159,6 +159,11 @@ func rebuild():
 				if imported and records.has(p.id):
 					source_parts[p.id]=records[p.id]
 					standard_nodes[p.id]=mesh_scene
+					if is_rebuilt(p.id):
+						# Simplified copies are made from the closed valve: they would tear when it opens.
+						for mesh in group.find_children("*","MeshInstance3D",true,false):
+							mesh.lod_bias=128.0
+							mesh.extra_cull_margin=.02
 					standard_bounds[p.id]=real_bounds[p.id]
 				if not imported:
 					group.remove_child(mesh_scene)
@@ -223,10 +228,15 @@ func from_male_atlas(id: String) -> bool:
 	# HuBMAP male pieces fitted to the female body, absent from the female atlas.
 	return source_parts.has(id) and source_parts[id].get("origin","")=="male_atlas"
 
+func is_rebuilt(id: String) -> bool:
+	# Heart valves drawn by the application, at the size of the measured openings (scripts/build_valves.py).
+	return source_parts.has(id) and source_parts[id].get("origin","")=="rebuilt"
+
 func is_real_female(id: String) -> bool:
 	return sex=="female" and is_hubmap(id)
 
 func source_url(id: String) -> String:
+	if is_rebuilt(id): return "https://github.com/janintibo-art/corps-interieur/blob/main/docs/SOURCES.md"
 	if (sex=="male" and is_hubmap(id)) or from_male_atlas(id): return "https://doi.org/10.48539/HBM646.RKKC.257"
 	return "https://doi.org/10.48539/HBM352.BTSQ.586" if is_real_female(id) else "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D"
 
@@ -239,6 +249,8 @@ func source_description(id: String) -> String:
 	if is_source(id):
 		if is_real_female(id) and id=="skin":
 			return "Peau composée • HuBMAP, Visible Human Female (CC BY 4.0) et BodyParts3D 3.0 adapté (CC BY-SA 2.1 JP) • "+str(source_parts[id].get("note",""))+suffix
+		if is_rebuilt(id):
+			return str(source_parts[id].note)+suffix
 		if from_male_atlas(id):
 			return "Adapté du modèle masculin • HuBMAP, atlas de référence humain (Visible Human Male) • CC BY 4.0 • "+str(source_parts[id].get("note",""))+suffix
 		if is_real_female(id):

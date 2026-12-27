@@ -94,7 +94,7 @@ func _ready():
 	make_button(Vector3(1.55,1.38,-1.72),"Zoom 100 %","zoom_fit")
 	make_button(Vector3(1.55,1.13,-1.72),"Qualité 3D","quality")
 	make_button(Vector3(1.55,.74,-1.72),"Animer / arrêter","motion")
-	make_button(Vector3(1.55,.59,-1.72),"Repos / effort","rhythm")
+	make_button(Vector3(1.55,.59,-1.72),"Rythme","rhythm")
 	quality_label=make_label(Vector3(1.55,.99,-1.72),"",18,Color("#9be7dc"))
 	quality_label.pixel_size=.0022
 	quality_device=Quality.platform(true)
@@ -375,7 +375,7 @@ func command(cmd: String):
 			info_pages.clear()
 			info.text="Cœur et respiration\n\n"+atlas.living.caption()+"\n\nMouvement simplifié et un peu amplifié, à but pédagogique." if atlas.living.playing else "Mouvement arrêté"
 		"rhythm":
-			atlas.living.set_rhythm((atlas.living.rhythm+1)%2)
+			atlas.living.set_rhythm((atlas.living.rhythm+1)%atlas.living.RHYTHMS.size())
 			info_pages.clear()
 			info.text=atlas.living.RHYTHMS[atlas.living.rhythm].name+"\n\n"+atlas.living.caption()
 		"slice_axis":

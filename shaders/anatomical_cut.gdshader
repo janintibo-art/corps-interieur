@@ -12,7 +12,8 @@ uniform float cut_distance = 0.0;
 varying vec3 world_position;
 
 void vertex() {
-	VERTEX = living(VERTEX);
+	VERTEX = living(open_valve(VERTEX, UV, UV2));
+	NORMAL = open_normal(NORMAL, COLOR);
 	world_position = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
 }
 

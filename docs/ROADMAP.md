@@ -3,6 +3,9 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V36
+946 maillages masculins (744 BodyParts3D, 64 découpés dans BodyParts3D, 134 HuBMAP, 4 valves reconstituées), 949 féminins (136 réels, 809 adaptés, 4 valves reconstituées). Les quatre valves du cœur s'ouvrent et se ferment avec le battement. Pistes : circulation du sang, fiches des organes entiers, artères du foie, faces de la rate.
+
 ## État en V35
 - 295 fiches complétées en trois rubriques : tout le système nerveux et tous les organes génitaux s'ajoutent à ceux de la V34.
 - À compléter ensuite de la même façon : organes digestifs et cardiovasculaires entiers, glandes, articulations, puis os et muscles.

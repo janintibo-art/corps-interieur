@@ -72,3 +72,8 @@ Principales sources de faits et pistes de lecture :
 - Niveaux des lésions de la moelle : https://pmc.ncbi.nlm.nih.gov/articles/PMC4303793/
 - Dépistages organisés en France (sein, col de l'utérus, côlon) : https://www.sante.fr/node/6706905
 - Les autres faits d'anatomie générale viennent des connaissances usuelles des manuels et n'ont pas été revérifiés un par un. Textes français originaux, non validés médicalement.
+
+## V36 — valves du cœur reconstituées
+- Les valves mitrale, tricuspide, pulmonaire et aortique affichées sont des dessins pédagogiques de l'application, pas des maillages d'atlas. Licence CC BY-SA 2.1 JP, comme BodyParts3D dont elles suivent le cœur.
+- Mesuré dans BodyParts3D 3.0 : contour des passages entre atriums et ventricules, place de la valve pulmonaire (FMA7246 et pièces voisines du cœur), pointes des muscles papillaires. Place et rayon de la valve aortique : atlas HuBMAP v1.5 masculin et féminin (CC BY 4.0).
+- Reconstitué : forme fermée et ouverte des feuillets, épaisseur, cordages, moment d'ouverture. Le nombre de feuillets et l'ordre du cycle cardiaque suivent OpenStax Anatomy and Physiology 2e, sections 19.1 et 19.3.

@@ -2557,36 +2557,6 @@
     "FMA4707": "52b0738f4c0f57ea75314c2b548af1853dc7cd818e7c5e8972a0d8516202ea2b"
    }
   },
-  "valve_mitral": {
-   "asset": "models/super/valve_mitral.chd",
-   "triangles": 19102,
-   "vertices": 9529,
-   "source_triangles": 19102,
-   "sha256_chd": "ddd6936f89c66d97dc58699ccec8a1c81d14f670c9756278344244cd208eeb11",
-   "sha256_stl": {
-    "FMA7235": "e434d63f98d789acff6943ae244713d524d2abf6aa6020445a46bd24bc03d70c"
-   }
-  },
-  "valve_tricuspid": {
-   "asset": "models/super/valve_tricuspid.chd",
-   "triangles": 47268,
-   "vertices": 23608,
-   "source_triangles": 47268,
-   "sha256_chd": "9e69066f0f2a67bd85d38247805920f3f189d775ae83e2cbc8120e2ec8d00922",
-   "sha256_stl": {
-    "FMA7234": "96e2470c9ddd5fa0970014235abe2686d4c6084b1ed514edfec37677a7ae377e"
-   }
-  },
-  "valve_pulmonary": {
-   "asset": "models/super/valve_pulmonary.chd",
-   "triangles": 18201,
-   "vertices": 9109,
-   "source_triangles": 18202,
-   "sha256_chd": "0e70436b11df6f356cce58bf295f64e4da8b18877a930732ae86a01c0f64ef8a",
-   "sha256_stl": {
-    "FMA7246": "b1436a72cf5727be01c02fe08bda7eaefd667af6cfbbcd6261f915a61e7f48dc"
-   }
-  },
   "papillary_droit": {
    "asset": "models/super/papillary_droit.chd",
    "triangles": 8488,

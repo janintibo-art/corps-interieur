@@ -10888,7 +10888,7 @@
       "thymus_lobe_droit",
       "thymus_lobe_gauche"
     ],
-    "mesh_notes": "FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités et la valve aortique restent schématiques ; les détails des valves et des vaisseaux disponibles sont accessibles par la région Cœur · détails.",
+    "mesh_notes": "FMA7274 — paroi cardiaque : représentation de la paroi du cœur. Les cavités, les valves et les vaisseaux sont accessibles par la région Cœur · détails.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les atriums reçoivent le sang et les ventricules l'éjectent. Les valves tricuspide et mitrale séparent atriums et ventricules ; les valves pulmonaire et aortique se situent à la sortie des ventricules. La paroi comprend l'endocarde, le myocarde et l'épicarde. Le péricarde entoure le cœur.\nCirculation : le côté droit reçoit le sang veineux systémique et l'envoie vers les poumons ; le côté gauche reçoit le sang oxygéné et le distribue à l'organisme. Les artères coronaires alimentent le myocarde.\nRelations : le cœur repose au-dessus du diaphragme, derrière le sternum, dans le médiastin."
   },
@@ -13474,39 +13474,27 @@
     "region": "Thorax",
     "location": "Orifice entre atrium gauche et ventricule gauche.",
     "function": "Limite le retour sanguin vers l'atrium lors de la contraction ventriculaire.",
-    "structure": "Valve atrioventriculaire à deux feuillets et appareil sous-valvulaire.",
+    "structure": "Valve à deux feuillets, un en avant et un en arrière, retenus par des cordages.",
     "clinical": "Si elle ferme mal, du sang repart vers l'atrium : c'est l'insuffisance mitrale. Elle touche environ 2 personnes sur 100.",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          0.038,
-          1.32,
-          0.025
-        ],
-        "size": [
-          0.026,
-          0.018,
-          0.028
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "bicuspidie valve bicuspide",
-    "mesh_notes": "Géométrie de référence, non animée ; ne représente pas une phase du cycle mesurée.",
+    "mesh_notes": "Valve reconstituée par l'application, à la taille du passage mesuré dans le cœur.",
     "related": [
       "heart",
       "atrium_left",
       "ventricle_left",
       "papillary_gauche"
     ],
+    "source_required": true,
+    "color": "#e2b99a",
     "mechanism": "Le sang pousse les feuillets et la valve s'ouvre. Quand le ventricule se contracte, la pression la referme. Les cordages l'empêchent de se retourner vers l'atrium.",
     "facts": "C'est la seule valve du cœur à deux feuillets. Sa fermeture, avec celle de la valve tricuspide, donne le premier bruit du cœur.",
     "review_status": "introduction_non_validee",
-    "detail": "Les cordages et muscles papillaires participent au maintien des feuillets."
+    "detail": "Quand elle se ferme, ses deux feuillets se touchent le long d'une ligne courbe.\nLe feuillet avant est le plus haut ; le feuillet arrière borde la plus grande partie de l'anneau.\nAvec le bouton Animer, on la voit s'ouvrir et se fermer. Le rythme « Au ralenti » aide à suivre."
   },
   {
     "id": "valve_tricuspid",
@@ -13515,39 +13503,27 @@
     "region": "Thorax",
     "location": "Orifice entre atrium droit et ventricule droit.",
     "function": "Permet la circulation vers le ventricule droit et limite le reflux.",
-    "structure": "Valve atrioventriculaire comportant généralement trois feuillets.",
+    "structure": "Valve à trois feuillets : antérieur, postérieur et septal, retenus par des cordages.",
     "clinical": "Une petite fuite, sans gêne, est souvent vue à l'échographie. Une fuite importante peut faire gonfler les jambes.",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          -0.026,
-          1.32,
-          0.035
-        ],
-        "size": [
-          0.032,
-          0.018,
-          0.031
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "valve atrioventriculaire droite",
-    "mesh_notes": "Géométrie de référence, non animée.",
+    "mesh_notes": "Valve reconstituée par l'application, à la taille du passage mesuré dans le cœur.",
     "related": [
       "heart",
       "atrium_right",
       "ventricle_right",
       "papillary_droit"
     ],
+    "source_required": true,
+    "color": "#e2b99a",
     "mechanism": "Elle s'ouvre quand l'atrium droit est plus plein que le ventricule, puis se ferme quand le ventricule se contracte.",
     "facts": "Ses feuillets sont retenus par des cordages, reliés aux trois muscles papillaires du ventricule droit.",
     "review_status": "introduction_non_validee",
-    "detail": "L'ouverture et la fermeture suivent les différences de pression entre les cavités."
+    "detail": "Elle s'ouvre et se ferme en même temps que la valve mitrale, entre l'atrium et le ventricule droits.\nAvec le bouton Animer, on la voit s'ouvrir et se fermer. Le rythme « Au ralenti » aide à suivre."
   },
   {
     "id": "valve_pulmonary",
@@ -13556,38 +13532,26 @@
     "region": "Thorax",
     "location": "Sortie du ventricule droit, avant le tronc pulmonaire.",
     "function": "Empêche normalement le retour du sang depuis le tronc pulmonaire.",
-    "structure": "Valve semi-lunaire, sans cordages tendineux.",
+    "structure": "Valve formée de trois cuspides en forme de poche, sans cordages.",
     "clinical": "C'est la valve du cœur la plus rarement malade. Ses anomalies sont surtout présentes dès la naissance.",
-    "shapes": [
-      {
-        "type": "ellipsoid",
-        "center": [
-          -0.012,
-          1.36,
-          0.055
-        ],
-        "size": [
-          0.022,
-          0.013,
-          0.022
-        ]
-      }
-    ],
+    "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "valvule pulmonaire",
-    "mesh_notes": "Géométrie de référence, non animée.",
+    "mesh_notes": "Valve reconstituée par l'application, à la taille du passage mesuré dans le cœur.",
     "related": [
       "heart",
       "ventricle_right",
       "pulmonary_arteries"
     ],
+    "source_required": true,
+    "color": "#e2b99a",
     "mechanism": "Elle s'ouvre quand le ventricule droit se contracte. Ensuite, le sang qui redescend remplit ses trois poches et la referme.",
     "facts": "Sa fermeture, avec celle de la valve aortique, donne le deuxième bruit du cœur.",
     "review_status": "introduction_non_validee",
-    "detail": "Elle s'ouvre durant l'éjection ventriculaire et se ferme pendant la relaxation."
+    "detail": "Elle s'ouvre quand le ventricule droit se contracte, puis se ferme quand il se relâche.\nAvec le bouton Animer, on la voit s'ouvrir et se fermer. Le rythme « Au ralenti » aide à suivre."
   },
   {
     "id": "valve_aortic",
@@ -13596,7 +13560,7 @@
     "region": "Thorax",
     "location": "Orifice entre ventricule gauche et aorte ascendante.",
     "function": "Contrôle le passage vers l'aorte et limite le reflux.",
-    "structure": "Valve semi-lunaire, formée de trois cuspides.",
+    "structure": "Valve formée de trois cuspides en forme de poche, sans cordages.",
     "clinical": "Avec l'âge, elle peut durcir et mal s'ouvrir : c'est le rétrécissement aortique. Il touche environ 2 % des personnes de plus de 65 ans.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
@@ -13604,18 +13568,18 @@
     "study_group": "cardiac",
     "detail_only": true,
     "aliases": "valvule aortique",
-    "mesh_notes": "Valve de l'atlas HuBMAP, placée à la racine de l'aorte.",
+    "mesh_notes": "Valve reconstituée par l'application, à la taille du passage mesuré dans le cœur.",
     "related": [
       "heart",
       "ventricle_left",
       "aorta"
     ],
     "source_required": true,
-    "color": "#f0e2b8",
+    "color": "#e2b99a",
     "mechanism": "Elle s'ouvre quand le ventricule gauche se contracte. Ensuite, le sang de l'aorte remplit ses trois poches et la referme.",
     "facts": "Les artères coronaires partent juste au-dessus de deux de ses trois poches. La troisième n'en a pas, en général.",
     "review_status": "introduction_non_validee",
-    "detail": "Elle s'ouvre quand le ventricule gauche se contracte et se ferme quand il se relâche.\nLes deux petites ouvertures au-dessus des cuspides sont les départs des artères coronaires."
+    "detail": "Elle s'ouvre quand le ventricule gauche se contracte et se ferme quand il se relâche.\nLes artères coronaires partent juste au-dessus de ses cuspides.\nAvec le bouton Animer, on la voit s'ouvrir et se fermer. Le rythme « Au ralenti » aide à suivre."
   },
   {
     "id": "papillary_droit",
