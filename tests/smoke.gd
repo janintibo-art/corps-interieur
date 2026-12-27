@@ -181,6 +181,7 @@ func run_test():
 	# V34: fuller fiches, in three more sections.
 	flat.select_part("kidney_cortex_gauche",false)
 	for title in ["Comment ça marche","Repères","À savoir pour la santé","pas un avis médical"]: check(flat.details.text.contains(title),"fiche complétée : "+title)
+	for id in ["cord_c5","uterus","brain_ventricle_left"]: check(atlas.FICHE_SECTIONS.all(func(section): return str(atlas.index[id].get(section[0],""))!=""),"fiche V35 "+id)
 	flat.select_part("femur_droit",false)
 	check(not flat.details.text.contains("Comment ça marche"),"pas de rubrique vide")
 	# V33: beating heart and breathing chest.

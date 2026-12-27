@@ -300,6 +300,8 @@ from lymphatic_catalog_v32 import enrich_v32
 enrich_v32(parts, expansions, part)
 from fuller_catalog_v34 import enrich_v34
 enrich_v34(parts)
+from fuller_catalog_v35 import enrich_v35
+enrich_v35(parts)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""

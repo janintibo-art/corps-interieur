@@ -10709,7 +10709,7 @@
     "location": "Cavité crânienne",
     "function": "Intègre les informations sensorielles et coordonne les fonctions nerveuses.",
     "structure": "Hémisphères cérébraux, cervelet et tronc cérébral.",
-    "clinical": "",
+    "clinical": "Un visage qui tombe d'un côté, un bras faible ou une parole troublée, d'un coup, peuvent annoncer un AVC. Il faut appeler le 15 ou le 112 tout de suite.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -10778,6 +10778,8 @@
       "gyrus_cingulate_gauche"
     ],
     "mesh_notes": "Assemblage des pièces disponibles dans BodyParts3D : gyrus, lobes occipitaux, substance blanche et cervelet. Le tronc cérébral est affiché à côté, en trois pièces. Quelques parties du cortex manquent dans la source, dont le lobule pariétal supérieur et le dessous du lobe frontal : la substance blanche apparaît à leur place. Choisissez une région de l'encéphale pour étudier chaque pièce.",
+    "mechanism": "Des milliards de neurones s'échangent des signaux électriques et chimiques. Chaque hémisphère commande surtout le côté opposé du corps.",
+    "facts": "Il pèse environ 1,4 kg, soit 2 % du corps, mais utilise à peu près 20 % de l'énergie au repos.",
     "review_status": "introduction_non_validee",
     "detail": "Ensemble : l'encéphale comprend notamment les hémisphères cérébraux, le diencéphale, le tronc cérébral et le cervelet.\nOrganisation : la substance grise contient notamment des corps cellulaires ; la substance blanche comporte surtout des faisceaux d'axones.\nLes cavités ventriculaires contiennent du liquide cérébrospinal."
   },
@@ -10789,7 +10791,7 @@
     "location": "Canal vertébral, du bas du crâne à la première ou deuxième vertèbre lombaire",
     "function": "Transmet les signaux et participe aux réflexes.",
     "structure": "Tissu nerveux central protégé par des méninges.",
-    "clinical": "",
+    "clinical": "Après un choc au cou ou au dos, il ne faut pas bouger la personne, sauf danger immédiat, et appeler les secours.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -10828,6 +10830,8 @@
       "cord_s5"
     ],
     "source_required": true,
+    "mechanism": "Elle porte les ordres vers le bas et les sensations vers le haut. Elle peut aussi réagir seule : c'est le réflexe, par exemple retirer sa main d'une plaque brûlante.",
+    "facts": "Elle mesure environ 42 à 45 cm et compte 31 segments. Elle s'arrête vers L1 ou L2.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : la substance grise centrale est entourée de substance blanche organisée en voies ascendantes et descendantes.\nFonction : transmet les informations entre encéphale et corps et participe aux réflexes. Les racines dorsales et ventrales rejoignent les nerfs spinaux.\nLongueur : chez l'adulte, elle est plus courte que la colonne et s'arrête le plus souvent en face de L1 ou L2. Plus bas, le canal contient les racines nerveuses, qui ne sont pas représentées ici.\nSegments : la région Moelle épinière · segments les montre un par un."
   },
@@ -11785,7 +11789,7 @@
     "location": "Entre la vessie et le rectum",
     "function": "Organe musculaire où peut se développer une grossesse.",
     "structure": "Fond, corps, col ; parois comportant un endomètre et un myomètre.",
-    "clinical": "",
+    "clinical": "En France, le dépistage du cancer du col est proposé de 25 à 65 ans. Des règles très douloureuses ou très abondantes méritent d'en parler à un soignant.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -11821,6 +11825,8 @@
       "ligament_ovary_gauche",
       "ligament_uterus_broad"
     ],
+    "mechanism": "À chaque cycle, sa muqueuse s'épaissit pour accueillir un œuf fécondé. Sans grossesse, les hormones baissent et la partie superficielle s'élimine : ce sont les règles.",
+    "facts": "Hors grossesse, il mesure environ 7 cm de long et 5 cm de large. Le cycle dure 28 jours en moyenne, souvent de 21 à 32 jours.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : fond, corps et col utérin. La muqueuse endométriale évolue au cours du cycle ; le myomètre forme une couche musculaire épaisse.\nRapports : situé habituellement entre la vessie en avant et le rectum en arrière."
   },
@@ -11832,7 +11838,7 @@
     "location": "Côté droit de l'utérus",
     "function": "Produit des ovocytes et des hormones.",
     "structure": "Gonade contenant des follicules à différents stades.",
-    "clinical": "",
+    "clinical": "La ménopause arrive en moyenne vers 50 à 52 ans. Une douleur brutale d'un côté du bas-ventre peut venir d'un ovaire tordu : c'est une urgence.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -11858,6 +11864,8 @@
       "ligament_ovary_droit",
       "ligament_uterus_broad"
     ],
+    "mechanism": "À chaque cycle, plusieurs follicules grossissent, mais un seul libère en général son ovocyte. Le follicule vide devient le corps jaune, qui produit de la progestérone.",
+    "facts": "Il a la taille d'une amande, 2 à 3 cm. À la puberté, il reste environ 400 000 ovocytes, dont quelques centaines seulement seront libérés.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
   },
@@ -11869,7 +11877,7 @@
     "location": "Dans le scrotum, côté droit",
     "function": "Produit des spermatozoïdes et de la testostérone.",
     "structure": "Gonade contenant notamment des tubes séminifères.",
-    "clinical": "",
+    "clinical": "Une douleur brutale est une urgence, car le testicule peut s'être tordu. Une boule dure, même sans douleur, doit être montrée à un médecin.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -11892,6 +11900,8 @@
       "prostate",
       "epididymis_droit"
     ],
+    "mechanism": "Il descend dans la bourse avant la naissance, car il fabrique mieux les spermatozoïdes à une température un peu plus basse que le reste du corps.",
+    "facts": "Il mesure environ 4 à 5 cm. Fabriquer un spermatozoïde prend un peu plus de deux mois.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les tubes séminifères participent à la production des spermatozoïdes ; les cellules interstitielles produisent la testostérone.\nRapports : les conduits se prolongent vers l'épididyme, où les spermatozoïdes poursuivent leur maturation."
   },
@@ -11903,7 +11913,7 @@
     "location": "Côté gauche de l'utérus",
     "function": "Produit des ovocytes et des hormones.",
     "structure": "Gonade contenant des follicules à différents stades.",
-    "clinical": "",
+    "clinical": "La ménopause arrive en moyenne vers 50 à 52 ans. Une douleur brutale d'un côté du bas-ventre peut venir d'un ovaire tordu : c'est une urgence.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -11929,6 +11939,8 @@
       "ligament_ovary_gauche",
       "ligament_uterus_broad"
     ],
+    "mechanism": "À chaque cycle, plusieurs follicules grossissent, mais un seul libère en général son ovocyte. Le follicule vide devient le corps jaune, qui produit de la progestérone.",
+    "facts": "Il a la taille d'une amande, 2 à 3 cm. À la puberté, il reste environ 400 000 ovocytes, dont quelques centaines seulement seront libérés.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les follicules se développent dans le cortex ovarien ; la région médullaire contient notamment des vaisseaux.\nFonction : maturation ovocytaire et sécrétion hormonale au cours du cycle."
   },
@@ -11940,7 +11952,7 @@
     "location": "Dans le scrotum, côté gauche",
     "function": "Produit des spermatozoïdes et de la testostérone.",
     "structure": "Gonade contenant notamment des tubes séminifères.",
-    "clinical": "",
+    "clinical": "Une douleur brutale est une urgence, car le testicule peut s'être tordu. Une boule dure, même sans douleur, doit être montrée à un médecin.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -11963,6 +11975,8 @@
       "prostate",
       "epididymis_gauche"
     ],
+    "mechanism": "Il descend dans la bourse avant la naissance, car il fabrique mieux les spermatozoïdes à une température un peu plus basse que le reste du corps.",
+    "facts": "Il mesure environ 4 à 5 cm. Fabriquer un spermatozoïde prend un peu plus de deux mois.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : les tubes séminifères participent à la production des spermatozoïdes ; les cellules interstitielles produisent la testostérone.\nRapports : les conduits se prolongent vers l'épididyme, où les spermatozoïdes poursuivent leur maturation."
   },
@@ -11974,7 +11988,7 @@
     "location": "Sous la vessie, autour de l'urètre proximal",
     "function": "Contribue au liquide séminal.",
     "structure": "Glande de l'appareil reproducteur masculin.",
-    "clinical": "",
+    "clinical": "Un jet faible ou des levers fréquents la nuit méritent d'en parler à un médecin. C'est le plus souvent un agrandissement bénin.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12006,6 +12020,8 @@
       "prostate_central_zone",
       "prostate_transition_zone"
     ],
+    "mechanism": "Ses petits muscles se contractent pendant l'éjaculation et poussent son liquide dans l'urètre.",
+    "facts": "Elle a la taille d'une noix chez l'adulte jeune, puis grossit souvent avec l'âge.",
     "review_status": "introduction_non_validee",
     "detail": "Architecture : glande entourant le début de l'urètre, sous la vessie. Elle comporte du tissu glandulaire et fibromusculaire.\nFonction : sécrète une partie du liquide séminal ; les conduits prostatiques débouchent dans l'urètre."
   },
@@ -12525,7 +12541,7 @@
     "location": "Partie supérieure du tronc cérébral, sous le diencéphale.",
     "function": "Intègre notamment des circuits moteurs et des réponses sensorielles.",
     "structure": "Tectum, tegmentum et pédoncules cérébraux ; traversé par l'aqueduc cérébral.",
-    "clinical": "",
+    "clinical": "Dans la maladie de Parkinson, des cellules de la substance noire meurent. Les gestes deviennent lents et raides, parfois avec un tremblement.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12560,6 +12576,8 @@
     ],
     "study_group": "brain",
     "surface": true,
+    "mechanism": "Une de ses zones, la substance noire, fabrique de la dopamine. Ce messager aide à démarrer les gestes et à les rendre fluides.",
+    "facts": "C'est la partie la plus haute et la plus courte du tronc cérébral : environ 2 cm.",
     "review_status": "introduction_non_validee",
     "detail": "Anatomie et rapports : Il relie le pont aux structures cérébrales supérieures. Les voies ascendantes et descendantes y côtoient des noyaux impliqués dans la motricité et les mouvements oculaires."
   },
@@ -12571,7 +12589,7 @@
     "location": "Partie moyenne du tronc cérébral, devant le cervelet.",
     "function": "Relie notamment les voies cérébrales et cérébelleuses et participe à la régulation respiratoire.",
     "structure": "Masse de fibres et de noyaux, située entre le mésencéphale et la moelle allongée.",
-    "clinical": "",
+    "clinical": "Un visage qui tombe d'un côté, un bras faible ou une parole troublée, d'un coup, peuvent annoncer un AVC. Il faut appeler le 15 ou le 112 tout de suite.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12599,6 +12617,8 @@
     ],
     "study_group": "brain",
     "surface": true,
+    "mechanism": "Il fait passer les messages du cerveau vers le cervelet. Il aide aussi à régler le rythme de la respiration et le sommeil.",
+    "facts": "Il mesure environ 2,5 cm de haut. Les nerfs du visage, de la mâchoire et de l'audition en partent ou y arrivent.",
     "review_status": "introduction_non_validee",
     "detail": "Anatomie et rapports : Ses fibres transversales contribuent aux connexions avec le cervelet. Des noyaux associés aux nerfs crâniens participent à des fonctions motrices et sensitives."
   },
@@ -12610,7 +12630,7 @@
     "location": "Partie inférieure du tronc cérébral, en continuité avec la moelle épinière.",
     "function": "Intègre des fonctions automatiques essentielles et des réflexes.",
     "structure": "Bulbe contenant des voies nerveuses, des noyaux et des centres de régulation.",
-    "clinical": "",
+    "clinical": "Elle est vitale : une lésion à cet endroit peut arrêter la respiration.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12637,6 +12657,8 @@
     ],
     "study_group": "brain",
     "surface": true,
+    "mechanism": "Elle ajuste sans cesse le cœur, la tension et la respiration, sans qu'on y pense. Elle commande aussi la toux, la déglutition et le vomissement.",
+    "facts": "Elle mesure environ 3 cm. La plupart des fibres du mouvement y changent de côté.",
     "review_status": "introduction_non_validee",
     "detail": "Anatomie et rapports : Elle participe aux circuits qui contrôlent notamment la ventilation et l'activité cardiovasculaire. La décussation de nombreuses fibres motrices se situe dans cette région."
   },
@@ -12648,7 +12670,7 @@
     "location": "À l'intérieur de l'hémisphère cérébral droit.",
     "function": "Participe à la circulation du liquide cérébrospinal.",
     "structure": "Cavité liquidienne du système ventriculaire.",
-    "clinical": "",
+    "clinical": "Si le liquide s'accumule, les ventricules gonflent : c'est l'hydrocéphalie. Un petit tuyau peut évacuer le trop-plein.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12678,6 +12700,8 @@
     ],
     "study_group": "brain",
     "color": "#6fa9cc",
+    "mechanism": "Leurs plexus choroïdes filtrent le sang et produisent le liquide cérébrospinal, qui coule ensuite vers le troisième ventricule.",
+    "facts": "Ce sont les deux plus grandes cavités du cerveau. Ils ont une forme de C et vont dans tous les lobes.",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Communique avec le troisième ventricule par le foramen interventriculaire. Son volume représenté est celui d'une cavité, pas d'un organe solide."
   },
@@ -12689,7 +12713,7 @@
     "location": "À l'intérieur de l'hémisphère cérébral gauche.",
     "function": "Participe à la circulation du liquide cérébrospinal.",
     "structure": "Cavité liquidienne du système ventriculaire.",
-    "clinical": "",
+    "clinical": "Si le liquide s'accumule, les ventricules gonflent : c'est l'hydrocéphalie. Un petit tuyau peut évacuer le trop-plein.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12719,6 +12743,8 @@
     ],
     "study_group": "brain",
     "color": "#6fa9cc",
+    "mechanism": "Leurs plexus choroïdes filtrent le sang et produisent le liquide cérébrospinal, qui coule ensuite vers le troisième ventricule.",
+    "facts": "Ce sont les deux plus grandes cavités du cerveau. Ils ont une forme de C et vont dans tous les lobes.",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Communique avec le troisième ventricule par le foramen interventriculaire. Son volume représenté est celui d'une cavité, pas d'un organe solide."
   },
@@ -12730,7 +12756,7 @@
     "location": "Cavité médiane du diencéphale.",
     "function": "Participe à la circulation du liquide cérébrospinal.",
     "structure": "Cavité liquidienne du système ventriculaire.",
-    "clinical": "",
+    "clinical": "Une masse qui bouche ses passages peut bloquer le liquide et donner de forts maux de tête.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12764,6 +12790,8 @@
     ],
     "study_group": "brain",
     "color": "#6fa9cc",
+    "mechanism": "Le liquide y arrive des deux ventricules latéraux et en sort par l'aqueduc cérébral.",
+    "facts": "C'est une fente étroite entre les deux thalamus, large de quelques millimètres.",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Reçoit le liquide des ventricules latéraux, qui gagne le quatrième ventricule par l'aqueduc cérébral."
   },
@@ -12775,7 +12803,7 @@
     "location": "Entre le pont, la moelle allongée et le cervelet.",
     "function": "Participe à la circulation du liquide cérébrospinal.",
     "structure": "Cavité liquidienne du système ventriculaire.",
-    "clinical": "",
+    "clinical": "Une tumeur dans cette zone, plus fréquente chez l'enfant, peut le boucher. Des vomissements répétés le matin avec des maux de tête doivent faire consulter.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -12804,6 +12832,8 @@
     ],
     "study_group": "brain",
     "color": "#6fa9cc",
+    "mechanism": "Le liquide en sort par trois petites ouvertures. Il baigne alors tout le cerveau et la moelle, puis repasse dans le sang.",
+    "facts": "Il est entre le tronc cérébral et le cervelet. Le corps fabrique environ un demi-litre de liquide par jour.",
     "review_status": "introduction_non_validee",
     "detail": "Rapports : Communique avec les espaces sous-arachnoïdiens par des ouvertures et se prolonge vers le canal central de la moelle."
   },
@@ -13789,7 +13819,7 @@
     "location": "Région profonde du diencéphale, à côté du troisième ventricule.",
     "function": "Participe à la transmission et à l'intégration de nombreuses informations nerveuses.",
     "structure": "Ensemble de noyaux de substance grise.",
-    "clinical": "",
+    "clinical": "Un petit AVC à cet endroit peut endormir tout un côté du corps. Un engourdissement soudain doit faire appeler le 15 ou le 112.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13820,6 +13850,8 @@
       "lateral_geniculate_droit",
       "medial_geniculate_droit"
     ],
+    "mechanism": "Presque toutes les sensations y font une étape avant le cortex : la vue, l'ouïe, le toucher. L'odorat fait exception.",
+    "facts": "Il a la forme d'un petit œuf d'environ 3 cm. Il y en a un par hémisphère.",
     "review_status": "introduction_non_validee",
     "detail": "Il communique avec de multiples régions corticales et contribue à la modulation de leurs activités."
   },
@@ -13831,7 +13863,7 @@
     "location": "Région médiale du lobe temporal.",
     "function": "Participe à la formation de certains souvenirs et à la navigation spatiale.",
     "structure": "Structure courbe de la formation hippocampique.",
-    "clinical": "",
+    "clinical": "C'est une des premières zones touchées par la maladie d'Alzheimer. Des oublis qui gênent la vie de tous les jours doivent amener à consulter.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13859,6 +13891,8 @@
       "gyrus_parahippocampal_droit",
       "fornix_droit"
     ],
+    "mechanism": "Il relie entre eux les éléments d'un moment vécu : le lieu, les gens, les sons. Le cortex garde ensuite le souvenir à long terme.",
+    "facts": "Il mesure environ 4 à 5 cm et rappelle la forme d'un hippocampe, d'où son nom.",
     "review_status": "introduction_non_validee",
     "detail": "Il fonctionne au sein de réseaux cérébraux étendus ; la mémoire ne dépend pas d'une seule structure."
   },
@@ -13870,7 +13904,7 @@
     "location": "Région antérieure du lobe temporal médial.",
     "function": "Participe notamment au traitement de la signification émotionnelle des informations.",
     "structure": "Ensemble de noyaux proches de l'hippocampe.",
-    "clinical": "",
+    "clinical": "Elle participe à l'anxiété et au stress après un traumatisme. Des thérapies aident à calmer ces réactions.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13896,6 +13930,8 @@
       "brain",
       "hippocampus_droit"
     ],
+    "mechanism": "Elle repère vite ce qui compte, surtout un danger. Elle prévient alors l'hypothalamus, et le cœur accélère.",
+    "facts": "Elle a la forme et la taille d'une amande, comme son nom l'indique.",
     "review_status": "introduction_non_validee",
     "detail": "Ses connexions contribuent à l'apprentissage émotionnel et aux réponses comportementales."
   },
@@ -13907,7 +13943,7 @@
     "location": "Partie postérieure de l'hémisphère cérébral.",
     "function": "Participe au traitement des informations visuelles.",
     "structure": "Région corticale postérieure.",
-    "clinical": "",
+    "clinical": "Une lésion peut faire perdre une partie de la vue alors que les yeux vont bien.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13937,6 +13973,8 @@
       "lateral_geniculate_droit"
     ],
     "color": "#d9c46c",
+    "mechanism": "Il reconnaît d'abord des lignes et des contrastes, puis d'autres zones en font des formes, des couleurs et des mouvements.",
+    "facts": "C'est le plus petit des quatre lobes. Le centre du regard y occupe une très grande place.",
     "review_status": "introduction_non_validee",
     "detail": "Le traitement visuel implique aussi de nombreuses autres structures cérébrales."
   },
@@ -13948,7 +13986,7 @@
     "location": "Région profonde du diencéphale, à côté du troisième ventricule.",
     "function": "Participe à la transmission et à l'intégration de nombreuses informations nerveuses.",
     "structure": "Ensemble de noyaux de substance grise.",
-    "clinical": "",
+    "clinical": "Un petit AVC à cet endroit peut endormir tout un côté du corps. Un engourdissement soudain doit faire appeler le 15 ou le 112.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13979,6 +14017,8 @@
       "lateral_geniculate_gauche",
       "medial_geniculate_gauche"
     ],
+    "mechanism": "Presque toutes les sensations y font une étape avant le cortex : la vue, l'ouïe, le toucher. L'odorat fait exception.",
+    "facts": "Il a la forme d'un petit œuf d'environ 3 cm. Il y en a un par hémisphère.",
     "review_status": "introduction_non_validee",
     "detail": "Il communique avec de multiples régions corticales et contribue à la modulation de leurs activités."
   },
@@ -13990,7 +14030,7 @@
     "location": "Région médiale du lobe temporal.",
     "function": "Participe à la formation de certains souvenirs et à la navigation spatiale.",
     "structure": "Structure courbe de la formation hippocampique.",
-    "clinical": "",
+    "clinical": "C'est une des premières zones touchées par la maladie d'Alzheimer. Des oublis qui gênent la vie de tous les jours doivent amener à consulter.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -14018,6 +14058,8 @@
       "gyrus_parahippocampal_gauche",
       "fornix_gauche"
     ],
+    "mechanism": "Il relie entre eux les éléments d'un moment vécu : le lieu, les gens, les sons. Le cortex garde ensuite le souvenir à long terme.",
+    "facts": "Il mesure environ 4 à 5 cm et rappelle la forme d'un hippocampe, d'où son nom.",
     "review_status": "introduction_non_validee",
     "detail": "Il fonctionne au sein de réseaux cérébraux étendus ; la mémoire ne dépend pas d'une seule structure."
   },
@@ -14029,7 +14071,7 @@
     "location": "Région antérieure du lobe temporal médial.",
     "function": "Participe notamment au traitement de la signification émotionnelle des informations.",
     "structure": "Ensemble de noyaux proches de l'hippocampe.",
-    "clinical": "",
+    "clinical": "Elle participe à l'anxiété et au stress après un traumatisme. Des thérapies aident à calmer ces réactions.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -14055,6 +14097,8 @@
       "brain",
       "hippocampus_gauche"
     ],
+    "mechanism": "Elle repère vite ce qui compte, surtout un danger. Elle prévient alors l'hypothalamus, et le cœur accélère.",
+    "facts": "Elle a la forme et la taille d'une amande, comme son nom l'indique.",
     "review_status": "introduction_non_validee",
     "detail": "Ses connexions contribuent à l'apprentissage émotionnel et aux réponses comportementales."
   },
@@ -14066,7 +14110,7 @@
     "location": "Partie postérieure de l'hémisphère cérébral.",
     "function": "Participe au traitement des informations visuelles.",
     "structure": "Région corticale postérieure.",
-    "clinical": "",
+    "clinical": "Une lésion peut faire perdre une partie de la vue alors que les yeux vont bien.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -14096,6 +14140,8 @@
       "lateral_geniculate_gauche"
     ],
     "color": "#d9c46c",
+    "mechanism": "Il reconnaît d'abord des lignes et des contrastes, puis d'autres zones en font des formes, des couleurs et des mouvements.",
+    "facts": "C'est le plus petit des quatre lobes. Le centre du regard y occupe une très grande place.",
     "review_status": "introduction_non_validee",
     "detail": "Le traitement visuel implique aussi de nombreuses autres structures cérébrales."
   },
@@ -14107,7 +14153,7 @@
     "location": "Sous le thalamus, près du troisième ventricule.",
     "function": "Contribue à la régulation des fonctions internes et hormonales.",
     "structure": "Région composée de plusieurs noyaux et connexions.",
-    "clinical": "",
+    "clinical": "S'il fabrique trop peu d'hormone antidiurétique, les reins perdent beaucoup d'eau. On a alors très soif et on urine énormément.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -14136,6 +14182,8 @@
       "mammillary_bodies",
       "optic_chiasm"
     ],
+    "mechanism": "Il surveille la température, la faim, la soif et le sommeil. Il commande aussi l'hypophyse, qui agit sur beaucoup de glandes.",
+    "facts": "Il pèse environ 4 g, soit moins de 1 % du cerveau.",
     "review_status": "introduction_non_validee",
     "detail": "Il interagit avec l'hypophyse et différents circuits nerveux."
   },
@@ -14147,7 +14195,7 @@
     "location": "Canal étroit traversant le mésencéphale.",
     "function": "Permet le passage du liquide cérébrospinal entre les troisième et quatrième ventricules.",
     "structure": "Conduit liquidien au sein du système ventriculaire.",
-    "clinical": "",
+    "clinical": "Étroit dès la naissance chez certains enfants, il peut causer une hydrocéphalie.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -14177,6 +14225,8 @@
       "posterior_commissure"
     ],
     "color": "#6fa9cc",
+    "mechanism": "Le liquide y passe par petites poussées, au rythme du cœur.",
+    "facts": "Il mesure environ 1,5 cm de long et 1 à 2 mm de large. C'est le passage le plus étroit du système.",
     "review_status": "introduction_non_validee",
     "detail": "Le modèle source matérialise la cavité, non sa paroi."
   },
@@ -22297,7 +22347,7 @@
     "location": "Lobe frontal, bord supérieur de l'hémisphère · côté droit",
     "function": "Participe à l'attention, à la planification et, dans sa partie postérieure, à la préparation des mouvements.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion peut rendre plus lent à commencer une action ou à parler.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22313,6 +22363,8 @@
       "gyrus_cingulate_droit",
       "brain"
     ],
+    "mechanism": "Il aide à garder un but en tête et à enchaîner les étapes d'un geste.",
+    "facts": "C'est le repli le plus haut du lobe frontal, tout le long du milieu.",
     "review_status": "introduction_non_validee",
     "detail": "Il se prolonge sur la face interne de l'hémisphère, où se trouve notamment l'aire motrice supplémentaire."
   },
@@ -22324,7 +22376,7 @@
     "location": "Lobe frontal, bord supérieur de l'hémisphère · côté gauche",
     "function": "Participe à l'attention, à la planification et, dans sa partie postérieure, à la préparation des mouvements.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion peut rendre plus lent à commencer une action ou à parler.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22340,6 +22392,8 @@
       "gyrus_cingulate_gauche",
       "brain"
     ],
+    "mechanism": "Il aide à garder un but en tête et à enchaîner les étapes d'un geste.",
+    "facts": "C'est le repli le plus haut du lobe frontal, tout le long du milieu.",
     "review_status": "introduction_non_validee",
     "detail": "Il se prolonge sur la face interne de l'hémisphère, où se trouve notamment l'aire motrice supplémentaire."
   },
@@ -22351,7 +22405,7 @@
     "location": "Lobe frontal, entre les gyrus frontaux supérieur et inférieur · côté droit",
     "function": "Participe à la mémoire de travail, à l'attention et à la prise de décision.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Dans certaines dépressions, on stimule cette zone avec un aimant posé sur la tête, sans opération.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22367,6 +22421,8 @@
       "gyrus_precentral_droit",
       "brain"
     ],
+    "mechanism": "Il garde une information quelques secondes, par exemple un numéro à composer, et la manipule.",
+    "facts": "À l'arrière, une zone participe au mouvement volontaire des yeux.",
     "review_status": "introduction_non_validee",
     "detail": "Il occupe une grande partie de la face externe du cortex préfrontal."
   },
@@ -22378,7 +22434,7 @@
     "location": "Lobe frontal, entre les gyrus frontaux supérieur et inférieur · côté gauche",
     "function": "Participe à la mémoire de travail, à l'attention et à la prise de décision.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Dans certaines dépressions, on stimule cette zone avec un aimant posé sur la tête, sans opération.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22394,6 +22450,8 @@
       "gyrus_precentral_gauche",
       "brain"
     ],
+    "mechanism": "Il garde une information quelques secondes, par exemple un numéro à composer, et la manipule.",
+    "facts": "À l'arrière, une zone participe au mouvement volontaire des yeux.",
     "review_status": "introduction_non_validee",
     "detail": "Il occupe une grande partie de la face externe du cortex préfrontal."
   },
@@ -22405,7 +22463,7 @@
     "location": "Lobe frontal, au-dessus du sillon latéral · côté droit",
     "function": "Participe au langage et au contrôle des réponses.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion de la région de Broca rend la parole lente et difficile, alors que la compréhension reste souvent bonne. C'est une aphasie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22421,6 +22479,8 @@
       "insula_droit",
       "brain"
     ],
+    "mechanism": "Il prépare les mots et les gestes de la bouche. Il aide aussi à retenir une réponse trop rapide.",
+    "facts": "Il a trois parties. Les deux plus en arrière forment la région de Broca.",
     "review_status": "introduction_non_validee",
     "detail": "La région de Broca, associée à la production du langage, se trouve dans ce gyrus, le plus souvent dans l'hémisphère gauche."
   },
@@ -22432,7 +22492,7 @@
     "location": "Lobe frontal, au-dessus du sillon latéral · côté gauche",
     "function": "Participe au langage et au contrôle des réponses.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion de la région de Broca rend la parole lente et difficile, alors que la compréhension reste souvent bonne. C'est une aphasie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22448,6 +22508,8 @@
       "insula_gauche",
       "brain"
     ],
+    "mechanism": "Il prépare les mots et les gestes de la bouche. Il aide aussi à retenir une réponse trop rapide.",
+    "facts": "Il a trois parties. Les deux plus en arrière forment la région de Broca.",
     "review_status": "introduction_non_validee",
     "detail": "La région de Broca, associée à la production du langage, se trouve dans ce gyrus, le plus souvent dans l'hémisphère gauche."
   },
@@ -22459,7 +22521,7 @@
     "location": "Lobe frontal, juste devant le sillon central · côté droit",
     "function": "Commande une grande partie des mouvements volontaires du côté opposé du corps.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Un visage qui tombe d'un côté, un bras faible ou une parole troublée, d'un coup, peuvent annoncer un AVC. Il faut appeler le 15 ou le 112 tout de suite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22476,6 +22538,8 @@
       "gyrus_postcentral_droit",
       "brain"
     ],
+    "mechanism": "Il envoie les ordres vers la moelle. Les pieds sont commandés en haut et au milieu, la main plus bas sur le côté, le visage encore plus bas.",
+    "facts": "Il se trouve juste devant le sillon central, à la limite du lobe pariétal.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient le cortex moteur primaire. Les parties du corps y sont représentées de façon ordonnée ; la main et le visage y occupent une grande place."
   },
@@ -22487,7 +22551,7 @@
     "location": "Lobe frontal, juste devant le sillon central · côté gauche",
     "function": "Commande une grande partie des mouvements volontaires du côté opposé du corps.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Un visage qui tombe d'un côté, un bras faible ou une parole troublée, d'un coup, peuvent annoncer un AVC. Il faut appeler le 15 ou le 112 tout de suite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22504,6 +22568,8 @@
       "gyrus_postcentral_gauche",
       "brain"
     ],
+    "mechanism": "Il envoie les ordres vers la moelle. Les pieds sont commandés en haut et au milieu, la main plus bas sur le côté, le visage encore plus bas.",
+    "facts": "Il se trouve juste devant le sillon central, à la limite du lobe pariétal.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient le cortex moteur primaire. Les parties du corps y sont représentées de façon ordonnée ; la main et le visage y occupent une grande place."
   },
@@ -22515,7 +22581,7 @@
     "location": "Lobe pariétal, juste derrière le sillon central · côté droit",
     "function": "Reçoit les informations du toucher et de la position du corps, venues surtout du côté opposé.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion peut endormir une partie du côté opposé, ou empêcher de reconnaître un objet au toucher.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22531,6 +22597,8 @@
       "thalamus_droit",
       "brain"
     ],
+    "mechanism": "Il situe un contact, sa force et la position des membres, même les yeux fermés.",
+    "facts": "Les lèvres et le bout des doigts y occupent beaucoup plus de place que le dos.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient le cortex somatosensoriel primaire, organisé selon les parties du corps."
   },
@@ -22542,7 +22610,7 @@
     "location": "Lobe pariétal, juste derrière le sillon central · côté gauche",
     "function": "Reçoit les informations du toucher et de la position du corps, venues surtout du côté opposé.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion peut endormir une partie du côté opposé, ou empêcher de reconnaître un objet au toucher.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22558,6 +22626,8 @@
       "thalamus_gauche",
       "brain"
     ],
+    "mechanism": "Il situe un contact, sa force et la position des membres, même les yeux fermés.",
+    "facts": "Les lèvres et le bout des doigts y occupent beaucoup plus de place que le dos.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient le cortex somatosensoriel primaire, organisé selon les parties du corps."
   },
@@ -22569,7 +22639,7 @@
     "location": "Lobe pariétal inférieur, autour de l'extrémité du sillon latéral · côté droit",
     "function": "Participe au traitement des sons du langage et à l'intégration des sensations.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "À gauche, une lésion peut gêner la répétition des mots. À droite, on peut ne plus faire attention au côté gauche.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22585,6 +22655,8 @@
       "gyrus_temporal_superior_droit",
       "brain"
     ],
+    "mechanism": "Il garde un court instant les sons d'un mot, pour le répéter ou l'écrire.",
+    "facts": "Il entoure la fin du sillon latéral, au-dessus de l'oreille.",
     "review_status": "introduction_non_validee",
     "detail": "Avec le gyrus angulaire, il forme le lobule pariétal inférieur."
   },
@@ -22596,7 +22668,7 @@
     "location": "Lobe pariétal inférieur, autour de l'extrémité du sillon latéral · côté gauche",
     "function": "Participe au traitement des sons du langage et à l'intégration des sensations.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "À gauche, une lésion peut gêner la répétition des mots. À droite, on peut ne plus faire attention au côté gauche.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22612,6 +22684,8 @@
       "gyrus_temporal_superior_gauche",
       "brain"
     ],
+    "mechanism": "Il garde un court instant les sons d'un mot, pour le répéter ou l'écrire.",
+    "facts": "Il entoure la fin du sillon latéral, au-dessus de l'oreille.",
     "review_status": "introduction_non_validee",
     "detail": "Avec le gyrus angulaire, il forme le lobule pariétal inférieur."
   },
@@ -22623,7 +22697,7 @@
     "location": "Lobe pariétal inférieur, en arrière du gyrus supramarginal · côté droit",
     "function": "Participe à la lecture, au calcul et à la compréhension du sens.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion à gauche peut gêner la lecture, l'écriture ou le calcul.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22639,6 +22713,8 @@
       "gyrus_temporal_middle_droit",
       "brain"
     ],
+    "mechanism": "Il relie ce qu'on voit, ce qu'on entend et ce que cela veut dire. C'est utile pour lire et compter.",
+    "facts": "Il est juste derrière le gyrus supramarginal.",
     "review_status": "introduction_non_validee",
     "detail": "Il se situe au carrefour des lobes pariétal, temporal et occipital."
   },
@@ -22650,7 +22726,7 @@
     "location": "Lobe pariétal inférieur, en arrière du gyrus supramarginal · côté gauche",
     "function": "Participe à la lecture, au calcul et à la compréhension du sens.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion à gauche peut gêner la lecture, l'écriture ou le calcul.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22666,6 +22742,8 @@
       "gyrus_temporal_middle_gauche",
       "brain"
     ],
+    "mechanism": "Il relie ce qu'on voit, ce qu'on entend et ce que cela veut dire. C'est utile pour lire et compter.",
+    "facts": "Il est juste derrière le gyrus supramarginal.",
     "review_status": "introduction_non_validee",
     "detail": "Il se situe au carrefour des lobes pariétal, temporal et occipital."
   },
@@ -22677,7 +22755,7 @@
     "location": "Lobe temporal, sous le sillon latéral · côté droit",
     "function": "Traite les sons et participe à la compréhension du langage.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion de la région de Wernicke gêne la compréhension : la parole reste facile, mais les mots n'ont plus de sens.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22694,6 +22772,8 @@
       "insula_droit",
       "brain"
     ],
+    "mechanism": "Les sons y sont classés selon leur hauteur, un peu comme sur un clavier. Les zones voisines en font des mots ou de la musique.",
+    "facts": "Il est juste sous le sillon latéral, à la hauteur de l'oreille.",
     "review_status": "introduction_non_validee",
     "detail": "Le cortex auditif primaire se trouve sur sa face supérieure, cachée dans le sillon latéral. La région de Wernicke se situe vers sa partie postérieure, le plus souvent à gauche."
   },
@@ -22705,7 +22785,7 @@
     "location": "Lobe temporal, sous le sillon latéral · côté gauche",
     "function": "Traite les sons et participe à la compréhension du langage.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion de la région de Wernicke gêne la compréhension : la parole reste facile, mais les mots n'ont plus de sens.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22722,6 +22802,8 @@
       "insula_gauche",
       "brain"
     ],
+    "mechanism": "Les sons y sont classés selon leur hauteur, un peu comme sur un clavier. Les zones voisines en font des mots ou de la musique.",
+    "facts": "Il est juste sous le sillon latéral, à la hauteur de l'oreille.",
     "review_status": "introduction_non_validee",
     "detail": "Le cortex auditif primaire se trouve sur sa face supérieure, cachée dans le sillon latéral. La région de Wernicke se situe vers sa partie postérieure, le plus souvent à gauche."
   },
@@ -22733,7 +22815,7 @@
     "location": "Lobe temporal, face externe · côté droit",
     "function": "Participe à la compréhension du sens des mots et, vers l'arrière, à la perception du mouvement.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une atteinte peut faire chercher ses mots.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22749,6 +22831,8 @@
       "gyrus_temporal_inferior_droit",
       "brain"
     ],
+    "mechanism": "Il aide à retrouver un mot et ce qu'il désigne.",
+    "facts": "À l'arrière, une petite zone, appelée MT ou V5, détecte le mouvement.",
     "review_status": "introduction_non_validee",
     "detail": "Il s'étend entre les gyrus temporaux supérieur et inférieur."
   },
@@ -22760,7 +22844,7 @@
     "location": "Lobe temporal, face externe · côté gauche",
     "function": "Participe à la compréhension du sens des mots et, vers l'arrière, à la perception du mouvement.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une atteinte peut faire chercher ses mots.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22776,6 +22860,8 @@
       "gyrus_temporal_inferior_gauche",
       "brain"
     ],
+    "mechanism": "Il aide à retrouver un mot et ce qu'il désigne.",
+    "facts": "À l'arrière, une petite zone, appelée MT ou V5, détecte le mouvement.",
     "review_status": "introduction_non_validee",
     "detail": "Il s'étend entre les gyrus temporaux supérieur et inférieur."
   },
@@ -22787,7 +22873,7 @@
     "location": "Lobe temporal, bord inférieur · côté droit",
     "function": "Participe à la reconnaissance visuelle des objets.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion peut empêcher de reconnaître un objet pourtant bien vu. C'est une agnosie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22803,6 +22889,8 @@
       "occipital_lobe_droit",
       "brain"
     ],
+    "mechanism": "Il combine des formes et des couleurs pour reconnaître un objet, quel que soit l'angle.",
+    "facts": "Il longe le bord inférieur du lobe temporal, au-dessus de l'os.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit des informations visuelles déjà traitées par le lobe occipital."
   },
@@ -22814,7 +22902,7 @@
     "location": "Lobe temporal, bord inférieur · côté gauche",
     "function": "Participe à la reconnaissance visuelle des objets.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Une lésion peut empêcher de reconnaître un objet pourtant bien vu. C'est une agnosie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22830,6 +22918,8 @@
       "occipital_lobe_gauche",
       "brain"
     ],
+    "mechanism": "Il combine des formes et des couleurs pour reconnaître un objet, quel que soit l'angle.",
+    "facts": "Il longe le bord inférieur du lobe temporal, au-dessus de l'os.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit des informations visuelles déjà traitées par le lobe occipital."
   },
@@ -22841,7 +22931,7 @@
     "location": "Face inférieure des lobes temporal et occipital · côté droit",
     "function": "Participe à la reconnaissance des visages et des mots écrits.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Certaines personnes reconnaissent très mal les visages, parfois depuis la naissance. C'est la prosopagnosie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22857,6 +22947,8 @@
       "occipital_lobe_droit",
       "brain"
     ],
+    "mechanism": "Une zone, surtout à droite, réagit aux visages. Une autre, à gauche, réagit aux mots écrits et se forme quand on apprend à lire.",
+    "facts": "Il est sous le cerveau : on ne le voit pas de côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il est situé entre le gyrus temporal inférieur et le gyrus parahippocampique."
   },
@@ -22868,7 +22960,7 @@
     "location": "Face inférieure des lobes temporal et occipital · côté gauche",
     "function": "Participe à la reconnaissance des visages et des mots écrits.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Certaines personnes reconnaissent très mal les visages, parfois depuis la naissance. C'est la prosopagnosie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22884,6 +22976,8 @@
       "occipital_lobe_gauche",
       "brain"
     ],
+    "mechanism": "Une zone, surtout à droite, réagit aux visages. Une autre, à gauche, réagit aux mots écrits et se forme quand on apprend à lire.",
+    "facts": "Il est sous le cerveau : on ne le voit pas de côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il est situé entre le gyrus temporal inférieur et le gyrus parahippocampique."
   },
@@ -22895,7 +22989,7 @@
     "location": "Face interne et inférieure du lobe temporal · côté droit",
     "function": "Participe à la mémoire et à la reconnaissance des lieux.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Se perdre dans un lieu familier peut être un signe précoce de la maladie d'Alzheimer. Il faut en parler à un médecin.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22911,6 +23005,8 @@
       "gyrus_cingulate_droit",
       "brain"
     ],
+    "mechanism": "Il traite les décors et les lieux, puis transmet ces informations à l'hippocampe.",
+    "facts": "Sa partie avant, le cortex entorhinal, contient des cellules qui servent à se repérer dans l'espace.",
     "review_status": "introduction_non_validee",
     "detail": "Il entoure l'hippocampe et échange avec lui de nombreuses informations."
   },
@@ -22922,7 +23018,7 @@
     "location": "Face interne et inférieure du lobe temporal · côté gauche",
     "function": "Participe à la mémoire et à la reconnaissance des lieux.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Se perdre dans un lieu familier peut être un signe précoce de la maladie d'Alzheimer. Il faut en parler à un médecin.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22938,6 +23034,8 @@
       "gyrus_cingulate_gauche",
       "brain"
     ],
+    "mechanism": "Il traite les décors et les lieux, puis transmet ces informations à l'hippocampe.",
+    "facts": "Sa partie avant, le cortex entorhinal, contient des cellules qui servent à se repérer dans l'espace.",
     "review_status": "introduction_non_validee",
     "detail": "Il entoure l'hippocampe et échange avec lui de nombreuses informations."
   },
@@ -22949,7 +23047,7 @@
     "location": "Face interne de l'hémisphère, au-dessus du corps calleux · côté droit",
     "function": "Participe aux émotions, à l'attention, à la douleur et au contrôle de l'action.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Il participe à la façon dont on supporte une douleur qui dure.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22965,6 +23063,8 @@
       "corpus_callosum",
       "brain"
     ],
+    "mechanism": "Il signale une erreur ou un conflit et aide à changer de stratégie. Il réagit aussi à la douleur.",
+    "facts": "Il forme une ceinture autour du corps calleux, ce que veut dire son nom.",
     "review_status": "introduction_non_validee",
     "detail": "Il suit la courbe du corps calleux et appartient au lobe limbique."
   },
@@ -22976,7 +23076,7 @@
     "location": "Face interne de l'hémisphère, au-dessus du corps calleux · côté gauche",
     "function": "Participe aux émotions, à l'attention, à la douleur et au contrôle de l'action.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Il participe à la façon dont on supporte une douleur qui dure.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -22992,6 +23092,8 @@
       "corpus_callosum",
       "brain"
     ],
+    "mechanism": "Il signale une erreur ou un conflit et aide à changer de stratégie. Il réagit aussi à la douleur.",
+    "facts": "Il forme une ceinture autour du corps calleux, ce que veut dire son nom.",
     "review_status": "introduction_non_validee",
     "detail": "Il suit la courbe du corps calleux et appartient au lobe limbique."
   },
@@ -23003,7 +23105,7 @@
     "location": "Au fond du sillon latéral, cachée par les lobes voisins · côté droit",
     "function": "Participe à la perception de l'état interne du corps, au goût et à la douleur.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Elle est nourrie par une artère souvent touchée lors d'un AVC.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23018,6 +23120,8 @@
       "gyrus_temporal_superior_droit",
       "putamen_droit"
     ],
+    "mechanism": "Elle réunit les messages du cœur, du ventre et de la peau. Elle aide ainsi à ressentir la faim, le dégoût ou une émotion.",
+    "facts": "Son nom veut dire île : elle est cachée au fond du sillon latéral.",
     "review_status": "introduction_non_validee",
     "detail": "Il faut écarter les lobes frontal, pariétal et temporal pour la voir."
   },
@@ -23029,7 +23133,7 @@
     "location": "Au fond du sillon latéral, cachée par les lobes voisins · côté gauche",
     "function": "Participe à la perception de l'état interne du corps, au goût et à la douleur.",
     "structure": "Repli du cortex cérébral : substance grise en surface, substance blanche en profondeur.",
-    "clinical": "",
+    "clinical": "Elle est nourrie par une artère souvent touchée lors d'un AVC.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23044,6 +23148,8 @@
       "gyrus_temporal_superior_gauche",
       "putamen_gauche"
     ],
+    "mechanism": "Elle réunit les messages du cœur, du ventre et de la peau. Elle aide ainsi à ressentir la faim, le dégoût ou une émotion.",
+    "facts": "Son nom veut dire île : elle est cachée au fond du sillon latéral.",
     "review_status": "introduction_non_validee",
     "detail": "Il faut écarter les lobes frontal, pariétal et temporal pour la voir."
   },
@@ -23055,7 +23161,7 @@
     "location": "Profondeur de l'hémisphère, le long du ventricule latéral · côté droit",
     "function": "Participe au contrôle des mouvements, à l'apprentissage et à la motivation.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Dans la maladie de Huntington, une maladie héréditaire, il rétrécit. Des mouvements involontaires apparaissent.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23070,6 +23176,8 @@
       "internal_capsule_droit",
       "brain_ventricle_right"
     ],
+    "mechanism": "Avec le putamen, il aide à choisir une action et à en freiner d'autres. La dopamine règle cet équilibre.",
+    "facts": "Sa tête touche le ventricule latéral et sa queue finit près de l'amygdale.",
     "review_status": "introduction_non_validee",
     "detail": "En forme de C, il comprend une tête, un corps et une queue. Avec le putamen, il forme le striatum."
   },
@@ -23081,7 +23189,7 @@
     "location": "Profondeur de l'hémisphère, le long du ventricule latéral · côté gauche",
     "function": "Participe au contrôle des mouvements, à l'apprentissage et à la motivation.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Dans la maladie de Huntington, une maladie héréditaire, il rétrécit. Des mouvements involontaires apparaissent.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23096,6 +23204,8 @@
       "internal_capsule_gauche",
       "brain_ventricle_left"
     ],
+    "mechanism": "Avec le putamen, il aide à choisir une action et à en freiner d'autres. La dopamine règle cet équilibre.",
+    "facts": "Sa tête touche le ventricule latéral et sa queue finit près de l'amygdale.",
     "review_status": "introduction_non_validee",
     "detail": "En forme de C, il comprend une tête, un corps et une queue. Avec le putamen, il forme le striatum."
   },
@@ -23107,7 +23217,7 @@
     "location": "Profondeur de l'hémisphère, en dehors du globus pallidus · côté droit",
     "function": "Participe à la régulation des mouvements et à l'apprentissage des gestes.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Dans la maladie de Parkinson, il reçoit trop peu de dopamine. Une tension trop élevée peut aussi y provoquer un saignement.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23122,6 +23232,8 @@
       "caudate_droit",
       "globus_pallidus_droit"
     ],
+    "mechanism": "À force de répétition, il automatise des gestes : on finit par les faire sans y penser.",
+    "facts": "C'est la partie extérieure du noyau lenticulaire, sous l'insula.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit des informations de vastes régions du cortex. Avec le globus pallidus, il forme le noyau lenticulaire."
   },
@@ -23133,7 +23245,7 @@
     "location": "Profondeur de l'hémisphère, en dehors du globus pallidus · côté gauche",
     "function": "Participe à la régulation des mouvements et à l'apprentissage des gestes.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Dans la maladie de Parkinson, il reçoit trop peu de dopamine. Une tension trop élevée peut aussi y provoquer un saignement.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23148,6 +23260,8 @@
       "caudate_gauche",
       "globus_pallidus_gauche"
     ],
+    "mechanism": "À force de répétition, il automatise des gestes : on finit par les faire sans y penser.",
+    "facts": "C'est la partie extérieure du noyau lenticulaire, sous l'insula.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit des informations de vastes régions du cortex. Avec le globus pallidus, il forme le noyau lenticulaire."
   },
@@ -23159,7 +23273,7 @@
     "location": "Profondeur de l'hémisphère, en dedans du putamen · côté droit",
     "function": "Transmet et module les signaux des noyaux gris qui règlent le mouvement.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Une stimulation électrique, avec une fine électrode, peut y être placée dans certaines formes de Parkinson ou de dystonie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23174,6 +23288,8 @@
       "thalamus_droit",
       "internal_capsule_droit"
     ],
+    "mechanism": "Au repos, sa partie interne freine le thalamus. Ce frein se lève juste au bon moment pour laisser partir un geste.",
+    "facts": "Son nom veut dire globe pâle : ses nombreuses fibres lui donnent une couleur claire.",
     "review_status": "introduction_non_validee",
     "detail": "Il comporte une partie externe et une partie interne ; la partie interne envoie ses fibres surtout vers le thalamus."
   },
@@ -23185,7 +23301,7 @@
     "location": "Profondeur de l'hémisphère, en dedans du putamen · côté gauche",
     "function": "Transmet et module les signaux des noyaux gris qui règlent le mouvement.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Une stimulation électrique, avec une fine électrode, peut y être placée dans certaines formes de Parkinson ou de dystonie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23200,6 +23316,8 @@
       "thalamus_gauche",
       "internal_capsule_gauche"
     ],
+    "mechanism": "Au repos, sa partie interne freine le thalamus. Ce frein se lève juste au bon moment pour laisser partir un geste.",
+    "facts": "Son nom veut dire globe pâle : ses nombreuses fibres lui donnent une couleur claire.",
     "review_status": "introduction_non_validee",
     "detail": "Il comporte une partie externe et une partie interne ; la partie interne envoie ses fibres surtout vers le thalamus."
   },
@@ -23211,7 +23329,7 @@
     "location": "Entre le noyau caudé et le noyau lenticulaire · côté droit",
     "function": "Fait passer des fibres entre le cortex frontal, le thalamus et le tronc cérébral.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Beaucoup de fibres passent dans la capsule interne, dans peu de place. Un petit AVC y a donc de grands effets.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23226,6 +23344,8 @@
       "globus_pallidus_droit",
       "thalamus_droit"
     ],
+    "mechanism": "Il relie surtout l'avant du cerveau et le thalamus, dans les deux sens.",
+    "facts": "Il passe entre le noyau caudé et le noyau lenticulaire.",
     "review_status": "introduction_non_validee",
     "detail": "La capsule interne entière comprend aussi un genou et un bras postérieur, où passe une grande partie des fibres motrices."
   },
@@ -23237,7 +23357,7 @@
     "location": "Entre le noyau caudé et le noyau lenticulaire · côté gauche",
     "function": "Fait passer des fibres entre le cortex frontal, le thalamus et le tronc cérébral.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Beaucoup de fibres passent dans la capsule interne, dans peu de place. Un petit AVC y a donc de grands effets.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23252,6 +23372,8 @@
       "globus_pallidus_gauche",
       "thalamus_gauche"
     ],
+    "mechanism": "Il relie surtout l'avant du cerveau et le thalamus, dans les deux sens.",
+    "facts": "Il passe entre le noyau caudé et le noyau lenticulaire.",
     "review_status": "introduction_non_validee",
     "detail": "La capsule interne entière comprend aussi un genou et un bras postérieur, où passe une grande partie des fibres motrices."
   },
@@ -23263,7 +23385,7 @@
     "location": "Sous le corps calleux, en arche au-dessus du thalamus · côté droit",
     "function": "Relie l'hippocampe à l'hypothalamus et à d'autres régions profondes.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une lésion des deux côtés peut empêcher de former de nouveaux souvenirs.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23279,6 +23401,8 @@
       "septum_pellucidum",
       "anterior_commissure"
     ],
+    "mechanism": "Il emporte les messages de l'hippocampe sous le corps calleux, puis vers le bas.",
+    "facts": "Il dessine un arc, d'où son nom, qui veut dire voûte en latin.",
     "review_status": "introduction_non_validee",
     "detail": "Il appartient aux circuits de la mémoire et rejoint notamment les corps mamillaires."
   },
@@ -23290,7 +23414,7 @@
     "location": "Sous le corps calleux, en arche au-dessus du thalamus · côté gauche",
     "function": "Relie l'hippocampe à l'hypothalamus et à d'autres régions profondes.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une lésion des deux côtés peut empêcher de former de nouveaux souvenirs.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23306,6 +23430,8 @@
       "septum_pellucidum",
       "anterior_commissure"
     ],
+    "mechanism": "Il emporte les messages de l'hippocampe sous le corps calleux, puis vers le bas.",
+    "facts": "Il dessine un arc, d'où son nom, qui veut dire voûte en latin.",
     "review_status": "introduction_non_validee",
     "detail": "Il appartient aux circuits de la mémoire et rejoint notamment les corps mamillaires."
   },
@@ -23317,7 +23443,7 @@
     "location": "À l'intérieur du ventricule latéral · côté droit",
     "function": "Produit du liquide cérébrospinal.",
     "structure": "Tissu très vascularisé recouvert d'un épithélium spécialisé.",
-    "clinical": "",
+    "clinical": "Avec l'âge, il contient souvent des grains de calcium, visibles au scanner. C'est normal.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23330,6 +23456,8 @@
     "related": [
       "brain_ventricle_right"
     ],
+    "mechanism": "Ses cellules filtrent le sang et choisissent ce qui passe dans le liquide.",
+    "facts": "Tous les plexus réunis fabriquent environ 500 ml par jour. Il y en a seulement 150 ml environ à la fois : le liquide est donc renouvelé plusieurs fois.",
     "review_status": "introduction_non_validee",
     "detail": "D'autres plexus choroïdes existent dans les troisième et quatrième ventricules."
   },
@@ -23341,7 +23469,7 @@
     "location": "À l'intérieur du ventricule latéral · côté gauche",
     "function": "Produit du liquide cérébrospinal.",
     "structure": "Tissu très vascularisé recouvert d'un épithélium spécialisé.",
-    "clinical": "",
+    "clinical": "Avec l'âge, il contient souvent des grains de calcium, visibles au scanner. C'est normal.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23354,6 +23482,8 @@
     "related": [
       "brain_ventricle_left"
     ],
+    "mechanism": "Ses cellules filtrent le sang et choisissent ce qui passe dans le liquide.",
+    "facts": "Tous les plexus réunis fabriquent environ 500 ml par jour. Il y en a seulement 150 ml environ à la fois : le liquide est donc renouvelé plusieurs fois.",
     "review_status": "introduction_non_validee",
     "detail": "D'autres plexus choroïdes existent dans les troisième et quatrième ventricules."
   },
@@ -23365,7 +23495,7 @@
     "location": "De l'arrière de l'œil au chiasma optique · côté droit",
     "function": "Transmet au cerveau les informations de la rétine.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une baisse rapide de la vue d'un œil, avec une douleur quand il bouge, peut venir d'une inflammation du nerf. Il faut consulter vite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -23381,6 +23511,8 @@
       "eye_optic_disc_droit",
       "eye_muscle_rectus_medial_droit"
     ],
+    "mechanism": "Il porte environ un million de fibres, chacune avec une petite partie de l'image.",
+    "facts": "Il mesure environ 5 cm, de l'œil au chiasma. C'est en fait un prolongement du cerveau.",
     "review_status": "introduction_non_validee",
     "detail": "Il s'agit du deuxième nerf crânien. Ses fibres proviennent des cellules ganglionnaires de la rétine."
   },
@@ -23392,7 +23524,7 @@
     "location": "De l'arrière de l'œil au chiasma optique · côté gauche",
     "function": "Transmet au cerveau les informations de la rétine.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une baisse rapide de la vue d'un œil, avec une douleur quand il bouge, peut venir d'une inflammation du nerf. Il faut consulter vite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -23408,6 +23540,8 @@
       "eye_optic_disc_gauche",
       "eye_muscle_rectus_medial_gauche"
     ],
+    "mechanism": "Il porte environ un million de fibres, chacune avec une petite partie de l'image.",
+    "facts": "Il mesure environ 5 cm, de l'œil au chiasma. C'est en fait un prolongement du cerveau.",
     "review_status": "introduction_non_validee",
     "detail": "Il s'agit du deuxième nerf crânien. Ses fibres proviennent des cellules ganglionnaires de la rétine."
   },
@@ -23419,7 +23553,7 @@
     "location": "Du chiasma optique au thalamus · côté droit",
     "function": "Transmet les informations de la moitié opposée du champ visuel.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une lésion fait perdre la même moitié de l'image dans les deux yeux.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -23433,6 +23567,8 @@
       "optic_chiasm",
       "lateral_geniculate_droit"
     ],
+    "mechanism": "Il réunit les fibres des deux yeux qui regardent du même côté, ce qui aide à voir en relief.",
+    "facts": "Il contourne le mésencéphale jusqu'au corps géniculé latéral.",
     "review_status": "introduction_non_validee",
     "detail": "Après le chiasma, chaque tractus réunit des fibres venues des deux yeux."
   },
@@ -23444,7 +23580,7 @@
     "location": "Du chiasma optique au thalamus · côté gauche",
     "function": "Transmet les informations de la moitié opposée du champ visuel.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une lésion fait perdre la même moitié de l'image dans les deux yeux.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -23458,6 +23594,8 @@
       "optic_chiasm",
       "lateral_geniculate_gauche"
     ],
+    "mechanism": "Il réunit les fibres des deux yeux qui regardent du même côté, ce qui aide à voir en relief.",
+    "facts": "Il contourne le mésencéphale jusqu'au corps géniculé latéral.",
     "review_status": "introduction_non_validee",
     "detail": "Après le chiasma, chaque tractus réunit des fibres venues des deux yeux."
   },
@@ -23469,7 +23607,7 @@
     "location": "Arrière du thalamus · côté droit",
     "function": "Relaie les informations visuelles vers le lobe occipital.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Un AVC à cet endroit peut faire perdre une partie du champ de vision.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23484,6 +23622,8 @@
       "occipital_lobe_droit",
       "thalamus_droit"
     ],
+    "mechanism": "Il trie les informations de la vue, comme les couleurs, les détails et le mouvement, puis les envoie au cortex.",
+    "facts": "Il est formé de six couches. Chaque couche reçoit les signaux d'un seul œil.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit la plupart des fibres du tractus optique."
   },
@@ -23495,7 +23635,7 @@
     "location": "Arrière du thalamus · côté gauche",
     "function": "Relaie les informations visuelles vers le lobe occipital.",
     "structure": "Noyau de substance grise.",
-    "clinical": "",
+    "clinical": "Un AVC à cet endroit peut faire perdre une partie du champ de vision.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23510,6 +23650,8 @@
       "occipital_lobe_gauche",
       "thalamus_gauche"
     ],
+    "mechanism": "Il trie les informations de la vue, comme les couleurs, les détails et le mouvement, puis les envoie au cortex.",
+    "facts": "Il est formé de six couches. Chaque couche reçoit les signaux d'un seul œil.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit la plupart des fibres du tractus optique."
   },
@@ -23536,6 +23678,8 @@
       "inferior_colliculus_droit",
       "thalamus_droit"
     ],
+    "mechanism": "C'est la dernière étape du son avant le cortex. Il participe à l'attention qu'on porte à un bruit.",
+    "facts": "Il est juste à côté du corps géniculé latéral, qui sert à la vue.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit des fibres venues surtout du colliculus inférieur."
   },
@@ -23562,6 +23706,8 @@
       "inferior_colliculus_gauche",
       "thalamus_gauche"
     ],
+    "mechanism": "C'est la dernière étape du son avant le cortex. Il participe à l'attention qu'on porte à un bruit.",
+    "facts": "Il est juste à côté du corps géniculé latéral, qui sert à la vue.",
     "review_status": "introduction_non_validee",
     "detail": "Il reçoit des fibres venues surtout du colliculus inférieur."
   },
@@ -23587,6 +23733,8 @@
       "midbrain",
       "inferior_colliculus_droit"
     ],
+    "mechanism": "Quand quelque chose bouge sur le côté, il tourne vite les yeux et la tête dans cette direction.",
+    "facts": "Il réunit la vue, l'ouïe et le toucher sur une même carte de l'espace.",
     "review_status": "introduction_non_validee",
     "detail": "Les quatre colliculus forment ensemble la lame quadrijumelle."
   },
@@ -23612,6 +23760,8 @@
       "midbrain",
       "inferior_colliculus_gauche"
     ],
+    "mechanism": "Quand quelque chose bouge sur le côté, il tourne vite les yeux et la tête dans cette direction.",
+    "facts": "Il réunit la vue, l'ouïe et le toucher sur une même carte de l'espace.",
     "review_status": "introduction_non_validee",
     "detail": "Les quatre colliculus forment ensemble la lame quadrijumelle."
   },
@@ -23638,6 +23788,8 @@
       "superior_colliculus_droit",
       "midbrain"
     ],
+    "mechanism": "Il compare le son reçu par chaque oreille. Une petite différence de temps ou de force indique d'où vient le bruit.",
+    "facts": "Il est juste sous le colliculus supérieur. C'est une des zones du cerveau les plus actives.",
     "review_status": "introduction_non_validee",
     "detail": "Il participe à la localisation des sons et envoie des fibres au corps géniculé médial."
   },
@@ -23664,6 +23816,8 @@
       "superior_colliculus_gauche",
       "midbrain"
     ],
+    "mechanism": "Il compare le son reçu par chaque oreille. Une petite différence de temps ou de force indique d'où vient le bruit.",
+    "facts": "Il est juste sous le colliculus supérieur. C'est une des zones du cerveau les plus actives.",
     "review_status": "introduction_non_validee",
     "detail": "Il participe à la localisation des sons et envoie des fibres au corps géniculé médial."
   },
@@ -23675,7 +23829,7 @@
     "location": "Arrière et bas du crâne, sous les lobes occipitaux",
     "function": "Coordonne les mouvements, l'équilibre et l'apprentissage des gestes.",
     "structure": "Deux hémisphères réunis par le vermis, à la surface finement plissée.",
-    "clinical": "",
+    "clinical": "L'alcool le perturbe vite : la marche devient hésitante et la parole pâteuse. Les mêmes signes, d'un coup et sans alcool, sont une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23691,6 +23845,8 @@
       "brain_ventricle_fourth",
       "brain"
     ],
+    "mechanism": "Il compare le geste prévu et le geste réel, puis corrige l'écart. C'est ainsi qu'on apprend à faire du vélo ou à jouer du piano.",
+    "facts": "Il représente environ 10 % de la masse du cerveau, mais contient plus de la moitié de ses neurones.",
     "review_status": "introduction_non_validee",
     "detail": "Il compare les commandes motrices et les informations sensorielles pour ajuster le mouvement. Il ne déclenche pas lui-même les mouvements volontaires."
   },
@@ -23702,7 +23858,7 @@
     "location": "Sous le cortex cérébral",
     "function": "Relie entre elles les régions du cerveau.",
     "structure": "Axones, dont beaucoup sont entourés de myéline.",
-    "clinical": "",
+    "clinical": "Dans la sclérose en plaques, les défenses du corps attaquent la myéline. Les messages passent alors moins bien.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23716,6 +23872,8 @@
       "corpus_callosum",
       "brain"
     ],
+    "mechanism": "La myéline, une gaine grasse, isole les fibres et accélère les messages, jusqu'à environ 100 mètres par seconde.",
+    "facts": "Elle occupe à peu près la moitié du volume du cerveau. La myéline lui donne sa couleur.",
     "review_status": "introduction_non_validee",
     "detail": "Ses fibres relient des régions d'un même hémisphère, les deux hémisphères entre eux, ou le cortex aux structures plus basses."
   },
@@ -23727,7 +23885,7 @@
     "location": "Entre les deux hémisphères, au-dessus des ventricules latéraux",
     "function": "Échange les informations entre les hémisphères droit et gauche.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Dans de rares épilepsies très graves, on le coupe en partie pour empêcher les crises de passer d'un côté à l'autre.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23747,6 +23905,8 @@
       "anterior_commissure",
       "brain"
     ],
+    "mechanism": "Grâce à lui, ce que voit ou touche un côté est connu de l'autre.",
+    "facts": "Il mesure environ 10 cm et contient à peu près 200 millions de fibres.",
     "review_status": "introduction_non_validee",
     "detail": "On y distingue d'avant en arrière le rostrum, le genou, le tronc et le splénium."
   },
@@ -23758,7 +23918,7 @@
     "location": "Plan médian, entre les deux ventricules latéraux",
     "function": "Sépare les parties antérieures des ventricules latéraux.",
     "structure": "Mince cloison tendue entre le corps calleux et le fornix.",
-    "clinical": "",
+    "clinical": "Chez certaines personnes, un petit espace rempli de liquide sépare ses deux lames. C'est le plus souvent une simple variante.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23775,6 +23935,8 @@
       "brain_ventricle_right",
       "brain_ventricle_left"
     ],
+    "mechanism": "Cette cloison ne traite pas d'information importante. Elle sépare surtout les deux cavités.",
+    "facts": "Elle a une épaisseur de quelques millimètres au plus.",
     "review_status": "introduction_non_validee",
     "detail": "Il est formé de deux lames accolées."
   },
@@ -23801,6 +23963,8 @@
       "fornix_droit",
       "fornix_gauche"
     ],
+    "mechanism": "Elle fait circuler des informations entre les deux côtés, dont certaines liées aux odeurs.",
+    "facts": "Elle mesure quelques millimètres d'épaisseur. Les médecins s'en servent comme repère sur les images du cerveau.",
     "review_status": "introduction_non_validee",
     "detail": "Elle est beaucoup plus petite que le corps calleux."
   },
@@ -23812,7 +23976,7 @@
     "location": "Plan médian, au-dessus de l'aqueduc cérébral",
     "function": "Participe au réflexe des deux pupilles à la lumière.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une masse qui appuie ici peut empêcher de lever les yeux.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23826,6 +23990,8 @@
       "cerebral_aqueduct",
       "midbrain"
     ],
+    "mechanism": "Quand on éclaire un seul œil, elle aide à prévenir l'autre côté : les deux pupilles se resserrent ensemble.",
+    "facts": "Elle est juste au-dessus de l'entrée de l'aqueduc cérébral.",
     "review_status": "introduction_non_validee",
     "detail": "Elle croise la ligne médiane à la jonction entre le mésencéphale et le diencéphale."
   },
@@ -23837,7 +24003,7 @@
     "location": "Sous l'hypothalamus, en arrière de l'hypophyse",
     "function": "Participent aux circuits de la mémoire.",
     "structure": "Deux petits noyaux arrondis de l'hypothalamus.",
-    "clinical": "",
+    "clinical": "Un manque important de vitamine B1, souvent lié à l'alcool, peut les abîmer et causer de graves trous de mémoire.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23852,6 +24018,8 @@
       "fornix_gauche",
       "hypothalamus"
     ],
+    "mechanism": "Ils forment un relais entre l'hippocampe et le thalamus. Ce circuit aide à garder les souvenirs récents.",
+    "facts": "Ils sont visibles sous le cerveau, comme deux petits pois côte à côte.",
     "review_status": "introduction_non_validee",
     "detail": "Ils reçoivent des fibres du fornix et envoient des fibres vers le thalamus."
   },
@@ -23863,7 +24031,7 @@
     "location": "Face avant du mésencéphale",
     "function": "Font descendre les fibres du cortex vers le tronc cérébral et la moelle épinière.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une lésion d'un côté affaiblit le côté opposé du corps, car les fibres se croisent plus bas.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
     "sex": "both",
@@ -23877,6 +24045,8 @@
       "midbrain",
       "pons"
     ],
+    "mechanism": "Ils portent les ordres des mouvements volontaires, du cortex vers le tronc cérébral et la moelle.",
+    "facts": "Ils forment deux grosses colonnes à l'avant du mésencéphale.",
     "review_status": "introduction_non_validee",
     "detail": "Ils prolongent vers le bas les fibres de la capsule interne."
   },
@@ -23888,7 +24058,7 @@
     "location": "Sous l'hypothalamus, au-dessus de l'hypophyse",
     "function": "Croise une partie des fibres visuelles.",
     "structure": "Faisceau de fibres nerveuses, donc de substance blanche.",
-    "clinical": "",
+    "clinical": "Une tumeur de l'hypophyse peut appuyer dessus. On perd alors la vue sur les deux côtés, comme avec des œillères.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -23906,6 +24076,8 @@
       "pituitary",
       "hypothalamus"
     ],
+    "mechanism": "Grâce à ce croisement, tout ce qui est à gauche du regard arrive à droite du cerveau, et inversement.",
+    "facts": "Il a la forme d'un X, juste au-dessus de l'hypophyse.",
     "review_status": "introduction_non_validee",
     "detail": "Les fibres venues de la moitié nasale de chaque rétine changent de côté. Chaque hémisphère reçoit ainsi la moitié opposée du champ visuel."
   },
@@ -23917,7 +24089,7 @@
     "location": "Dans les orbites",
     "function": "Captent la lumière et forment l'image sur la rétine.",
     "structure": "Paroi à trois couches autour de milieux transparents.",
-    "clinical": "",
+    "clinical": "Une perte brutale de la vue, même sans douleur, est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -23955,6 +24127,8 @@
       "eye_muscle_oblique_superior_gauche",
       "eye_muscle_oblique_inferior_gauche"
     ],
+    "mechanism": "L'œil règle la lumière avec l'iris et la netteté avec le cristallin. Six muscles le dirigent vers ce qu'on regarde.",
+    "facts": "Un œil adulte mesure environ 24 mm. Ses parties sont détaillées dans les régions Œil droit et Œil gauche.",
     "review_status": "introduction_non_validee",
     "detail": "La lumière traverse la cornée, la pupille et le cristallin avant d'atteindre la rétine, qui la transforme en signaux nerveux."
   },
@@ -23990,7 +24164,7 @@
     "location": "Dans le sein, devant le muscle grand pectoral, côté droit",
     "function": "Produit le lait après une grossesse.",
     "structure": "Lobes glandulaires, conduits et sinus lactifères, mamelon et aréole.",
-    "clinical": "",
+    "clinical": "Une boule, un creux dans la peau ou un mamelon qui change doit être montré à un médecin. En France, une mammographie est proposée tous les deux ans de 50 à 74 ans.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -23999,6 +24173,8 @@
     "related": [
       "pectoralis_droit"
     ],
+    "mechanism": "Après la naissance, une hormone, la prolactine, fait produire le lait. Une autre, l'ocytocine, le pousse vers le mamelon quand le bébé tète.",
+    "facts": "Chaque sein contient 15 à 20 conduits. L'aréole mesure en général 2,5 à 10 cm de diamètre.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque lobe est drainé par un conduit lactifère qui s'ouvre au mamelon. Le volume du sein dépend surtout du tissu graisseux, qui n'est pas représenté ici."
   },
@@ -24010,7 +24186,7 @@
     "location": "Entre l'utérus et l'ovaire, côté droit",
     "function": "Conduit l'ovocyte vers l'utérus ; la fécondation y a habituellement lieu.",
     "structure": "Isthme, ampoule et infundibulum bordé de franges.",
-    "clinical": "",
+    "clinical": "Un œuf peut s'y fixer par erreur : c'est la grossesse extra-utérine. Une douleur vive du bas-ventre ou un malaise en début de grossesse est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -24022,6 +24198,8 @@
       "ligament_ovary_droit",
       "ligament_uterus_broad"
     ],
+    "mechanism": "La fécondation a lieu le plus souvent dans l'ampoule, sa partie large. L'œuf fécondé met ensuite quelques jours à gagner l'utérus.",
+    "facts": "Elle mesure environ 10 cm et son passage est très étroit près de l'utérus.",
     "review_status": "introduction_non_validee",
     "detail": "Les franges recueillent l'ovocyte libéré par l'ovaire. Les cils de la muqueuse et les contractions de la paroi le font avancer vers l'utérus."
   },
@@ -24033,7 +24211,7 @@
     "location": "Dans le sein, devant le muscle grand pectoral, côté gauche",
     "function": "Produit le lait après une grossesse.",
     "structure": "Lobes glandulaires, conduits et sinus lactifères, mamelon et aréole.",
-    "clinical": "",
+    "clinical": "Une boule, un creux dans la peau ou un mamelon qui change doit être montré à un médecin. En France, une mammographie est proposée tous les deux ans de 50 à 74 ans.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -24042,6 +24220,8 @@
     "related": [
       "pectoralis_gauche"
     ],
+    "mechanism": "Après la naissance, une hormone, la prolactine, fait produire le lait. Une autre, l'ocytocine, le pousse vers le mamelon quand le bébé tète.",
+    "facts": "Chaque sein contient 15 à 20 conduits. L'aréole mesure en général 2,5 à 10 cm de diamètre.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque lobe est drainé par un conduit lactifère qui s'ouvre au mamelon. Le volume du sein dépend surtout du tissu graisseux, qui n'est pas représenté ici."
   },
@@ -24053,7 +24233,7 @@
     "location": "Entre l'utérus et l'ovaire, côté gauche",
     "function": "Conduit l'ovocyte vers l'utérus ; la fécondation y a habituellement lieu.",
     "structure": "Isthme, ampoule et infundibulum bordé de franges.",
-    "clinical": "",
+    "clinical": "Un œuf peut s'y fixer par erreur : c'est la grossesse extra-utérine. Une douleur vive du bas-ventre ou un malaise en début de grossesse est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -24065,6 +24245,8 @@
       "ligament_ovary_gauche",
       "ligament_uterus_broad"
     ],
+    "mechanism": "La fécondation a lieu le plus souvent dans l'ampoule, sa partie large. L'œuf fécondé met ensuite quelques jours à gagner l'utérus.",
+    "facts": "Elle mesure environ 10 cm et son passage est très étroit près de l'utérus.",
     "review_status": "introduction_non_validee",
     "detail": "Les franges recueillent l'ovocyte libéré par l'ovaire. Les cils de la muqueuse et les contractions de la paroi le font avancer vers l'utérus."
   },
@@ -24076,7 +24258,7 @@
     "location": "Entre le col de l'utérus et la vulve, derrière la vessie et devant le rectum",
     "function": "Reçoit le pénis lors d'un rapport, laisse passer les règles et le bébé lors de l'accouchement.",
     "structure": "Conduit musculaire et élastique tapissé d'une muqueuse plissée.",
-    "clinical": "",
+    "clinical": "Il se nettoie tout seul : les douches vaginales sont déconseillées. Des démangeaisons ou des pertes inhabituelles doivent amener à consulter.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -24089,6 +24271,8 @@
       "ligament_uterus_cardinal_droit",
       "ligament_uterus_cardinal_gauche"
     ],
+    "mechanism": "Des bactéries utiles, les lactobacilles, y produisent de l'acide lactique. Ce milieu acide freine les microbes.",
+    "facts": "Il mesure environ 10 cm et s'allonge lors d'un rapport. Son pH est en dessous de 4,5.",
     "review_status": "introduction_non_validee",
     "detail": "Sa paroi s'étire puis reprend sa forme. Le col de l'utérus fait saillie dans sa partie haute."
   },
@@ -26061,7 +26245,7 @@
     "location": "De l'angle de l'utérus vers le canal inguinal · côté droit",
     "function": "Aide à garder l'utérus incliné vers l'avant.",
     "structure": "Cordon fibreux et musculaire lisse.",
-    "clinical": "",
+    "clinical": "Pendant la grossesse, son étirement peut donner de brèves douleurs à l'aine quand on change de position. C'est fréquent et sans gravité.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26073,6 +26257,8 @@
       "ligament_uterus_broad",
       "ligament_inguinal_droit"
     ],
+    "mechanism": "Il retient l'utérus quand la vessie se remplit et le pousse vers l'arrière.",
+    "facts": "Il mesure environ 10 à 12 cm et part juste en dessous de la trompe.",
     "review_status": "introduction_non_validee",
     "detail": "Il traverse le canal inguinal et se termine dans la grande lèvre. Il s'étire pendant la grossesse."
   },
@@ -26084,7 +26270,7 @@
     "location": "Du col de l'utérus au sacrum · côté droit",
     "function": "Retient le col de l'utérus en arrière.",
     "structure": "Bande de tissu conjonctif et de muscle lisse.",
-    "clinical": "",
+    "clinical": "Après des accouchements ou avec l'âge, ces soutiens peuvent se relâcher. L'utérus descend alors : c'est un prolapsus, qui se soigne. L'endométriose touche souvent cet endroit.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26096,6 +26282,8 @@
       "sacrum",
       "rectum_organ"
     ],
+    "mechanism": "Il tire le col vers l'arrière, ce qui aide l'utérus à rester penché vers l'avant, au-dessus de la vessie.",
+    "facts": "Il va du col de l'utérus au sacrum, un de chaque côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il passe à côté du rectum."
   },
@@ -26107,7 +26295,7 @@
     "location": "Du col de l'utérus vers la paroi latérale du bassin · côté droit",
     "function": "Soutient le col de l'utérus et le haut du vagin.",
     "structure": "Épaississement du tissu conjonctif, à la base du ligament large.",
-    "clinical": "",
+    "clinical": "Après des accouchements ou avec l'âge, ces soutiens peuvent se relâcher. L'utérus descend alors : c'est un prolapsus, qui se soigne.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26119,6 +26307,8 @@
       "vagina",
       "ligament_uterus_broad"
     ],
+    "mechanism": "Il attache le col et le haut du vagin aux parois du bassin. C'est un des principaux soutiens de l'utérus.",
+    "facts": "Il est traversé par l'artère utérine et de nombreuses veines.",
     "review_status": "introduction_non_validee",
     "detail": "L'artère utérine y chemine en passant au-dessus de l'uretère."
   },
@@ -26130,7 +26320,7 @@
     "location": "De l'ovaire à la paroi du bassin · côté droit",
     "function": "Relie l'ovaire à la paroi et conduit ses vaisseaux.",
     "structure": "Repli du péritoine.",
-    "clinical": "",
+    "clinical": "Si l'ovaire tourne sur ce ligament, son sang ne passe plus : c'est la torsion, une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26140,6 +26330,8 @@
     "related": [
       "ovary_droit"
     ],
+    "mechanism": "Il sert de chemin aux vaisseaux de l'ovaire, qui viennent de très haut, près des reins.",
+    "facts": "L'artère de l'ovaire naît directement de l'aorte.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient l'artère, la veine et les nerfs de l'ovaire. On le nomme aussi ligament infundibulo-pelvien."
   },
@@ -26151,7 +26343,7 @@
     "location": "De l'ovaire à l'angle de l'utérus · côté droit",
     "function": "Relie l'ovaire à l'utérus.",
     "structure": "Cordon fibreux.",
-    "clinical": "",
+    "clinical": "Il est rarement malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26163,6 +26355,8 @@
       "uterus",
       "uterine_tube_droit"
     ],
+    "mechanism": "Il garde l'ovaire près de l'utérus, à portée des franges de la trompe.",
+    "facts": "Avant la naissance, il forme avec le ligament rond un seul long cordon, le gubernaculum.",
     "review_status": "introduction_non_validee",
     "detail": "Il se situe dans le ligament large, sous la trompe utérine."
   },
@@ -26369,7 +26563,7 @@
     "location": "De l'angle de l'utérus vers le canal inguinal · côté gauche",
     "function": "Aide à garder l'utérus incliné vers l'avant.",
     "structure": "Cordon fibreux et musculaire lisse.",
-    "clinical": "",
+    "clinical": "Pendant la grossesse, son étirement peut donner de brèves douleurs à l'aine quand on change de position. C'est fréquent et sans gravité.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26381,6 +26575,8 @@
       "ligament_uterus_broad",
       "ligament_inguinal_gauche"
     ],
+    "mechanism": "Il retient l'utérus quand la vessie se remplit et le pousse vers l'arrière.",
+    "facts": "Il mesure environ 10 à 12 cm et part juste en dessous de la trompe.",
     "review_status": "introduction_non_validee",
     "detail": "Il traverse le canal inguinal et se termine dans la grande lèvre. Il s'étire pendant la grossesse."
   },
@@ -26392,7 +26588,7 @@
     "location": "Du col de l'utérus au sacrum · côté gauche",
     "function": "Retient le col de l'utérus en arrière.",
     "structure": "Bande de tissu conjonctif et de muscle lisse.",
-    "clinical": "",
+    "clinical": "Après des accouchements ou avec l'âge, ces soutiens peuvent se relâcher. L'utérus descend alors : c'est un prolapsus, qui se soigne. L'endométriose touche souvent cet endroit.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26404,6 +26600,8 @@
       "sacrum",
       "rectum_organ"
     ],
+    "mechanism": "Il tire le col vers l'arrière, ce qui aide l'utérus à rester penché vers l'avant, au-dessus de la vessie.",
+    "facts": "Il va du col de l'utérus au sacrum, un de chaque côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il passe à côté du rectum."
   },
@@ -26415,7 +26613,7 @@
     "location": "Du col de l'utérus vers la paroi latérale du bassin · côté gauche",
     "function": "Soutient le col de l'utérus et le haut du vagin.",
     "structure": "Épaississement du tissu conjonctif, à la base du ligament large.",
-    "clinical": "",
+    "clinical": "Après des accouchements ou avec l'âge, ces soutiens peuvent se relâcher. L'utérus descend alors : c'est un prolapsus, qui se soigne.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26427,6 +26625,8 @@
       "vagina",
       "ligament_uterus_broad"
     ],
+    "mechanism": "Il attache le col et le haut du vagin aux parois du bassin. C'est un des principaux soutiens de l'utérus.",
+    "facts": "Il est traversé par l'artère utérine et de nombreuses veines.",
     "review_status": "introduction_non_validee",
     "detail": "L'artère utérine y chemine en passant au-dessus de l'uretère."
   },
@@ -26438,7 +26638,7 @@
     "location": "De l'ovaire à la paroi du bassin · côté gauche",
     "function": "Relie l'ovaire à la paroi et conduit ses vaisseaux.",
     "structure": "Repli du péritoine.",
-    "clinical": "",
+    "clinical": "Si l'ovaire tourne sur ce ligament, son sang ne passe plus : c'est la torsion, une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26448,6 +26648,8 @@
     "related": [
       "ovary_gauche"
     ],
+    "mechanism": "Il sert de chemin aux vaisseaux de l'ovaire, qui viennent de très haut, près des reins.",
+    "facts": "L'artère de l'ovaire naît directement de l'aorte.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient l'artère, la veine et les nerfs de l'ovaire. On le nomme aussi ligament infundibulo-pelvien."
   },
@@ -26459,7 +26661,7 @@
     "location": "De l'ovaire à l'angle de l'utérus · côté gauche",
     "function": "Relie l'ovaire à l'utérus.",
     "structure": "Cordon fibreux.",
-    "clinical": "",
+    "clinical": "Il est rarement malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26471,6 +26673,8 @@
       "uterus",
       "uterine_tube_gauche"
     ],
+    "mechanism": "Il garde l'ovaire près de l'utérus, à portée des franges de la trompe.",
+    "facts": "Avant la naissance, il forme avec le ligament rond un seul long cordon, le gubernaculum.",
     "review_status": "introduction_non_validee",
     "detail": "Il se situe dans le ligament large, sous la trompe utérine."
   },
@@ -26482,7 +26686,7 @@
     "location": "De chaque côté de l'utérus, jusqu'aux parois du bassin",
     "function": "Relie l'utérus, les trompes et les ovaires aux parois du bassin.",
     "structure": "Double repli du péritoine, tendu comme un drap.",
-    "clinical": "",
+    "clinical": "De petits kystes sans gravité s'y forment parfois, près de la trompe.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
     "sex": "female",
@@ -26501,6 +26705,8 @@
       "ovary_droit",
       "ovary_gauche"
     ],
+    "mechanism": "Il ne porte pas vraiment l'utérus. Il l'enveloppe et conduit ses vaisseaux et ses nerfs.",
+    "facts": "Il a trois parties : une pour l'utérus, une pour la trompe et une pour l'ovaire.",
     "review_status": "introduction_non_validee",
     "detail": "Il enveloppe l'utérus et les trompes : il n'apparaît donc que lorsqu'il est choisi dans le catalogue, pour ne pas les cacher."
   },
@@ -26512,7 +26718,7 @@
     "location": "Canal vertébral, en face de la vertèbre C1 sur ce modèle",
     "function": "Commande surtout de petits muscles entre le crâne et les premières vertèbres.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion aussi haute arrête la respiration. Une aide par machine est alors nécessaire.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26526,6 +26732,8 @@
       "c1",
       "cord_c2"
     ],
+    "mechanism": "Ses nerfs règlent finement la position du crâne et aident à garder le regard stable.",
+    "facts": "C'est le segment le plus haut, juste sous la moelle allongée.",
     "review_status": "introduction_non_validee",
     "detail": "Il n'a le plus souvent pas de zone de peau propre. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent."
   },
@@ -26537,7 +26745,7 @@
     "location": "Canal vertébral, en face de la vertèbre C1 sur ce modèle",
     "function": "Participe aux mouvements de la tête.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "L'irritation de ce nerf peut donner des douleurs qui partent de la nuque vers le crâne.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26552,6 +26760,8 @@
       "cord_c1",
       "cord_c3"
     ],
+    "mechanism": "Avec C1 et C3, il aide à tourner et à pencher la tête.",
+    "facts": "Son nerf sensitif principal, le grand nerf occipital, monte jusqu'au sommet du crâne.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : l'arrière de la tête. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26563,7 +26773,7 @@
     "location": "Canal vertébral, en face de la vertèbre C2 sur ce modèle",
     "function": "Participe aux mouvements du cou et, avec C4 et C5, au diaphragme.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Avec une lésion à ce niveau ou au-dessus, il faut en général une aide pour respirer.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26578,6 +26788,8 @@
       "cord_c2",
       "cord_c4"
     ],
+    "mechanism": "Il commande une partie du nerf phrénique, donc du diaphragme.",
+    "facts": "Les segments C3, C4 et C5 participent tous les trois à la respiration.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le côté du cou et le creux au-dessus de la clavicule. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26589,7 +26801,7 @@
     "location": "Canal vertébral, en face de la vertèbre C3 sur ce modèle",
     "function": "Principal niveau du nerf phrénique, qui commande le diaphragme.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une douleur ressentie à l'épaule peut venir du diaphragme : les deux dépendent des mêmes segments.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26605,6 +26817,8 @@
       "muscle_diaphragm",
       "cord_c5"
     ],
+    "mechanism": "Le nerf phrénique en descend jusqu'au diaphragme, dans tout le thorax.",
+    "facts": "Le diaphragme est loin de son nerf d'origine, car il se forme près du cou chez l'embryon.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le haut de l'épaule. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26616,7 +26830,7 @@
     "location": "Canal vertébral, en face de la vertèbre C4 sur ce modèle",
     "function": "Commande notamment la flexion du coude et l'écartement du bras.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Après une lésion juste en dessous, la personne peut plier le coude, mais pas bouger la main.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26631,6 +26845,8 @@
       "cord_c4",
       "cord_c6"
     ],
+    "mechanism": "Il permet d'écarter le bras et, avec C6, de plier le coude.",
+    "facts": "Le réflexe du biceps teste surtout C5 et C6. Ici commence le plexus brachial, le réseau de nerfs du bras.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la face externe du bras. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26642,7 +26858,7 @@
     "location": "Canal vertébral, en face de la vertèbre C5 sur ce modèle",
     "function": "Commande notamment l'extension du poignet.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une hernie discale du cou peut donner une douleur jusqu'au pouce.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26657,6 +26873,8 @@
       "cord_c5",
       "cord_c7"
     ],
+    "mechanism": "Relever le poignet referme un peu les doigts, par simple tension des tendons. Cela aide des personnes paralysées à saisir un objet.",
+    "facts": "Le réflexe du brachio-radial, sur l'avant-bras, teste surtout ce niveau.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le pouce. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26668,7 +26886,7 @@
     "location": "Canal vertébral, en face de la vertèbre C6 sur ce modèle",
     "function": "Commande notamment l'extension du coude.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une hernie discale du cou touche souvent ce nerf, avec une douleur jusqu'au majeur.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26683,6 +26901,8 @@
       "cord_c6",
       "cord_c8"
     ],
+    "mechanism": "Il permet de tendre le coude, donc de pousser et de se soulever.",
+    "facts": "Le réflexe du triceps teste surtout ce niveau.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le majeur. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26694,7 +26914,7 @@
     "location": "Canal vertébral, en face de la vertèbre C6 sur ce modèle",
     "function": "Commande notamment la flexion des doigts.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une atteinte peut affaiblir la prise et endormir le petit doigt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26709,6 +26929,8 @@
       "cord_c7",
       "cord_t1"
     ],
+    "mechanism": "Il permet de serrer la main, avec les muscles de l'avant-bras.",
+    "facts": "Son nerf sort entre la septième vertèbre cervicale et la première thoracique.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le petit doigt. Il y a huit segments cervicaux pour sept vertèbres cervicales. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent."
   },
@@ -26720,7 +26942,7 @@
     "location": "Canal vertébral, en face de la vertèbre C7 sur ce modèle",
     "function": "Commande notamment l'écartement des doigts.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une atteinte près de lui peut aussi rétrécir une pupille et faire tomber un peu la paupière du même côté.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26735,6 +26957,8 @@
       "cord_c8",
       "cord_t2"
     ],
+    "mechanism": "Il commande surtout les petits muscles de la main, pour les gestes précis.",
+    "facts": "C'est le dernier segment du plexus brachial et le premier d'où partent des fibres du système sympathique.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la face interne du coude. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26746,7 +26970,7 @@
     "location": "Canal vertébral, en face de la vertèbre T1 sur ce modèle",
     "function": "Commande des muscles entre les côtes.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion à ce niveau peut paralyser les jambes et une partie du tronc, mais laisse les bras libres.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26761,6 +26985,8 @@
       "cord_t1",
       "cord_t3"
     ],
+    "mechanism": "Ses nerfs suivent chacun une côte. Ils font bouger la cage thoracique et ramènent le toucher de la peau.",
+    "facts": "Le toucher de l'intérieur du haut du bras passe aussi par ce segment.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le creux de l'aisselle. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26772,7 +26998,7 @@
     "location": "Canal vertébral, en face de la vertèbre T2 sur ce modèle",
     "function": "Commande des muscles entre les côtes.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Un zona peut suivre cette bande de peau, d'un seul côté du corps, avec des boutons et une douleur.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26787,6 +27013,8 @@
       "cord_t2",
       "cord_t4"
     ],
+    "mechanism": "Ses nerfs suivent chacun une côte. Ils font bouger la cage thoracique et ramènent le toucher de la peau.",
+    "facts": "Des fibres du système sympathique en partent aussi vers le cœur et les bronches.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : une bande autour du haut de la poitrine. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26798,7 +27026,7 @@
     "location": "Canal vertébral, en face de la vertèbre T3 sur ce modèle",
     "function": "Commande des muscles entre les côtes.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion à ce niveau peut paralyser les jambes et une partie du tronc, mais laisse les bras libres.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26813,6 +27041,8 @@
       "cord_t3",
       "cord_t5"
     ],
+    "mechanism": "Ses nerfs suivent chacun une côte. Ils font bouger la cage thoracique et ramènent le toucher de la peau.",
+    "facts": "C'est un repère simple pour les soignants : la ligne des mamelons, chez l'homme.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la hauteur des mamelons. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26824,7 +27054,7 @@
     "location": "Canal vertébral, en face de la vertèbre T4 sur ce modèle",
     "function": "Commande des muscles entre les côtes.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Un zona peut suivre cette bande de peau, d'un seul côté du corps, avec des boutons et une douleur.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26839,6 +27069,8 @@
       "cord_t4",
       "cord_t6"
     ],
+    "mechanism": "Ses nerfs suivent chacun une côte. Ils font bouger la cage thoracique et ramènent le toucher de la peau.",
+    "facts": "Il est au milieu du thorax, là où la moelle est la plus fine.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : une bande entre les mamelons et la pointe du sternum. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26850,7 +27082,7 @@
     "location": "Canal vertébral, en face de la vertèbre T5 sur ce modèle",
     "function": "Commande des muscles entre les côtes.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Quand la lésion est à ce niveau ou plus haut, la tension peut monter brusquement, par exemple si la vessie est trop pleine. C'est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26865,6 +27097,8 @@
       "cord_t5",
       "cord_t7"
     ],
+    "mechanism": "Ses nerfs suivent chacun une côte. Ils font bouger la cage thoracique et ramènent le toucher de la peau.",
+    "facts": "Vers ce niveau commencent les fibres qui règlent les vaisseaux de l'intestin.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la hauteur de la pointe du sternum. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26876,7 +27110,7 @@
     "location": "Canal vertébral, en face de la vertèbre T6 sur ce modèle",
     "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion à ce niveau peut paralyser les jambes. Les bras et une bonne partie du tronc gardent leur force.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26891,6 +27125,8 @@
       "cord_t6",
       "cord_t8"
     ],
+    "mechanism": "Ses nerfs suivent les côtes, puis descendent vers le ventre. Ils servent à tousser, à souffler et à tenir le tronc droit.",
+    "facts": "Il commande déjà le haut des muscles du ventre.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : une bande sous la pointe du sternum. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26902,7 +27138,7 @@
     "location": "Canal vertébral, en face de la vertèbre T7 sur ce modèle",
     "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Un zona peut suivre cette bande de peau, d'un seul côté du corps, avec des boutons et une douleur.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26917,6 +27153,8 @@
       "cord_t7",
       "cord_t9"
     ],
+    "mechanism": "Ses nerfs suivent les côtes, puis descendent vers le ventre. Ils servent à tousser, à souffler et à tenir le tronc droit.",
+    "facts": "Ses fibres sympathiques participent à la commande de l'estomac et du foie.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : une bande entre la pointe du sternum et le nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26928,7 +27166,7 @@
     "location": "Canal vertébral, en face de la vertèbre T8 sur ce modèle",
     "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion à ce niveau peut paralyser les jambes. Les bras et une bonne partie du tronc gardent leur force.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26943,6 +27181,8 @@
       "cord_t8",
       "cord_t10"
     ],
+    "mechanism": "Ses nerfs suivent les côtes, puis descendent vers le ventre. Ils servent à tousser, à souffler et à tenir le tronc droit.",
+    "facts": "Frotter la peau du ventre au-dessus du nombril fait se contracter les muscles : ce réflexe teste ce niveau.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : une bande juste au-dessus du nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26954,7 +27194,7 @@
     "location": "Canal vertébral, en face de la vertèbre T9 sur ce modèle",
     "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une appendicite commence souvent par une douleur autour du nombril, car l'appendice envoie ses signaux vers ce segment.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26969,6 +27209,8 @@
       "cord_t9",
       "cord_t11"
     ],
+    "mechanism": "Ses nerfs suivent les côtes, puis descendent vers le ventre. Ils servent à tousser, à souffler et à tenir le tronc droit.",
+    "facts": "Le nombril est le repère le plus connu de la sensibilité du tronc.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la hauteur du nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -26980,7 +27222,7 @@
     "location": "Canal vertébral, en face de la vertèbre T10 sur ce modèle",
     "function": "Commande des muscles entre les côtes et de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion à ce niveau peut paralyser les jambes. Les bras et une bonne partie du tronc gardent leur force.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -26995,6 +27237,8 @@
       "cord_t10",
       "cord_t12"
     ],
+    "mechanism": "Ses nerfs suivent les côtes, puis descendent vers le ventre. Ils servent à tousser, à souffler et à tenir le tronc droit.",
+    "facts": "Frotter la peau du ventre sous le nombril teste ce niveau.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : une bande sous le nombril. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27006,7 +27250,7 @@
     "location": "Canal vertébral, en face de la vertèbre T10 sur ce modèle",
     "function": "Commande des muscles de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une lésion à ce niveau peut paralyser les jambes. Les bras et une bonne partie du tronc gardent leur force.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27021,6 +27265,8 @@
       "cord_t11",
       "cord_l1"
     ],
+    "mechanism": "Ses nerfs suivent les côtes, puis descendent vers le ventre. Ils servent à tousser, à souffler et à tenir le tronc droit.",
+    "facts": "Son nerf passe sous la douzième côte, et non entre deux côtes.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le pli de l'aine, en son milieu. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27032,7 +27278,7 @@
     "location": "Canal vertébral, en face de la vertèbre T11 sur ce modèle",
     "function": "Participe à la commande du bas de la paroi abdominale.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une douleur de rein peut descendre vers l'aine, car elle suit en partie ce niveau.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27047,6 +27293,8 @@
       "cord_t12",
       "cord_l2"
     ],
+    "mechanism": "Il commande le bas des muscles du ventre et reçoit les sensations de l'aine.",
+    "facts": "Ici commence l'élargissement de la moelle qui sert aux jambes.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le haut de la cuisse, sous l'aine. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27058,7 +27306,7 @@
     "location": "Canal vertébral, en face de la vertèbre T11 sur ce modèle",
     "function": "Commande notamment la flexion de la hanche.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une atteinte rend difficile de monter un escalier ou de se lever d'une chaise.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27073,6 +27321,8 @@
       "cord_l1",
       "cord_l3"
     ],
+    "mechanism": "Il permet de lever la cuisse, par exemple pour monter une marche.",
+    "facts": "C'est le dernier segment d'où partent des fibres sympathiques.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le milieu de l'avant de la cuisse. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27084,7 +27334,7 @@
     "location": "Canal vertébral, en face de la vertèbre T12 sur ce modèle",
     "function": "Commande notamment l'extension du genou.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Si ce segment est touché, le genou peut lâcher pendant la marche.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27099,6 +27349,8 @@
       "cord_l2",
       "cord_l4"
     ],
+    "mechanism": "Il tend le genou, ce qui empêche la jambe de plier quand on est debout.",
+    "facts": "Le muscle de la cuisse qui tend le genou, le quadriceps, dépend de L2, L3 et L4.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la face interne du genou. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27110,7 +27362,7 @@
     "location": "Canal vertébral, en face de la vertèbre T12 sur ce modèle",
     "function": "Commande notamment le relèvement du pied et participe au réflexe du genou.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une atteinte de L4 ou de L5 peut faire traîner le pied.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27125,6 +27377,8 @@
       "cord_l3",
       "cord_l5"
     ],
+    "mechanism": "Il relève le pied et aide à tendre le genou.",
+    "facts": "Un petit coup sous la rotule fait partir la jambe : ce réflexe teste surtout L4.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : la cheville, côté interne. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27136,7 +27390,7 @@
     "location": "Canal vertébral, en face de la vertèbre T12 sur ce modèle",
     "function": "Commande notamment l'extension du gros orteil.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Son nerf est souvent touché dans la sciatique, avec une douleur jusqu'au dessus du pied.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27151,6 +27405,8 @@
       "cord_l4",
       "cord_s1"
     ],
+    "mechanism": "Il relève le gros orteil et stabilise le bassin quand on est sur une jambe.",
+    "facts": "Il n'a pas de réflexe facile à tester, contrairement à L4 et S1.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le dessus du pied. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Ce segment se trouve plus haut que la vertèbre du même nom, car la colonne grandit plus que la moelle."
   },
@@ -27162,7 +27418,7 @@
     "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
     "function": "Commande notamment l'abaissement du pied et participe au réflexe de la cheville.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une sciatique de S1 descend derrière la jambe jusqu'au bord externe du pied.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27177,6 +27433,8 @@
       "cord_l5",
       "cord_s2"
     ],
+    "mechanism": "Il abaisse le pied, pour pousser sur le sol, marcher sur la pointe et courir.",
+    "facts": "Un petit coup sur le tendon d'Achille abaisse le pied : ce réflexe teste ce niveau.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le bord externe du talon. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
   },
@@ -27188,7 +27446,7 @@
     "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
     "function": "Participe à la flexion des orteils et, avec S3 et S4, à la commande de la vessie et du rectum.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une perte de sensation entre les jambes, avec du mal à uriner ou à se retenir, est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27203,6 +27461,8 @@
       "cord_s1",
       "cord_s3"
     ],
+    "mechanism": "Avec S3 et S4, il règle la vessie : la laisser se remplir, puis la vider au bon moment.",
+    "facts": "Les segments sacrés sont tout petits et tassés dans la pointe de la moelle, le cône terminal.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le creux derrière le genou. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
   },
@@ -27214,7 +27474,7 @@
     "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
     "function": "Participe à la commande de la vessie, du rectum et des organes génitaux.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une perte de sensation entre les jambes, avec du mal à uriner ou à se retenir, est une urgence. Dans certaines fuites urinaires, on stimule ce nerf avec un petit appareil.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27229,6 +27489,8 @@
       "cord_s2",
       "cord_s4"
     ],
+    "mechanism": "Ses fibres font se contracter la vessie et participent à l'érection.",
+    "facts": "Le nerf pudendal, qui commande le plancher du bassin, naît de S2, S3 et S4.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le bas de la fesse, sur l'ischion. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
   },
@@ -27240,7 +27502,7 @@
     "location": "Canal vertébral, en face de la vertèbre L1 sur ce modèle",
     "function": "Participe à la commande du plancher pelvien et du sphincter externe de l'anus.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Une perte de sensation entre les jambes, avec du mal à uriner ou à se retenir, est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27256,6 +27518,8 @@
       "muscle_external_anal_sphincter",
       "cord_s5"
     ],
+    "mechanism": "Il garde le sphincter et le plancher du bassin fermés, même pendant le sommeil.",
+    "facts": "Les soignants testent ce niveau par la sensation autour de l'anus.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le pourtour de l'anus, avec S5. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle."
   },
@@ -27267,7 +27531,7 @@
     "location": "Canal vertébral, en face de la vertèbre L2 sur ce modèle",
     "function": "Dernier segment sacré, tout en bas de la moelle.",
     "structure": "Tranche de moelle d'où part une paire de nerfs spinaux.",
-    "clinical": "",
+    "clinical": "Après un accident, garder une sensation ici est un bon signe : la moelle n'est pas complètement coupée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
     "sex": "both",
@@ -27281,6 +27545,8 @@
       "l2",
       "cord_s4"
     ],
+    "mechanism": "Il reçoit surtout la sensation d'une petite zone de peau autour de l'anus.",
+    "facts": "Sous lui, il reste un petit segment coccygien, puis un fil de tissu qui attache la moelle au coccyx.",
     "review_status": "introduction_non_validee",
     "detail": "Zone de peau repère : le pourtour de l'anus, avec S4. Les limites varient d'une personne à l'autre et les zones voisines se recouvrent. Les segments sacrés se trouvent bien au-dessus du sacrum, car la colonne grandit plus que la moelle. L'atlas féminin ne fournit pas ce segment : il n'est affiché que chez l'homme."
   },

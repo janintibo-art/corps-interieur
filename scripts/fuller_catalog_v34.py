@@ -135,9 +135,9 @@ TEXTS={
 "prostate_transition_zone":("Elle entoure l'urètre, sous la vessie. Quand elle grossit, le passage de l'urine se resserre.","Vers 60 ans, environ 40 % des hommes ont une prostate agrandie. Vers 80 ans, ils sont jusqu'à 80 %.","Un jet faible ou des levers fréquents la nuit peuvent en être les signes. Ne plus pouvoir uriner du tout est une urgence."),
 }
 
-def enrich_v34(parts):
+def enrich_v34(parts,texts=TEXTS):
     idx={p["id"]:p for p in parts}
-    for key,(how,facts,health) in TEXTS.items():
+    for key,(how,facts,health) in texts.items():
         targets=[i for i in (key,key+"_droit",key+"_gauche") if i in idx]
         assert targets,key
         for i in targets: idx[i].update(mechanism=how,facts=facts,clinical=health)

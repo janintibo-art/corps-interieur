@@ -65,3 +65,10 @@ Principales sources de faits et pistes de lecture :
 - Foie, veines hépatiques et volume à conserver : https://pmc.ncbi.nlm.nih.gov/articles/PMC7944681/ ; zones de la prostate : https://pmc.ncbi.nlm.nih.gov/articles/PMC4160650/
 - National Eye Institute : décollement de la rétine, dégénérescence maculaire, cataracte. NIDDK : reins, calculs, pancréatite. NIDCD : voix rauque.
 - Les faits d'anatomie générale absents de ces pages (tailles des conduits, muscles de l'œil, repères de voisinage) viennent des connaissances usuelles des manuels et n'ont pas été revérifiés un par un. Textes français originaux, non validés médicalement.
+
+## V35 — fiches complétées
+- OpenStax Anatomy and Physiology 2e, sections 13.2, 13.3 et 27.2 ; StatPearls, moelle épinière : NBK545206.
+- NINDS : Know Your Brain, AVC, maladie de Parkinson. MedlinePlus : grossesse extra-utérine.
+- Niveaux des lésions de la moelle : https://pmc.ncbi.nlm.nih.gov/articles/PMC4303793/
+- Dépistages organisés en France (sein, col de l'utérus, côlon) : https://www.sante.fr/node/6706905
+- Les autres faits d'anatomie générale viennent des connaissances usuelles des manuels et n'ont pas été revérifiés un par un. Textes français originaux, non validés médicalement.
