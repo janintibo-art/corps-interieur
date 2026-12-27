@@ -2,6 +2,7 @@ extends Node3D
 const CUT_SHADER = preload("res://shaders/anatomical_cut.gdshader")
 const CUT_CLEAR_SHADER = preload("res://shaders/anatomical_cut_clear.gdshader")
 const SuperHD = preload("res://scripts/super_hd.gd")
+const Living = preload("res://scripts/living.gd")
 const SLICE_LABELS = ["Sans coupe","Sagittale","Frontale","Transversale"]
 const SLICE_AXES = [Vector3.ZERO,Vector3.RIGHT,Vector3.BACK,Vector3.UP]
 const LABELS = {"skin":"Peau", "muscles":"Muscles", "skeleton":"Squelette", "cardio":"Cardiovasculaire", "respiratory":"Respiratoire", "digestive":"Digestif", "urinary":"Urinaire", "nervous":"Nerveux", "lymphatic":"Lymphatique", "endocrine":"Endocrinien", "reproductive":"Reproducteur"}
@@ -12,8 +13,9 @@ const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
 # Small parts that are always shown with their surroundings, and the layers these regions need.
 const STUDY_REGIONS = {"eye_muscles":"viscera_eyemuscles_detail","tonsil":"viscera_tonsil_detail","lymph_node":"viscera_node_detail"}
-const REGION_LAYERS = {"viscera_eyemuscles_detail":["muscles","nervous"],"viscera_tonsil_detail":["lymphatic","skeleton","respiratory"]}
-const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "viscera_eyemuscles_detail":"Yeux · muscles", "viscera_kidney_droit_detail":"Rein droit · intérieur", "viscera_kidney_gauche_detail":"Rein gauche · intérieur", "viscera_larynx_detail":"Larynx · cartilages et muscles", "viscera_lobes_detail":"Poumons · lobes", "viscera_bronchi_detail":"Bronches · par lobe", "viscera_lung_droit_detail":"Poumon droit · segments", "viscera_lung_gauche_detail":"Poumon gauche · segments", "viscera_liver_detail":"Foie · segments", "viscera_bile_detail":"Foie · voies biliaires et veines", "viscera_pancreas_detail":"Pancréas et duodénum · parties", "viscera_intestine_detail":"Intestins · parties", "viscera_thymus_detail":"Thymus · lobes", "viscera_tonsil_detail":"Amygdales · gorge", "viscera_node_detail":"Ganglion lymphatique · intérieur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
+const MOTION_PARTS = ["heart","lung_droit","lung_gauche","trachea","bronchi","muscle_diaphragm","aorta","vena_cava","vena_cava_superior","pulmonary_arteries","pulmonary_veins","coronary_right","coronary_left","coronary_sinus","cardiac_vein_great"]
+const REGION_LAYERS = {"viscera_motion_detail":["cardio","respiratory","muscles"],"viscera_eyemuscles_detail":["muscles","nervous"],"viscera_tonsil_detail":["lymphatic","skeleton","respiratory"]}
+const REGIONS = {"":"Corps entier", "head":"Crâne et os de la tête", "torso":"Thorax et rachis", "spine":"Colonne vertébrale", "cage":"Cage thoracique", "pelvis":"Bassin · os et ligaments", "hand_droit":"Main droite", "hand_gauche":"Main gauche", "foot_droit":"Pied droit", "foot_gauche":"Pied gauche", "knee_droit":"Genou droit", "knee_gauche":"Genou gauche", "viscera_head":"Tête et cou · organes", "viscera_teeth":"Dents", "viscera_thorax":"Thorax · organes", "viscera_abdomen":"Abdomen · organes", "viscera_pelvis":"Bassin · organes", "viscera_motion_detail":"Cœur et respiration", "viscera_cardiac_detail":"Cœur · détails", "viscera_valves_detail":"Cœur · valves et septum", "viscera_brain_surface_detail":"Encéphale · surface", "viscera_brain_detail":"Encéphale · profondeur", "viscera_cord_detail":"Moelle épinière · segments", "viscera_prostate_detail":"Prostate · zones et conduits", "viscera_eye_droit_detail":"Œil droit · intérieur", "viscera_eye_gauche_detail":"Œil gauche · intérieur", "viscera_eyemuscles_detail":"Yeux · muscles", "viscera_kidney_droit_detail":"Rein droit · intérieur", "viscera_kidney_gauche_detail":"Rein gauche · intérieur", "viscera_larynx_detail":"Larynx · cartilages et muscles", "viscera_lobes_detail":"Poumons · lobes", "viscera_bronchi_detail":"Bronches · par lobe", "viscera_lung_droit_detail":"Poumon droit · segments", "viscera_lung_gauche_detail":"Poumon gauche · segments", "viscera_liver_detail":"Foie · segments", "viscera_bile_detail":"Foie · voies biliaires et veines", "viscera_pancreas_detail":"Pancréas et duodénum · parties", "viscera_intestine_detail":"Intestins · parties", "viscera_thymus_detail":"Thymus · lobes", "viscera_tonsil_detail":"Amygdales · gorge", "viscera_node_detail":"Ganglion lymphatique · intérieur", "muscles_upper":"Muscles · membres supérieurs", "muscles_trunk":"Muscles · tronc", "muscles_breathing":"Muscles · respiration", "muscles_pelvicfloor":"Muscles · plancher pelvien", "muscles_lower":"Muscles · membres inférieurs", "muscles_shoulder":"Muscles · épaules", "muscles_arm":"Muscles · bras / coudes", "muscles_forearm_droit":"Muscles · avant-bras droit", "muscles_forearm_gauche":"Muscles · avant-bras gauche", "muscles_hand_droit":"Muscles · main droite", "muscles_hand_gauche":"Muscles · main gauche", "muscles_hip":"Muscles · bassin / hanches", "muscles_thigh_droit":"Muscles · cuisse droite", "muscles_thigh_gauche":"Muscles · cuisse gauche", "muscles_leg_droit":"Muscles · jambe droite", "muscles_leg_gauche":"Muscles · jambe gauche", "muscles_foot_droit":"Muscles · pied droit", "muscles_foot_gauche":"Muscles · pied gauche", "muscles_back":"Muscles · dos", "muscles_chest":"Muscles · thorax", "muscles_abdomen":"Muscles · abdomen", "muscles_neck":"Muscles · cou", "muscles_head":"Muscles · tête", "muscles_face":"Muscles · expression du visage", "muscles_jaw":"Muscles · mastication"}
 var region_filter: String = ""
 var catalog: Array = []
 var index: Dictionary = {}
@@ -51,11 +53,15 @@ var slice_offset: float = 0.0
 var slice_materials: Dictionary = {}
 var slice_last_transform: Transform3D = Transform3D.IDENTITY
 var super_hd: Node
+var living: Node
 
 func _ready():
 	set_process(false)
 	super_hd=SuperHD.new()
 	super_hd.atlas=self
+	living=Living.new()
+	living.atlas=self
+	add_child(living)
 	add_child(super_hd)
 	for k in LAYERS:
 		enabled[k] = k == "skin"
@@ -307,6 +313,7 @@ func matches_region(id: String, key: String) -> bool:
 	if key=="viscera_brain_surface_detail": return p.get("study_group","")=="cortex" or p.get("surface",false)
 	if key=="viscera_cord_detail": return p.get("study_group","")=="cord"
 	if key=="viscera_prostate_detail": return p.get("study_group","")=="prostate" or id in ["urethra_male","seminal_vesicle_droit","seminal_vesicle_gauche"]
+	if key=="viscera_motion_detail": return id in MOTION_PARTS
 	if key=="viscera_thymus_detail": return id.begins_with("thymus_lobe_") or id in ["heart","trachea"]
 	if key=="viscera_tonsil_detail": return id.begins_with("tonsil_") or id in ["hyoid","palatine_droit","palatine_gauche","larynx_epiglottis","laryngeal_cartilage"]
 	if key=="viscera_node_detail": return id.begins_with("lymph_node_")
@@ -376,12 +383,16 @@ func set_region(key: String):
 	selected=""
 	for k in LAYERS: enabled[k]=(k=="muscles") if muscles else ORGAN_LAYERS.has(k) if organs else k=="skeleton"
 	if key=="muscles_pelvicfloor": enabled.skeleton=true
-	if key=="viscera_eyemuscles_detail": enabled.muscles=true
-	if key=="viscera_tonsil_detail": enabled.skeleton=true
+	for k in REGION_LAYERS.get(key,[]): enabled[k]=true
 	if key=="viscera_larynx_detail":
 		enabled.skeleton=true
 		enabled.muscles=true
 	refresh()
+
+func moving_part_visible() -> bool:
+	for id in ["heart","lung_droit","lung_gauche","muscle_diaphragm","sternum"]:
+		if groups.has(id) and groups[id].visible: return true
+	return false
 
 func region_bounds() -> AABB:
 	var box := AABB()
@@ -416,6 +427,7 @@ func refresh():
 		var final_material: StandardMaterial3D = selected_mat if selected == id else part_mat
 		var render_mat: Material = cut_material(final_material) if slice_mode!=0 else final_material
 		if super_hd.active and final_material.transparency==BaseMaterial3D.TRANSPARENCY_DISABLED: render_mat=super_hd.material_for(final_material,p,slice_mode!=0)
+		if living.playing and show_it: render_mat=living.material_for(final_material,id,render_mat)
 		if standard_nodes.has(id):
 			switch_hd_for_part(id,show_it,render_mat)
 			if super_hd.active: super_hd.sync_part(id,show_it,render_mat)
@@ -546,7 +558,7 @@ func sync_slice_shader():
 	var world_normal: Vector3=(global_transform.basis.inverse().transposed()*slice_normal).normalized()
 	var world_origin: Vector3=global_transform*(slice_normal*slice_offset)
 	var world_distance: float=world_normal.dot(world_origin)
-	for material in slice_materials.values()+super_hd.materials.values():
+	for material in slice_materials.values()+super_hd.materials.values()+living.materials.values():
 		material.set_shader_parameter("cut_normal",world_normal)
 		material.set_shader_parameter("cut_distance",world_distance)
 	slice_last_transform=global_transform
@@ -586,6 +598,7 @@ func set_sex(value: String):
 	selected = ""
 	isolated = ""
 	hidden.clear()
+	living.send_landmarks()
 	rebuild()
 
 func set_layer(layer: String, on: bool):

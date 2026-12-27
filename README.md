@@ -1,14 +1,21 @@
-# Corps Intérieur — V32
+# Corps Intérieur — V33
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V32 est une étape vers un atlas pédagogique complet. Le catalogue contient 972 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 906 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V33 est une étape vers un atlas pédagogique complet. Le catalogue contient 972 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 906 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
 Le modèle masculin intègre **747 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 221 798 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 547 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Les quatre cavités du cœur et le septum sont découpés dans la paroi du cœur de la source (FMA7274) ; la valve aortique et l'intérieur des yeux et des reins et les pièces du larynx viennent des atlas HuBMAP. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 912 maillages, dont 119 issus d'un atlas féminin réel et 793 adaptés du modèle masculin. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
 ## Super HD sur PC
 La version Windows (écran) ajoute un niveau de qualité « Super HD » : 742 maillages masculins et 737 féminins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
+## Nouveautés V33 — Le cœur bat, les poumons respirent
+- Bouton Animer, sur l'écran et en VR : le cœur bat, les poumons se remplissent, le diaphragme descend et les côtes s'écartent, chez l'homme et chez la femme.
+- Deux rythmes : au repos (70 battements et 14 respirations par minute) et à l'effort (140 et 30).
+- Nouvelle région Cœur et respiration. L'animation fonctionne aussi dans les autres régions, avec les couches et avec la coupe.
+- Les maillages ne changent pas : la carte graphique déplace leurs sommets (`shaders/living.gdshaderinc`, `scripts/living.gd`), d'après des repères mesurés sur chaque corps (`scripts/build_motion.py`). Sur téléphone, le mouvement est calculé 30 fois par seconde et tout s'arrête quand l'animation est coupée.
+- C'est un mouvement simplifié et un peu amplifié, à but pédagogique. Les valves suivent le cœur, mais ne s'ouvrent pas encore.
 
 ## Nouveautés V32 — Thymus, amygdales et ganglion
 - Les deux lobes du thymus, les deux amygdales palatines et un ganglion lymphatique ouvert en 4 pièces, chez l'homme et chez la femme.

@@ -92,6 +92,8 @@ func _ready():
 	make_button(Vector3(1.55,1.53,-1.72),"Zoom −","zoom_minus")
 	make_button(Vector3(1.55,1.38,-1.72),"Zoom 100 %","zoom_fit")
 	make_button(Vector3(1.55,1.13,-1.72),"Qualité 3D","quality")
+	make_button(Vector3(1.55,.74,-1.72),"Animer / arrêter","motion")
+	make_button(Vector3(1.55,.59,-1.72),"Repos / effort","rhythm")
 	quality_label=make_label(Vector3(1.55,.99,-1.72),"",18,Color("#9be7dc"))
 	quality_label.pixel_size=.0022
 	quality_device=Quality.platform(true)
@@ -339,6 +341,17 @@ func command(cmd: String):
 		"zoom_minus": adjust_zoom(1/1.2)
 		"zoom_fit": adjust_zoom(1/zoom_factor)
 		"quality": set_quality((quality_level+1)%(3 if quality_device=="quest" else 4),true)
+		"motion":
+			if not atlas.living.playing and atlas.region_filter=="" and not atlas.moving_part_visible():
+				atlas.set_region("viscera_motion_detail")
+				frame_region()
+			atlas.living.set_playing(not atlas.living.playing)
+			info_pages.clear()
+			info.text="Cœur et respiration\n\n"+atlas.living.caption()+"\n\nMouvement simplifié et un peu amplifié, à but pédagogique." if atlas.living.playing else "Mouvement arrêté"
+		"rhythm":
+			atlas.living.set_rhythm((atlas.living.rhythm+1)%2)
+			info_pages.clear()
+			info.text=atlas.living.RHYTHMS[atlas.living.rhythm].name+"\n\n"+atlas.living.caption()
 		"slice_axis":
 			var next_axis: int=(atlas.slice_mode+1)%4
 			atlas.set_slice(next_axis,atlas.slice_fraction,atlas.slice_reverse)
@@ -349,7 +362,7 @@ func command(cmd: String):
 		"slice_flip":
 			if atlas.slice_mode!=0: atlas.set_slice(atlas.slice_mode,atlas.slice_fraction,not atlas.slice_reverse)
 		"slice_clear": atlas.set_slice(0)
-		"reset": atlas.set_slice(0); atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
+		"reset": atlas.set_slice(0); atlas.living.set_playing(false); atlas.scale=Vector3.ONE; atlas.position=Vector3(0,0,-1.8); atlas.rotation=Vector3.ZERO; atlas.set_source_only(false); atlas.show_preset(["skin"]); atlas.selected=""; atlas.refresh(); phase=0; info_pages.clear(); info.text="Pointez une structure et pressez la gâchette."; update_provenance()
 	if is_instance_valid(slice_info): slice_info.text=atlas.slice_caption().replace(" · ","\n")
 
 func rotate_model(angle: float):

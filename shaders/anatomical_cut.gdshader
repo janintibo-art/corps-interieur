@@ -1,5 +1,6 @@
 shader_type spatial;
 render_mode cull_disabled;
+#include "res://shaders/living.gdshaderinc"
 
 // This is a geometric clipping plane, not a medical cross-section.
 // No fictitious cut-face tissue is generated.
@@ -11,6 +12,7 @@ uniform float cut_distance = 0.0;
 varying vec3 world_position;
 
 void vertex() {
+	VERTEX = living(VERTEX);
 	world_position = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
 }
 

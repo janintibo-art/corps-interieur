@@ -10,6 +10,10 @@ var list: ItemList
 var search: LineEdit
 var category: OptionButton
 var region_menu: OptionButton
+var motion_button: Button
+var motion_bar: HBoxContainer
+var motion_menu: OptionButton
+var motion_caption: Label
 var details: RichTextLabel
 var status: Label
 var layer_checks: Dictionary = {}
@@ -178,7 +182,7 @@ func _ready():
 	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(title_box)
 	title_box.add_child(label("CORPS INTÉRIEUR",24,Color("#e5f4f0")))
-	title_box.add_child(label("Atlas anatomique interactif · V32",13,Color("#8ab8bb")))
+	title_box.add_child(label("Atlas anatomique interactif · V33",13,Color("#8ab8bb")))
 	var sex_button = OptionButton.new()
 	sex_button.add_item("Homme")
 	sex_button.add_item("Femme")
@@ -243,7 +247,13 @@ func _ready():
 	bar.add_child(button("Face",func(): yaw=0; pitch=0; camera_update()))
 	bar.add_child(button("Dos",func(): yaw=PI; pitch=0; camera_update()))
 	bar.add_child(button("Profil",func(): yaw=PI/2; pitch=0; camera_update()))
+	motion_button=button("Animer",toggle_motion)
+	motion_button.toggle_mode=true
+	motion_button.tooltip_text="Faire battre le cœur et respirer les poumons."
+	bar.add_child(motion_button)
+	blocked_controls.append(motion_button)
 	build_slice_bar(mid)
+	build_motion_bar(mid)
 	view = SubViewportContainer.new()
 	view.stretch = true
 	view.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -412,6 +422,38 @@ func build_slice_bar(parent: VBoxContainer):
 	slice_invert.toggle_mode=true
 	slice_invert.tooltip_text="Conserver l’autre côté du plan."
 	slice_bar.add_child(slice_invert)
+
+func build_motion_bar(parent: VBoxContainer):
+	motion_bar=HBoxContainer.new()
+	motion_bar.add_theme_constant_override("separation",8)
+	parent.add_child(motion_bar)
+	blocked_controls.append(motion_bar)
+	motion_menu=OptionButton.new()
+	for r in Model.Living.RHYTHMS: motion_menu.add_item(r.name)
+	motion_menu.item_selected.connect(func(i): atlas.living.set_rhythm(i); sync_motion_controls())
+	motion_bar.add_child(motion_menu)
+	motion_caption=label("",13,Color("#91c9c4"))
+	motion_caption.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	motion_caption.clip_text=true
+	motion_caption.text_overrun_behavior=TextServer.OVERRUN_TRIM_ELLIPSIS
+	motion_bar.add_child(motion_caption)
+	motion_bar.hide()
+
+func toggle_motion():
+	set_motion(not atlas.living.playing)
+
+func set_motion(on: bool):
+	# From the opening view, the skin would hide nearly everything that moves.
+	if on and atlas.region_filter=="" and atlas.isolated=="" and not atlas.moving_part_visible(): choose_region("viscera_motion_detail")
+	atlas.living.set_playing(on)
+	sync_motion_controls()
+	status.text="Mouvement simplifié et un peu amplifié, à but pédagogique" if on else "Mouvement arrêté"
+
+func sync_motion_controls():
+	motion_button.set_pressed_no_signal(atlas.living.playing)
+	motion_menu.select(atlas.living.rhythm)
+	motion_caption.text=atlas.living.caption()
+	motion_bar.visible=atlas.living.playing and not quiz_active
 
 func set_slice_mode(mode: int):
 	if not is_instance_valid(atlas): return
@@ -670,6 +712,8 @@ func reset_camera():
 func reset_view():
 	atlas.set_slice(0)
 	sync_slice_controls()
+	atlas.living.set_playing(false)
+	sync_motion_controls()
 	if is_instance_valid(slice_toggle):
 		slice_toggle.set_pressed_no_signal(false)
 		slice_bar.hide()
@@ -748,6 +792,8 @@ func _process(delta: float):
 	if not list_dragging and absf(list_speed)>5.0:
 		list.get_v_scroll_bar().value-=list_speed*delta
 		list_speed*=pow(.04,delta)
+	# The motion loads the graphics card like a turning model: automatic quality must see it.
+	if atlas.living.playing: last_motion=Time.get_ticks_msec()
 	if quality_device=="phone" and DisplayServer.get_name()!="headless": sample_phone_speed(delta)
 	quality_elapsed+=delta
 	# The loading count of Super HD must not linger.
@@ -1066,6 +1112,9 @@ func build_compact_layout(header: HBoxContainer, credits_button: Button, left: V
 	gap.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	header.add_child(gap)
 	header.move_child(gap,drawer_buttons.catalogue.get_index())
+	# The bottom bar is full on a narrow phone.
+	motion_button.reparent(header)
+	header.move_child(motion_button,gap.get_index())
 	# Left drawer: a single list that scrolls under the finger.
 	left.get_child(0).hide()
 	left_panel.custom_minimum_size.x=270
@@ -1098,6 +1147,7 @@ func build_compact_layout(header: HBoxContainer, credits_button: Button, left: V
 	full_button.reparent(bar)
 	full_button.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	for b in bar.get_children(): b.add_theme_font_size_override("font_size",14)
+	motion_menu.add_theme_font_size_override("font_size",14)
 	slice_bar.hide()
 	# Right drawer: catalogue or fiche, never both.
 	right_panel.custom_minimum_size.x=330
@@ -1180,6 +1230,7 @@ func apply_drawer():
 	left_panel.visible=drawer=="systems" and not quiz_active
 	right_panel.visible=quiz_active or drawer in ["catalogue","fiche"]
 	slice_bar.visible=slice_toggle.button_pressed and not quiz_active
+	motion_bar.visible=atlas.living.playing and not quiz_active
 	if quiz_active: return
 	for control in catalogue_controls: control.visible=drawer=="catalogue"
 	for control in fiche_controls: control.visible=drawer=="fiche"
@@ -1216,5 +1267,5 @@ func go_back():
 			return
 	if quiz_active: stop_quiz()
 	elif drawer!="": set_drawer("")
-	elif atlas.isolated!="" or atlas.selected!="" or atlas.region_filter!="" or atlas.slice_mode!=0: reset_view()
+	elif atlas.isolated!="" or atlas.selected!="" or atlas.region_filter!="" or atlas.slice_mode!=0 or atlas.living.playing: reset_view()
 	else: get_tree().quit()

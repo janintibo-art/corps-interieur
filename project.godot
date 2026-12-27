@@ -24,6 +24,32 @@ environment/defaults/default_clear_color=Color(0.035, 0.075, 0.105, 1)
 [input_devices]
 pointing/emulate_mouse_from_touch=true
 
+[shader_globals]
+living_breath={
+"type": "float",
+"value": 0.0
+}
+living_beat={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
+living_heart_base={
+"type": "vec4",
+"value": Vector4(0, 1.3, 0, 0.07)
+}
+living_heart_axis={
+"type": "vec4",
+"value": Vector4(1, 0, 0, 0.06)
+}
+living_trunk={
+"type": "vec4",
+"value": Vector4(1.48, 1.29, 1.07, 1.02)
+}
+living_chest={
+"type": "vec4",
+"value": Vector4(-0.01, 0.13, 0.13, 0.06)
+}
+
 [xr]
 openxr/default_action_map="res://openxr_action_map.tres"
 openxr/enabled.vr=true

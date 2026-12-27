@@ -1,4 +1,5 @@
 // Super HD (PC, Forward+). Shared by the whole-body and the cut variants.
+#include "res://shaders/living.gdshaderinc"
 // The surface grain is decorative: it is generic noise, not an anatomical detail.
 uniform vec4 base_color : source_color = vec4(1.0);
 uniform vec3 glow_color : source_color = vec3(0.0);
@@ -46,6 +47,7 @@ vec4 noise_gradient(vec3 x) {
 }
 
 void vertex() {
+	VERTEX = living(VERTEX);
 	body_position = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
 	body_normal = normalize(MODEL_NORMAL_MATRIX * NORMAL);
 }

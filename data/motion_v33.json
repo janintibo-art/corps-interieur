@@ -1,0 +1,46 @@
+{
+ "male": {
+  "heart_base": [
+   0.02338,
+   1.31608,
+   0.03427
+  ],
+  "heart_axis": [
+   0.72093,
+   -0.25222,
+   0.64548
+  ],
+  "heart_apex": 0.07397,
+  "heart_roof": 0.06304,
+  "heart_radius": 0.06021,
+  "lung_top": 1.47659,
+  "dome": 1.2939,
+  "diaphragm_low": 1.06713,
+  "spine_front": -0.01378,
+  "chest_front": 0.1284,
+  "chest_side": 0.13353,
+  "belly_low": 1.02013
+ },
+ "female": {
+  "heart_base": [
+   0.02086,
+   1.22039,
+   0.02853
+  ],
+  "heart_axis": [
+   0.74076,
+   -0.28091,
+   0.61022
+  ],
+  "heart_apex": 0.06519,
+  "heart_roof": 0.05677,
+  "heart_radius": 0.05215,
+  "lung_top": 1.3599,
+  "dome": 1.20079,
+  "diaphragm_low": 0.99364,
+  "spine_front": -0.01348,
+  "chest_front": 0.10992,
+  "chest_side": 0.11805,
+  "belly_low": 0.94862
+ }
+}
