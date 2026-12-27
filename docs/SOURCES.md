@@ -77,3 +77,10 @@ Principales sources de faits et pistes de lecture :
 - Les valves mitrale, tricuspide, pulmonaire et aortique affichées sont des dessins pédagogiques de l'application, pas des maillages d'atlas. Licence CC BY-SA 2.1 JP, comme BodyParts3D dont elles suivent le cœur.
 - Mesuré dans BodyParts3D 3.0 : contour des passages entre atriums et ventricules, place de la valve pulmonaire (FMA7246 et pièces voisines du cœur), pointes des muscles papillaires. Place et rayon de la valve aortique : atlas HuBMAP v1.5 masculin et féminin (CC BY 4.0).
 - Reconstitué : forme fermée et ouverte des feuillets, épaisseur, cordages, moment d'ouverture. Le nombre de feuillets et l'ordre du cycle cardiaque suivent OpenStax Anatomy and Physiology 2e, sections 19.1 et 19.3.
+
+## V37 — toutes les fiches complétées
+- OpenStax Anatomy and Physiology 2e, sections 19.4, 23.4, 23.6 et 25.3 : cœur, estomac, foie, vésicule biliaire, pancréas et reins.
+- ameli.fr : infarctus, fracture du col du fémur, entorse du genou. Santé.fr : règle ABCDE du mélanome. HAS : dépistage de l'anévrisme de l'aorte abdominale.
+- StatPearls : fractures des côtes (NBK541020), hernies discales, absence de rate. AMBOSS : fracture du scaphoïde. MedlinePlus : dent définitive tombée, âges de sortie des dents.
+- Absence du long palmaire : https://pmc.ncbi.nlm.nih.gov/articles/PMC7292683
+- Les autres faits d'anatomie générale et conseils courants viennent des connaissances usuelles des manuels et n'ont pas été revérifiés un par un. Textes français originaux, non validés médicalement.

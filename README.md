@@ -1,14 +1,19 @@
-# Corps Intérieur — V36
+# Corps Intérieur — V37
 Encyclopédie interactive du corps humain, en français, 3D, pour écran et VR. Nom provisoire.
 
 ## État de cette livraison
 
-**Projet source Godot, pas les binaires installables.** V36 est une étape vers un atlas pédagogique complet. Le catalogue contient 972 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 906 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
+**Projet source Godot, pas les binaires installables.** V37 est une étape vers un atlas pédagogique complet. Le catalogue contient 972 fiches introductives, dont les 206 os usuels du squelette adulte. Parmi ces fiches, 906 comportent un paragraphe anatomique supplémentaire. Le nombre d'os peut varier selon individus et conventions anatomiques.
 
 Le modèle masculin intègre **744 maillages standard indépendants dérivés de BodyParts3D 3.0** (adulte masculin), totalisant 2 213 998 triangles exportés. Les 200 os sourcés sur les 206 os usuels comprennent les 106 os des mains et des pieds, ainsi que les deux scapulas. Les 544 maillages non osseux incluent la peau, 23 disques intervertébraux, 16 cartilages costaux, 8 ligaments et membranes, 330 muscles ou groupes musculaires, 28 dents permanentes, les pièces de l'encéphale, la paroi cardiaque et les organes, vaisseaux et structures nerveuses des versions antérieures. Les quatre cavités du cœur et le septum sont découpés dans la paroi du cœur de la source (FMA7274) ; les quatre valves sont reconstituées par l'application ; l'intérieur des yeux et des reins et les pièces du larynx viennent des atlas HuBMAP. L'encéphale est assemblé à partir des pièces disponibles ; quelques parties du cortex manquent dans la source. La moelle épinière vient des atlas HuBMAP, sans les racines ni les nerfs. Il manque encore les six osselets auditifs. Les systèmes musculaire et organiques restent incomplets ; le modèle féminin compte 949 maillages, dont 136 issus d'un atlas féminin réel, 809 adaptés du modèle masculin et 4 valves reconstituées. Les limites et licences sont documentées et les formes schématiques sont identifiées. Ce logiciel n'est ni validé médicalement ni destiné au diagnostic.
 
 ## Super HD sur PC
 La version Windows (écran) ajoute un niveau de qualité « Super HD » : 744 maillages masculins et 735 féminins denses, éclairage de studio et matières par tissu. Téléphone, Quest et Windows VR ne changent pas. Voir `docs/SUPER_HD.md`.
+
+## Nouveautés V37 — Toutes les fiches sont complètes
+- Les 677 fiches restantes ont leurs trois rubriques : peau, cœur et vaisseaux, organes entiers, glandes, os, disques, ligaments, dents et tous les muscles. Les 972 fiches du catalogue sont maintenant complétées.
+- Les structures semblables, comme les phalanges ou les côtes, partagent une partie de leurs textes.
+- Textes originaux dans `scripts/fuller_catalog_v37.py` et `scripts/fuller_muscles_v37.py`, sources dans `docs/SOURCES.md`. Information générale, non validée médicalement.
 
 ## Nouveautés V36 — Les valves du cœur s'ouvrent et se ferment
 - Avec Animer, les quatre valves suivent le battement, chez l'homme et chez la femme : mitrale et tricuspide s'ouvrent quand les ventricules se remplissent, aortique et pulmonaire quand ils se contractent. Sans animation, elles sont fermées.

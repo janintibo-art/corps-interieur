@@ -182,8 +182,12 @@ func run_test():
 	flat.select_part("kidney_cortex_gauche",false)
 	for title in ["Comment ça marche","Repères","À savoir pour la santé","pas un avis médical"]: check(flat.details.text.contains(title),"fiche complétée : "+title)
 	for id in ["cord_c5","uterus","brain_ventricle_left"]: check(atlas.FICHE_SECTIONS.all(func(section): return str(atlas.index[id].get(section[0],""))!=""),"fiche V35 "+id)
+	# V37: every fiche has the three sections.
+	check(atlas.catalog.all(func(p): return str(p.get("mechanism",""))!="" and str(p.get("facts",""))!=""),"toutes les fiches sont complétées")
 	flat.select_part("femur_droit",false)
-	check(not flat.details.text.contains("Comment ça marche"),"pas de rubrique vide")
+	check(flat.details.text.contains("Comment ça marche") and flat.details.text.contains("un quart de la taille"),"fiche V37 du fémur")
+	flat.select_part("muscle_soleus_gauche",false)
+	check(flat.details.text.contains("phlébite"),"fiche V37 d'un muscle")
 	# V33: beating heart and breathing chest.
 	flat.choose_region("")
 	flat.preset(["skin"])

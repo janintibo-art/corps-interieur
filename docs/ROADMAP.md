@@ -3,6 +3,10 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V37
+- Les 972 fiches ont les trois rubriques : comment ça marche, repères, à savoir pour la santé. Relecture par un professionnel de santé souhaitable.
+- Pistes : circulation du sang animée, artères du foie, faces de la rate.
+
 ## État en V36
 946 maillages masculins (744 BodyParts3D, 64 découpés dans BodyParts3D, 134 HuBMAP, 4 valves reconstituées), 949 féminins (136 réels, 809 adaptés, 4 valves reconstituées). Les quatre valves du cœur s'ouvrent et se ferment avec le battement. Pistes : circulation du sang, fiches des organes entiers, artères du foie, faces de la rate.
 

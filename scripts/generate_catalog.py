@@ -302,6 +302,8 @@ from fuller_catalog_v34 import enrich_v34
 enrich_v34(parts)
 from fuller_catalog_v35 import enrich_v35
 enrich_v35(parts)
+from fuller_catalog_v37 import enrich_v37
+enrich_v37(parts)
 for p in parts:
     p["review_status"]="introduction_non_validee"
     p["detail"]=""
