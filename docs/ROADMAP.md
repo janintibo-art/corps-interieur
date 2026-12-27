@@ -3,6 +3,10 @@
 ## Principes de produit
 Une encyclopédie et non un simple mannequin. Une sélection doit ouvrir une fiche exhaustive, une vue 3D isolée, zoomable et rotative, avec repères anatomiques et relations aux structures voisines. Les mêmes identifiants doivent fonctionner sur Windows, Android et VR. Téléchargement de base utilisable hors connexion. Fonction pédagogique et non diagnostique.
 
+## État en V34
+- 162 fiches complétées (113 organes, ajoutés depuis la V22) : comment ça marche, repères, à savoir pour la santé.
+- À compléter ensuite de la même façon : ligaments, plancher pelvien, moelle et cerveau. Relecture par un professionnel de santé souhaitable.
+
 ## État en V33
 Mêmes maillages et mêmes fiches que la V32. Le cœur bat et les poumons respirent, sur l'écran et en VR. Pistes : ouverture et fermeture des valves, circulation du sang, fiches plus complètes, artères du foie, faces de la rate.
 

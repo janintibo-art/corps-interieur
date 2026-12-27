@@ -1,4 +1,4 @@
-# Maillages anatomiques — V33
+# Maillages anatomiques — V34
 
 Le moteur propose un point d'intégration : un fichier `models/<identifiant>.glb` (par exemple `models/heart.glb`) remplace les primitives de la fiche associée. Un fichier `models/male/<identifiant>.glb` ou `models/female/<identifiant>.glb` a priorité pour cette morphologie.
 

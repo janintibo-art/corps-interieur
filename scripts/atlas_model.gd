@@ -12,6 +12,9 @@ const ORGAN_LAYERS = ["cardio","respiratory","digestive","urinary","nervous","ly
 const KNEE_BONES = {"droit":["femur_droit","tibia_droit","fibula_droit","patella_droit"], "gauche":["femur_gauche","tibia_gauche","fibula_gauche","patella_gauche"]}
 const PELVIC_BONES = ["pelvis_droit","pelvis_gauche","sacrum","coccyx"]
 # Small parts that are always shown with their surroundings, and the layers these regions need.
+## Extra fiche sections since V34: catalogue field, title.
+const FICHE_SECTIONS = [["mechanism","Comment ça marche"],["facts","Repères"],["clinical","À savoir pour la santé"]]
+const HEALTH_NOTE = "Information générale, pas un avis médical."
 const STUDY_REGIONS = {"eye_muscles":"viscera_eyemuscles_detail","tonsil":"viscera_tonsil_detail","lymph_node":"viscera_node_detail"}
 const MOTION_PARTS = ["heart","lung_droit","lung_gauche","trachea","bronchi","muscle_diaphragm","aorta","vena_cava","vena_cava_superior","pulmonary_arteries","pulmonary_veins","coronary_right","coronary_left","coronary_sinus","cardiac_vein_great"]
 const REGION_LAYERS = {"viscera_motion_detail":["cardio","respiratory","muscles"],"viscera_eyemuscles_detail":["muscles","nervous"],"viscera_tonsil_detail":["lymphatic","skeleton","respiratory"]}

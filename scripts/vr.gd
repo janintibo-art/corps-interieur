@@ -1,6 +1,7 @@
 extends Node3D
 const Quality = preload("res://scripts/quality.gd")
 const Model = preload("res://scripts/atlas_model.gd")
+const PAGE_LINES = 15 ## Lines between the top of the text and the "Fiche +" button.
 var atlas
 var origin: XROrigin3D
 var right: XRController3D
@@ -65,10 +66,10 @@ func _ready():
 	right=make_controller("right_hand")
 	model_title=make_label(Vector3(0,2.02,-1.8),"CORPS INTÉRIEUR",30,Color("#8de9d9"))
 	model_title.pixel_size=.004
-	info=make_label(Vector3(.78,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nModèles masculin et féminin.\nRégions : organes, muscles des membres, du tronc et du cou.",24,Color("#f5ede1"))
-	info.width=380
+	info=make_label(Vector3(.42,1.86,-1.85),"Pointez une structure\net pressez la gâchette.\n\nModèles masculin et féminin.\nRégions : organes, muscles des membres, du tronc et du cou.",24,Color("#f5ede1"))
+	info.width=440 # Ends before the zoom column.
 	info.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
-	info.pixel_size=.0027
+	info.pixel_size=.0021
 	info.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
 	info.vertical_alignment=VERTICAL_ALIGNMENT_TOP
 	for row in [["Couche suivante","peel"],["Organes","organs"],["Squelette","bones"],["Homme / Femme","sex"],["Isoler","isolate"],["Masquer","hide"],["Tourner ←","rotate_l"],["Tourner →","rotate_r"],["Restaurer","reset"],["Zoom / retour","zoom"],["3D source seule","source_only"],["Région suivante","region"]]:
@@ -192,15 +193,40 @@ func activate(controller: XRController3D):
 			atlas.choose(id,false)
 			show_info(id)
 
+func page_lines(text: String) -> int:
+	var font=ThemeDB.fallback_font
+	return roundi(font.get_multiline_string_size(text+"\n\n10/10",HORIZONTAL_ALIGNMENT_LEFT,info.width,info.font_size).y/font.get_height(info.font_size))
+
+## Long texts continue on the next page instead of running under the buttons.
+func add_pages(title: String, text: String):
+	var head=title+"\n\n"
+	var page=head
+	for paragraph in text.split("\n",false):
+		var gap="" if page==head else "\n\n"
+		if page_lines(page+gap+paragraph)<=PAGE_LINES:
+			page+=gap+paragraph
+			continue
+		if page!=head: info_pages.append(page)
+		page=head
+		for word in paragraph.split(" ",false):
+			if page!=head and page_lines(page+word+"…")>PAGE_LINES:
+				info_pages.append(page.strip_edges(false)+"…")
+				page=head
+			page+=word+" "
+		page=page.strip_edges(false)
+	info_pages.append(page)
+
 func show_info(id: String):
 	if id=="": return
 	var p=atlas.index[id]
 	related_pages.clear()
-	info_pages=[p.name+"\n"+Model.LABELS[p.system]+"\n\n"+p.location+"\n\n"+p.function+"\n\n"+p.structure]
+	info_pages.clear()
+	add_pages(p.name+"\n"+Model.LABELS[p.system],p.location+"\n\n"+p.function+"\n\n"+p.structure)
 	if p.detail!="":
-		for paragraph in p.detail.split("\n"):
-			info_pages.append(p.name+"\n\n"+paragraph)
-	info_pages.append(p.name+"\n\n"+atlas.source_description(id)+("\n\nBodyParts3D © DBCLS. Dérivés CC BY-SA 2.1 JP. Maillages réduits et alignés." if atlas.is_source(id) else "")+"\n\nÀ titre pédagogique.")
+		for paragraph in p.detail.split("\n"): add_pages(p.name,paragraph)
+	for section in Model.FICHE_SECTIONS:
+		if str(p.get(section[0],""))!="": add_pages(p.name+"\n"+section[1],p[section[0]]+("\n\n"+Model.HEALTH_NOTE if section[0]=="clinical" else ""))
+	add_pages(p.name,atlas.source_description(id)+("\n\nBodyParts3D © DBCLS. Dérivés CC BY-SA 2.1 JP. Maillages réduits et alignés." if atlas.is_source(id) else "")+"\n\nÀ titre pédagogique.")
 	for target in atlas.available_related(id):
 		related_pages[info_pages.size()]=target
 		info_pages.append(p.name+"\n\nStructure associée :\n"+atlas.index[target].name+"\n\nAppuyez sur Lien anatomique pour ouvrir cette fiche.")

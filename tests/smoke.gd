@@ -178,6 +178,11 @@ func run_test():
 	for item in [["viscera_lobes_detail",5,"lung_lobe_middle_droit"],["viscera_bronchi_detail",7,"bronchi_main_gauche"],["viscera_lung_droit_detail",14,"lung_segment_medial_droit"],["viscera_lung_gauche_detail",13,"lung_segment_lingular_superior_gauche"]]:
 		flat.choose_region(item[0])
 		check(flat.rows.size()==item[1] and atlas.groups[item[2]].visible and not atlas.groups.lung_droit.visible and not atlas.groups.bronchi.visible,"région "+item[0])
+	# V34: fuller fiches, in three more sections.
+	flat.select_part("kidney_cortex_gauche",false)
+	for title in ["Comment ça marche","Repères","À savoir pour la santé","pas un avis médical"]: check(flat.details.text.contains(title),"fiche complétée : "+title)
+	flat.select_part("femur_droit",false)
+	check(not flat.details.text.contains("Comment ça marche"),"pas de rubrique vide")
 	# V33: beating heart and breathing chest.
 	flat.choose_region("")
 	flat.preset(["skin"])
@@ -746,6 +751,15 @@ func run_test():
 	vr.frame_region()
 	check(vr.atlas.groups.valve_mitral.visible and not vr.atlas.groups.heart.visible,"étude cardiaque VR")
 	vr.atlas.choose("valve_mitral",true)
+	vr.show_info("eye_lens_droit")
+	check(vr.info_pages.any(func(page): return page.contains("Comment ça marche")) and vr.info_pages.any(func(page): return page.contains("avis médical")),"rubriques V34 en VR")
+	var longest=[0,""]
+	for id in vr.atlas.index:
+		vr.show_info(id)
+		for page in vr.info_pages:
+			var height: int=vr.page_lines(page)
+			if height>longest[0]: longest=[height,id]
+	check(longest[0]<=vr.PAGE_LINES and vr.info.position.x+vr.info.width*vr.info.pixel_size<1.37,"les pages VR ne passent pas sous les boutons "+str(longest))
 	vr.show_info("valve_mitral")
 	check(not vr.related_pages.is_empty(),"fiches et liens cardiaques VR")
 	vr.command("slice_axis")

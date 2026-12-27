@@ -58,3 +58,10 @@ Principales sources de faits et pistes de lecture :
 - TeachMeAnatomy, muscles d'expression faciale : https://teachmeanatomy.info/head/muscles/facial-expression/ ; cou : https://teachmeanatomy.info/neck/muscles/scalene/ , https://teachmeanatomy.info/neck/muscles/infrahyoid/ et https://teachmeanatomy.info/neck/muscles/suprahyoid-muscles/
 - 69 STL sources du miroir BodyParts3D 3.0 épinglé, vérifiés par taille, SHA Git et SHA-256 ; journal `data/bodyparts3d_v14_sources.json`. Les variantes HD utilisent exactement les mêmes empreintes de STL que les maillages standard : `data/bodyparts3d_hd_manifest.json`; objectifs de réduction par composant dans `data/bodyparts3d_hd_plan.json`.
 - Textes français introductifs originaux, non validés médicalement. Aucune figure des références textuelles n'est reproduite.
+
+## V34 — fiches complétées
+- OpenStax Anatomy and Physiology 2e, sections 19.1, 21.1, 22.1, 23.5, 23.6, 25.3 et 27.1, et section 25.4 de la première édition : volumes, tailles et fonctionnement.
+- StatPearls (NCBI Bookshelf) : larynx NBK538202, bronches et segments NBK470197, système porte NBK554589. InformedHealth.org : œil NBK279248.
+- Foie, veines hépatiques et volume à conserver : https://pmc.ncbi.nlm.nih.gov/articles/PMC7944681/ ; zones de la prostate : https://pmc.ncbi.nlm.nih.gov/articles/PMC4160650/
+- National Eye Institute : décollement de la rétine, dégénérescence maculaire, cataracte. NIDDK : reins, calculs, pancréatite. NIDCD : voix rauque.
+- Les faits d'anatomie générale absents de ces pages (tailles des conduits, muscles de l'œil, repères de voisinage) viennent des connaissances usuelles des manuels et n'ont pas été revérifiés un par un. Textes français originaux, non validés médicalement.

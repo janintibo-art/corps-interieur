@@ -13445,7 +13445,7 @@
     "location": "Orifice entre atrium gauche et ventricule gauche.",
     "function": "Limite le retour sanguin vers l'atrium lors de la contraction ventriculaire.",
     "structure": "Valve atrioventriculaire à deux feuillets et appareil sous-valvulaire.",
-    "clinical": "",
+    "clinical": "Si elle ferme mal, du sang repart vers l'atrium : c'est l'insuffisance mitrale. Elle touche environ 2 personnes sur 100.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13473,6 +13473,8 @@
       "ventricle_left",
       "papillary_gauche"
     ],
+    "mechanism": "Le sang pousse les feuillets et la valve s'ouvre. Quand le ventricule se contracte, la pression la referme. Les cordages l'empêchent de se retourner vers l'atrium.",
+    "facts": "C'est la seule valve du cœur à deux feuillets. Sa fermeture, avec celle de la valve tricuspide, donne le premier bruit du cœur.",
     "review_status": "introduction_non_validee",
     "detail": "Les cordages et muscles papillaires participent au maintien des feuillets."
   },
@@ -13484,7 +13486,7 @@
     "location": "Orifice entre atrium droit et ventricule droit.",
     "function": "Permet la circulation vers le ventricule droit et limite le reflux.",
     "structure": "Valve atrioventriculaire comportant généralement trois feuillets.",
-    "clinical": "",
+    "clinical": "Une petite fuite, sans gêne, est souvent vue à l'échographie. Une fuite importante peut faire gonfler les jambes.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13512,6 +13514,8 @@
       "ventricle_right",
       "papillary_droit"
     ],
+    "mechanism": "Elle s'ouvre quand l'atrium droit est plus plein que le ventricule, puis se ferme quand le ventricule se contracte.",
+    "facts": "Ses feuillets sont retenus par des cordages, reliés aux trois muscles papillaires du ventricule droit.",
     "review_status": "introduction_non_validee",
     "detail": "L'ouverture et la fermeture suivent les différences de pression entre les cavités."
   },
@@ -13523,7 +13527,7 @@
     "location": "Sortie du ventricule droit, avant le tronc pulmonaire.",
     "function": "Empêche normalement le retour du sang depuis le tronc pulmonaire.",
     "structure": "Valve semi-lunaire, sans cordages tendineux.",
-    "clinical": "",
+    "clinical": "C'est la valve du cœur la plus rarement malade. Ses anomalies sont surtout présentes dès la naissance.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13550,6 +13554,8 @@
       "ventricle_right",
       "pulmonary_arteries"
     ],
+    "mechanism": "Elle s'ouvre quand le ventricule droit se contracte. Ensuite, le sang qui redescend remplit ses trois poches et la referme.",
+    "facts": "Sa fermeture, avec celle de la valve aortique, donne le deuxième bruit du cœur.",
     "review_status": "introduction_non_validee",
     "detail": "Elle s'ouvre durant l'éjection ventriculaire et se ferme pendant la relaxation."
   },
@@ -13561,7 +13567,7 @@
     "location": "Orifice entre ventricule gauche et aorte ascendante.",
     "function": "Contrôle le passage vers l'aorte et limite le reflux.",
     "structure": "Valve semi-lunaire, formée de trois cuspides.",
-    "clinical": "",
+    "clinical": "Avec l'âge, elle peut durcir et mal s'ouvrir : c'est le rétrécissement aortique. Il touche environ 2 % des personnes de plus de 65 ans.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
@@ -13576,6 +13582,8 @@
     ],
     "source_required": true,
     "color": "#f0e2b8",
+    "mechanism": "Elle s'ouvre quand le ventricule gauche se contracte. Ensuite, le sang de l'aorte remplit ses trois poches et la referme.",
+    "facts": "Les artères coronaires partent juste au-dessus de deux de ses trois poches. La troisième n'en a pas, en général.",
     "review_status": "introduction_non_validee",
     "detail": "Elle s'ouvre quand le ventricule gauche se contracte et se ferme quand il se relâche.\nLes deux petites ouvertures au-dessus des cuspides sont les départs des artères coronaires."
   },
@@ -13587,7 +13595,7 @@
     "location": "Face interne du ventricule droit.",
     "function": "Stabilisent l'appareil valvulaire atrioventriculaire.",
     "structure": "Reliefs musculaires reliés aux feuillets par des cordages.",
-    "clinical": "",
+    "clinical": "Lors d'un infarctus, un muscle papillaire abîmé peut faire fuir brusquement une valve.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13613,6 +13621,8 @@
       "heart",
       "valve_tricuspid"
     ],
+    "mechanism": "Ils se contractent avec le ventricule et tirent sur les cordages. Les feuillets restent ainsi en place pendant que la pression monte.",
+    "facts": "On en compte en général deux dans le ventricule gauche et trois dans le ventricule droit.",
     "review_status": "introduction_non_validee",
     "detail": "Ils contribuent à éviter le déplacement excessif des feuillets pendant la contraction."
   },
@@ -13624,7 +13634,7 @@
     "location": "Face interne du ventricule gauche.",
     "function": "Stabilisent l'appareil valvulaire atrioventriculaire.",
     "structure": "Reliefs musculaires reliés aux feuillets par des cordages.",
-    "clinical": "",
+    "clinical": "Lors d'un infarctus, un muscle papillaire abîmé peut faire fuir brusquement une valve.",
     "shapes": [
       {
         "type": "ellipsoid",
@@ -13650,6 +13660,8 @@
       "heart",
       "valve_mitral"
     ],
+    "mechanism": "Ils se contractent avec le ventricule et tirent sur les cordages. Les feuillets restent ainsi en place pendant que la pression monte.",
+    "facts": "On en compte en général deux dans le ventricule gauche et trois dans le ventricule droit.",
     "review_status": "introduction_non_validee",
     "detail": "Ils contribuent à éviter le déplacement excessif des feuillets pendant la contraction."
   },
@@ -13661,7 +13673,7 @@
     "location": "Partie supérieure droite du cœur.",
     "function": "Reçoit le retour veineux systémique.",
     "structure": "Cavité à paroi mince, dans le prolongement des deux veines caves.",
-    "clinical": "",
+    "clinical": "Chez environ une personne sur quatre ou cinq, ce passage ne s'est pas tout à fait refermé. C'est le plus souvent sans conséquence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
@@ -13678,6 +13690,8 @@
     ],
     "source_required": true,
     "color": "#6880ae",
+    "mechanism": "Il se remplit pendant que le ventricule se contracte. Il se contracte ensuite juste avant lui, pour finir de le remplir. Le signal électrique de chaque battement naît dans sa paroi, au nœud sinusal.",
+    "facts": "Dans la cloison entre les deux atriums, une petite fossette marque la place du foramen ovale, un passage ouvert avant la naissance.",
     "review_status": "introduction_non_validee",
     "detail": "Les veines caves et le sinus coronaire y ramènent le sang pauvre en oxygène. Il passe ensuite dans le ventricule droit par la valve tricuspide.\nSur ce modèle, la pièce comprend la fin des veines caves."
   },
@@ -13689,7 +13703,7 @@
     "location": "Partie supérieure gauche et postérieure du cœur.",
     "function": "Reçoit le sang des veines pulmonaires.",
     "structure": "Cavité à paroi mince, la plus en arrière du cœur.",
-    "clinical": "",
+    "clinical": "Dans la fibrillation atriale, les atriums se contractent de façon désordonnée. Un caillot peut alors se former, surtout dans l'auricule gauche.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
@@ -13704,6 +13718,8 @@
     ],
     "source_required": true,
     "color": "#c67a5b",
+    "mechanism": "Il reçoit le sang des poumons, puis se contracte juste avant le ventricule gauche pour finir de le remplir.",
+    "facts": "Il est relié en général à quatre veines pulmonaires, deux par poumon. L'œsophage passe juste derrière lui.",
     "review_status": "introduction_non_validee",
     "detail": "Les veines pulmonaires y amènent le sang oxygéné. Il passe ensuite dans le ventricule gauche par la valve mitrale.\nUne petite poche, l'auricule gauche, se prolonge vers l'avant."
   },
@@ -13715,7 +13731,7 @@
     "location": "Partie antérieure et inférieure du cœur droit.",
     "function": "Éjecte le sang vers le circuit pulmonaire.",
     "structure": "Cavité à paroi musculaire assez mince, enroulée devant le ventricule gauche.",
-    "clinical": "",
+    "clinical": "Il peut se fatiguer quand la pression monte dans les artères des poumons, par exemple dans certaines maladies pulmonaires.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
@@ -13731,6 +13747,8 @@
     ],
     "source_required": true,
     "color": "#4163a6",
+    "mechanism": "Il pousse le sang vers les poumons, tout proches. La résistance y est faible : une paroi mince suffit.",
+    "facts": "Il éjecte la même quantité de sang que le ventricule gauche : environ 70 ml par battement, au repos. Trois muscles papillaires retiennent sa valve.",
     "review_status": "introduction_non_validee",
     "detail": "Elle envoie le sang vers les poumons par la valve pulmonaire. La pression y est bien plus basse que dans le ventricule gauche, d'où une paroi plus mince."
   },
@@ -13742,7 +13760,7 @@
     "location": "Partie gauche et inférieure, vers la pointe cardiaque.",
     "function": "Éjecte le sang vers le circuit systémique.",
     "structure": "Cavité à paroi musculaire épaisse, qui forme la pointe du cœur.",
-    "clinical": "",
+    "clinical": "C'est lui que mesure le premier chiffre de la tension artérielle. Une tension trop élevée pendant des années peut épaissir sa paroi.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
@@ -13758,6 +13776,8 @@
     ],
     "source_required": true,
     "color": "#b23c44",
+    "mechanism": "Il se contracte en se raccourcissant et en se tordant un peu, ce qui chasse le sang vers l'aorte. Puis il se relâche et se remplit de nouveau.",
+    "facts": "Il éjecte environ 70 ml par battement au repos. À 70 battements par minute, cela fait presque 5 litres par minute.",
     "review_status": "introduction_non_validee",
     "detail": "Elle envoie le sang dans tout le corps par la valve aortique. Sa paroi est environ trois fois plus épaisse que celle du ventricule droit."
   },
@@ -27272,7 +27292,7 @@
     "location": "De la vessie à l'extrémité du pénis, à travers la prostate",
     "function": "Évacue l'urine ; chez l'homme, il conduit aussi le sperme.",
     "structure": "Conduit unique, d'environ 20 cm chez l'homme adulte.",
-    "clinical": "",
+    "clinical": "Des brûlures ou un écoulement peuvent venir d'une infection, parfois sexuellement transmissible. Un traitement existe : il faut consulter.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
     "sex": "male",
@@ -27288,6 +27308,8 @@
       "ejaculatory_duct_gauche",
       "prostate_transition_zone"
     ],
+    "mechanism": "L'urine et le sperme y passent, mais jamais en même temps : pendant l'éjaculation, un muscle ferme la sortie de la vessie.",
+    "facts": "Il a une partie dans la prostate, une partie courte dans le plancher du bassin, puis une partie longue dans le pénis.",
     "review_status": "introduction_non_validee",
     "detail": "Trajet : il traverse la prostate, puis le plancher du bassin, et parcourt enfin le pénis.\nContinence : un sphincter volontaire l'entoure sous la prostate.\nChez la femme, l'urètre est plus court, environ 4 cm, et ne conduit que l'urine. Il n'est pas représenté sur le modèle féminin, car la source ne le contient pas."
   },
@@ -27299,7 +27321,7 @@
     "location": "En arrière du testicule, côté droit",
     "function": "Les spermatozoïdes y finissent leur maturation et y sont stockés.",
     "structure": "Long tube très replié, coiffant le testicule.",
-    "clinical": "",
+    "clinical": "Une douleur soudaine et forte dans une bourse est une urgence, surtout chez un adolescent : le testicule peut s'être tordu.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27310,6 +27332,8 @@
       "testis_droit",
       "vas_deferens_droit"
     ],
+    "mechanism": "Les spermatozoïdes y arrivent sans savoir nager. Ils y mûrissent, puis attendent dans la dernière partie, la queue.",
+    "facts": "Il mesurerait environ 6 m s'il était déplié. La traversée dure en moyenne 12 jours.",
     "review_status": "introduction_non_validee",
     "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate."
   },
@@ -27321,7 +27345,7 @@
     "location": "Derrière la vessie et au-dessus de la prostate, côté droit",
     "function": "Produit une grande partie du liquide séminal.",
     "structure": "Glande allongée, de forme bosselée.",
-    "clinical": "",
+    "clinical": "Ses maladies sont rares.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27336,6 +27360,8 @@
       "vas_deferens_droit",
       "ejaculatory_duct_droit"
     ],
+    "mechanism": "Pendant l'éjaculation, elle se contracte et verse son liquide dans le canal éjaculateur.",
+    "facts": "Elle fournit environ 60 % du volume du sperme. Les spermatozoïdes n'en représentent qu'environ 5 %.",
     "review_status": "introduction_non_validee",
     "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate."
   },
@@ -27347,7 +27373,7 @@
     "location": "En arrière du testicule, côté gauche",
     "function": "Les spermatozoïdes y finissent leur maturation et y sont stockés.",
     "structure": "Long tube très replié, coiffant le testicule.",
-    "clinical": "",
+    "clinical": "Une douleur soudaine et forte dans une bourse est une urgence, surtout chez un adolescent : le testicule peut s'être tordu.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27358,6 +27384,8 @@
       "testis_gauche",
       "vas_deferens_gauche"
     ],
+    "mechanism": "Les spermatozoïdes y arrivent sans savoir nager. Ils y mûrissent, puis attendent dans la dernière partie, la queue.",
+    "facts": "Il mesurerait environ 6 m s'il était déplié. La traversée dure en moyenne 12 jours.",
     "review_status": "introduction_non_validee",
     "detail": "Déplié, ce tube mesurerait plusieurs mètres. Il se prolonge par le conduit déférent, qui rejoint la région de la prostate."
   },
@@ -27369,7 +27397,7 @@
     "location": "Derrière la vessie et au-dessus de la prostate, côté gauche",
     "function": "Produit une grande partie du liquide séminal.",
     "structure": "Glande allongée, de forme bosselée.",
-    "clinical": "",
+    "clinical": "Ses maladies sont rares.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27384,6 +27412,8 @@
       "vas_deferens_gauche",
       "ejaculatory_duct_gauche"
     ],
+    "mechanism": "Pendant l'éjaculation, elle se contracte et verse son liquide dans le canal éjaculateur.",
+    "facts": "Elle fournit environ 60 % du volume du sperme. Les spermatozoïdes n'en représentent qu'environ 5 %.",
     "review_status": "introduction_non_validee",
     "detail": "Son liquide contient du fructose, une source d'énergie pour les spermatozoïdes. Son conduit rejoint le conduit déférent pour former le conduit éjaculateur, qui traverse la prostate."
   },
@@ -27395,7 +27425,7 @@
     "location": "De l'épididyme à l'arrière de la vessie, côté droit",
     "function": "Transporte les spermatozoïdes de l'épididyme vers la prostate.",
     "structure": "Tube musculaire étroit, d'une trentaine de centimètres de long et de 2 à 3 mm de diamètre.",
-    "clinical": "",
+    "clinical": "Après une vasectomie, l'éjaculation continue, car presque tout le liquide vient des glandes. Cette contraception est considérée comme définitive.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27408,6 +27438,8 @@
       "ligament_inguinal_droit",
       "bladder"
     ],
+    "mechanism": "Sa paroi musculaire se contracte en vagues et pousse les spermatozoïdes vers l'avant.",
+    "facts": "Il fait partie du cordon spermatique, avec les vaisseaux et les nerfs du testicule.",
     "review_status": "introduction_non_validee",
     "detail": "Trajet : il monte depuis le testicule, passe par le canal inguinal au niveau de l'aine, contourne la vessie, puis s'élargit en ampoule près de la vésicule séminale.\nC'est ce conduit que l'on coupe ou que l'on ferme lors d'une vasectomie."
   },
@@ -27419,7 +27451,7 @@
     "location": "Dans la prostate, côté droit, jusqu'à l'urètre",
     "function": "Conduit les spermatozoïdes et le liquide de la vésicule séminale vers l'urètre.",
     "structure": "Conduit court, d'environ 2 cm.",
-    "clinical": "",
+    "clinical": "S'il est bouché, le sperme est peu abondant. C'est une cause rare de difficulté à avoir un enfant.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27435,6 +27467,8 @@
       "urethra_male",
       "prostate_central_zone"
     ],
+    "mechanism": "Il s'ouvre dans l'urètre, au milieu de la prostate. Le liquide de la vésicule et les spermatozoïdes s'y mélangent.",
+    "facts": "Il y en a deux, un de chaque côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il naît de la réunion du conduit déférent et du conduit de la vésicule séminale, puis traverse la zone centrale de la prostate."
   },
@@ -27446,7 +27480,7 @@
     "location": "De l'épididyme à l'arrière de la vessie, côté gauche",
     "function": "Transporte les spermatozoïdes de l'épididyme vers la prostate.",
     "structure": "Tube musculaire étroit, d'une trentaine de centimètres de long et de 2 à 3 mm de diamètre.",
-    "clinical": "",
+    "clinical": "Après une vasectomie, l'éjaculation continue, car presque tout le liquide vient des glandes. Cette contraception est considérée comme définitive.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27459,6 +27493,8 @@
       "ligament_inguinal_gauche",
       "bladder"
     ],
+    "mechanism": "Sa paroi musculaire se contracte en vagues et pousse les spermatozoïdes vers l'avant.",
+    "facts": "Il fait partie du cordon spermatique, avec les vaisseaux et les nerfs du testicule.",
     "review_status": "introduction_non_validee",
     "detail": "Trajet : il monte depuis le testicule, passe par le canal inguinal au niveau de l'aine, contourne la vessie, puis s'élargit en ampoule près de la vésicule séminale.\nC'est ce conduit que l'on coupe ou que l'on ferme lors d'une vasectomie."
   },
@@ -27470,7 +27506,7 @@
     "location": "Dans la prostate, côté gauche, jusqu'à l'urètre",
     "function": "Conduit les spermatozoïdes et le liquide de la vésicule séminale vers l'urètre.",
     "structure": "Conduit court, d'environ 2 cm.",
-    "clinical": "",
+    "clinical": "S'il est bouché, le sperme est peu abondant. C'est une cause rare de difficulté à avoir un enfant.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27486,6 +27522,8 @@
       "urethra_male",
       "prostate_central_zone"
     ],
+    "mechanism": "Il s'ouvre dans l'urètre, au milieu de la prostate. Le liquide de la vésicule et les spermatozoïdes s'y mélangent.",
+    "facts": "Il y en a deux, un de chaque côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il naît de la réunion du conduit déférent et du conduit de la vésicule séminale, puis traverse la zone centrale de la prostate."
   },
@@ -27497,7 +27535,7 @@
     "location": "Arrière, côtés et bas de la prostate",
     "function": "Produit une partie du liquide séminal.",
     "structure": "La plus grande zone : environ 70 % du tissu glandulaire chez le jeune adulte.",
-    "clinical": "",
+    "clinical": "Environ 70 % des cancers de la prostate naissent dans cette zone. Au début, ils ne donnent souvent aucun signe.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27510,6 +27548,8 @@
       "prostate",
       "rectum_organ"
     ],
+    "mechanism": "Ses glandes ajoutent au sperme un liquide un peu laiteux, qui le rend d'abord épais, puis plus fluide.",
+    "facts": "La prostate a la taille d'une noix chez l'adulte jeune. Elle pèse environ 20 g.",
     "review_status": "introduction_non_validee",
     "detail": "Proche du rectum, c'est la zone que l'on palpe au toucher rectal. La plupart des cancers de la prostate y commencent. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
   },
@@ -27521,7 +27561,7 @@
     "location": "Base de la prostate, autour des canaux éjaculateurs",
     "function": "Produit une partie du liquide séminal.",
     "structure": "Environ un quart du tissu glandulaire chez le jeune adulte.",
-    "clinical": "",
+    "clinical": "C'est la zone où naissent le moins de cancers de la prostate : environ 5 %.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27535,6 +27575,8 @@
       "ejaculatory_duct_droit",
       "ejaculatory_duct_gauche"
     ],
+    "mechanism": "Elle entoure les deux canaux éjaculateurs, sur leur trajet jusqu'à l'urètre.",
+    "facts": "Elle a la forme d'un cône, dont la base touche la vessie.",
     "review_status": "introduction_non_validee",
     "detail": "Elle entoure les canaux éjaculateurs, entre la vessie et la zone périphérique. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
   },
@@ -27546,7 +27588,7 @@
     "location": "De chaque côté de l'urètre, au cœur de la prostate",
     "function": "Produit une partie du liquide séminal.",
     "structure": "Petite chez le jeune adulte : environ 5 % du tissu glandulaire.",
-    "clinical": "",
+    "clinical": "Un jet faible ou des levers fréquents la nuit peuvent en être les signes. Ne plus pouvoir uriner du tout est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
     "sex": "male",
@@ -27559,6 +27601,8 @@
       "prostate",
       "urethra_male"
     ],
+    "mechanism": "Elle entoure l'urètre, sous la vessie. Quand elle grossit, le passage de l'urine se resserre.",
+    "facts": "Vers 60 ans, environ 40 % des hommes ont une prostate agrandie. Vers 80 ans, ils sont jusqu'à 80 %.",
     "review_status": "introduction_non_validee",
     "detail": "Elle grossit souvent avec l'âge. Cette augmentation bénigne peut serrer l'urètre et gêner la miction. L'avant de la prostate est surtout fait de muscle et de tissu fibreux ; il n'est pas représenté dans cette région."
   },
@@ -27570,7 +27614,7 @@
     "location": "Cloison entre les deux ventricules",
     "function": "Sépare le sang pauvre en oxygène, à droite, du sang oxygéné, à gauche.",
     "structure": "Cloison surtout musculaire, avec une petite partie fibreuse près des valves.",
-    "clinical": "",
+    "clinical": "Un trou dans cette cloison, présent dès la naissance, s'appelle une communication interventriculaire. Certains petits trous se referment seuls.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
     "sex": "both",
@@ -27585,6 +27629,8 @@
       "ventricle_right",
       "heart"
     ],
+    "mechanism": "Le signal électrique y descend par deux branches, droite et gauche. Les deux ventricules se contractent ainsi presque en même temps, en partant de la pointe.",
+    "facts": "Une grande partie de cette cloison est nourrie par l'artère coronaire gauche.",
     "review_status": "introduction_non_validee",
     "detail": "Il bombe normalement vers le ventricule droit et se contracte avec le ventricule gauche.\nUne partie du système électrique du cœur y descend vers la pointe."
   },
@@ -27596,7 +27642,7 @@
     "location": "Enveloppe blanche de l'œil, sauf à l'avant · œil droit",
     "function": "Donne sa forme à l'œil et le protège.",
     "structure": "Paroi fibreuse, blanche et opaque.",
-    "clinical": "",
+    "clinical": "Elle devient jaune en cas d'ictère. Une tache rouge vif sans douleur est souvent un petit vaisseau qui a saigné sous la fine membrane qui la recouvre.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27617,6 +27663,8 @@
       "eye_muscle_oblique_superior_droit",
       "eye_muscle_oblique_inferior_droit"
     ],
+    "mechanism": "Sa résistance garde la forme de l'œil malgré la pression du liquide intérieur, et malgré la traction des muscles.",
+    "facts": "L'œil adulte mesure environ 24 mm de diamètre. La sclère couvre presque toute sa surface, sauf la cornée.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le « blanc de l'œil ». Les six muscles qui font bouger l'œil s'y attachent.\nÀ l'avant, elle se prolonge par la cornée."
   },
@@ -27628,7 +27676,7 @@
     "location": "Enveloppe blanche de l'œil, sauf à l'avant · œil gauche",
     "function": "Donne sa forme à l'œil et le protège.",
     "structure": "Paroi fibreuse, blanche et opaque.",
-    "clinical": "",
+    "clinical": "Elle devient jaune en cas d'ictère. Une tache rouge vif sans douleur est souvent un petit vaisseau qui a saigné sous la fine membrane qui la recouvre.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27649,6 +27697,8 @@
       "eye_muscle_oblique_superior_gauche",
       "eye_muscle_oblique_inferior_gauche"
     ],
+    "mechanism": "Sa résistance garde la forme de l'œil malgré la pression du liquide intérieur, et malgré la traction des muscles.",
+    "facts": "L'œil adulte mesure environ 24 mm de diamètre. La sclère couvre presque toute sa surface, sauf la cornée.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le « blanc de l'œil ». Les six muscles qui font bouger l'œil s'y attachent.\nÀ l'avant, elle se prolonge par la cornée."
   },
@@ -27660,7 +27710,7 @@
     "location": "À l'avant de l'œil, devant l'iris · œil droit",
     "function": "Laisse entrer la lumière et commence à la faire converger.",
     "structure": "Paroi transparente et bombée, sans vaisseaux sanguins.",
-    "clinical": "",
+    "clinical": "Si sa courbure est irrégulière, l'image est déformée : c'est l'astigmatisme. Une cornée très abîmée peut être remplacée par une greffe.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27677,6 +27727,8 @@
       "eye_lens_droit",
       "eyeballs"
     ],
+    "mechanism": "Sa surface bombée dévie la lumière dès l'entrée. Elle reste transparente parce que ses fibres sont très régulières et qu'elle n'a pas de vaisseaux.",
+    "facts": "Elle est épaisse d'environ un demi-millimètre au centre. Les larmes et l'humeur aqueuse la nourrissent.",
     "review_status": "introduction_non_validee",
     "detail": "Elle assure environ les deux tiers de la puissance optique de l'œil. Le cristallin fait le reste et règle la netteté.\nElle est très sensible au toucher."
   },
@@ -27688,7 +27740,7 @@
     "location": "À l'avant de l'œil, devant l'iris · œil gauche",
     "function": "Laisse entrer la lumière et commence à la faire converger.",
     "structure": "Paroi transparente et bombée, sans vaisseaux sanguins.",
-    "clinical": "",
+    "clinical": "Si sa courbure est irrégulière, l'image est déformée : c'est l'astigmatisme. Une cornée très abîmée peut être remplacée par une greffe.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27705,6 +27757,8 @@
       "eye_lens_gauche",
       "eyeballs"
     ],
+    "mechanism": "Sa surface bombée dévie la lumière dès l'entrée. Elle reste transparente parce que ses fibres sont très régulières et qu'elle n'a pas de vaisseaux.",
+    "facts": "Elle est épaisse d'environ un demi-millimètre au centre. Les larmes et l'humeur aqueuse la nourrissent.",
     "review_status": "introduction_non_validee",
     "detail": "Elle assure environ les deux tiers de la puissance optique de l'œil. Le cristallin fait le reste et règle la netteté.\nElle est très sensible au toucher."
   },
@@ -27716,7 +27770,7 @@
     "location": "Entre la cornée et le cristallin · œil droit",
     "function": "Règle la quantité de lumière qui entre dans l'œil.",
     "structure": "Disque musculaire coloré, percé en son centre par la pupille.",
-    "clinical": "",
+    "clinical": "Éclairer un œil resserre normalement les deux pupilles. C'est pourquoi un soignant les examine avec une petite lampe.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27732,6 +27786,8 @@
       "eye_ciliary_body_droit",
       "eyeballs"
     ],
+    "mechanism": "Un muscle en anneau resserre la pupille, un muscle en rayons l'agrandit. Ces réglages sont automatiques.",
+    "facts": "La pupille passe d'environ 2 mm en pleine lumière à 8 mm dans le noir, chez un adulte jeune.",
     "review_status": "introduction_non_validee",
     "detail": "La pupille est une ouverture, pas une pièce : elle se resserre à la lumière vive et s'élargit dans l'obscurité.\nLa couleur des yeux dépend surtout de la quantité de mélanine de l'iris."
   },
@@ -27743,7 +27799,7 @@
     "location": "Entre la cornée et le cristallin · œil gauche",
     "function": "Règle la quantité de lumière qui entre dans l'œil.",
     "structure": "Disque musculaire coloré, percé en son centre par la pupille.",
-    "clinical": "",
+    "clinical": "Éclairer un œil resserre normalement les deux pupilles. C'est pourquoi un soignant les examine avec une petite lampe.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27759,6 +27815,8 @@
       "eye_ciliary_body_gauche",
       "eyeballs"
     ],
+    "mechanism": "Un muscle en anneau resserre la pupille, un muscle en rayons l'agrandit. Ces réglages sont automatiques.",
+    "facts": "La pupille passe d'environ 2 mm en pleine lumière à 8 mm dans le noir, chez un adulte jeune.",
     "review_status": "introduction_non_validee",
     "detail": "La pupille est une ouverture, pas une pièce : elle se resserre à la lumière vive et s'élargit dans l'obscurité.\nLa couleur des yeux dépend surtout de la quantité de mélanine de l'iris."
   },
@@ -27770,7 +27828,7 @@
     "location": "Juste derrière l'iris et la pupille · œil droit",
     "function": "Règle la netteté selon la distance.",
     "structure": "Lentille transparente et souple, sans vaisseaux sanguins.",
-    "clinical": "",
+    "clinical": "Quand la cataracte gêne trop, une opération remplace le cristallin par une petite lentille artificielle.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27788,6 +27846,8 @@
       "eyeballs",
       "eye_vitreous_droit"
     ],
+    "mechanism": "Pour lire, le muscle ciliaire se contracte et le cristallin se bombe. Pour regarder au loin, le muscle se relâche et le cristallin s'aplatit.",
+    "facts": "La presbytie apparaît en général après 40 ans. À 80 ans, plus de la moitié des gens ont ou ont eu une cataracte.",
     "review_status": "introduction_non_validee",
     "detail": "Il se bombe pour voir de près et s'aplatit pour voir de loin : c'est l'accommodation.\nIl perd de la souplesse avec l'âge, c'est la presbytie. Quand il devient opaque, on parle de cataracte."
   },
@@ -27799,7 +27859,7 @@
     "location": "Juste derrière l'iris et la pupille · œil gauche",
     "function": "Règle la netteté selon la distance.",
     "structure": "Lentille transparente et souple, sans vaisseaux sanguins.",
-    "clinical": "",
+    "clinical": "Quand la cataracte gêne trop, une opération remplace le cristallin par une petite lentille artificielle.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27817,6 +27877,8 @@
       "eyeballs",
       "eye_vitreous_gauche"
     ],
+    "mechanism": "Pour lire, le muscle ciliaire se contracte et le cristallin se bombe. Pour regarder au loin, le muscle se relâche et le cristallin s'aplatit.",
+    "facts": "La presbytie apparaît en général après 40 ans. À 80 ans, plus de la moitié des gens ont ou ont eu une cataracte.",
     "review_status": "introduction_non_validee",
     "detail": "Il se bombe pour voir de près et s'aplatit pour voir de loin : c'est l'accommodation.\nIl perd de la souplesse avec l'âge, c'est la presbytie. Quand il devient opaque, on parle de cataracte."
   },
@@ -27828,7 +27890,7 @@
     "location": "En anneau, derrière le bord de l'iris · œil droit",
     "function": "Règle la forme du cristallin et produit l'humeur aqueuse.",
     "structure": "Anneau qui contient le muscle ciliaire et relie l'iris à la choroïde.",
-    "clinical": "",
+    "clinical": "Si ce liquide s'évacue mal, la pression monte dans l'œil. C'est un risque de glaucome, une maladie qui abîme le nerf optique.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27844,6 +27906,8 @@
       "eye_zonule_droit",
       "eye_choroid_droit"
     ],
+    "mechanism": "Il fabrique sans cesse l'humeur aqueuse, un liquide clair. Ce liquide passe par la pupille, puis s'évacue à l'angle entre l'iris et la cornée.",
+    "facts": "L'humeur aqueuse nourrit la cornée et le cristallin, qui n'ont pas de vaisseaux.",
     "review_status": "introduction_non_validee",
     "detail": "Quand le muscle ciliaire se contracte, les fibres du ligament suspenseur se relâchent et le cristallin se bombe."
   },
@@ -27855,7 +27919,7 @@
     "location": "En anneau, derrière le bord de l'iris · œil gauche",
     "function": "Règle la forme du cristallin et produit l'humeur aqueuse.",
     "structure": "Anneau qui contient le muscle ciliaire et relie l'iris à la choroïde.",
-    "clinical": "",
+    "clinical": "Si ce liquide s'évacue mal, la pression monte dans l'œil. C'est un risque de glaucome, une maladie qui abîme le nerf optique.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27871,6 +27935,8 @@
       "eye_zonule_gauche",
       "eye_choroid_gauche"
     ],
+    "mechanism": "Il fabrique sans cesse l'humeur aqueuse, un liquide clair. Ce liquide passe par la pupille, puis s'évacue à l'angle entre l'iris et la cornée.",
+    "facts": "L'humeur aqueuse nourrit la cornée et le cristallin, qui n'ont pas de vaisseaux.",
     "review_status": "introduction_non_validee",
     "detail": "Quand le muscle ciliaire se contracte, les fibres du ligament suspenseur se relâchent et le cristallin se bombe."
   },
@@ -27882,7 +27948,7 @@
     "location": "Entre le corps ciliaire et le cristallin · œil droit",
     "function": "Maintient le cristallin en place et lui transmet l'action du muscle ciliaire.",
     "structure": "Couronne de fines fibres.",
-    "clinical": "",
+    "clinical": "Si des fibres cassent, après un choc ou dans certaines maladies comme le syndrome de Marfan, le cristallin peut se déplacer.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27896,6 +27962,8 @@
       "eye_lens_droit",
       "eye_ciliary_body_droit"
     ],
+    "mechanism": "Il transmet au cristallin les mouvements du muscle ciliaire : ses fibres se tendent pour voir loin et se relâchent pour voir de près.",
+    "facts": "Ses fibres sont trop fines pour être vues à l'œil nu une par une. Elles sont faites surtout d'une protéine, la fibrilline.",
     "review_status": "introduction_non_validee",
     "detail": "Quand ses fibres sont tendues, le cristallin est aplati et l'œil voit net au loin."
   },
@@ -27907,7 +27975,7 @@
     "location": "Entre le corps ciliaire et le cristallin · œil gauche",
     "function": "Maintient le cristallin en place et lui transmet l'action du muscle ciliaire.",
     "structure": "Couronne de fines fibres.",
-    "clinical": "",
+    "clinical": "Si des fibres cassent, après un choc ou dans certaines maladies comme le syndrome de Marfan, le cristallin peut se déplacer.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27921,6 +27989,8 @@
       "eye_lens_gauche",
       "eye_ciliary_body_gauche"
     ],
+    "mechanism": "Il transmet au cristallin les mouvements du muscle ciliaire : ses fibres se tendent pour voir loin et se relâchent pour voir de près.",
+    "facts": "Ses fibres sont trop fines pour être vues à l'œil nu une par une. Elles sont faites surtout d'une protéine, la fibrilline.",
     "review_status": "introduction_non_validee",
     "detail": "Quand ses fibres sont tendues, le cristallin est aplati et l'œil voit net au loin."
   },
@@ -27932,7 +28002,7 @@
     "location": "Entre la sclère et la rétine · œil droit",
     "function": "Nourrit la partie externe de la rétine.",
     "structure": "Couche mince, riche en vaisseaux sanguins et en pigments.",
-    "clinical": "",
+    "clinical": "Dans la forme humide de la dégénérescence maculaire, des vaisseaux anormaux poussent depuis la choroïde et abîment la macula.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27947,6 +28017,8 @@
       "eye_ciliary_body_droit",
       "eye_retina_droit"
     ],
+    "mechanism": "Son sang apporte l'oxygène aux cônes et aux bâtonnets, qui en consomment beaucoup.",
+    "facts": "Avec l'iris et le corps ciliaire, elle forme la couche moyenne de l'œil, appelée uvée.",
     "review_status": "introduction_non_validee",
     "detail": "Ses pigments absorbent la lumière en excès, ce qui limite les reflets dans l'œil."
   },
@@ -27958,7 +28030,7 @@
     "location": "Entre la sclère et la rétine · œil gauche",
     "function": "Nourrit la partie externe de la rétine.",
     "structure": "Couche mince, riche en vaisseaux sanguins et en pigments.",
-    "clinical": "",
+    "clinical": "Dans la forme humide de la dégénérescence maculaire, des vaisseaux anormaux poussent depuis la choroïde et abîment la macula.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -27973,6 +28045,8 @@
       "eye_ciliary_body_gauche",
       "eye_retina_gauche"
     ],
+    "mechanism": "Son sang apporte l'oxygène aux cônes et aux bâtonnets, qui en consomment beaucoup.",
+    "facts": "Avec l'iris et le corps ciliaire, elle forme la couche moyenne de l'œil, appelée uvée.",
     "review_status": "introduction_non_validee",
     "detail": "Ses pigments absorbent la lumière en excès, ce qui limite les reflets dans l'œil."
   },
@@ -27984,7 +28058,7 @@
     "location": "Couche interne, au fond de l'œil · œil droit",
     "function": "Transforme la lumière en signaux nerveux.",
     "structure": "Tissu nerveux mince, qui contient les cônes et les bâtonnets.",
-    "clinical": "",
+    "clinical": "Des éclairs, une pluie de taches noires ou un voile sombre peuvent annoncer un décollement de la rétine. C'est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28001,6 +28075,8 @@
       "eye_vitreous_droit",
       "eyeballs"
     ],
+    "mechanism": "La lumière modifie un pigment dans les cônes et les bâtonnets. Le signal passe ensuite par d'autres cellules nerveuses, puis part par le nerf optique.",
+    "facts": "Elle contient environ 120 millions de bâtonnets et 6 millions de cônes. L'image s'y forme à l'envers : le cerveau la remet à l'endroit.",
     "review_status": "introduction_non_validee",
     "detail": "Les cônes servent à la vision des couleurs et des détails, les bâtonnets à la vision en faible lumière.\nSes signaux partent vers le cerveau par le nerf optique."
   },
@@ -28012,7 +28088,7 @@
     "location": "Couche interne, au fond de l'œil · œil gauche",
     "function": "Transforme la lumière en signaux nerveux.",
     "structure": "Tissu nerveux mince, qui contient les cônes et les bâtonnets.",
-    "clinical": "",
+    "clinical": "Des éclairs, une pluie de taches noires ou un voile sombre peuvent annoncer un décollement de la rétine. C'est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28029,6 +28105,8 @@
       "eye_vitreous_gauche",
       "eyeballs"
     ],
+    "mechanism": "La lumière modifie un pigment dans les cônes et les bâtonnets. Le signal passe ensuite par d'autres cellules nerveuses, puis part par le nerf optique.",
+    "facts": "Elle contient environ 120 millions de bâtonnets et 6 millions de cônes. L'image s'y forme à l'envers : le cerveau la remet à l'endroit.",
     "review_status": "introduction_non_validee",
     "detail": "Les cônes servent à la vision des couleurs et des détails, les bâtonnets à la vision en faible lumière.\nSes signaux partent vers le cerveau par le nerf optique."
   },
@@ -28040,7 +28118,7 @@
     "location": "Au fond de l'œil, dans l'axe du regard · œil droit",
     "function": "Assure la vision précise du centre du regard.",
     "structure": "Petite zone de la rétine, très riche en cônes en son centre, la fovéa.",
-    "clinical": "",
+    "clinical": "La dégénérescence maculaire liée à l'âge brouille le centre de la vue. Des lignes droites qui paraissent ondulées doivent amener à consulter.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28054,6 +28132,8 @@
       "eye_retina_droit",
       "eye_optic_disc_droit"
     ],
+    "mechanism": "Quand on fixe un mot, son image tombe sur la fovéa. L'œil bouge sans cesse pour y amener ce qu'on regarde.",
+    "facts": "Elle mesure environ 5 mm. La vision y est la plus nette, mais seulement en bonne lumière.",
     "review_status": "introduction_non_validee",
     "detail": "C'est elle qui permet de lire et de reconnaître les visages.\nElle est du côté de la tempe par rapport à la papille optique."
   },
@@ -28065,7 +28145,7 @@
     "location": "Au fond de l'œil, dans l'axe du regard · œil gauche",
     "function": "Assure la vision précise du centre du regard.",
     "structure": "Petite zone de la rétine, très riche en cônes en son centre, la fovéa.",
-    "clinical": "",
+    "clinical": "La dégénérescence maculaire liée à l'âge brouille le centre de la vue. Des lignes droites qui paraissent ondulées doivent amener à consulter.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28079,6 +28159,8 @@
       "eye_retina_gauche",
       "eye_optic_disc_gauche"
     ],
+    "mechanism": "Quand on fixe un mot, son image tombe sur la fovéa. L'œil bouge sans cesse pour y amener ce qu'on regarde.",
+    "facts": "Elle mesure environ 5 mm. La vision y est la plus nette, mais seulement en bonne lumière.",
     "review_status": "introduction_non_validee",
     "detail": "C'est elle qui permet de lire et de reconnaître les visages.\nElle est du côté de la tempe par rapport à la papille optique."
   },
@@ -28090,7 +28172,7 @@
     "location": "Au fond de l'œil, du côté du nez · œil droit",
     "function": "Laisse sortir les fibres de la rétine, qui forment le nerf optique.",
     "structure": "Petit disque pâle, sans cellules sensibles à la lumière.",
-    "clinical": "",
+    "clinical": "Dans le glaucome, elle se creuse peu à peu. Au début, on ne sent souvent rien : l'examen du fond d'œil permet de le voir.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28105,6 +28187,8 @@
       "eye_macula_droit",
       "optic_nerve_droit"
     ],
+    "mechanism": "Les fibres de toute la rétine s'y rassemblent et sortent de l'œil. L'artère et la veine de la rétine passent au même endroit.",
+    "facts": "Elle mesure environ 1,5 mm et contient à peu près un million de fibres nerveuses.",
     "review_status": "introduction_non_validee",
     "detail": "Cette zone ne voit rien : c'est la tache aveugle. On ne s'en aperçoit pas, car l'autre œil et le cerveau complètent l'image."
   },
@@ -28116,7 +28200,7 @@
     "location": "Au fond de l'œil, du côté du nez · œil gauche",
     "function": "Laisse sortir les fibres de la rétine, qui forment le nerf optique.",
     "structure": "Petit disque pâle, sans cellules sensibles à la lumière.",
-    "clinical": "",
+    "clinical": "Dans le glaucome, elle se creuse peu à peu. Au début, on ne sent souvent rien : l'examen du fond d'œil permet de le voir.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28131,6 +28215,8 @@
       "eye_macula_gauche",
       "optic_nerve_gauche"
     ],
+    "mechanism": "Les fibres de toute la rétine s'y rassemblent et sortent de l'œil. L'artère et la veine de la rétine passent au même endroit.",
+    "facts": "Elle mesure environ 1,5 mm et contient à peu près un million de fibres nerveuses.",
     "review_status": "introduction_non_validee",
     "detail": "Cette zone ne voit rien : c'est la tache aveugle. On ne s'en aperçoit pas, car l'autre œil et le cerveau complètent l'image."
   },
@@ -28142,7 +28228,7 @@
     "location": "Grande cavité derrière le cristallin · œil droit",
     "function": "Remplit l'œil et laisse passer la lumière jusqu'à la rétine.",
     "structure": "Gel transparent, composé presque entièrement d'eau.",
-    "clinical": "",
+    "clinical": "Avec l'âge, il se décolle souvent de la rétine, le plus souvent sans gravité. De nouvelles taches nombreuses ou des éclairs doivent être vus vite par un médecin.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28157,6 +28243,8 @@
       "eye_retina_droit",
       "eye_lens_droit"
     ],
+    "mechanism": "Il laisse passer la lumière et appuie doucement la rétine contre le fond de l'œil.",
+    "facts": "Il est fait d'eau à environ 99 % et occupe à peu près les quatre cinquièmes de l'œil.",
     "review_status": "introduction_non_validee",
     "detail": "Avec l'âge, il se liquéfie en partie. De petits amas peuvent alors passer dans le champ de vision : ce sont les corps flottants."
   },
@@ -28168,7 +28256,7 @@
     "location": "Grande cavité derrière le cristallin · œil gauche",
     "function": "Remplit l'œil et laisse passer la lumière jusqu'à la rétine.",
     "structure": "Gel transparent, composé presque entièrement d'eau.",
-    "clinical": "",
+    "clinical": "Avec l'âge, il se décolle souvent de la rétine, le plus souvent sans gravité. De nouvelles taches nombreuses ou des éclairs doivent être vus vite par un médecin.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
     "sex": "both",
@@ -28183,6 +28271,8 @@
       "eye_retina_gauche",
       "eye_lens_gauche"
     ],
+    "mechanism": "Il laisse passer la lumière et appuie doucement la rétine contre le fond de l'œil.",
+    "facts": "Il est fait d'eau à environ 99 % et occupe à peu près les quatre cinquièmes de l'œil.",
     "review_status": "introduction_non_validee",
     "detail": "Avec l'âge, il se liquéfie en partie. De petits amas peuvent alors passer dans le champ de vision : ce sont les corps flottants."
   },
@@ -28194,7 +28284,7 @@
     "location": "Couche externe du rein · rein droit",
     "function": "Filtre le sang et commence à former l'urine.",
     "structure": "Tissu granuleux, situé sous la capsule fibreuse du rein.",
-    "clinical": "",
+    "clinical": "Du sang ou beaucoup de protéines dans l'urine peuvent montrer que le filtre est abîmé. Le diabète et l'hypertension en sont des causes fréquentes.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28209,6 +28299,8 @@
       "kidney_pyramids_droit",
       "kidney_droit"
     ],
+    "mechanism": "Dans chaque glomérule, la pression du sang pousse de l'eau et de petites molécules à travers un filtre. Les cellules du sang et les grosses protéines restent dans le sang.",
+    "facts": "Les deux reins filtrent environ 140 litres par jour, mais ne rendent qu'un à deux litres d'urine. Le reste retourne dans le sang.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient les glomérules, de petites pelotes de capillaires où le sang est filtré.\nLes deux reins en contiennent environ deux millions, avec de grandes différences d'une personne à l'autre."
   },
@@ -28220,7 +28312,7 @@
     "location": "Couche externe du rein · rein gauche",
     "function": "Filtre le sang et commence à former l'urine.",
     "structure": "Tissu granuleux, situé sous la capsule fibreuse du rein.",
-    "clinical": "",
+    "clinical": "Du sang ou beaucoup de protéines dans l'urine peuvent montrer que le filtre est abîmé. Le diabète et l'hypertension en sont des causes fréquentes.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28235,6 +28327,8 @@
       "kidney_pyramids_gauche",
       "kidney_gauche"
     ],
+    "mechanism": "Dans chaque glomérule, la pression du sang pousse de l'eau et de petites molécules à travers un filtre. Les cellules du sang et les grosses protéines restent dans le sang.",
+    "facts": "Les deux reins filtrent environ 140 litres par jour, mais ne rendent qu'un à deux litres d'urine. Le reste retourne dans le sang.",
     "review_status": "introduction_non_validee",
     "detail": "Il contient les glomérules, de petites pelotes de capillaires où le sang est filtré.\nLes deux reins en contiennent environ deux millions, avec de grandes différences d'une personne à l'autre."
   },
@@ -28246,7 +28340,7 @@
     "location": "Entre les pyramides rénales · rein droit",
     "function": "Laissent passer les vaisseaux jusqu'au cortex.",
     "structure": "Prolongements du cortex vers le centre du rein.",
-    "clinical": "",
+    "clinical": "À l'échographie, une colonne plus grosse que les autres peut ressembler à une tumeur. C'est une simple variante normale.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28261,6 +28355,8 @@
       "kidney_pyramids_droit",
       "kidney_droit"
     ],
+    "mechanism": "Elles séparent les pyramides et servent de passage aux vaisseaux, entre le centre du rein et le cortex.",
+    "facts": "À eux deux, les reins reçoivent près d'un quart du sang envoyé par le cœur au repos.",
     "review_status": "introduction_non_validee",
     "detail": "Les artères et les veines interlobaires les parcourent.\nLa source les représente d'un seul tenant."
   },
@@ -28272,7 +28368,7 @@
     "location": "Entre les pyramides rénales · rein gauche",
     "function": "Laissent passer les vaisseaux jusqu'au cortex.",
     "structure": "Prolongements du cortex vers le centre du rein.",
-    "clinical": "",
+    "clinical": "À l'échographie, une colonne plus grosse que les autres peut ressembler à une tumeur. C'est une simple variante normale.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28287,6 +28383,8 @@
       "kidney_pyramids_gauche",
       "kidney_gauche"
     ],
+    "mechanism": "Elles séparent les pyramides et servent de passage aux vaisseaux, entre le centre du rein et le cortex.",
+    "facts": "À eux deux, les reins reçoivent près d'un quart du sang envoyé par le cœur au repos.",
     "review_status": "introduction_non_validee",
     "detail": "Les artères et les veines interlobaires les parcourent.\nLa source les représente d'un seul tenant."
   },
@@ -28298,7 +28396,7 @@
     "location": "Dans la médulla, la partie profonde du rein · rein droit",
     "function": "Concentrent l'urine et la conduisent vers les calices.",
     "structure": "Masses en forme de cône, dont la pointe, la papille, s'ouvre dans un petit calice.",
-    "clinical": "",
+    "clinical": "Boire trop peu rend l'urine très concentrée, ce qui favorise les calculs.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28314,6 +28412,8 @@
       "kidney_minor_calyces_droit",
       "kidney_droit"
     ],
+    "mechanism": "Le tissu y est de plus en plus salé vers la pointe. Ce sel attire l'eau hors des conduits : elle retourne dans le sang et l'urine se concentre.",
+    "facts": "Une hormone, l'ADH, règle ce passage de l'eau. Quand on boit peu, elle augmente et l'urine devient plus foncée.",
     "review_status": "introduction_non_validee",
     "detail": "Elles contiennent les anses des néphrons et les conduits collecteurs, qui leur donnent un aspect strié.\nLe nombre de pyramides varie selon les personnes."
   },
@@ -28325,7 +28425,7 @@
     "location": "Dans la médulla, la partie profonde du rein · rein gauche",
     "function": "Concentrent l'urine et la conduisent vers les calices.",
     "structure": "Masses en forme de cône, dont la pointe, la papille, s'ouvre dans un petit calice.",
-    "clinical": "",
+    "clinical": "Boire trop peu rend l'urine très concentrée, ce qui favorise les calculs.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28341,6 +28441,8 @@
       "kidney_minor_calyces_gauche",
       "kidney_gauche"
     ],
+    "mechanism": "Le tissu y est de plus en plus salé vers la pointe. Ce sel attire l'eau hors des conduits : elle retourne dans le sang et l'urine se concentre.",
+    "facts": "Une hormone, l'ADH, règle ce passage de l'eau. Quand on boit peu, elle augmente et l'urine devient plus foncée.",
     "review_status": "introduction_non_validee",
     "detail": "Elles contiennent les anses des néphrons et les conduits collecteurs, qui leur donnent un aspect strié.\nLe nombre de pyramides varie selon les personnes."
   },
@@ -28352,7 +28454,7 @@
     "location": "Autour des papilles rénales · rein droit",
     "function": "Recueillent l'urine qui sort des pyramides.",
     "structure": "Petites coupes à paroi mince, posées sur les papilles.",
-    "clinical": "",
+    "clinical": "Un calcul peut y rester longtemps sans donner de douleur.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28367,6 +28469,8 @@
       "kidney_major_calyces_droit",
       "kidney_droit"
     ],
+    "mechanism": "L'urine y tombe goutte à goutte depuis les papilles. À partir de là, sa composition ne change presque plus.",
+    "facts": "Il y en a souvent 7 à 14 par rein. Un petit calice peut recevoir plusieurs papilles.",
     "review_status": "introduction_non_validee",
     "detail": "Plusieurs petits calices se réunissent pour former un grand calice."
   },
@@ -28378,7 +28482,7 @@
     "location": "Autour des papilles rénales · rein gauche",
     "function": "Recueillent l'urine qui sort des pyramides.",
     "structure": "Petites coupes à paroi mince, posées sur les papilles.",
-    "clinical": "",
+    "clinical": "Un calcul peut y rester longtemps sans donner de douleur.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28393,6 +28497,8 @@
       "kidney_major_calyces_gauche",
       "kidney_gauche"
     ],
+    "mechanism": "L'urine y tombe goutte à goutte depuis les papilles. À partir de là, sa composition ne change presque plus.",
+    "facts": "Il y en a souvent 7 à 14 par rein. Un petit calice peut recevoir plusieurs papilles.",
     "review_status": "introduction_non_validee",
     "detail": "Plusieurs petits calices se réunissent pour former un grand calice."
   },
@@ -28404,7 +28510,7 @@
     "location": "Entre les petits calices et le bassinet · rein droit",
     "function": "Conduisent l'urine vers le bassinet.",
     "structure": "Conduits formés par la réunion des petits calices.",
-    "clinical": "",
+    "clinical": "Quand l'urine s'écoule mal, les calices se dilatent. On le voit bien à l'échographie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28419,6 +28525,8 @@
       "kidney_pelvis_droit",
       "kidney_droit"
     ],
+    "mechanism": "Leur muscle se contracte en vagues, qui poussent l'urine vers le bassinet puis vers l'uretère.",
+    "facts": "Il y en a en général deux ou trois par rein. Leur forme change beaucoup d'une personne à l'autre.",
     "review_status": "introduction_non_validee",
     "detail": "Leur paroi musculaire se contracte et pousse l'urine vers le bassinet."
   },
@@ -28430,7 +28538,7 @@
     "location": "Entre les petits calices et le bassinet · rein gauche",
     "function": "Conduisent l'urine vers le bassinet.",
     "structure": "Conduits formés par la réunion des petits calices.",
-    "clinical": "",
+    "clinical": "Quand l'urine s'écoule mal, les calices se dilatent. On le voit bien à l'échographie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28445,6 +28553,8 @@
       "kidney_pelvis_gauche",
       "kidney_gauche"
     ],
+    "mechanism": "Leur muscle se contracte en vagues, qui poussent l'urine vers le bassinet puis vers l'uretère.",
+    "facts": "Il y en a en général deux ou trois par rein. Leur forme change beaucoup d'une personne à l'autre.",
     "review_status": "introduction_non_validee",
     "detail": "Leur paroi musculaire se contracte et pousse l'urine vers le bassinet."
   },
@@ -28456,7 +28566,7 @@
     "location": "Près du hile, à l'entrée du rein · rein droit",
     "function": "Rassemble l'urine et la dirige vers l'uretère.",
     "structure": "Entonnoir formé par la réunion des grands calices.",
-    "clinical": "",
+    "clinical": "Une douleur vive dans le dos ou le côté, avec de la fièvre, peut venir d'un calcul infecté. C'est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28471,6 +28581,8 @@
       "ureter_droit",
       "kidney_droit"
     ],
+    "mechanism": "Il se remplit, puis se contracte. Une vague de contractions descend alors le long de l'uretère jusqu'à la vessie.",
+    "facts": "Il est au bord intérieur du rein, avec l'artère et la veine rénales. Il contient seulement quelques millilitres.",
     "review_status": "introduction_non_validee",
     "detail": "Un calcul qui bloque l'écoulement à sa sortie peut provoquer une colique néphrétique.\nOn l'appelle aussi pelvis rénal, à ne pas confondre avec le bassin osseux."
   },
@@ -28482,7 +28594,7 @@
     "location": "Près du hile, à l'entrée du rein · rein gauche",
     "function": "Rassemble l'urine et la dirige vers l'uretère.",
     "structure": "Entonnoir formé par la réunion des grands calices.",
-    "clinical": "",
+    "clinical": "Une douleur vive dans le dos ou le côté, avec de la fièvre, peut venir d'un calcul infecté. C'est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
     "sex": "both",
@@ -28497,6 +28609,8 @@
       "ureter_gauche",
       "kidney_gauche"
     ],
+    "mechanism": "Il se remplit, puis se contracte. Une vague de contractions descend alors le long de l'uretère jusqu'à la vessie.",
+    "facts": "Il est au bord intérieur du rein, avec l'artère et la veine rénales. Il contient seulement quelques millilitres.",
     "review_status": "introduction_non_validee",
     "detail": "Un calcul qui bloque l'écoulement à sa sortie peut provoquer une colique néphrétique.\nOn l'appelle aussi pelvis rénal, à ne pas confondre avec le bassin osseux."
   },
@@ -28508,7 +28622,7 @@
     "location": "Sous le cartilage thyroïde, au-dessus de la trachée",
     "function": "Soutient le larynx et garde le passage de l'air ouvert.",
     "structure": "Anneau complet, plus haut en arrière qu'en avant.",
-    "clinical": "",
+    "clinical": "Entre lui et le cartilage thyroïde se trouve une fine membrane. En dernier recours, les soignants peuvent l'ouvrir pour faire passer de l'air.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28530,6 +28644,8 @@
       "larynx_lateral_cricoarytenoid_droit",
       "larynx_lateral_cricoarytenoid_gauche"
     ],
+    "mechanism": "Son anneau rigide empêche le passage de l'air de se fermer. Il sert aussi d'appui aux muscles qui règlent la voix.",
+    "facts": "Il est à la hauteur de la sixième vertèbre cervicale. En dessous commence la trachée.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le seul anneau cartilagineux complet des voies respiratoires.\nLes cartilages aryténoïdes sont posés sur son bord arrière."
   },
@@ -28541,7 +28657,7 @@
     "location": "Derrière la base de la langue et l'os hyoïde",
     "function": "Aide à fermer l'entrée du larynx pendant la déglutition.",
     "structure": "Lame souple de cartilage élastique, en forme de feuille.",
-    "clinical": "",
+    "clinical": "Son infection, l'épiglottite, peut gonfler vite et gêner la respiration. C'est une urgence, devenue rare chez l'enfant grâce au vaccin.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28556,6 +28672,8 @@
       "hyoid",
       "larynx_thyroepiglottic"
     ],
+    "mechanism": "Pendant la respiration, elle est dressée et laisse passer l'air. Quand on avale, elle se rabat, et les plis vocaux se ferment aussi.",
+    "facts": "Comme l'oreille, elle est faite de cartilage élastique : elle se plie et reprend sa forme.",
     "review_status": "introduction_non_validee",
     "detail": "Quand on avale, le larynx monte et l'épiglotte bascule vers l'arrière. Les aliments passent alors vers l'œsophage.\nSa pointe est attachée à l'intérieur du cartilage thyroïde."
   },
@@ -28567,7 +28685,7 @@
     "location": "Sur le bord arrière du cricoïde · côté droit",
     "function": "Écarte, rapproche et tend le pli vocal.",
     "structure": "Petite pyramide mobile de cartilage.",
-    "clinical": "",
+    "clinical": "Un choc ou une intubation peut le déplacer, ce qui rend la voix rauque. C'est rare.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28586,6 +28704,8 @@
       "larynx_interarytenoid",
       "larynx_vocalis"
     ],
+    "mechanism": "Il pivote et glisse sur le cricoïde. Vers l'intérieur, il ferme les plis vocaux pour parler. Vers l'extérieur, il les ouvre pour respirer.",
+    "facts": "Il y en a deux, un par côté. Ils bougent ensemble des milliers de fois par jour.",
     "review_status": "introduction_non_validee",
     "detail": "Le pli vocal s'attache à sa pointe avant. Presque tous les muscles qui règlent l'ouverture des plis vocaux s'y fixent."
   },
@@ -28597,7 +28717,7 @@
     "location": "Sur le bord arrière du cricoïde · côté gauche",
     "function": "Écarte, rapproche et tend le pli vocal.",
     "structure": "Petite pyramide mobile de cartilage.",
-    "clinical": "",
+    "clinical": "Un choc ou une intubation peut le déplacer, ce qui rend la voix rauque. C'est rare.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28616,6 +28736,8 @@
       "larynx_interarytenoid",
       "larynx_vocalis"
     ],
+    "mechanism": "Il pivote et glisse sur le cricoïde. Vers l'intérieur, il ferme les plis vocaux pour parler. Vers l'extérieur, il les ouvre pour respirer.",
+    "facts": "Il y en a deux, un par côté. Ils bougent ensemble des milliers de fois par jour.",
     "review_status": "introduction_non_validee",
     "detail": "Le pli vocal s'attache à sa pointe avant. Presque tous les muscles qui règlent l'ouverture des plis vocaux s'y fixent."
   },
@@ -28627,7 +28749,7 @@
     "location": "Au sommet du cartilage aryténoïde · côté droit",
     "function": "Prolonge le cartilage aryténoïde vers l'arrière.",
     "structure": "Très petit nodule de cartilage élastique.",
-    "clinical": "",
+    "clinical": "On le repère comme un petit relief lors d'un examen de la gorge avec une caméra.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28640,6 +28762,8 @@
     "related": [
       "larynx_arytenoid_droit"
     ],
+    "mechanism": "Il suit les mouvements de l'aryténoïde et aide à fermer l'entrée du larynx quand on avale.",
+    "facts": "Il est posé sur le sommet de l'aryténoïde. Chez certaines personnes, les deux sont soudés.",
     "review_status": "introduction_non_validee",
     "detail": "Il soutient le repli de muqueuse qui relie l'aryténoïde à l'épiglotte."
   },
@@ -28651,7 +28775,7 @@
     "location": "Au sommet du cartilage aryténoïde · côté gauche",
     "function": "Prolonge le cartilage aryténoïde vers l'arrière.",
     "structure": "Très petit nodule de cartilage élastique.",
-    "clinical": "",
+    "clinical": "On le repère comme un petit relief lors d'un examen de la gorge avec une caméra.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28664,6 +28788,8 @@
     "related": [
       "larynx_arytenoid_gauche"
     ],
+    "mechanism": "Il suit les mouvements de l'aryténoïde et aide à fermer l'entrée du larynx quand on avale.",
+    "facts": "Il est posé sur le sommet de l'aryténoïde. Chez certaines personnes, les deux sont soudés.",
     "review_status": "introduction_non_validee",
     "detail": "Il soutient le repli de muqueuse qui relie l'aryténoïde à l'épiglotte."
   },
@@ -28675,7 +28801,7 @@
     "location": "À l'avant, entre le cricoïde et le cartilage thyroïde · côté droit",
     "function": "Tend les plis vocaux, ce qui rend la voix plus aiguë.",
     "structure": "Petit muscle strié en éventail.",
-    "clinical": "",
+    "clinical": "Si son nerf est touché, par exemple après une opération de la thyroïde, les notes aiguës deviennent difficiles.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28689,6 +28815,8 @@
       "larynx_cricoid",
       "laryngeal_cartilage"
     ],
+    "mechanism": "En se contractant, il allonge et amincit le pli vocal. Celui-ci vibre alors plus vite et la voix monte.",
+    "facts": "C'est le muscle des notes aiguës. Il travaille avec le muscle vocal pour choisir la hauteur du son.",
     "review_status": "introduction_non_validee",
     "detail": "Il fait basculer le cricoïde et le cartilage thyroïde l'un par rapport à l'autre.\nC'est le seul muscle interne du larynx commandé par le nerf laryngé supérieur."
   },
@@ -28700,7 +28828,7 @@
     "location": "À l'avant, entre le cricoïde et le cartilage thyroïde · côté gauche",
     "function": "Tend les plis vocaux, ce qui rend la voix plus aiguë.",
     "structure": "Petit muscle strié en éventail.",
-    "clinical": "",
+    "clinical": "Si son nerf est touché, par exemple après une opération de la thyroïde, les notes aiguës deviennent difficiles.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28714,6 +28842,8 @@
       "larynx_cricoid",
       "laryngeal_cartilage"
     ],
+    "mechanism": "En se contractant, il allonge et amincit le pli vocal. Celui-ci vibre alors plus vite et la voix monte.",
+    "facts": "C'est le muscle des notes aiguës. Il travaille avec le muscle vocal pour choisir la hauteur du son.",
     "review_status": "introduction_non_validee",
     "detail": "Il fait basculer le cricoïde et le cartilage thyroïde l'un par rapport à l'autre.\nC'est le seul muscle interne du larynx commandé par le nerf laryngé supérieur."
   },
@@ -28725,7 +28855,7 @@
     "location": "À l'arrière du cricoïde · côté droit",
     "function": "Écarte les plis vocaux pour laisser passer l'air.",
     "structure": "Muscle strié en éventail.",
-    "clinical": "",
+    "clinical": "Le nerf laryngé récurrent longe la thyroïde. S'il est abîmé, le pli vocal peut rester immobile et la voix devient rauque ou soufflée. Si les deux côtés sont touchés, la respiration peut être gênée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28740,6 +28870,8 @@
       "larynx_cricoid",
       "larynx_lateral_cricoarytenoid_droit"
     ],
+    "mechanism": "Il se contracte un peu à chaque inspiration, et davantage pendant l'effort.",
+    "facts": "Il est placé à l'arrière du cricoïde, un de chaque côté.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le seul muscle qui ouvre l'espace entre les plis vocaux. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28751,7 +28883,7 @@
     "location": "À l'arrière du cricoïde · côté gauche",
     "function": "Écarte les plis vocaux pour laisser passer l'air.",
     "structure": "Muscle strié en éventail.",
-    "clinical": "",
+    "clinical": "Le nerf laryngé récurrent longe la thyroïde. S'il est abîmé, le pli vocal peut rester immobile et la voix devient rauque ou soufflée. Si les deux côtés sont touchés, la respiration peut être gênée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28766,6 +28898,8 @@
       "larynx_cricoid",
       "larynx_lateral_cricoarytenoid_gauche"
     ],
+    "mechanism": "Il se contracte un peu à chaque inspiration, et davantage pendant l'effort.",
+    "facts": "Il est placé à l'arrière du cricoïde, un de chaque côté.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le seul muscle qui ouvre l'espace entre les plis vocaux. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28777,7 +28911,7 @@
     "location": "Sur le côté du cricoïde · côté droit",
     "function": "Rapproche les plis vocaux.",
     "structure": "Petit muscle strié.",
-    "clinical": "",
+    "clinical": "Le nerf laryngé récurrent longe la thyroïde. S'il est abîmé, le pli vocal peut rester immobile et la voix devient rauque ou soufflée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28792,6 +28926,8 @@
       "larynx_posterior_cricoarytenoid_droit",
       "larynx_cricoid"
     ],
+    "mechanism": "Il ferme l'espace entre les plis vocaux avant de parler, de tousser ou de soulever une charge.",
+    "facts": "Il agit à l'opposé du crico-aryténoïdien postérieur, qui ouvre cet espace.",
     "review_status": "introduction_non_validee",
     "detail": "Il fait pivoter le cartilage aryténoïde vers l'intérieur. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28803,7 +28939,7 @@
     "location": "Sur le côté du cricoïde · côté gauche",
     "function": "Rapproche les plis vocaux.",
     "structure": "Petit muscle strié.",
-    "clinical": "",
+    "clinical": "Le nerf laryngé récurrent longe la thyroïde. S'il est abîmé, le pli vocal peut rester immobile et la voix devient rauque ou soufflée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28818,6 +28954,8 @@
       "larynx_posterior_cricoarytenoid_gauche",
       "larynx_cricoid"
     ],
+    "mechanism": "Il ferme l'espace entre les plis vocaux avant de parler, de tousser ou de soulever une charge.",
+    "facts": "Il agit à l'opposé du crico-aryténoïdien postérieur, qui ouvre cet espace.",
     "review_status": "introduction_non_validee",
     "detail": "Il fait pivoter le cartilage aryténoïde vers l'intérieur. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28829,7 +28967,7 @@
     "location": "Entre le cartilage thyroïde et l'aryténoïde · côté droit",
     "function": "Raccourcit et détend le pli vocal, ce qui rend la voix plus grave.",
     "structure": "Muscle strié mince, dans l'épaisseur du pli vocal et au-dessus.",
-    "clinical": "",
+    "clinical": "Le nerf laryngé récurrent longe la thyroïde. S'il est abîmé, le pli vocal peut rester immobile et la voix devient rauque ou soufflée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28844,6 +28982,8 @@
       "laryngeal_cartilage",
       "larynx_vocalis"
     ],
+    "mechanism": "En se contractant, il raccourcit et épaissit le pli vocal, qui vibre alors plus lentement.",
+    "facts": "Il s'étend du cartilage thyroïde, en avant, à l'aryténoïde, en arrière.",
     "review_status": "introduction_non_validee",
     "detail": "Sa partie interne forme le muscle vocal. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28855,7 +28995,7 @@
     "location": "Entre le cartilage thyroïde et l'aryténoïde · côté gauche",
     "function": "Raccourcit et détend le pli vocal, ce qui rend la voix plus grave.",
     "structure": "Muscle strié mince, dans l'épaisseur du pli vocal et au-dessus.",
-    "clinical": "",
+    "clinical": "Le nerf laryngé récurrent longe la thyroïde. S'il est abîmé, le pli vocal peut rester immobile et la voix devient rauque ou soufflée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28870,6 +29010,8 @@
       "laryngeal_cartilage",
       "larynx_vocalis"
     ],
+    "mechanism": "En se contractant, il raccourcit et épaissit le pli vocal, qui vibre alors plus lentement.",
+    "facts": "Il s'étend du cartilage thyroïde, en avant, à l'aryténoïde, en arrière.",
     "review_status": "introduction_non_validee",
     "detail": "Sa partie interne forme le muscle vocal. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28881,7 +29023,7 @@
     "location": "Dans l'épaisseur des plis vocaux",
     "function": "Règle finement la tension des plis vocaux.",
     "structure": "Faisceau interne du muscle thyro-aryténoïdien, de chaque côté.",
-    "clinical": "",
+    "clinical": "Une voix rauque depuis plus de trois semaines doit être montrée à un médecin, surtout sans rhume. Trop forcer la voix peut créer des nodules.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28898,6 +29040,8 @@
       "larynx_arytenoid_gauche",
       "laryngeal_cartilage"
     ],
+    "mechanism": "L'air des poumons écarte les plis vocaux, qui se referment aussitôt. Ce cycle se répète très vite et crée le son. La bouche et la langue en font ensuite des mots.",
+    "facts": "Les plis vibrent environ 100 fois par seconde pour une voix grave et 200 fois pour une voix aiguë. Ils sont en général plus longs chez l'homme.",
     "review_status": "introduction_non_validee",
     "detail": "Les plis vocaux, ou cordes vocales, vibrent au passage de l'air et produisent le son de la voix.\nLa source représente les deux côtés en une seule pièce."
   },
@@ -28909,7 +29053,7 @@
     "location": "À l'arrière, entre les deux aryténoïdes",
     "function": "Rapproche les deux cartilages aryténoïdes.",
     "structure": "Muscle strié, avec des fibres transversales et obliques.",
-    "clinical": "",
+    "clinical": "Il est commandé par les nerfs des deux côtés. Une atteinte d'un seul nerf l'affaiblit donc moins.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -28923,6 +29067,8 @@
       "larynx_arytenoid_droit",
       "larynx_arytenoid_gauche"
     ],
+    "mechanism": "Il rapproche les deux aryténoïdes, ce qui ferme bien l'arrière. Sans lui, de l'air s'échappe et la voix devient soufflée.",
+    "facts": "C'est le seul muscle interne du larynx qui n'est pas double : il va d'un côté à l'autre.",
     "review_status": "introduction_non_validee",
     "detail": "Il ferme la partie arrière de l'espace entre les plis vocaux. Il est commandé par le nerf laryngé récurrent, une branche du nerf vague."
   },
@@ -28948,6 +29094,8 @@
       "larynx_epiglottis",
       "laryngeal_cartilage"
     ],
+    "mechanism": "Il écarte les bords de l'entrée du larynx, ce qui aide à la rouvrir après la déglutition.",
+    "facts": "C'est un muscle très fin, qui manque chez certaines personnes.",
     "review_status": "introduction_non_validee",
     "detail": "Son développement varie selon les personnes.\nLa source représente les deux côtés en une seule pièce."
   },
@@ -28959,7 +29107,7 @@
     "location": "En haut et en avant du poumon · poumon droit",
     "function": "Participe aux échanges d'oxygène et de gaz carbonique entre l'air et le sang.",
     "structure": "Partie du poumon limitée par les fissures, avec sa propre bronche lobaire.",
-    "clinical": "",
+    "clinical": "La tuberculose touche souvent le haut de ce lobe, une zone très aérée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -28976,6 +29124,8 @@
       "lung_segment_posterior_droit",
       "lung_segment_anterior_droit"
     ],
+    "mechanism": "Quand le diaphragme descend et que les côtes s'écartent, le lobe s'étire et l'air entre. Quand ils se relâchent, il se rétracte et l'air sort.",
+    "facts": "À droite, il a trois segments. À gauche, il en a quatre ou cinq selon la façon de compter, dont deux pour la lingula.",
     "review_status": "introduction_non_validee",
     "detail": "À droite, la fissure horizontale le sépare du lobe moyen et la fissure oblique du lobe inférieur. À gauche, il n'y a que la fissure oblique, et le lobe supérieur comprend une languette, la lingula."
   },
@@ -28987,7 +29137,7 @@
     "location": "En avant, entre la fissure horizontale et la fissure oblique · poumon droit",
     "function": "Participe aux échanges d'oxygène et de gaz carbonique entre l'air et le sang.",
     "structure": "Partie du poumon limitée par les fissures, avec sa propre bronche lobaire.",
-    "clinical": "",
+    "clinical": "Sa bronche étroite peut se boucher plus facilement. Le lobe se vide alors de son air et peut s'infecter.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29003,6 +29153,8 @@
       "lung_segment_lateral_droit",
       "lung_segment_medial_droit"
     ],
+    "mechanism": "Il se gonfle avec le reste du poumon, mais sa bronche est étroite et assez longue.",
+    "facts": "C'est le plus petit des cinq lobes. Il a deux segments, et on l'écoute à l'avant de la poitrine.",
     "review_status": "introduction_non_validee",
     "detail": "Seul le poumon droit a un lobe moyen. À gauche, la lingula occupe à peu près la même place."
   },
@@ -29014,7 +29166,7 @@
     "location": "En bas et en arrière du poumon, sur le diaphragme · poumon droit",
     "function": "Participe aux échanges d'oxygène et de gaz carbonique entre l'air et le sang.",
     "structure": "Partie du poumon limitée par les fissures, avec sa propre bronche lobaire.",
-    "clinical": "",
+    "clinical": "Un liquide ou un aliment avalé de travers va souvent dans ce lobe. Il peut y provoquer une pneumonie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29033,6 +29185,8 @@
       "lung_segment_basal_lateral_droit",
       "lung_segment_basal_posterior_droit"
     ],
+    "mechanism": "Il est posé sur le diaphragme : c'est lui qui change le plus de volume quand on respire profondément.",
+    "facts": "Il a cinq segments à droite, et quatre ou cinq à gauche. Debout, il reçoit plus de sang que le haut du poumon.",
     "review_status": "introduction_non_validee",
     "detail": "Il occupe presque toute la face arrière du poumon. C'est pourquoi on écoute surtout ce lobe dans le bas du dos."
   },
@@ -29044,7 +29198,7 @@
     "location": "Au sommet du poumon · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29058,6 +29212,8 @@
       "lung_lobe_upper_droit",
       "bronchi_upper_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "C'est le plus haut du poumon. Il dépasse un peu au-dessus de la clavicule.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nÀ gauche, il est souvent réuni au segment postérieur en un segment apico-postérieur."
   },
@@ -29069,7 +29225,7 @@
     "location": "En haut et en arrière · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Chez une personne couchée sur le dos ou sur le côté, un liquide avalé de travers peut s'y accumuler.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29083,6 +29239,8 @@
       "lung_lobe_upper_droit",
       "bronchi_upper_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il touche l'arrière des premières côtes.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nÀ gauche, il est souvent réuni au segment apical en un segment apico-postérieur."
   },
@@ -29094,7 +29252,7 @@
     "location": "En haut et en avant · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29108,6 +29266,8 @@
       "lung_lobe_upper_droit",
       "bronchi_upper_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "On l'écoute en haut de la poitrine, sous la clavicule.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29119,7 +29279,7 @@
     "location": "Sur le côté du lobe moyen · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29133,6 +29293,8 @@
       "lung_lobe_middle_droit",
       "bronchi_middle_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Avec le segment médial, il forme tout le lobe moyen.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29144,7 +29306,7 @@
     "location": "En avant du lobe moyen, près du cœur · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Sur une radiographie, une pneumonie à cet endroit efface le bord droit du cœur. Cela aide à la situer.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29158,6 +29320,8 @@
       "lung_lobe_middle_droit",
       "bronchi_middle_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il touche le bord droit du cœur.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29169,7 +29333,7 @@
     "location": "En haut du lobe inférieur, en arrière · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "C'est un endroit fréquent de pneumonie chez une personne alitée qui avale de travers.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29183,6 +29347,8 @@
       "lung_lobe_lower_droit",
       "bronchi_lower_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Sa bronche part vers l'arrière, avant celles de la base.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nChez une personne couchée sur le dos, il est l'un des plus bas : un liquide avalé de travers peut s'y accumuler."
   },
@@ -29194,7 +29360,7 @@
     "location": "À la base, du côté du cœur · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29208,6 +29374,8 @@
       "lung_lobe_lower_droit",
       "bronchi_lower_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il est caché : il touche le diaphragme et le cœur, pas les côtes de devant.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nÀ gauche, il est petit et souvent réuni au segment basal antérieur."
   },
@@ -29219,7 +29387,7 @@
     "location": "À la base, en avant · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29233,6 +29401,8 @@
       "lung_lobe_lower_droit",
       "bronchi_lower_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il repose sur l'avant du diaphragme, près du foie à droite.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29244,7 +29414,7 @@
     "location": "À la base, sur le côté · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29258,6 +29428,8 @@
       "lung_lobe_lower_droit",
       "bronchi_lower_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "On l'écoute sur le côté, en bas du thorax.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29269,7 +29441,7 @@
     "location": "À la base, en arrière · poumon droit",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Debout ou assis, un liquide avalé de travers peut descendre jusqu'à lui.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29283,6 +29455,8 @@
       "lung_lobe_lower_droit",
       "bronchi_lower_droit"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "C'est le bas du dos du poumon. Il descend derrière le diaphragme.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29294,7 +29468,7 @@
     "location": "Entre la trachée et le hile du poumon · poumon droit",
     "function": "Conduit l'air de la trachée vers le poumon.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Un objet avalé de travers peut la bloquer. Une toux soudaine chez un enfant qui jouait doit faire y penser.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29311,6 +29485,8 @@
       "bronchi_middle_droit",
       "bronchi_lower_droit"
     ],
+    "mechanism": "Des cellules à petits cils poussent sans cesse le mucus vers la gorge. Il emporte les poussières et les microbes.",
+    "facts": "La trachée se divise à la hauteur du haut du thorax, à un endroit très sensible : le toucher fait tousser.",
     "review_status": "introduction_non_validee",
     "detail": "À droite, elle est plus large, plus courte et plus verticale qu'à gauche. Un petit objet avalé de travers part donc plus souvent à droite.\nSur ce modèle, la pièce comprend tout ce qui se trouve hors des lobes."
   },
@@ -29322,7 +29498,7 @@
     "location": "Dans le lobe supérieur · poumon droit",
     "function": "Distribuent l'air dans le lobe supérieur.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Dans l'asthme, les bronches se resserrent et gonflent par moments, ce qui gêne surtout la sortie de l'air.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29340,6 +29516,8 @@
       "bronchi",
       "bronchi_main_droit"
     ],
+    "mechanism": "L'air y ralentit à chaque division, est réchauffé et humidifié avant d'atteindre les alvéoles.",
+    "facts": "Une bronche se divise une vingtaine de fois. Les branches les plus fines, les bronchioles, ont environ 1 mm de diamètre et n'ont plus de cartilage.",
     "review_status": "introduction_non_validee",
     "detail": "La bronche lobaire se divise en bronches segmentaires, une par segment, puis en branches de plus en plus fines."
   },
@@ -29351,7 +29529,7 @@
     "location": "Dans le lobe moyen · poumon droit",
     "function": "Distribuent l'air dans le lobe moyen.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Des ganglions gonflés autour d'elle peuvent la comprimer, car elle est étroite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29368,6 +29546,8 @@
       "bronchi",
       "bronchi_main_droit"
     ],
+    "mechanism": "L'air y passe de la bronche du lobe à deux branches, puis à des conduits de plus en plus fins.",
+    "facts": "Elle part vers l'avant, un peu en dessous de la bronche du lobe supérieur.",
     "review_status": "introduction_non_validee",
     "detail": "La bronche lobaire moyenne se divise en deux bronches segmentaires, latérale et médiale."
   },
@@ -29379,7 +29559,7 @@
     "location": "Dans le lobe inférieur · poumon droit",
     "function": "Distribuent l'air dans le lobe inférieur.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Une bronchite est une inflammation des bronches. Une pneumonie touche les alvéoles, au bout des conduits.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29399,6 +29579,8 @@
       "bronchi",
       "bronchi_main_droit"
     ],
+    "mechanism": "Elles prolongent presque tout droit la bronche principale. L'air y descend facilement, mais les petits objets aussi.",
+    "facts": "Au bout des bronchioles se trouvent des centaines de millions d'alvéoles. Chacune mesure environ 0,2 mm.",
     "review_status": "introduction_non_validee",
     "detail": "La bronche lobaire inférieure donne d'abord la bronche du segment supérieur, puis celles des segments de la base."
   },
@@ -29410,7 +29592,7 @@
     "location": "En haut et en avant du poumon · poumon gauche",
     "function": "Participe aux échanges d'oxygène et de gaz carbonique entre l'air et le sang.",
     "structure": "Partie du poumon limitée par les fissures, avec sa propre bronche lobaire.",
-    "clinical": "",
+    "clinical": "La tuberculose touche souvent le haut de ce lobe, une zone très aérée.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29429,6 +29611,8 @@
       "lung_segment_lingular_superior_gauche",
       "lung_segment_lingular_inferior_gauche"
     ],
+    "mechanism": "Quand le diaphragme descend et que les côtes s'écartent, le lobe s'étire et l'air entre. Quand ils se relâchent, il se rétracte et l'air sort.",
+    "facts": "À droite, il a trois segments. À gauche, il en a quatre ou cinq selon la façon de compter, dont deux pour la lingula.",
     "review_status": "introduction_non_validee",
     "detail": "À droite, la fissure horizontale le sépare du lobe moyen et la fissure oblique du lobe inférieur. À gauche, il n'y a que la fissure oblique, et le lobe supérieur comprend une languette, la lingula."
   },
@@ -29440,7 +29624,7 @@
     "location": "En bas et en arrière du poumon, sur le diaphragme · poumon gauche",
     "function": "Participe aux échanges d'oxygène et de gaz carbonique entre l'air et le sang.",
     "structure": "Partie du poumon limitée par les fissures, avec sa propre bronche lobaire.",
-    "clinical": "",
+    "clinical": "Un liquide ou un aliment avalé de travers va souvent dans ce lobe. Il peut y provoquer une pneumonie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29459,6 +29643,8 @@
       "lung_segment_basal_lateral_gauche",
       "lung_segment_basal_posterior_gauche"
     ],
+    "mechanism": "Il est posé sur le diaphragme : c'est lui qui change le plus de volume quand on respire profondément.",
+    "facts": "Il a cinq segments à droite, et quatre ou cinq à gauche. Debout, il reçoit plus de sang que le haut du poumon.",
     "review_status": "introduction_non_validee",
     "detail": "Il occupe presque toute la face arrière du poumon. C'est pourquoi on écoute surtout ce lobe dans le bas du dos."
   },
@@ -29470,7 +29656,7 @@
     "location": "Au sommet du poumon · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29484,6 +29670,8 @@
       "lung_lobe_upper_gauche",
       "bronchi_upper_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "C'est le plus haut du poumon. Il dépasse un peu au-dessus de la clavicule.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nÀ gauche, il est souvent réuni au segment postérieur en un segment apico-postérieur."
   },
@@ -29495,7 +29683,7 @@
     "location": "En haut et en arrière · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Chez une personne couchée sur le dos ou sur le côté, un liquide avalé de travers peut s'y accumuler.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29509,6 +29697,8 @@
       "lung_lobe_upper_gauche",
       "bronchi_upper_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il touche l'arrière des premières côtes.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nÀ gauche, il est souvent réuni au segment apical en un segment apico-postérieur."
   },
@@ -29520,7 +29710,7 @@
     "location": "En haut et en avant · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29534,6 +29724,8 @@
       "lung_lobe_upper_gauche",
       "bronchi_upper_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "On l'écoute en haut de la poitrine, sous la clavicule.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29545,7 +29737,7 @@
     "location": "Dans le haut de la lingula · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29559,6 +29751,8 @@
       "lung_lobe_upper_gauche",
       "bronchi_upper_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Avec le segment inférieur de la lingula, il tient la place qu'occupe le lobe moyen à droite.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29570,7 +29764,7 @@
     "location": "Dans le bas de la lingula, près du cœur · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Sur une radiographie, une pneumonie dans la lingula efface le bord gauche du cœur. Cela aide à la situer.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29584,6 +29778,8 @@
       "lung_lobe_upper_gauche",
       "bronchi_upper_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il touche le bord gauche du cœur.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29595,7 +29791,7 @@
     "location": "En haut du lobe inférieur, en arrière · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "C'est un endroit fréquent de pneumonie chez une personne alitée qui avale de travers.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29609,6 +29805,8 @@
       "lung_lobe_lower_gauche",
       "bronchi_lower_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Sa bronche part vers l'arrière, avant celles de la base.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nChez une personne couchée sur le dos, il est l'un des plus bas : un liquide avalé de travers peut s'y accumuler."
   },
@@ -29620,7 +29818,7 @@
     "location": "À la base, du côté du cœur · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29634,6 +29832,8 @@
       "lung_lobe_lower_gauche",
       "bronchi_lower_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il est caché : il touche le diaphragme et le cœur, pas les côtes de devant.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul.\nÀ gauche, il est petit et souvent réuni au segment basal antérieur."
   },
@@ -29645,7 +29845,7 @@
     "location": "À la base, en avant · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29659,6 +29859,8 @@
       "lung_lobe_lower_gauche",
       "bronchi_lower_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "Il repose sur l'avant du diaphragme, près du foie à droite.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29670,7 +29872,7 @@
     "location": "À la base, sur le côté · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Retirer un segment, une segmentectomie, permet parfois de garder le reste du lobe. Cela se fait par exemple pour certains nodules ou pour un cancer pris tôt.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29684,6 +29886,8 @@
       "lung_lobe_lower_gauche",
       "bronchi_lower_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "On l'écoute sur le côté, en bas du thorax.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29695,7 +29899,7 @@
     "location": "À la base, en arrière · poumon gauche",
     "function": "Participe aux échanges gazeux, comme une unité à part dans le poumon.",
     "structure": "Portion du poumon en forme de pyramide, dont la pointe est tournée vers le hile.",
-    "clinical": "",
+    "clinical": "Debout ou assis, un liquide avalé de travers peut descendre jusqu'à lui.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
     "sex": "both",
@@ -29709,6 +29913,8 @@
       "lung_lobe_lower_gauche",
       "bronchi_lower_gauche"
     ],
+    "mechanism": "L'air y arrive par sa bronche, puis par des conduits de plus en plus fins, jusqu'aux alvéoles. Là, l'oxygène passe dans le sang et le gaz carbonique en sort.",
+    "facts": "C'est le bas du dos du poumon. Il descend derrière le diaphragme.",
     "review_status": "introduction_non_validee",
     "detail": "Chaque segment a sa propre bronche et sa propre artère : un chirurgien peut donc en retirer un seul."
   },
@@ -29720,7 +29926,7 @@
     "location": "Entre la trachée et le hile du poumon · poumon gauche",
     "function": "Conduit l'air de la trachée vers le poumon.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Un objet avalé de travers peut la bloquer. Une toux soudaine chez un enfant qui jouait doit faire y penser.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29736,6 +29942,8 @@
       "bronchi_upper_gauche",
       "bronchi_lower_gauche"
     ],
+    "mechanism": "Des cellules à petits cils poussent sans cesse le mucus vers la gorge. Il emporte les poussières et les microbes.",
+    "facts": "La trachée se divise à la hauteur du haut du thorax, à un endroit très sensible : le toucher fait tousser.",
     "review_status": "introduction_non_validee",
     "detail": "À droite, elle est plus large, plus courte et plus verticale qu'à gauche. Un petit objet avalé de travers part donc plus souvent à droite.\nSur ce modèle, la pièce comprend tout ce qui se trouve hors des lobes."
   },
@@ -29747,7 +29955,7 @@
     "location": "Dans le lobe supérieur · poumon gauche",
     "function": "Distribuent l'air dans le lobe supérieur.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Dans l'asthme, les bronches se resserrent et gonflent par moments, ce qui gêne surtout la sortie de l'air.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29767,6 +29975,8 @@
       "bronchi",
       "bronchi_main_gauche"
     ],
+    "mechanism": "L'air y ralentit à chaque division, est réchauffé et humidifié avant d'atteindre les alvéoles.",
+    "facts": "Une bronche se divise une vingtaine de fois. Les branches les plus fines, les bronchioles, ont environ 1 mm de diamètre et n'ont plus de cartilage.",
     "review_status": "introduction_non_validee",
     "detail": "La bronche lobaire se divise en bronches segmentaires, une par segment, puis en branches de plus en plus fines."
   },
@@ -29778,7 +29988,7 @@
     "location": "Dans le lobe inférieur · poumon gauche",
     "function": "Distribuent l'air dans le lobe inférieur.",
     "structure": "Conduits maintenus ouverts par du cartilage, qui disparaît dans les branches les plus fines.",
-    "clinical": "",
+    "clinical": "Une bronchite est une inflammation des bronches. Une pneumonie touche les alvéoles, au bout des conduits.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
     "sex": "both",
@@ -29798,6 +30008,8 @@
       "bronchi",
       "bronchi_main_gauche"
     ],
+    "mechanism": "Elles prolongent presque tout droit la bronche principale. L'air y descend facilement, mais les petits objets aussi.",
+    "facts": "Au bout des bronchioles se trouvent des centaines de millions d'alvéoles. Chacune mesure environ 0,2 mm.",
     "review_status": "introduction_non_validee",
     "detail": "La bronche lobaire inférieure donne d'abord la bronche du segment supérieur, puis celles des segments de la base."
   },
@@ -29809,7 +30021,7 @@
     "location": "À l'arrière, contre la veine cave inférieure",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Le foie peut regrossir après une opération. Chez une personne au foie sain, garder 25 à 30 % du volume suffit en général. Il en faut davantage si le foie est malade. Comme il a ses propres veines, ce segment grossit parfois quand le reste du foie est malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29823,6 +30035,8 @@
       "liver",
       "vena_cava"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "Il est caché en arrière, entre la veine cave et la veine porte.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le lobe caudé. Il reçoit du sang des deux branches de la veine porte et se vide directement dans la veine cave.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29834,7 +30048,7 @@
     "location": "À gauche, en haut",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Le foie peut regrossir après une opération. Chez une personne au foie sain, garder 25 à 30 % du volume suffit en général. Il en faut davantage si le foie est malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29847,6 +30061,8 @@
     "related": [
       "liver"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "C'est la partie haute, à gauche. Il touche le diaphragme, sous le cœur.",
     "review_status": "introduction_non_validee",
     "detail": "Avec le segment 3, il forme la partie du foie à gauche du ligament falciforme.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29858,7 +30074,7 @@
     "location": "À gauche, en bas",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Les segments 2 et 3 sont souvent ceux que donne un parent vivant pour une greffe chez un petit enfant.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29871,6 +30087,8 @@
     "related": [
       "liver"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "C'est la partie basse, à gauche. Il passe devant l'estomac.",
     "review_status": "introduction_non_validee",
     "detail": "Avec le segment 2, il forme la partie du foie à gauche du ligament falciforme.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29882,7 +30100,7 @@
     "location": "Au milieu, à droite du ligament falciforme",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Le foie peut regrossir après une opération. Chez une personne au foie sain, garder 25 à 30 % du volume suffit en général. Il en faut davantage si le foie est malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29896,6 +30114,8 @@
       "liver",
       "gallbladder"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "Il est entre le ligament falciforme et la vésicule biliaire.",
     "review_status": "introduction_non_validee",
     "detail": "Il appartient au foie gauche, même s'il est au centre. On le divise souvent en 4a, en haut, et 4b, en bas.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29907,7 +30127,7 @@
     "location": "À droite, en bas et en avant",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Le foie peut regrossir après une opération. Chez une personne au foie sain, garder 25 à 30 % du volume suffit en général. Il en faut davantage si le foie est malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29921,6 +30141,8 @@
       "liver",
       "gallbladder"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "Il est en bas et en avant du foie droit.",
     "review_status": "introduction_non_validee",
     "detail": "La vésicule biliaire est logée entre lui et le segment 4.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29932,7 +30154,7 @@
     "location": "À droite, en bas et en arrière",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Un foie trop gros se sent sous les côtes, à droite, quand un médecin palpe le ventre à l'inspiration.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29945,6 +30167,8 @@
     "related": [
       "liver"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "C'est le coin inférieur droit du foie. Il touche aussi l'angle droit du côlon.",
     "review_status": "introduction_non_validee",
     "detail": "Il est proche du rein droit.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29956,7 +30180,7 @@
     "location": "À droite, en haut et en arrière",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Le foie peut regrossir après une opération. Chez une personne au foie sain, garder 25 à 30 % du volume suffit en général. Il en faut davantage si le foie est malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29969,6 +30193,8 @@
     "related": [
       "liver"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "C'est la partie haute et arrière du foie droit.",
     "review_status": "introduction_non_validee",
     "detail": "Il est caché derrière les côtes, sous le diaphragme.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -29980,7 +30206,7 @@
     "location": "À droite, en haut et en avant",
     "function": "Assure, comme les autres segments, la production de bile et le traitement des nutriments.",
     "structure": "Portion du foie avec sa propre branche de la veine porte, de l'artère hépatique et de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Le foie peut regrossir après une opération. Chez une personne au foie sain, garder 25 à 30 % du volume suffit en général. Il en faut davantage si le foie est malade.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -29993,6 +30219,8 @@
     "related": [
       "liver"
     ],
+    "mechanism": "Le sang de l'intestin y traverse des rangées de cellules du foie. Elles stockent du sucre, transforment les médicaments et l'alcool, et fabriquent la bile.",
+    "facts": "Il monte et descend de quelques centimètres avec le diaphragme quand on respire.",
     "review_status": "introduction_non_validee",
     "detail": "Il forme le haut du dôme du foie, sous le diaphragme.\nUn chirurgien peut retirer un segment et laisser les autres en place."
   },
@@ -30004,7 +30232,7 @@
     "location": "À la sortie du foie, à droite",
     "function": "Évacue la bile de la partie droite du foie.",
     "structure": "Fin conduit de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Les chirurgiens étudient ces variantes avant une opération, car un conduit oublié peut laisser fuir de la bile.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30018,6 +30246,8 @@
       "bile_duct_hepatic_common",
       "liver"
     ],
+    "mechanism": "La bile y arrive par des conduits très fins, réunis comme les branches d'un arbre.",
+    "facts": "Il est court : environ 1 cm. Sa forme varie beaucoup d'une personne à l'autre.",
     "review_status": "introduction_non_validee",
     "detail": "Il rejoint le conduit hépatique gauche pour former le conduit hépatique commun."
   },
@@ -30029,7 +30259,7 @@
     "location": "À la sortie du foie, vers la gauche",
     "function": "Évacue la bile de la partie gauche du foie.",
     "structure": "Fin conduit de la voie biliaire.",
-    "clinical": "",
+    "clinical": "Sa position accessible en fait un bon endroit pour rétablir le passage de la bile lors d'une opération.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30043,6 +30273,8 @@
       "bile_duct_hepatic_common",
       "liver"
     ],
+    "mechanism": "Il recueille la bile des segments 2, 3 et 4, et une partie de celle du segment 1.",
+    "facts": "Il longe le dessous du foie avant de rejoindre le conduit droit.",
     "review_status": "introduction_non_validee",
     "detail": "Il est en général plus long que le conduit hépatique droit."
   },
@@ -30054,7 +30286,7 @@
     "location": "Sous le foie, devant la veine porte",
     "function": "Conduit la bile vers le conduit cholédoque ou vers la vésicule biliaire.",
     "structure": "Conduit formé par la réunion des conduits hépatiques droit et gauche.",
-    "clinical": "",
+    "clinical": "S'il est rétréci ou comprimé, la bile s'accumule : la peau jaunit, l'urine fonce et les selles pâlissent.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30070,6 +30302,8 @@
       "bile_duct_cystic",
       "bile_duct_common"
     ],
+    "mechanism": "Entre les repas, le bas des voies biliaires est fermé. La bile reflue alors vers la vésicule, qui la garde et la concentre.",
+    "facts": "Le foie fabrique jusqu'à environ un litre de bile par jour.",
     "review_status": "introduction_non_validee",
     "detail": "Il se termine là où le conduit cystique le rejoint. Au-delà, il s'appelle conduit cholédoque."
   },
@@ -30081,7 +30315,7 @@
     "location": "Entre la vésicule biliaire et la voie biliaire principale",
     "function": "Remplit et vide la vésicule biliaire.",
     "structure": "Petit conduit sinueux, avec des replis à l'intérieur.",
-    "clinical": "",
+    "clinical": "Une douleur sous les côtes à droite, avec de la fièvre, peut venir d'une vésicule infectée. Il faut consulter vite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30096,6 +30330,8 @@
       "gallbladder",
       "bile_duct_common"
     ],
+    "mechanism": "Quand un repas gras arrive dans l'intestin, une hormone fait se contracter la vésicule. La bile concentrée ressort par ce conduit.",
+    "facts": "La vésicule peut concentrer la bile jusqu'à dix fois. Ce conduit mesure quelques centimètres.",
     "review_status": "introduction_non_validee",
     "detail": "La bile y passe dans les deux sens : vers la vésicule entre les repas, vers l'intestin pendant la digestion.\nUn calcul qui le bloque provoque une douleur appelée colique hépatique."
   },
@@ -30107,7 +30343,7 @@
     "location": "Du dessous du foie au duodénum, à travers la tête du pancréas",
     "function": "Amène la bile dans l'intestin.",
     "structure": "Conduit formé par la réunion du conduit hépatique commun et du conduit cystique.",
-    "clinical": "",
+    "clinical": "Un calcul coincé en bas peut aussi bloquer le pancréas. C'est la cause la plus fréquente de pancréatite aiguë.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30126,6 +30362,8 @@
       "pancreas_head",
       "duodenum_descending"
     ],
+    "mechanism": "À son extrémité, un petit muscle en anneau, le sphincter d'Oddi, s'ouvre pendant la digestion et laisse passer la bile et le suc pancréatique.",
+    "facts": "Il mesure environ 7 cm de long et moins de 1 cm de large.",
     "review_status": "introduction_non_validee",
     "detail": "Il rejoint le conduit pancréatique juste avant le duodénum, dans l'ampoule hépato-pancréatique, comprise dans cette pièce.\nS'il est bouché, la bile s'accumule et la peau peut devenir jaune : c'est une cause d'ictère."
   },
@@ -30137,7 +30375,7 @@
     "location": "Dans toute la longueur du pancréas",
     "function": "Amène le suc pancréatique dans le duodénum.",
     "structure": "Conduit principal du pancréas, de la queue à la tête.",
-    "clinical": "",
+    "clinical": "S'il est bouché, les enzymes peuvent attaquer le pancréas lui-même : c'est la pancréatite. Elle donne une forte douleur en haut du ventre, souvent jusque dans le dos.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30153,6 +30391,8 @@
       "pancreatic_duct_accessory",
       "duodenum_descending"
     ],
+    "mechanism": "Le suc pancréatique est un peu alcalin : il neutralise l'acide de l'estomac. Certaines enzymes ne deviennent actives qu'une fois dans l'intestin, ce qui protège le pancréas.",
+    "facts": "Le pancréas fabrique plus d'un litre de suc par jour.",
     "review_status": "introduction_non_validee",
     "detail": "Le suc pancréatique contient des enzymes qui digèrent les graisses, les protéines et les sucres complexes."
   },
@@ -30164,7 +30404,7 @@
     "location": "Dans la tête du pancréas",
     "function": "Évacue une partie du suc pancréatique de la tête du pancréas.",
     "structure": "Petit conduit, variable selon les personnes.",
-    "clinical": "",
+    "clinical": "Chez environ une personne sur dix, les deux morceaux ne se rejoignent pas bien et ce conduit devient le principal. C'est souvent sans conséquence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30179,6 +30419,8 @@
       "pancreas",
       "pancreas_head"
     ],
+    "mechanism": "Il reste du temps où le pancréas de l'embryon était en deux morceaux, chacun avec son conduit.",
+    "facts": "Chez beaucoup d'adultes, il est très fin ou ne s'ouvre plus dans le duodénum.",
     "review_status": "introduction_non_validee",
     "detail": "Quand il s'ouvre dans le duodénum, c'est un peu au-dessus du conduit principal."
   },
@@ -30190,7 +30432,7 @@
     "location": "Derrière le pancréas, jusqu'au hile du foie",
     "function": "Amène au foie le sang venu de l'intestin, de l'estomac, de la rate et du pancréas.",
     "structure": "Grosse veine courte, qui se divise en une branche droite et une branche gauche.",
-    "clinical": "",
+    "clinical": "Quand le foie durcit, dans la cirrhose, la pression y monte. Des veines gonflées, les varices, peuvent alors se former dans l'œsophage et saigner.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30206,6 +30448,8 @@
       "pancreas",
       "pancreas_neck"
     ],
+    "mechanism": "Elle relie deux réseaux de petits vaisseaux : ceux de l'intestin et ceux du foie. La plupart des veines, elles, vont droit vers le cœur.",
+    "facts": "Elle se forme derrière le col du pancréas et mesure environ 8 cm.",
     "review_status": "introduction_non_validee",
     "detail": "Elle apporte environ les trois quarts du sang du foie. Le reste vient de l'artère hépatique.\nLe foie traite ainsi les nutriments avant qu'ils ne gagnent le reste du corps."
   },
@@ -30217,7 +30461,7 @@
     "location": "Dans la partie droite du foie",
     "function": "Ramène le sang du foie vers la veine cave inférieure.",
     "structure": "Longue veine, sans valvules.",
-    "clinical": "",
+    "clinical": "Les chirurgiens la suivent à l'échographie comme une frontière entre les segments.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30231,6 +30475,8 @@
       "liver",
       "vena_cava"
     ],
+    "mechanism": "Elle recueille le sang déjà traité par les cellules du foie et le mène à la veine cave, juste sous le cœur.",
+    "facts": "C'est en général la plus grosse des trois. Elle sépare deux zones du foie droit.",
     "review_status": "introduction_non_validee",
     "detail": "Elle passe entre les segments 5 et 8, en avant, et les segments 6 et 7, en arrière."
   },
@@ -30242,7 +30488,7 @@
     "location": "Au milieu du foie",
     "function": "Ramène le sang du foie vers la veine cave inférieure.",
     "structure": "Veine située entre le foie droit et le foie gauche.",
-    "clinical": "",
+    "clinical": "Lors d'une greffe avec un donneur vivant, savoir de quel côté la laisser est une décision importante.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30256,6 +30502,8 @@
       "liver",
       "vena_cava"
     ],
+    "mechanism": "Elle draine le centre du foie, des deux côtés de la limite entre foie droit et foie gauche.",
+    "facts": "Dans 65 à 85 % des cas, elle rejoint la veine hépatique gauche avant d'arriver à la veine cave.",
     "review_status": "introduction_non_validee",
     "detail": "Elle passe entre le segment 4, à gauche, et les segments 5 et 8, à droite. Elle rejoint souvent la veine hépatique gauche avant la veine cave."
   },
@@ -30267,7 +30515,7 @@
     "location": "Dans la partie gauche du foie",
     "function": "Ramène le sang du foie vers la veine cave inférieure.",
     "structure": "Veine de la partie gauche du foie.",
-    "clinical": "",
+    "clinical": "Quand le cœur droit se fatigue, le sang revient mal par les veines hépatiques et le foie peut gonfler.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30281,6 +30529,8 @@
       "liver",
       "vena_cava"
     ],
+    "mechanism": "Elle recueille le sang du foie gauche et le mène à la veine cave, tout près du cœur.",
+    "facts": "Elle passe entre les segments 2 et 3.",
     "review_status": "introduction_non_validee",
     "detail": "Elle reçoit surtout le sang des segments 2 et 3."
   },
@@ -30292,7 +30542,7 @@
     "location": "Dans la courbe du duodénum, à droite",
     "function": "Sécrète du suc pancréatique et des hormones.",
     "structure": "Partie la plus large du pancréas. Le processus unciné, son prolongement vers la gauche, est compris dans cette pièce.",
-    "clinical": "",
+    "clinical": "Une peau qui jaunit sans douleur doit toujours amener à consulter vite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30309,6 +30559,8 @@
       "bile_duct_common",
       "pancreatic_duct_accessory"
     ],
+    "mechanism": "De petites grappes de cellules y fabriquent le suc digestif. Entre elles, les îlots versent leurs hormones directement dans le sang.",
+    "facts": "Le pancréas entier mesure environ 15 cm. La tête est entourée par le duodénum.",
     "review_status": "introduction_non_validee",
     "detail": "Le conduit cholédoque la traverse avant d'atteindre le duodénum.\nUne tumeur à cet endroit peut comprimer ce conduit et provoquer un ictère."
   },
@@ -30320,7 +30572,7 @@
     "location": "Entre la tête et le corps, devant la veine porte",
     "function": "Relie la tête au corps du pancréas.",
     "structure": "Portion courte et mince.",
-    "clinical": "",
+    "clinical": "Les chirurgiens coupent souvent le pancréas à cet endroit, car il est mince et placé devant de grosses veines.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30336,6 +30588,8 @@
       "pancreas_body",
       "portal_vein"
     ],
+    "mechanism": "Il est traversé par le conduit pancréatique, qui y change de direction vers le bas.",
+    "facts": "Il mesure environ 2 cm.",
     "review_status": "introduction_non_validee",
     "detail": "La veine porte se forme juste derrière lui, par la réunion de la veine splénique et de la veine mésentérique supérieure."
   },
@@ -30347,7 +30601,7 @@
     "location": "Derrière l'estomac, en travers de la colonne vertébrale",
     "function": "Sécrète du suc pancréatique et des hormones.",
     "structure": "Portion allongée, entre le col et la queue.",
-    "clinical": "",
+    "clinical": "Appuyé contre la colonne, il peut être écrasé par un choc violent sur le ventre, par exemple contre un guidon de vélo.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30364,6 +30618,8 @@
       "stomach",
       "aorta"
     ],
+    "mechanism": "À l'arrivée du repas dans l'intestin, deux hormones l'activent. L'une fait sortir un liquide alcalin, l'autre des enzymes.",
+    "facts": "L'artère splénique, sinueuse, suit son bord supérieur.",
     "review_status": "introduction_non_validee",
     "detail": "Il passe devant l'aorte, à la hauteur des premières vertèbres lombaires."
   },
@@ -30375,7 +30631,7 @@
     "location": "À gauche, près de la rate",
     "function": "Sécrète du suc pancréatique et des hormones.",
     "structure": "Extrémité fine du pancréas.",
-    "clinical": "",
+    "clinical": "Dans le diabète de type 1, les défenses du corps détruisent les cellules qui fabriquent l'insuline.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
     "sex": "both",
@@ -30390,6 +30646,8 @@
       "pancreas",
       "spleen"
     ],
+    "mechanism": "Après un repas, l'insuline fait entrer le sucre dans les cellules. À jeun, le glucagon demande au foie d'en libérer.",
+    "facts": "Les îlots représentent seulement 1 à 2 % du pancréas.",
     "review_status": "introduction_non_validee",
     "detail": "C'est la partie la plus riche en îlots pancréatiques, qui produisent notamment l'insuline et le glucagon."
   },
@@ -30401,7 +30659,7 @@
     "location": "À la sortie de l'estomac",
     "function": "Reçoit le contenu acide de l'estomac.",
     "structure": "Première partie du duodénum. Son début, élargi, s'appelle le bulbe.",
-    "clinical": "",
+    "clinical": "La plupart des ulcères viennent d'une bactérie, Helicobacter pylori, ou de médicaments anti-inflammatoires.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30417,6 +30675,8 @@
       "stomach",
       "gallbladder"
     ],
+    "mechanism": "L'estomac y envoie son contenu par petites quantités. Un mucus alcalin protège la paroi contre l'acide.",
+    "facts": "Le duodénum entier mesure environ 25 cm. Cette partie en occupe environ 5.",
     "review_status": "introduction_non_validee",
     "detail": "C'est l'endroit le plus fréquent des ulcères du duodénum."
   },
@@ -30428,7 +30688,7 @@
     "location": "À droite, le long de la tête du pancréas",
     "function": "Reçoit la bile et le suc pancréatique.",
     "structure": "Deuxième partie du duodénum, verticale.",
-    "clinical": "",
+    "clinical": "Avec un endoscope passé par la bouche, un médecin peut atteindre la papille et retirer un calcul.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30446,6 +30706,8 @@
       "bile_duct_common",
       "pancreatic_duct_main"
     ],
+    "mechanism": "La bile disperse les graisses en gouttelettes. Les enzymes du pancréas peuvent alors les digérer.",
+    "facts": "Elle mesure environ 7 à 10 cm.",
     "review_status": "introduction_non_validee",
     "detail": "Les conduits cholédoque et pancréatique s'y ouvrent au niveau de la papille duodénale majeure."
   },
@@ -30457,7 +30719,7 @@
     "location": "Sous la tête du pancréas, en travers de la colonne vertébrale",
     "function": "Poursuit la digestion et l'absorption.",
     "structure": "Troisième partie du duodénum.",
-    "clinical": "",
+    "clinical": "Après un amaigrissement très important, elle peut être pincée entre les deux artères qui l'entourent. C'est rare.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30473,6 +30735,8 @@
       "duodenum_ascending",
       "aorta"
     ],
+    "mechanism": "Des contractions mélangent le contenu avec les sucs digestifs, environ douze fois par minute.",
+    "facts": "Elle passe à la hauteur de la troisième vertèbre lombaire.",
     "review_status": "introduction_non_validee",
     "detail": "Elle passe entre l'aorte, en arrière, et l'artère mésentérique supérieure, en avant."
   },
@@ -30484,7 +30748,7 @@
     "location": "À gauche de la colonne vertébrale",
     "function": "Conduit le contenu digestif vers le jéjunum.",
     "structure": "Quatrième et dernière partie du duodénum, courte.",
-    "clinical": "",
+    "clinical": "Cet angle sert de repère : un saignement au-dessus est dit digestif haut, un saignement en dessous est dit digestif bas.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30499,6 +30763,8 @@
       "small_intestine",
       "jejunum"
     ],
+    "mechanism": "Elle remonte un peu avant de devenir le jéjunum. À partir de là, l'intestin est mobile.",
+    "facts": "Elle mesure environ 2,5 cm.",
     "review_status": "introduction_non_validee",
     "detail": "Elle se termine par un angle, la jonction avec le jéjunum, retenu par un petit ligament suspenseur."
   },
@@ -30510,7 +30776,7 @@
     "location": "En haut et à gauche des anses de l'intestin grêle",
     "function": "Absorbe la plus grande partie des nutriments.",
     "structure": "Anses mobiles. La paroi est épaisse, avec de nombreux replis.",
-    "clinical": "",
+    "clinical": "Dans la maladie cœliaque, le gluten provoque une réaction qui aplatit les villosités. Le corps absorbe alors mal les aliments.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30525,6 +30791,8 @@
       "small_intestine",
       "ileum"
     ],
+    "mechanism": "Ses replis portent des villosités, de minuscules doigts qui touchent les aliments digérés. Sucres et acides aminés passent dans le sang, les graisses d'abord dans la lymphe.",
+    "facts": "L'intestin grêle mesure environ 3 m chez une personne vivante et bien plus après la mort, quand il se relâche. Sa surface est immense grâce aux replis.",
     "review_status": "introduction_non_validee",
     "detail": "Il représente environ les deux cinquièmes de l'intestin grêle après le duodénum.\nIl n'y a pas de frontière nette avec l'iléon : le passage est progressif."
   },
@@ -30536,7 +30804,7 @@
     "location": "En bas et à droite des anses de l'intestin grêle",
     "function": "Absorbe surtout la vitamine B12 et les sels biliaires.",
     "structure": "Dernière et plus longue partie de l'intestin grêle.",
-    "clinical": "",
+    "clinical": "La maladie de Crohn touche souvent la fin de l'iléon. Elle peut donner des douleurs, de la diarrhée et une perte de poids.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30551,6 +30819,8 @@
       "small_intestine",
       "colon_caecum"
     ],
+    "mechanism": "Il récupère les sels biliaires et les renvoie au foie, qui les réutilise plusieurs fois par jour.",
+    "facts": "Le repas met environ 3 à 5 heures à parcourir l'intestin grêle.",
     "review_status": "introduction_non_validee",
     "detail": "Il s'ouvre dans le cæcum. Un repli à cet endroit limite le reflux du contenu du gros intestin.\nSa paroi contient des amas de tissu lymphoïde, les plaques de Peyer."
   },
@@ -30562,7 +30832,7 @@
     "location": "En bas à droite de l'abdomen",
     "function": "Reçoit le contenu venu de l'iléon.",
     "structure": "Poche au début du gros intestin. L'appendice s'y rattache.",
-    "clinical": "",
+    "clinical": "Une douleur qui se fixe en bas à droite du ventre, avec de la fièvre, peut venir de l'appendice. Il faut consulter vite.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30578,6 +30848,8 @@
       "appendix",
       "colon_ascending"
     ],
+    "mechanism": "Il se remplit après les repas, quand l'iléon s'ouvre. Des bactéries commencent à y fermenter les fibres.",
+    "facts": "Il mesure environ 6 cm. Il est en général dans la fosse iliaque droite.",
     "review_status": "introduction_non_validee",
     "detail": "Sa limite avec le côlon ascendant se trouve à la hauteur de l'arrivée de l'iléon."
   },
@@ -30589,7 +30861,7 @@
     "location": "À droite de l'abdomen",
     "function": "Absorbe de l'eau et des sels minéraux.",
     "structure": "Portion verticale, qui monte jusque sous le foie.",
-    "clinical": "",
+    "clinical": "Un saignement faible à cet endroit ne se voit pas toujours. Il peut se révéler par de la fatigue due à une anémie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30604,6 +30876,8 @@
       "colon",
       "colon_hepatic_flexure"
     ],
+    "mechanism": "De lentes contractions brassent le contenu, encore liquide, et l'eau passe dans le sang.",
+    "facts": "Le gros intestin abrite des milliers de milliards de bactéries. Certaines fabriquent de la vitamine K.",
     "review_status": "introduction_non_validee",
     "detail": "Il est fixé à la paroi arrière de l'abdomen, contrairement au côlon transverse."
   },
@@ -30615,7 +30889,7 @@
     "location": "Sous le foie, devant le rein droit",
     "function": "Relie le côlon ascendant au côlon transverse.",
     "structure": "Coude du côlon.",
-    "clinical": "",
+    "clinical": "C'est un des repères que suit le médecin pendant une coloscopie.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30632,6 +30906,8 @@
       "liver",
       "kidney_droit"
     ],
+    "mechanism": "Les matières y tournent vers la gauche, poussées par des contractions lentes.",
+    "facts": "Il est un peu plus bas que l'angle gauche, car le foie prend de la place au-dessus.",
     "review_status": "introduction_non_validee",
     "detail": "On l'appelle aussi angle colique droit ou angle hépatique."
   },
@@ -30643,7 +30919,7 @@
     "location": "En travers de l'abdomen, sous l'estomac",
     "function": "Absorbe de l'eau et fait avancer les matières.",
     "structure": "Portion mobile, suspendue par un repli du péritoine.",
-    "clinical": "",
+    "clinical": "Des gaz qui s'y accumulent peuvent donner des douleurs en haut du ventre, en général sans gravité.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30659,6 +30935,8 @@
       "colon_splenic_flexure",
       "stomach"
     ],
+    "mechanism": "Trois ou quatre fois par jour, de grandes contractions poussent les matières d'un coup vers la fin du côlon. Un repas les déclenche souvent.",
+    "facts": "C'est la partie la plus longue et la plus mobile du côlon.",
     "review_status": "introduction_non_validee",
     "detail": "Sa position change beaucoup selon les personnes : son milieu peut descendre très bas."
   },
@@ -30670,7 +30948,7 @@
     "location": "En haut à gauche, sous la rate",
     "function": "Relie le côlon transverse au côlon descendant.",
     "structure": "Coude du côlon, plus haut et plus fermé que l'angle droit.",
-    "clinical": "",
+    "clinical": "Comme il est au bout de ces deux réseaux, il souffre plus vite si le sang circule mal.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30687,6 +30965,8 @@
       "spleen",
       "kidney_gauche"
     ],
+    "mechanism": "Les matières, déjà plus épaisses, tournent ici vers le bas.",
+    "facts": "Deux réseaux d'artères se rejoignent près de cet angle.",
     "review_status": "introduction_non_validee",
     "detail": "On l'appelle aussi angle colique gauche ou angle splénique."
   },
@@ -30698,7 +30978,7 @@
     "location": "À gauche de l'abdomen",
     "function": "Conduit et stocke les matières.",
     "structure": "Portion verticale, plus étroite que le côlon ascendant.",
-    "clinical": "",
+    "clinical": "Manger des fibres, boire assez et bouger aident le côlon à fonctionner régulièrement.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30713,6 +30993,8 @@
       "colon",
       "colon_sigmoid"
     ],
+    "mechanism": "Les matières y perdent encore de l'eau et prennent leur forme.",
+    "facts": "Elles restent en général 12 à 24 heures dans tout le gros intestin.",
     "review_status": "introduction_non_validee",
     "detail": "Il est fixé à la paroi arrière de l'abdomen, jusqu'à la fosse iliaque gauche."
   },
@@ -30724,7 +31006,7 @@
     "location": "En bas à gauche, jusqu'au bassin",
     "function": "Stocke les matières avant leur passage dans le rectum.",
     "structure": "Portion mobile, en forme de S.",
-    "clinical": "",
+    "clinical": "Du sang dans les selles doit amener à consulter. En France, un test de dépistage du cancer colorectal est proposé tous les deux ans de 50 à 74 ans.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
     "sex": "both",
@@ -30739,6 +31021,8 @@
       "colon",
       "rectum_organ"
     ],
+    "mechanism": "Il garde les matières, puis les pousse vers le rectum. L'étirement du rectum donne alors l'envie d'aller aux toilettes.",
+    "facts": "Les diverticules sont fréquents après 60 ans et donnent rarement des symptômes.",
     "review_status": "introduction_non_validee",
     "detail": "Sa longueur varie beaucoup. Il est court et peu courbé dans ce modèle.\nC'est l'endroit le plus fréquent des diverticules, de petites poches de la paroi."
   },
@@ -30750,7 +31034,7 @@
     "location": "Au-dessus de l'œil · œil droit",
     "function": "Tourne l'œil vers le haut.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Une fracture de l'orbite ou une maladie de la thyroïde peut gêner le regard vers le haut.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30766,6 +31050,8 @@
       "eye_muscle_rectus_inferior_droit",
       "eye_muscle_oblique_inferior_droit"
     ],
+    "mechanism": "Il est voisin du releveur de la paupière : quand l'œil monte, la paupière monte aussi.",
+    "facts": "Il est commandé par le côté opposé du cerveau, alors que presque tous les autres muscles de l'œil dépendent du même côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il tourne aussi un peu l'œil vers le nez.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30777,7 +31063,7 @@
     "location": "Sous l'œil · œil droit",
     "function": "Tourne l'œil vers le bas.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Après un coup sur l'œil, ce plancher peut se casser et coincer le muscle. On voit alors double en regardant vers le haut.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30793,6 +31079,8 @@
       "eye_sclera_droit",
       "eye_muscle_oblique_superior_droit"
     ],
+    "mechanism": "Il abaisse l'œil pendant que le droit supérieur se relâche. Chaque muscle a ainsi un muscle opposé.",
+    "facts": "Il est posé sur le plancher de l'orbite, un os très mince.",
     "review_status": "introduction_non_validee",
     "detail": "Il tourne aussi un peu l'œil vers le nez.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30804,7 +31092,7 @@
     "location": "Du côté du nez · œil droit",
     "function": "Tourne l'œil vers le nez.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Si les deux yeux ne s'alignent pas, on parle de strabisme. Chez l'enfant, il faut le soigner tôt pour que les deux yeux apprennent à bien voir.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30820,6 +31108,8 @@
       "eye_muscle_rectus_lateral_droit",
       "optic_nerve_droit"
     ],
+    "mechanism": "Pour regarder à gauche, le droit médial de l'œil droit et le droit latéral de l'œil gauche travaillent ensemble.",
+    "facts": "C'est en général le plus puissant des six.",
     "review_status": "introduction_non_validee",
     "detail": "Les deux droits médiaux se contractent ensemble quand on regarde un objet proche : c'est la convergence.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30831,7 +31121,7 @@
     "location": "Du côté de la tempe · œil droit",
     "function": "Tourne l'œil vers l'extérieur.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Voir double de loin, surtout en regardant sur le côté, peut venir de ce nerf. Une vision double soudaine est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30846,6 +31136,8 @@
       "eyeballs",
       "eye_sclera_droit"
     ],
+    "mechanism": "Il tire l'œil vers la tempe. Le muscle droit médial du même œil se relâche au même moment.",
+    "facts": "C'est le seul muscle commandé par le nerf abducens, un nerf long et fragile.",
     "review_status": "introduction_non_validee",
     "detail": "Il a son propre nerf, le nerf abducens (nerf crânien VI). S'il est paralysé, l'œil dévie vers le nez."
   },
@@ -30857,7 +31149,7 @@
     "location": "En haut, du côté du nez · œil droit",
     "function": "Fait pivoter l'œil sur lui-même et l'abaisse, surtout quand il regarde vers le nez.",
     "structure": "Muscle long et fin. Son tendon passe dans une petite poulie fibreuse, la trochlée, puis revient en arrière vers la sclère.",
-    "clinical": "",
+    "clinical": "Si son nerf est touché, on voit double en descendant un escalier. On penche alors souvent la tête pour compenser.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30873,6 +31165,8 @@
       "eye_sclera_droit",
       "eye_muscle_oblique_inferior_droit"
     ],
+    "mechanism": "La trochlée change la direction de sa force, comme une poulie change celle d'une corde.",
+    "facts": "C'est le plus long et le plus fin des six. Son nerf est le seul nerf crânien qui sort à l'arrière du tronc cérébral.",
     "review_status": "introduction_non_validee",
     "detail": "C'est lui qui aide à regarder en bas, par exemple dans un escalier.\nIl a son propre nerf, le nerf trochléaire (nerf crânien IV). La trochlée n'est pas représentée."
   },
@@ -30884,7 +31178,7 @@
     "location": "Sous l'œil, en travers · œil droit",
     "function": "Fait pivoter l'œil sur lui-même et l'élève, surtout quand il regarde vers le nez.",
     "structure": "Muscle court. Il part de l'avant de l'orbite, près du nez, passe sous l'œil et rejoint la sclère du côté de la tempe.",
-    "clinical": "",
+    "clinical": "Quand il agit trop, l'œil monte en regardant vers le nez. On le voit dans certains strabismes de l'enfant.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30900,6 +31194,8 @@
       "eyeballs",
       "eye_sclera_droit"
     ],
+    "mechanism": "Il fait tourner le haut de l'œil vers l'extérieur. Il compense ainsi un peu l'inclinaison de la tête.",
+    "facts": "C'est le plus court des six muscles.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le seul des six qui ne part pas du fond de l'orbite.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30911,7 +31207,7 @@
     "location": "Au-dessus de l'œil · œil gauche",
     "function": "Tourne l'œil vers le haut.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Une fracture de l'orbite ou une maladie de la thyroïde peut gêner le regard vers le haut.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30927,6 +31223,8 @@
       "eye_muscle_rectus_inferior_gauche",
       "eye_muscle_oblique_inferior_gauche"
     ],
+    "mechanism": "Il est voisin du releveur de la paupière : quand l'œil monte, la paupière monte aussi.",
+    "facts": "Il est commandé par le côté opposé du cerveau, alors que presque tous les autres muscles de l'œil dépendent du même côté.",
     "review_status": "introduction_non_validee",
     "detail": "Il tourne aussi un peu l'œil vers le nez.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30938,7 +31236,7 @@
     "location": "Sous l'œil · œil gauche",
     "function": "Tourne l'œil vers le bas.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Après un coup sur l'œil, ce plancher peut se casser et coincer le muscle. On voit alors double en regardant vers le haut.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30954,6 +31252,8 @@
       "eye_sclera_gauche",
       "eye_muscle_oblique_superior_gauche"
     ],
+    "mechanism": "Il abaisse l'œil pendant que le droit supérieur se relâche. Chaque muscle a ainsi un muscle opposé.",
+    "facts": "Il est posé sur le plancher de l'orbite, un os très mince.",
     "review_status": "introduction_non_validee",
     "detail": "Il tourne aussi un peu l'œil vers le nez.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30965,7 +31265,7 @@
     "location": "Du côté du nez · œil gauche",
     "function": "Tourne l'œil vers le nez.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Si les deux yeux ne s'alignent pas, on parle de strabisme. Chez l'enfant, il faut le soigner tôt pour que les deux yeux apprennent à bien voir.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -30981,6 +31281,8 @@
       "eye_muscle_rectus_lateral_gauche",
       "optic_nerve_gauche"
     ],
+    "mechanism": "Pour regarder à gauche, le droit médial de l'œil droit et le droit latéral de l'œil gauche travaillent ensemble.",
+    "facts": "C'est en général le plus puissant des six.",
     "review_status": "introduction_non_validee",
     "detail": "Les deux droits médiaux se contractent ensemble quand on regarde un objet proche : c'est la convergence.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -30992,7 +31294,7 @@
     "location": "Du côté de la tempe · œil gauche",
     "function": "Tourne l'œil vers l'extérieur.",
     "structure": "Muscle en ruban. Il s'attache au fond de l'orbite, sur un anneau fibreux autour du nerf optique, puis sur la sclère.",
-    "clinical": "",
+    "clinical": "Voir double de loin, surtout en regardant sur le côté, peut venir de ce nerf. Une vision double soudaine est une urgence.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -31007,6 +31309,8 @@
       "eyeballs",
       "eye_sclera_gauche"
     ],
+    "mechanism": "Il tire l'œil vers la tempe. Le muscle droit médial du même œil se relâche au même moment.",
+    "facts": "C'est le seul muscle commandé par le nerf abducens, un nerf long et fragile.",
     "review_status": "introduction_non_validee",
     "detail": "Il a son propre nerf, le nerf abducens (nerf crânien VI). S'il est paralysé, l'œil dévie vers le nez."
   },
@@ -31018,7 +31322,7 @@
     "location": "En haut, du côté du nez · œil gauche",
     "function": "Fait pivoter l'œil sur lui-même et l'abaisse, surtout quand il regarde vers le nez.",
     "structure": "Muscle long et fin. Son tendon passe dans une petite poulie fibreuse, la trochlée, puis revient en arrière vers la sclère.",
-    "clinical": "",
+    "clinical": "Si son nerf est touché, on voit double en descendant un escalier. On penche alors souvent la tête pour compenser.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -31034,6 +31338,8 @@
       "eye_sclera_gauche",
       "eye_muscle_oblique_inferior_gauche"
     ],
+    "mechanism": "La trochlée change la direction de sa force, comme une poulie change celle d'une corde.",
+    "facts": "C'est le plus long et le plus fin des six. Son nerf est le seul nerf crânien qui sort à l'arrière du tronc cérébral.",
     "review_status": "introduction_non_validee",
     "detail": "C'est lui qui aide à regarder en bas, par exemple dans un escalier.\nIl a son propre nerf, le nerf trochléaire (nerf crânien IV). La trochlée n'est pas représentée."
   },
@@ -31045,7 +31351,7 @@
     "location": "Sous l'œil, en travers · œil gauche",
     "function": "Fait pivoter l'œil sur lui-même et l'élève, surtout quand il regarde vers le nez.",
     "structure": "Muscle court. Il part de l'avant de l'orbite, près du nez, passe sous l'œil et rejoint la sclère du côté de la tempe.",
-    "clinical": "",
+    "clinical": "Quand il agit trop, l'œil monte en regardant vers le nez. On le voit dans certains strabismes de l'enfant.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
     "sex": "both",
@@ -31061,6 +31367,8 @@
       "eyeballs",
       "eye_sclera_gauche"
     ],
+    "mechanism": "Il fait tourner le haut de l'œil vers l'extérieur. Il compense ainsi un peu l'inclinaison de la tête.",
+    "facts": "C'est le plus court des six muscles.",
     "review_status": "introduction_non_validee",
     "detail": "C'est le seul des six qui ne part pas du fond de l'orbite.\nIl est commandé par le nerf oculomoteur (nerf crânien III)."
   },
@@ -31072,7 +31380,7 @@
     "location": "Derrière le sternum, devant le cœur et les gros vaisseaux · côté droit",
     "function": "Participe à la maturation des lymphocytes T.",
     "structure": "Lobe formé de nombreux petits lobules, avec un cortex et une médulla.",
-    "clinical": "",
+    "clinical": "Dans une maladie des muscles, la myasthénie, le thymus est souvent anormal. Le retirer peut aider certaines personnes.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31088,6 +31396,8 @@
       "heart",
       "sternum"
     ],
+    "mechanism": "De jeunes lymphocytes y arrivent de la moelle osseuse. Ceux qui attaqueraient le corps lui-même sont éliminés, les autres deviennent des lymphocytes T.",
+    "facts": "Après la puberté, il perd environ 3 % de son tissu par an, puis 1 % par an après 35 à 45 ans.",
     "review_status": "introduction_non_validee",
     "detail": "Les deux lobes sont accolés, mais distincts. Ils ont rarement la même taille.\nLe thymus est très actif pendant l'enfance. Il est ensuite peu à peu remplacé par de la graisse."
   },
@@ -31099,7 +31409,7 @@
     "location": "Derrière le sternum, devant le cœur et les gros vaisseaux · côté gauche",
     "function": "Participe à la maturation des lymphocytes T.",
     "structure": "Lobe formé de nombreux petits lobules, avec un cortex et une médulla.",
-    "clinical": "",
+    "clinical": "Dans une maladie des muscles, la myasthénie, le thymus est souvent anormal. Le retirer peut aider certaines personnes.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31115,6 +31425,8 @@
       "heart",
       "sternum"
     ],
+    "mechanism": "De jeunes lymphocytes y arrivent de la moelle osseuse. Ceux qui attaqueraient le corps lui-même sont éliminés, les autres deviennent des lymphocytes T.",
+    "facts": "Après la puberté, il perd environ 3 % de son tissu par an, puis 1 % par an après 35 à 45 ans.",
     "review_status": "introduction_non_validee",
     "detail": "Les deux lobes sont accolés, mais distincts. Ils ont rarement la même taille.\nLe thymus est très actif pendant l'enfance. Il est ensuite peu à peu remplacé par de la graisse."
   },
@@ -31126,7 +31438,7 @@
     "location": "Sur le côté de la gorge, derrière la langue et sous le palais · côté droit",
     "function": "Repère les microbes qui entrent par la bouche et le nez.",
     "structure": "Masse de tissu lymphoïde, creusée de petites cavités appelées cryptes.",
-    "clinical": "",
+    "clinical": "On la retire parfois, quand les angines se répètent ou qu'elle gêne la respiration la nuit.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31142,6 +31454,8 @@
       "palatine_droit",
       "muscle_medial_pterygoid_droit"
     ],
+    "mechanism": "Ses cryptes piègent ce qui passe par la bouche. Les cellules de défense y apprennent à reconnaître les microbes, surtout pendant l'enfance.",
+    "facts": "Elle est la plus grosse pendant l'enfance, puis rétrécit.",
     "review_status": "introduction_non_validee",
     "detail": "C'est elle qu'on voit au fond de la gorge, bouche ouverte. Elle gonfle pendant une angine.\nIl existe d'autres amygdales, au fond du nez et à la base de la langue ; elles ne sont pas représentées."
   },
@@ -31153,7 +31467,7 @@
     "location": "Sur le côté de la gorge, derrière la langue et sous le palais · côté gauche",
     "function": "Repère les microbes qui entrent par la bouche et le nez.",
     "structure": "Masse de tissu lymphoïde, creusée de petites cavités appelées cryptes.",
-    "clinical": "",
+    "clinical": "On la retire parfois, quand les angines se répètent ou qu'elle gêne la respiration la nuit.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31169,6 +31483,8 @@
       "palatine_gauche",
       "muscle_medial_pterygoid_gauche"
     ],
+    "mechanism": "Ses cryptes piègent ce qui passe par la bouche. Les cellules de défense y apprennent à reconnaître les microbes, surtout pendant l'enfance.",
+    "facts": "Elle est la plus grosse pendant l'enfance, puis rétrécit.",
     "review_status": "introduction_non_validee",
     "detail": "C'est elle qu'on voit au fond de la gorge, bouche ouverte. Elle gonfle pendant une angine.\nIl existe d'autres amygdales, au fond du nez et à la base de la langue ; elles ne sont pas représentées."
   },
@@ -31180,7 +31496,7 @@
     "location": "Enveloppe du ganglion",
     "function": "Entoure et protège le ganglion.",
     "structure": "Enveloppe fibreuse, en forme de haricot.",
-    "clinical": "",
+    "clinical": "Un ganglion gonflé et sensible accompagne souvent une infection proche. S'il est dur, ou s'il reste gros plusieurs semaines, il faut consulter.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31197,6 +31513,8 @@
       "lymph_node_afferent",
       "lymph_node_efferent"
     ],
+    "mechanism": "Les vaisseaux afférents la traversent et versent la lymphe dans un espace situé juste dessous.",
+    "facts": "Un ganglion mesure en général de quelques millimètres à 1 cm. Le corps en compte environ 500 à 600.",
     "review_status": "introduction_non_validee",
     "detail": "Des cloisons partent de la capsule vers l'intérieur.\nLe corps contient plusieurs centaines de ganglions, surtout au cou, sous les bras, à l'aine et dans l'abdomen. Un seul est représenté."
   },
@@ -31208,7 +31526,7 @@
     "location": "Au centre du ganglion",
     "function": "Filtre la lymphe avant sa sortie.",
     "structure": "Cordons de cellules immunitaires, séparés par de petits canaux.",
-    "clinical": "",
+    "clinical": "Des cellules d'un cancer peuvent s'arrêter dans un ganglion. C'est pourquoi on en analyse parfois un lors d'une opération.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31223,6 +31541,8 @@
       "lymph_node_afferent",
       "lymph_node_efferent"
     ],
+    "mechanism": "La lymphe y circule lentement. Les macrophages ont ainsi le temps d'avaler les microbes et les débris.",
+    "facts": "Les anticorps fabriqués ici partent avec la lymphe, puis passent dans le sang.",
     "review_status": "introduction_non_validee",
     "detail": "Elle contient des macrophages et des plasmocytes, qui produisent des anticorps.\nLe cortex, où se trouvent surtout les lymphocytes, occupe l'espace entre la médulla et la capsule. Il n'est pas représenté."
   },
@@ -31234,7 +31554,7 @@
     "location": "Sur la face bombée du ganglion",
     "function": "Amènent la lymphe au ganglion.",
     "structure": "Petits vaisseaux munis de valvules.",
-    "clinical": "",
+    "clinical": "Quand la lymphe s'écoule mal, le bras ou la jambe peut gonfler : c'est le lymphœdème.",
     "shapes": [],
     "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
     "sex": "both",
@@ -31249,6 +31569,8 @@
       "lymph_node_medulla",
       "lymph_node_efferent"
     ],
+    "mechanism": "La lymphe avance grâce aux muscles et à la respiration, qui pressent les vaisseaux. Les valvules l'empêchent de reculer.",
+    "facts": "Environ 3 litres de liquide quittent les tissus par la lymphe chaque jour.",
     "review_status": "introduction_non_validee",
     "detail": "Il y en a plusieurs pour un ganglion. La lymphe y arrive des tissus voisins, avec d'éventuels microbes."
   },
@@ -31275,6 +31597,8 @@
       "lymph_node_medulla",
       "lymph_node_afferent"
     ],
+    "mechanism": "La lymphe sort plus lentement qu'elle n'entre, car il y a moins de vaisseaux de sortie. Elle reste donc plus longtemps au contact des cellules de défense.",
+    "facts": "Il sort par le creux du ganglion, le hile, là où passent aussi l'artère et la veine.",
     "review_status": "introduction_non_validee",
     "detail": "La lymphe repart vers d'autres ganglions, puis rejoint le sang près des clavicules."
   }
